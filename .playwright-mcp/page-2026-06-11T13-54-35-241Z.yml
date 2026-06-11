@@ -1,0 +1,53 @@
+- generic [active] [ref=e1]:
+  - link "Whoop logo" [ref=e4] [cursor=pointer]:
+    - /url: https://jobs.lever.co/whoop
+    - img "Whoop logo" [ref=e5]
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - heading "GRC Analyst, Operations & Risk" [level=2] [ref=e11]
+        - generic [ref=e12]:
+          - generic [ref=e13]: Boston, MA
+          - generic [ref=e14]: Information Security /
+          - generic [ref=e15]: On-site
+      - link "apply for this job" [ref=e17] [cursor=pointer]:
+        - /url: https://jobs.lever.co/whoop/3c091499-3208-4bf7-8ed7-44c463cc05ce/apply
+    - generic [ref=e18]:
+      - generic [ref=e20]:
+        - heading "RESPONSIBILITIES:" [level=3] [ref=e21]
+        - list [ref=e25]:
+          - listitem [ref=e26]:
+            - paragraph [ref=e27]: Support day-to-day GRC program operations – manage and triage GRC intakes and accurate tracking through resolution
+          - listitem [ref=e28]:
+            - paragraph [ref=e29]: Perform and support third-party risk management activities, including vendor reviews, reassessments, partner coordination, remediation tracking, and cross-functional follow-up with Security, Legal, Privacy, Procurement, IT, Finance, and business owners
+          - listitem [ref=e30]:
+            - paragraph [ref=e31]: Assist with risk program management activities
+          - listitem [ref=e32]:
+            - paragraph [ref=e33]: Support security compliance monitoring and audit readiness activities, managing audit request lists and taking ownership of gathering security audit evidence to verify compliance with internal policies / regulations and industry best practices
+          - listitem [ref=e34]:
+            - paragraph [ref=e35]: Coordinate security awareness and training program management activities
+      - generic [ref=e37]:
+        - heading "QUALIFICATIONS:" [level=3] [ref=e38]
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - paragraph [ref=e44]: 2+ years of experience in GRC, third-party risk management, security compliance, internal audit, risk management, or a related function
+          - listitem [ref=e45]:
+            - paragraph [ref=e46]: Deep understanding of Cybersecurity compliance frameworks and cybersecurity compliance controls – ISO 27001, NIST CSF, COSO, SOC 2, PDI-DSS
+          - listitem [ref=e47]:
+            - paragraph [ref=e48]: Possess a strong risk mindset, exceptional attention to detail, and the ability to apply critical thinking when assessing complex issues and control gaps
+          - listitem [ref=e49]:
+            - paragraph [ref=e50]: Highly organized and strong operational discipline ensuring clear and expedient escalations with informed recommendations to management
+          - listitem [ref=e51]:
+            - paragraph [ref=e52]: Superior interpersonal and communication skills – verbal and written
+          - listitem [ref=e53]:
+            - paragraph [ref=e54]: Being a team player and working to achieve common goal in a dynamic setting
+          - listitem [ref=e55]:
+            - paragraph [ref=e56]: Strong commitment to embracing and leveraging AI tools in day-to-day tasks, ensuring AI-assisted work aligns with the same high-quality standards as personal contributions.
+          - listitem [ref=e57]:
+            - paragraph [ref=e58]: A minimum bachelor’s degree in any discipline. Computer science, cyber security and risk or technology degrees preferred. CISA or CRISC certification preferred
+      - link "apply for this job" [ref=e60] [cursor=pointer]:
+        - /url: https://jobs.lever.co/whoop/3c091499-3208-4bf7-8ed7-44c463cc05ce/apply
+  - link "Jobs powered by Lever logo" [ref=e63] [cursor=pointer]:
+    - /url: https://www.lever.co/job-seeker-support/
+    - generic [ref=e64]: Jobs powered by
+    - img "Lever logo" [ref=e65]

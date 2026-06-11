@@ -1,0 +1,31 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - list [ref=e5]:
+      - listitem [ref=e6]:
+        - link "OpenAI" [ref=e7] [cursor=pointer]:
+          - /url: https://openai.com/
+          - img "OpenAI" [ref=e8]
+      - link "Back to OpenAI’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: https://openai.com/careers/search/
+        - img [ref=e10]
+      - listitem
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - heading "Job not found" [level=1] [ref=e14]
+        - paragraph [ref=e15]: The job you requested was not found.
+      - link "View all open positions" [ref=e17] [cursor=pointer]:
+        - /url: /openai
+        - img [ref=e18]
+        - text: View all open positions
+  - contentinfo [ref=e20]:
+    - link "Learn more about Ashby" [ref=e21] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e22]: Powered by
+      - img "Ashby" [ref=e23]
+    - paragraph [ref=e29]:
+      - link "Privacy Policy" [ref=e30] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e31] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e32] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

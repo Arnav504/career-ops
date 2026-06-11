@@ -1,0 +1,132 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Rogo" [ref=e386] [cursor=pointer]:
+        - /url: https://rogodata.com/
+        - img "Rogo" [ref=e387]
+    - listitem [ref=e8]:
+      - link "Back to Rogo’s Job Listings" [ref=e388] [cursor=pointer]:
+        - /url: /rogo
+        - img [ref=e10]
+    - listitem
+  - generic [ref=e12]:
+    - heading "GRC Analyst" [level=1] [ref=e389]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Location" [level=2] [ref=e390]
+          - paragraph [ref=e19]: New York City
+        - generic [ref=e20]:
+          - heading "Employment Type" [level=2] [ref=e391]
+          - paragraph [ref=e22]: Full time
+        - generic [ref=e23]:
+          - heading "Location Type" [level=2] [ref=e392]
+          - paragraph [ref=e25]: On-site
+        - generic [ref=e26]:
+          - heading "Department" [level=2] [ref=e393]
+          - paragraph [ref=e28]: Security
+      - generic [ref=e29]:
+        - tablist [ref=e30]:
+          - tab "Overview" [ref=e394] [cursor=pointer]
+          - tab "Application" [selected] [ref=e395] [cursor=pointer]
+        - tabpanel "Application" [ref=e34]:
+          - generic [ref=e146]:
+            - button "Choose File" [ref=e396]
+            - generic [ref=e149]:
+              - generic [ref=e150]:
+                - img [ref=e152]
+                - heading "Autofill from resume" [level=3] [ref=e397]
+              - paragraph [ref=e155]: Upload your resume here to autofill key application fields.
+              - button "Upload file" [ref=e398] [cursor=pointer]
+          - generic [ref=e159]:
+            - generic [ref=e160]:
+              - generic [ref=e161]: Name*
+              - textbox "Name*" [ref=e399] [cursor=pointer]:
+                - /placeholder: Type here...
+                - text: Arnav Sahai
+            - generic [ref=e164]:
+              - generic [ref=e165]: Linkedin URL*
+              - textbox "Linkedin URL*" [ref=e400] [cursor=pointer]:
+                - /placeholder: Type here...
+                - text: https://www.linkedin.com/in/arnav-sahai-370702116/
+            - generic [ref=e168]:
+              - generic [ref=e169]: Email*
+              - textbox "Email*" [ref=e401] [cursor=pointer]:
+                - /placeholder: hello@example.com...
+                - text: arnav.sahai@columbia.edu
+            - generic [ref=e172]:
+              - generic [ref=e173]: Are you able, willing, and excited to work full-time in an office?*
+              - generic [ref=e174]:
+                - button "Yes" [ref=e402] [cursor=pointer]
+                - button "No" [ref=e403] [cursor=pointer]
+            - generic [ref=e177]:
+              - generic [ref=e178]: Why are you interested in Rogo?*
+              - textbox "Why are you interested in Rogo?*" [ref=e404] [cursor=pointer]:
+                - /placeholder: Type here...
+                - text: "Rogo sits at exactly the intersection I want to work in: AI-native products serving some of the world's most security-conscious customers in financial services. I'm drawn to this role because customer trust and compliance work at a fast-growing AI company is substantively different from GRC at a traditional enterprise — the frameworks (SOC 2, ISO 27001, ISO 42001, EU AI Act) are evolving in real time, and the stakes of getting security assurance right are high. My background maps directly to what you need: Accenture Splunk SIEM monitoring, a JPMorgan Chase commissioned cyber risk taxonomy capstone, ISO 27001 and NIST framework exposure through Columbia SIPA coursework, and hands-on experience translating technical controls into written documentation at the IFC/World Bank. I also hold Anthropic AI Fluency and Claude certifications, which I think matters at a company building LLM-powered financial tools — I understand how customers think about AI risk and data handling. I want to be part of a team that takes trust seriously as a product, not just a compliance checkbox, and Rogo's emphasis on security assurance as a customer-facing function is exactly that."
+            - generic [ref=e180]:
+              - generic [ref=e181]: How many years of relevant experience do you have? *
+              - paragraph [ref=e183]: Do not include time spent in undergraduate or graduate institutions pursuing degrees
+              - spinbutton "How many years of relevant experience do you have? *" [ref=e405] [cursor=pointer]: "2"
+            - generic [ref=e185]:
+              - generic [ref=e186]: Where did you go to University?*
+              - textbox "Where did you go to University?*" [ref=e406] [cursor=pointer]:
+                - /placeholder: Type here...
+                - text: Columbia University (MPA, SIPA); Guru Gobind Singh Indraprastha University (B.Tech, Computer Science)
+            - generic [ref=e189]:
+              - generic [ref=e190]: Please Upload Your Resume*
+              - button "Please Upload Your Resume*" [ref=e407]
+              - generic [ref=e244]:
+                - paragraph [ref=e245]:
+                  - img [ref=e246]
+                  - text: cv-arnav-sahai-rogo-2026-06-10.pdf
+                - button "Delete file" [ref=e408] [cursor=pointer]:
+                  - img [ref=e249]
+              - generic [ref=e192]:
+                - button "Replace" [ref=e409] [cursor=pointer]:
+                  - generic [ref=e196]: Replace
+                - paragraph [ref=e197]: or drag and drop here
+            - group [ref=e199]:
+              - generic [ref=e200]: How did you hear about this role?
+              - generic [ref=e201]:
+                - combobox "Start typing..." [ref=e410] [cursor=pointer]: Job Board
+                - button [ref=e203] [cursor=pointer]:
+                  - img [ref=e204]
+            - generic [ref=e206]:
+              - generic [ref=e207]: Location*
+              - generic [ref=e208]:
+                - combobox "Start typing..." [ref=e323] [cursor=pointer]: New York City, New York, United States
+                - button [ref=e210] [cursor=pointer]:
+                  - img [ref=e211]
+            - group [ref=e214]:
+              - generic [ref=e215]: Are you legally authorized to work in the UK?*
+              - generic [ref=e216]:
+                - radio "Yes" [ref=e411] [cursor=pointer]
+                - generic [ref=e220]: "Yes"
+              - generic [ref=e221]:
+                - radio "No" [checked] [ref=e412] [cursor=pointer]
+                - generic [ref=e225]: "No"
+            - group [ref=e227]:
+              - generic [ref=e228]: Will you now or in the future require sponsorship for an immigration-related employement benefit?*
+              - paragraph [ref=e230]: "Note: For the purposes of this question, “sponsorship for an immigration-related employment benefit” means employer sponsorship for a UK work visa, such as a Skilled Worker visa, Global Business Mobility visa, or any other visa that requires the employer to hold a UKVI sponsor license and issue a Certificate of Sponsorship (CoS) to enable you to work legally in the UK. This includes situations where you may require visa sponsorship now or in the future to continue working in the UK."
+              - generic [ref=e231]:
+                - radio "Yes" [ref=e413] [cursor=pointer]
+                - generic [ref=e235]: "Yes"
+              - generic [ref=e236]:
+                - radio "No" [checked] [active] [ref=e414] [cursor=pointer]
+                - generic [ref=e240]: "No"
+          - button "Submit Application" [ref=e415] [cursor=pointer]:
+            - text: Submit Application
+            - img [ref=e242]
+  - contentinfo [ref=e133]:
+    - link "Learn more about Ashby" [ref=e416] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e135]: Powered by
+      - img "Ashby" [ref=e417]
+    - paragraph [ref=e142]:
+      - link "Privacy Policy" [ref=e418] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e419] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e420] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

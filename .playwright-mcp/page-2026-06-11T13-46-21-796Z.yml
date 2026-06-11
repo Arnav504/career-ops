@@ -1,0 +1,306 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link "Back to jobs" [ref=e5] [cursor=pointer]:
+          - /url: https://job-boards.greenhouse.io/capco
+          - img [ref=e6]
+          - text: Back to jobs
+        - generic [ref=e9]:
+          - generic [ref=e10]:
+            - heading "Data Analyst (All levels)" [level=1] [ref=e11]
+            - generic [ref=e12]:
+              - img [ref=e13]
+              - generic [ref=e15]: Thailand - Bangkok
+          - button "Apply" [ref=e16] [cursor=pointer]
+        - generic [ref=e18]:
+          - paragraph [ref=e19]: Capco, a Wipro company, is a global technology and management consultancy specializing in driving digital transformation in the financial services industry. With a growing client portfolio comprising of over 100 global organizations, Capco operates at the intersection of business and technology by combining innovative thinking with unrivalled industry knowledge to deliver end-to-end data-driven solutions and fast-track digital initiatives for banking and payments, capital markets, wealth and asset management, insurance, and the energy sector. Capco’s cutting-edge ingenuity is brought to life through its Innovation Labs and award-winning Be Yourself At Work culture and diverse talent.
+          - paragraph [ref=e20]:
+            - strong [ref=e21]: Role Summary
+          - paragraph [ref=e22]: We are seeking a detail-oriented, business-savvy Data Analyst who can operate across the full analytics and data governance lifecycle. This role expands beyond traditional analytics delivery by contributing to areas such as data stewardship, data governance, data quality, metadata, and lineage.
+          - paragraph [ref=e23]:
+            - strong [ref=e24]: What You’ll Do
+          - paragraph [ref=e25]: 1. Data Analysis, Requirements and Stewardship
+          - list [ref=e26]:
+            - listitem [ref=e27]:
+              - text: Understand business objectives and translate them into clear data and analytics requirements across
+              - text: domains such as Risk, Finance, and Operations.
+            - listitem [ref=e28]:
+              - text: Validate business logic, metric definitions, and calculation rules with domain experts to ensure
+              - text: consistency and correctness.
+            - listitem [ref=e29]: Contribute to data stewardship activities by reviewing business definitions, surfacing data issues, andnhelping ensure data is interpreted consistently across teams.
+          - paragraph [ref=e30]: 2. Business Insight and Cross-Functional Collaboration
+          - list [ref=e31]:
+            - listitem [ref=e32]:
+              - text: Partner with Business Owners, Business Analysts, and functional teams to deliver timely insights that
+              - text: support decision-making and business prioritization.
+            - listitem [ref=e33]:
+              - text: Work closely with Data Analysis Managers to align analytics outputs with user needs, product goals, and
+              - text: broader organizational initiatives.
+            - listitem [ref=e34]:
+              - text: Support ad-hoc analysis and exploratory assessment for business initiatives that require fast,
+              - text: contextualized interpretation of data.
+          - paragraph [ref=e35]: 3. Data Quality, Governance and Responsible Data Practices
+          - list [ref=e36]:
+            - listitem [ref=e37]: Establish data quality rules, thresholds, and business validation logic for key data elements.
+            - listitem [ref=e38]:
+              - text: Maintain accurate metadata, business definitions, and reporting documentation to support transparency
+              - text: and governance.
+            - listitem [ref=e39]:
+              - text: Ensure analytics outputs adhere to PDPA, consent rules, and internal governance and protection
+              - text: standards.
+          - paragraph [ref=e40]: 4. Business Enablement
+          - list [ref=e41]:
+            - listitem [ref=e42]:
+              - text: Design, develop, and maintain dashboards, reports, and curated datasets that support scalable, trusted,
+              - text: and business-aligned analytics.
+            - listitem [ref=e43]:
+              - text: Build and enhance semantic layers or shared datasets that reflect agreed business definitions and
+              - text: enterprise data models.
+            - listitem [ref=e44]:
+              - text: Collaborate with Data Architects and cross-functional teams to ensure analytics products follow common
+              - text: modeling, metadata, and naming standards.
+          - paragraph [ref=e45]:
+            - strong [ref=e46]: What We’re Looking For
+          - list [ref=e47]:
+            - listitem [ref=e48]:
+              - text: 4+ years of experience in data analysis, BI development, or reporting roles, ideally with exposure to
+              - text: cross-functional business domains and proficiency in Power BI, DAX, and SQL.
+            - listitem [ref=e49]:
+              - text: Experience working with cloud-based data platforms such as Azure Data Services, Databricks, or
+              - text: equivalent environments.
+            - listitem [ref=e50]:
+              - text: Solid understanding of data modeling, visualization best practices, and business logic or metric
+              - text: validation.
+            - listitem [ref=e51]:
+              - text: Ability to communicate insights and data concepts clearly to both technical and non-technical
+              - text: stakeholders.
+            - listitem [ref=e52]:
+              - text: Working knowledge of data governance fundamentals, including data classification, access control,
+              - text: consent-aware reporting, and responsible data usage.
+            - listitem [ref=e53]:
+              - text: Proficient in Thai and English at intermediate level or above, sufficient for technical discussions,
+              - text: meetings, and written documentation
+          - paragraph [ref=e54]:
+            - strong [ref=e55]: "Preferred:"
+          - list [ref=e56]:
+            - listitem [ref=e57]: Experience in banking, fintech, or other regulated industries.
+            - listitem [ref=e58]:
+              - text: Exposure to metadata and governance tools such as Unity Catalog, Azure Purview, or Power BI service
+              - text: administration.
+            - listitem [ref=e59]: Understanding of privacy-by-design principles and regulatory expectations in analytics and reporting.
+            - listitem [ref=e60]: Skills in Python or R for exploratory analysis or data validation (beneficial but not mandatory).
+            - listitem [ref=e61]:
+              - text: Strong interest in enabling data-driven decision-making through scalable, well-governed analytics and
+              - text: high-quality reporting assets.
+          - paragraph [ref=e62]:
+            - strong [ref=e63]: Why Join CAPCO
+          - list [ref=e64]:
+            - listitem [ref=e65]: Work on engaging projects with some of the largest banks/insurance in the world, on projects that will transform the financial services industry
+            - listitem [ref=e66]: Work in a collaborative, flat, and entrepreneurial consulting culture
+            - listitem [ref=e67]: Access continuous learning, training, and industry certifications
+            - listitem [ref=e68]: Be part of a team shaping the future of digital financial services
+            - listitem [ref=e69]: Help shape the future of digital transformation across FS & Energy
+          - paragraph [ref=e70]:
+            - strong [ref=e71]: We offer
+          - list [ref=e72]:
+            - listitem [ref=e73]: A work culture focused on innovation and creating lasting value for our clients and employees
+            - listitem [ref=e74]: Ongoing learning opportunities to help you acquire new skills or deepen existing expertise in our financial services offerings
+            - listitem [ref=e75]: A flat, non-hierarchical structure that will enable you to work with senior partners and directly with clients
+            - listitem [ref=e76]: An agile, diverse, entrepreneurial, inclusive, meritocratic culture
+          - paragraph [ref=e77]
+          - paragraph [ref=e78]:
+            - emphasis [ref=e79]:
+              - text: Joining Capco means joining an organisation that is committed to an inclusive working environment where you’re encouraged to
+              - strong [ref=e80]: "#BeYourselfAtWork"
+              - text: . We celebrate individuality and recognize that diversity and inclusion, in all forms, is critical to success. It’s important to us that we recruit and develop as diverse a range of talent as we can and we believe that everyone brings something different to the table – so we’d love to know what makes you different. Such differences may mean we need to make changes to our process to allow you the best possible platform to succeed, and we are happy to cater to any reasonable adjustments you may require. You will find the section to let us know of these at the bottom of your application form or you can mention it directly to your recruiter at any stage and they will be happy to help.
+          - paragraph [ref=e81]:
+            - emphasis [ref=e82]: We have been informed of several recruitment scams targeting the public. We strongly advise you to verify identities before engaging in recruitment related communication. All official Capco communication will be conducted via a Capco recruiter.
+          - paragraph [ref=e83]
+          - paragraph [ref=e84]:
+            - emphasis [ref=e85]: "#LI-PW1 #LI-Hybrid"
+      - separator [ref=e86]
+      - generic [ref=e87]:
+        - generic [ref=e89]:
+          - heading "Apply for this job" [level=2] [ref=e91]
+          - generic [ref=e92]:
+            - paragraph [ref=e94]: "*"
+            - paragraph [ref=e95]: indicates a required field
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - generic [ref=e100]:
+              - generic [ref=e101]: First Name*
+              - textbox "First Name" [ref=e102]
+            - generic [ref=e105]:
+              - generic [ref=e106]: Last Name*
+              - textbox "Last Name" [ref=e107]
+            - generic [ref=e110]:
+              - generic [ref=e111]: Email*
+              - textbox "Email" [ref=e112]
+            - group "Phone" [ref=e114]:
+              - generic [ref=e115]: Phone
+              - generic [ref=e118]:
+                - generic [ref=e119]: Country*
+                - generic [ref=e120]:
+                  - log [ref=e122]
+                  - generic [ref=e124]:
+                    - combobox "Country" [ref=e127]
+                    - button "Toggle flyout" [ref=e129] [cursor=pointer]:
+                      - img [ref=e130]
+                  - textbox
+              - generic [ref=e134]:
+                - generic [ref=e135]: Phone*
+                - textbox "Phone" [ref=e137]
+            - generic [ref=e138]:
+              - generic [ref=e140]:
+                - generic [ref=e141]: Location (City)*
+                - generic [ref=e142]:
+                  - log [ref=e144]
+                  - combobox "Location (City)" [ref=e149]
+                  - textbox
+              - button "Locate me" [ref=e150] [cursor=pointer]
+            - group "Resume/CV*" [ref=e152]:
+              - generic [ref=e153]: Resume/CV*
+              - generic [ref=e155]:
+                - generic [ref=e157]:
+                  - button "Attach" [ref=e158] [cursor=pointer]
+                  - generic [ref=e159]: Attach
+                  - button "Attach" [ref=e160]
+                - button "Dropbox" [ref=e162] [cursor=pointer]
+                - button "Google Drive" [ref=e164] [cursor=pointer]
+                - generic [ref=e166]:
+                  - button "Enter manually" [ref=e167] [cursor=pointer]
+                  - generic [ref=e168]: Enter manually
+                - paragraph [ref=e169]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e170]:
+            - separator [ref=e171]
+            - generic [ref=e174]:
+              - generic [ref=e175]: LinkedIn Profile
+              - textbox "LinkedIn Profile" [ref=e176]
+            - generic [ref=e179]:
+              - generic [ref=e180]: Website
+              - textbox "Website" [ref=e181]
+            - generic [ref=e184]:
+              - generic [ref=e185]: Are you authorized to work in the country in which you’re applying?*
+              - generic [ref=e186]:
+                - log [ref=e188]
+                - generic [ref=e190]:
+                  - generic [ref=e191]:
+                    - generic [ref=e192]: Select...
+                    - combobox "Are you authorized to work in the country in which you’re applying?" [ref=e194]
+                  - button "Toggle flyout" [ref=e196] [cursor=pointer]:
+                    - img [ref=e197]
+                - textbox
+            - generic [ref=e201]:
+              - generic [ref=e202]: Do you know anyone or are you related to anyone who works at Capco?*
+              - textbox "Do you know anyone or are you related to anyone who works at Capco?" [ref=e203]
+            - generic [ref=e204]:
+              - generic [ref=e206]:
+                - generic [ref=e207]: Capco Job Candidate Privacy Notice Acknowledgement*
+                - generic [ref=e208]:
+                  - log [ref=e210]
+                  - generic [ref=e212]:
+                    - generic [ref=e213]:
+                      - generic [ref=e214]: Select...
+                      - combobox "Capco Job Candidate Privacy Notice Acknowledgement" [ref=e216]
+                    - button "Toggle flyout" [ref=e218] [cursor=pointer]:
+                      - img [ref=e219]
+                  - textbox
+              - generic [ref=e222]:
+                - paragraph [ref=e223]:
+                  - strong [ref=e224]: Capco Job Candidate Privacy Notice Acknowledgement
+                - paragraph [ref=e225]:
+                  - text: I acknowledge that the information I provide will be processed and used for the purposes described in
+                  - link "Capco’s Job Candidate Privacy Notice" [ref=e226] [cursor=pointer]:
+                    - /url: https://www.capco.com/Candidate-privacy-notice?__hstc=24525925.f526b9173c045081f1bfbec9b41dfca5.1674798010688.1687242553375.1687254729925.143&__hssc=24525925.1.1687254729925&__hsfp=524412920
+                  - text: .
+            - generic [ref=e229]:
+              - generic [ref=e230]: Were you referred to this role by a current Capco Employee? If yes, please confirm the employee’s Capco email address.*
+              - generic [ref=e231]:
+                - log [ref=e233]
+                - generic [ref=e235]:
+                  - generic [ref=e236]:
+                    - generic [ref=e237]: Select...
+                    - combobox "Were you referred to this role by a current Capco Employee? If yes, please confirm the employee’s Capco email address." [ref=e239]
+                  - button "Toggle flyout" [ref=e241] [cursor=pointer]:
+                    - img [ref=e242]
+                - textbox
+            - generic [ref=e246]:
+              - generic [ref=e247]: Capco employee email address
+              - textbox "Capco employee email address" [ref=e248]
+            - generic [ref=e249]:
+              - generic [ref=e251]:
+                - generic [ref=e252]: Levels of Language Proficiency in English *
+                - generic [ref=e253]:
+                  - log [ref=e255]
+                  - generic [ref=e257]:
+                    - generic [ref=e258]:
+                      - generic [ref=e259]: Select...
+                      - combobox "Levels of Language Proficiency in English" [ref=e261]
+                    - button "Toggle flyout" [ref=e263] [cursor=pointer]:
+                      - img [ref=e264]
+                  - textbox
+              - generic [ref=e267]:
+                - heading "Levels of Language Proficiency" [level=3] [ref=e268]
+                - heading "0 – No Proficiency (At this lowest level, there is basically no knowledge of the language)" [level=3] [ref=e269]: 0 – No Proficiency (At this lowest level, there is basically no knowledge of the language)
+                - heading "1 – Elementary Proficiency" [level=3] [ref=e270]
+                - heading "2 – Limited Working Proficiency" [level=3] [ref=e271]
+                - heading "3 – Professional Working Proficiency" [level=3] [ref=e272]
+                - heading "4 – Full Professional Proficiency" [level=3] [ref=e273]
+                - heading "5 – Native / Bilingual Proficiency" [level=3] [ref=e274]
+            - generic [ref=e275]:
+              - generic [ref=e277]:
+                - generic [ref=e278]: Level of Language Proficiency in Thai *
+                - generic [ref=e279]:
+                  - log [ref=e281]
+                  - generic [ref=e283]:
+                    - generic [ref=e284]:
+                      - generic [ref=e285]: Select...
+                      - combobox "Level of Language Proficiency in Thai" [ref=e287]
+                    - button "Toggle flyout" [ref=e289] [cursor=pointer]:
+                      - img [ref=e290]
+                  - textbox
+              - generic [ref=e293]:
+                - heading "Levels of Language Proficiency" [level=3] [ref=e294]
+                - heading "0 – No Proficiency (At this lowest level, there is basically no knowledge of the language)" [level=3] [ref=e295]: 0 – No Proficiency (At this lowest level, there is basically no knowledge of the language)
+                - heading "1 – Elementary Proficiency" [level=3] [ref=e296]
+                - heading "2 – Limited Working Proficiency" [level=3] [ref=e297]
+                - heading "3 – Professional Working Proficiency" [level=3] [ref=e298]
+                - heading "4 – Full Professional Proficiency" [level=3] [ref=e299]
+                - heading "5 – Native / Bilingual Proficiency" [level=3] [ref=e300]
+            - generic [ref=e301]:
+              - generic [ref=e303]:
+                - generic [ref=e304]: Reasonable Adjustments*
+                - generic [ref=e305]:
+                  - log [ref=e307]
+                  - generic [ref=e309]:
+                    - generic [ref=e310]:
+                      - generic [ref=e311]: Select...
+                      - combobox "Reasonable Adjustments" [ref=e313]
+                    - button "Toggle flyout" [ref=e315] [cursor=pointer]:
+                      - img [ref=e316]
+                  - textbox
+              - paragraph [ref=e320]: Do you require reasonable accommodations or adjustments?
+            - generic [ref=e321]:
+              - generic [ref=e323]:
+                - generic [ref=e324]: If you answered yes to the Reasonable Adjustments question, please provide additional details. If not, enter N/A.*
+                - textbox "If you answered yes to the Reasonable Adjustments question, please provide additional details. If not, enter N/A." [ref=e325]
+              - paragraph [ref=e328]: If you answered yes to the previous question, please provide additional details.
+            - generic [ref=e331]:
+              - generic [ref=e332]: How did you hear about this role?*
+              - generic [ref=e333]:
+                - log [ref=e335]
+                - generic [ref=e337]:
+                  - generic [ref=e338]:
+                    - generic [ref=e339]: Select...
+                    - combobox "How did you hear about this role?" [ref=e341]
+                  - button "Toggle flyout" [ref=e343] [cursor=pointer]:
+                    - img [ref=e344]
+                - textbox
+          - button "Submit application" [ref=e347] [cursor=pointer]
+  - contentinfo [ref=e348]:
+    - generic [ref=e349]:
+      - paragraph [ref=e350]: Powered by
+      - link "Greenhouse logo" [ref=e351] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e352]

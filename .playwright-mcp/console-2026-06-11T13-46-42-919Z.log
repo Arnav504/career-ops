@@ -1,0 +1,12 @@
+[    1230ms] TypeError: Cannot set properties of null (setting 'href')
+    at https://www.dnsfilter.com/careers:2524:15
+[    1415ms] [LOG] All Systems Operational @ https://www.dnsfilter.com/careers:2965
+[    1538ms] [LOG] imtq not found, trying fallback. @ :1
+[    2417ms] [LOG] %c6sense JS 
+        font-weight: bold;
+        border-radius: 3px;
+        background-color: #ff583d;
+        color: #192232;
+        padding: 1px 2px;
+         Error loading pending commands: Found a _6si object on the window, but it was not an array. @ https://j.6sc.co/6si.min.js:0
+[    4040ms] [LOG] Sending identify + page to Qualified: {im__utm_medium_fc__processing: Direct, im__utm_source_fc__processing: direct, im__utm_medium_lc__processing: Direct, im__utm_source_lc__processing: direct, im__conv_page__processing: https://www.dnsfilter.com/careers} @ :1

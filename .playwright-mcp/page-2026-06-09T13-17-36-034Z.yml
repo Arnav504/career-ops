@@ -1,0 +1,105 @@
+- generic [active] [ref=e1]:
+  - dialog "cookieconsent" [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: 🍪
+      - generic [ref=e6]:
+        - button "Deny" [ref=e7] [cursor=pointer]
+        - button "Accept" [ref=e8] [cursor=pointer]
+      - heading "Privacy Notice" [level=4] [ref=e9]
+      - paragraph [ref=e10]:
+        - text: This website uses cookies to improve your web experience. By clicking Accept, you agree to the use of cookies.
+        - link "Cookie Policy" [ref=e11] [cursor=pointer]:
+          - /url: https://www.employinc.com/cookie-policy/
+  - link "Palantir Technologies logo" [ref=e14] [cursor=pointer]:
+    - /url: https://jobs.lever.co/palantir
+    - img "Palantir Technologies logo" [ref=e15]
+  - generic [ref=e17]:
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - heading "Site Reliability Operations Analyst - Commercial" [level=2] [ref=e21]
+        - generic [ref=e22]:
+          - generic [ref=e23]: New York, NY
+          - generic [ref=e24]: Mission Operations /
+          - generic [ref=e25]: Full-time /
+          - generic [ref=e26]: Hybrid
+      - link "Apply" [ref=e28] [cursor=pointer]:
+        - /url: https://jobs.lever.co/palantir/5174e95b-2e0a-46f8-8db7-e2c837a0ac94/apply
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - strong [ref=e32]: A World-Changing Company
+        - generic [ref=e34]: Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.
+        - strong [ref=e37]: The Role
+        - generic [ref=e39]: As a Site Reliability Operations Analyst you are the engine behind Palantir deployments. You are responsible for crafting, implementing and executing processes to streamline workflows and reduce friction. You track and stabilize projects, remove roadblocks, and anticipate customer needs to free up our engineers to focus their time and attention on the technical problems they are best equipped to solve.
+        - generic [ref=e41]: This position requires a combination of project management, process optimization, and execution skills. You are a person who loves fixing problems and always embraces the best idea, even when it is not your own.
+      - generic [ref=e43]:
+        - heading "Core Responsibilities" [level=3] [ref=e44]
+        - list [ref=e47]:
+          - listitem [ref=e48]: Work on many different types of problems and challenges. You might be supporting a deployment at a large, global customer one day, and jetting off across the world to help out with a new pilot project the next.
+          - listitem [ref=e49]: Be the first responders when things go wrong. Even if a problem is outside your area of expertise, you make the first move to fix it, and only ask for help when we’ve exhausted all that we can possibly do.
+          - listitem [ref=e50]: Craft and implement process to reduce friction and enable all team members to spend their time on what they do best.
+          - listitem [ref=e51]: Think creatively, work collaboratively, and do whatever it takes to get the job done.
+      - generic [ref=e53]:
+        - heading "What We Value" [level=3] [ref=e54]
+        - list [ref=e57]:
+          - listitem [ref=e58]: Extraordinary judgment and composure in high-pressure situations.
+          - listitem [ref=e59]: A creative approach to project management centered around lightweight frameworks that enable rapid iteration and low-overhead methods of keeping our customers informed.
+          - listitem [ref=e60]: Proven track record of developing effective and collaborative relationships with customers.
+          - listitem [ref=e61]: Meticulous attention to detail, including maintaining accurate records and diligently tracking key project metrics.
+          - listitem [ref=e62]: Enthusiasm for working on site with customers and/or supporting internal projects and senior leadership, bringing order and efficiency to critical internal initiatives.
+      - generic [ref=e64]:
+        - heading "What We Require" [level=3] [ref=e65]
+        - list [ref=e68]:
+          - listitem [ref=e69]: Ability to travel 25-75%, varies by location and team.
+          - listitem [ref=e70]: 3+ years of project/program management experience, preferably in a fast-paced or dynamic environment.
+      - generic [ref=e71]:
+        - strong [ref=e73]: Salary
+        - generic [ref=e75]: The estimated salary range for this position is estimated to be $93,000 - $160,000/year. Total compensation for this position may also include Restricted Stock units, sign-on bonus and other potential future incentives. Further note that total compensation for this position will be determined by each individual’s relevant qualifications, work experience, skills, and other factors. This estimate excludes the value of any potential sign-on bonus; the value of any benefits offered; and the potential future value of any long-term incentives.
+        - generic [ref=e77]: Our benefits aim to promote health and wellbeing across all areas of Palantirians’ lives. We work to continuously improve our offerings and listen to our community as we design and update them. The list below details our available benefits and some of the perks that can be enjoyed as an employee of Palantir Technologies.
+        - strong [ref=e80]: Benefits
+        - generic [ref=e82]: • Employees (and their eligible dependents) can enroll in medical, dental, and vision insurance as well as voluntary life insurance
+        - generic [ref=e83]: • Employees are automatically covered by Palantir’s basic life, AD&D and disability insurance
+        - generic [ref=e84]: • Commuter benefits
+        - generic [ref=e85]: • Relocation assistance
+        - generic [ref=e86]: • Take what you need paid time off, not accrual based
+        - generic [ref=e87]: • 2 weeks paid time off built into the end of each year (subject to team and business needs)
+        - generic [ref=e88]: • 10 paid holidays throughout the calendar year
+        - generic [ref=e89]: • Supportive leave of absence program including time off for military service and medical events
+        - generic [ref=e90]: • Paid leave for new parents and subsidized back-up care for all parents
+        - generic [ref=e91]: • Fertility and family building benefits including but not limited to adoption, surrogacy, and preservation
+        - generic [ref=e92]: • Stipend to help with expenses that come with a new child
+        - generic [ref=e93]: • Employees can enroll in Palantir’s 401k plan
+        - strong [ref=e96]: Life at Palantir
+        - generic [ref=e98]:
+          - text: We want every Palantirian to achieve their best outcomes, that’s why we celebrate individuals’ strengths, skills, and interests, from your first interview to your longterm growth, rather than rely on traditional career ladders. Paying attention to the needs of our community enables us to optimize our opportunities to grow and helps ensure many pathways to success at Palantir. Promoting health and well-being across all areas of Palantirians’ lives is just one of the ways we’re investing in our community. Learn more at
+          - link "Life at Palantir" [ref=e99] [cursor=pointer]:
+            - /url: https://www.palantir.com/careers/life-at-palantir/
+          - text: and note that our offerings may vary by region.
+        - generic [ref=e101]: In keeping consistent with Palantir’s values and culture, we believe employees are “better together” and in-person work affords the opportunity for more creative outcomes. Therefore, we encourage employees to work from our offices to foster connectivity and innovation. Many teams do offer hybrid options (WFH a day or two a week), allowing our employees to strike the right trade-off for their personal productivity. Based on business need, there are a few roles that allow for “Remote” work on an exceptional basis. If you are applying for one of these roles, you must work from the state in which you are employed. If the posting is specified as Onsite, you are required to work from an office.
+        - generic [ref=e103]:
+          - text: If you want to empower the world's most important institutions, you belong here. Palantir values excellence regardless of background. We are proud to be an Equal Opportunity Employer for all, including but not limited to Veterans and those with disabilities. Palantir is committed to making the application and hiring process accessible to everyone and will provide a reasonable accommodation for those living with a disability. If you need an accommodation for the application or hiring process
+          - emphasis [ref=e104]: ","
+          - text: please
+          - link "reach out" [ref=e105] [cursor=pointer]:
+            - /url: mailto:accommodations@palantir.com
+          - text: and let us know how we can help.
+        - generic [ref=e107]:
+          - emphasis [ref=e108]:
+            - text: Please note that you will never be asked to submit a payment or share financial information to participate in our interview process. If you suspect that you've been contacted by a scammer, we recommend you cease all communication with the individual and consider reporting them to the relevant authorities, such as the US
+            - link "FBI Internet Crime Complaint Center (IC3)" [ref=e109] [cursor=pointer]:
+              - /url: https://www.ic3.gov/
+            - text: .
+          - emphasis [ref=e110]:
+            - text: If you would like to understand more about how your personal data will be processed by Palantir, please see our
+            - link "Privacy Policy" [ref=e111] [cursor=pointer]:
+              - /url: https://www.palantir.com/privacy-and-security/candidate-privacy-notice/
+            - text: .
+      - link "Apply" [ref=e113] [cursor=pointer]:
+        - /url: https://jobs.lever.co/palantir/5174e95b-2e0a-46f8-8db7-e2c837a0ac94/apply
+  - generic [ref=e115]:
+    - paragraph [ref=e116]:
+      - link "Palantir Technologies Home Page" [ref=e117] [cursor=pointer]:
+        - /url: https://www.palantir.com/
+    - link "Jobs powered by Lever logo" [ref=e118] [cursor=pointer]:
+      - /url: https://www.lever.co/job-seeker-support/
+      - generic [ref=e119]: Jobs powered by
+      - img "Lever logo" [ref=e120]

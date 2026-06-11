@@ -1,0 +1,39 @@
+- generic [ref=e4]:
+  - link "Skip to main content" [ref=e5] [cursor=pointer]:
+    - /url: ""
+  - banner [ref=e8]:
+    - generic [ref=e10]:
+      - heading "CIBC Careers — Current Opportunities" [level=1] [ref=e13]
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - button "English" [ref=e18] [cursor=pointer]:
+            - generic [ref=e22]: English
+          - button "Sign In" [ref=e24] [cursor=pointer]:
+            - generic [ref=e29]: Sign In
+        - navigation [ref=e30]:
+          - button "Search for Jobs" [ref=e31] [cursor=pointer]
+  - generic [ref=e38]: Loading
+  - generic [ref=e46]:
+    - heading "Follow Us" [level=4] [ref=e47]
+    - list [ref=e48]:
+      - listitem [ref=e49] [cursor=pointer]:
+        - link "YouTube" [ref=e50]:
+          - /url: https://www.youtube.com/user/CIBCVideos
+      - listitem [ref=e56] [cursor=pointer]:
+        - link "X" [ref=e57]:
+          - /url: https://twitter.com/cibc
+      - listitem [ref=e61] [cursor=pointer]:
+        - link "Google Plus" [ref=e62]:
+          - /url: https://plus.google.com/107701493076795525560
+      - listitem [ref=e66] [cursor=pointer]:
+        - link "Glassdoor" [ref=e67]:
+          - /url: https://www.glassdoor.com/Overview/Working-at-CIBC-EI_IE3115.11,15.htm
+      - listitem [ref=e72] [cursor=pointer]:
+        - link "LinkedIn" [ref=e73]:
+          - /url: https://www.linkedin.com/company/cibc
+      - listitem [ref=e77] [cursor=pointer]:
+        - link "Facebook" [ref=e78]:
+          - /url: https://www.facebook.com/CIBC/
+    - generic [ref=e82]:
+      - img [ref=e86]
+      - generic [ref=e106]: © 2026 Workday, Inc. All rights reserved.

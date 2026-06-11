@@ -1,0 +1,525 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic:
+      - navigation "Skip links":
+        - list:
+          - listitem:
+            - link "Skip to Online Banking" [ref=e4] [cursor=pointer]:
+              - /url: "#sign-on"
+          - listitem:
+            - link "Skip to Content" [ref=e5] [cursor=pointer]:
+              - /url: "#blq-content"
+          - listitem:
+            - link "Skip to Navigation" [ref=e6] [cursor=pointer]:
+              - /url: "#blq-local-nav"
+    - generic [ref=e8]:
+      - banner [ref=e9]:
+        - navigation [ref=e11]:
+          - generic [ref=e12]:
+            - list:
+              - listitem [ref=e13]:
+                - link "Personal" [ref=e14] [cursor=pointer]:
+                  - /url: /en/personal-banking.html
+              - listitem [ref=e15]:
+                - link "Business" [ref=e16] [cursor=pointer]:
+                  - /url: /en/business.html
+              - listitem [ref=e17]:
+                - link "Commercial" [ref=e18] [cursor=pointer]:
+                  - /url: /en/commercial.html
+              - listitem [ref=e19]:
+                - link "Imperial Service" [ref=e20] [cursor=pointer]:
+                  - /url: /en/imperial-service/about.html
+              - listitem [ref=e21]:
+                - link "Wealth" [ref=e22] [cursor=pointer]:
+                  - /url: /en/private-wealth.html
+              - listitem [ref=e23]:
+                - link "About CIBC" [ref=e24] [cursor=pointer]:
+                  - /url: /en/about-cibc.html
+              - listitem [ref=e25]:
+                - link "CIBC Websites" [ref=e26] [cursor=pointer]:
+                  - /url: /en/cibc-websites.html
+            - menubar [ref=e27]:
+              - menuitem " Special Offers" [ref=e28]:
+                - link " Special Offers" [ref=e29] [cursor=pointer]:
+                  - /url: /en/special-offers.html
+                  - generic [ref=e30]: 
+                  - text: Special Offers
+              - 'menuitem "Current language: English Opens in a dialog." [ref=e31]':
+                - 'button "Current language: English Opens in a dialog." [ref=e32] [cursor=pointer]':
+                  - generic [ref=e33]:
+                    - generic [ref=e34]: 
+                    - text: 
+                  - generic [ref=e35]: "Current language:"
+                  - text: English
+                  - generic [ref=e36]: Opens in a dialog.
+        - generic [ref=e38]:
+          - link [ref=e41] [cursor=pointer]:
+            - /url: /en/about-cibc.html
+          - generic [ref=e45]:
+            - button "Search, opens in a dialog window" [ref=e47] [cursor=pointer]:
+              - generic [ref=e48]:
+                - generic [ref=e49]: 
+                - generic [ref=e50]: Search, opens in a dialog window
+              - text: 
+            - link "Locations. Opens in a new window." [ref=e52] [cursor=pointer]:
+              - /url: https://locations.cibc.com/?utrc=A363:1
+              - generic [ref=e53]: 
+              - generic [ref=e54]: Locations. Opens in a new window.
+            - link "Contact us. Opens in a new window." [ref=e56] [cursor=pointer]:
+              - /url: /en/contact-us.html
+              - generic [ref=e57]: 
+              - generic [ref=e58]: Contact us. Opens in a new window.
+            - link "Sign on to CIBC Online Banking." [ref=e60] [cursor=pointer]:
+              - /url: https://www.cibconline.cibc.com/ebm-resources/public/auth-gateway/main/client/index.html?locale=en&auth_context=login
+              - generic [ref=e61]: 
+              - generic [ref=e62]: Sign on
+              - generic [ref=e63]: to CIBC Online Banking.
+      - navigation [ref=e65]:
+        - list [ref=e67]:
+          - listitem [ref=e68] [cursor=pointer]:
+            - link "Corporate Profile" [ref=e69]:
+              - /url: /en/about-cibc/corporate-profile.html
+            - text: 
+          - listitem [ref=e70] [cursor=pointer]:
+            - link "Corporate Governance" [ref=e71]:
+              - /url: /en/about-cibc/corporate-governance.html
+            - text:    
+          - listitem [ref=e72] [cursor=pointer]:
+            - link "Sustainability" [ref=e73]:
+              - /url: /en/about-cibc/sustainability.html
+            - text: 
+          - listitem [ref=e74] [cursor=pointer]:
+            - link "Investor Relations" [ref=e75]:
+              - /url: /en/about-cibc/investor-relations.html
+            - text: 
+          - listitem [ref=e76] [cursor=pointer]:
+            - link "Future Banking" [ref=e77]:
+              - /url: /en/about-cibc/future-banking.html
+          - listitem [ref=e78] [cursor=pointer]:
+            - link "Media Centre" [ref=e79]:
+              - /url: /en/about-cibc/media-centre.html
+            - text: 
+          - listitem [ref=e80] [cursor=pointer]:
+            - link "Thought Leadership" [ref=e81]:
+              - /url: https://thoughtleadership.cibc.com/
+          - listitem [ref=e82] [cursor=pointer]:
+            - link "Careers" [ref=e83]:
+              - /url: /en/about-cibc/careers.html
+            - text: 
+    - text:           
+    - main [ref=e84]:
+      - navigation [ref=e87]:
+        - menubar [ref=e89]:
+          - menuitem "Why Work at CIBC" [ref=e90] [cursor=pointer]
+          - menuitem "Student & Graduate Careers" [ref=e91] [cursor=pointer]
+          - menuitem "Learn About Our Hiring Process" [ref=e92] [cursor=pointer]
+      - generic [ref=e103]:
+        - generic [ref=e105]:
+          - heading "CIBC CAREERS" [level=1] [ref=e106]:
+            - generic [ref=e107]: CIBC CAREERS
+          - heading "Find your next career at CIBC" [level=2] [ref=e108]:
+            - generic [ref=e110]: Find your next career at CIBC
+          - paragraph [ref=e111]:
+            - generic [ref=e112]:
+              - text: You deserve a job that’s more than a job. Take your career to new heights and work alongside the best in the industry.
+              - text: Explore career options and job opportunities at CIBC.
+        - generic [ref=e115]:
+          - 'link "󦄪 Play video: Bring your ambitions to life (1:00) Play video: CIBC Team Member Stories | Bring your ambitions to life. Opens in a dialog" [ref=e116] [cursor=pointer]':
+            - /url: "#youtubeModalVideoLinkType"
+            - generic [ref=e117]: 󦄪
+            - generic [ref=e118]:
+              - text: "Play video: Bring your ambitions to life (1:00)"
+              - generic [ref=e119]: "Play video: CIBC Team Member Stories | Bring your ambitions to life. Opens in a dialog"
+          - generic [ref=e120]:
+            - text: "|"
+            - link "Transcript Opens in a new window." [ref=e121] [cursor=pointer]:
+              - /url: /en/transcripts/bring-your-ambitions-to-life.html
+              - text: Transcript
+              - generic [ref=e122]: Opens in a new window.
+      - generic [ref=e128]:
+        - heading "Search CIBC career options by area or ambition" [level=2] [ref=e131]:
+          - generic [ref=e132]: Search CIBC career options by area or ambition
+        - generic [ref=e134]:
+          - generic [ref=e135]:
+            - tablist [ref=e137]:
+              - tab "Our career areas" [selected] [ref=e138] [cursor=pointer]:
+                - generic [ref=e139]: Our career areas
+              - tab "Your career ambitions" [ref=e140] [cursor=pointer]:
+                - generic [ref=e141]: Your career ambitions
+            - tabpanel "Our career areas" [ref=e143]:
+              - generic [ref=e145]:
+                - generic [ref=e150]:
+                  - generic [ref=e154]:
+                    - generic [ref=e165]:
+                      - heading "Banking Centres" [level=3] [ref=e166]:
+                        - link "Banking Centres" [ref=e168] [cursor=pointer]:
+                          - /url: /en/about-cibc/careers/banking-centre-careers.html
+                      - paragraph [ref=e169]:
+                        - generic [ref=e170]: Find a career where you deepen client relationships.
+                    - link "Browse opportunities for Banking Centres. Opens in a new window." [ref=e173] [cursor=pointer]:
+                      - /url: https://cibc.wd3.myworkdayjobs.com/search?q=banking+centre&jobFamilyGroup=4bbe6c74e8a7011d49ad22a881011310&jobFamilyGroup=4bbe6c74e8a70132da752ca881011910&Country=a30a87ed25634629aa6c3958aa2b91ea
+                      - generic [ref=e174]: Browse opportunities
+                      - generic [ref=e175]: for Banking Centres. Opens in a new window.
+                  - generic [ref=e179]:
+                    - generic [ref=e190]:
+                      - heading "Contact Centres" [level=3] [ref=e191]:
+                        - link "Contact Centres" [ref=e193] [cursor=pointer]:
+                          - /url: /en/about-cibc/careers/contact-centre-careers.html
+                      - paragraph [ref=e194]: Find a career where you identify clients’ ambitions and offer personalized solutions.
+                    - link "Browse opportunities for Contact Centres. Opens in a new window." [ref=e197] [cursor=pointer]:
+                      - /url: https://cibc.wd3.myworkdayjobs.com/search?q=contact+centre&Country=a30a87ed25634629aa6c3958aa2b91ea&jobFamilyGroup=4bbe6c74e8a7011d49ad22a881011310&jobFamilyGroup=4bbe6c74e8a70132da752ca881011910
+                      - generic [ref=e198]: Browse opportunities
+                      - generic [ref=e199]: for Contact Centres. Opens in a new window.
+                  - generic [ref=e203]:
+                    - generic [ref=e214]:
+                      - heading "Commercial, Wealth and Capital Markets" [level=3] [ref=e215]:
+                        - link "Commercial, Wealth and Capital Markets" [ref=e217] [cursor=pointer]:
+                          - /url: /en/about-cibc/careers/commercial-wealth-capital-markets-careers.html
+                      - paragraph [ref=e218]:
+                        - generic [ref=e219]: Find a career where you establish partnerships and build our global reputation.
+                    - link "Browse opportunities for Commercial, Wealth and Capital Markets. Opens in a new window." [ref=e222] [cursor=pointer]:
+                      - /url: https://cibc.wd3.myworkdayjobs.com/search?q=%27commercial+banking+OR+wealth+management+OR+capital+markets%27&Country=a30a87ed25634629aa6c3958aa2b91ea&jobFamilyGroup=4bbe6c74e8a7013acad236a881013510&jobFamilyGroup=4bbe6c74e8a7011d49ad22a881011310&jobFamilyGroup=4bbe6c74e8a701e2782e2da881011b10&jobFamilyGroup=4bbe6c74e8a70132da752ca881011910
+                      - generic [ref=e223]: Browse opportunities
+                      - generic [ref=e224]: for Commercial, Wealth and Capital Markets. Opens in a new window.
+                - generic [ref=e229]:
+                  - generic [ref=e233]:
+                    - generic [ref=e244]:
+                      - heading "Technology, Digital and Analytics" [level=3] [ref=e245]:
+                        - link "Technology, Digital and Analytics" [ref=e247] [cursor=pointer]:
+                          - /url: /en/about-cibc/careers/technology-digital-analytics-careers.html
+                      - paragraph [ref=e248]:
+                        - generic [ref=e249]: Find a career where you create and innovate.
+                    - link "Browse opportunities for Technology, Digital and Analytics. Opens in a new window." [ref=e252] [cursor=pointer]:
+                      - /url: https://cibc.wd3.myworkdayjobs.com/search?q=%27digital+OR+technology%27&Country=a30a87ed25634629aa6c3958aa2b91ea&jobFamilyGroup=4bbe6c74e8a7011e314d36a881013310&jobFamilyGroup=4bbe6c74e8a70126f29430a881012510&jobFamilyGroup=4bbe6c74e8a7011c6e1c34a881012d10&jobFamilyGroup=4bbe6c74e8a701e2782e2da881011b10
+                      - generic [ref=e253]: Browse opportunities
+                      - generic [ref=e254]: for Technology, Digital and Analytics. Opens in a new window.
+                  - generic [ref=e258]:
+                    - generic [ref=e269]:
+                      - heading "Corporate" [level=3] [ref=e270]:
+                        - link "Corporate" [ref=e272] [cursor=pointer]:
+                          - /url: /en/about-cibc/careers/corporate-careers.html
+                      - paragraph [ref=e273]:
+                        - generic [ref=e274]: Find a career where your expertise shines.
+                    - link "Browse opportunities for Corporate. Opens in a new window." [ref=e277] [cursor=pointer]:
+                      - /url: https://cibc.wd3.myworkdayjobs.com/search?Country=a30a87ed25634629aa6c3958aa2b91ea&jobFamilyGroup=4bbe6c74e8a701a4a5e02fa881012310&jobFamilyGroup=4bbe6c74e8a70106567733a881012b10&jobFamilyGroup=4bbe6c74e8a701e62f6125a881011510&jobFamilyGroup=4bbe6c74e8a701c2f88e2ea881011f10&jobFamilyGroup=4bbe6c74e8a701a148b532a881012910&jobFamilyGroup=4bbe6c74e8a701d63deb2da881011d10&jobFamilyGroup=4bbe6c74e8a701716ad134a881012f10&jobFamilyGroup=4bbe6c74e8a7017b17172fa881012110&jobFamilyGroup=4bbe6c74e8a7011c6e1c34a881012d10&jobFamilyGroup=4bbe6c74e8a701e2782e2da881011b10&jobFamilyGroup=4bbe6c74e8a70132da752ca881011910&jobFamilyGroup=4bbe6c74e8a701d43e2426a881011710
+                      - generic [ref=e278]: Browse opportunities
+                      - generic [ref=e279]: for Corporate. Opens in a new window.
+                  - generic [ref=e283]:
+                    - generic [ref=e294]:
+                      - heading "Students and Graduates" [level=3] [ref=e295]:
+                        - link "Students and Graduates" [ref=e297] [cursor=pointer]:
+                          - /url: /en/about-cibc/careers/students-and-graduates.html
+                      - paragraph [ref=e298]:
+                        - generic [ref=e299]: Find a career that launches you as a professional.
+                    - link "Browse opportunities for students and graduates. Opens in a new window." [ref=e302] [cursor=pointer]:
+                      - /url: https://cibc.wd3.myworkdayjobs.com/en-US/campus?Country=a30a87ed25634629aa6c3958aa2b91ea
+                      - generic [ref=e303]: Browse opportunities
+                      - generic [ref=e304]: for students and graduates. Opens in a new window.
+          - text:  
+      - generic [ref=e321]:
+        - generic [ref=e324]:
+          - heading "Work isn’t where you go. It’s what you do." [level=2] [ref=e325]:
+            - generic [ref=e326]: Work isn’t where you go. It’s what you do.
+          - paragraph [ref=e327]: We support a variety of flexible work opportunities with a combination of remote, on-site and hybrid options.
+        - link "Browse all flexible opportunities Opens in a new window." [ref=e330] [cursor=pointer]:
+          - /url: https://cibc.wd3.myworkdayjobs.com/search?q=%22remote%20OR%20hybrid%22&Country=a30a87ed25634629aa6c3958aa2b91ea
+          - generic [ref=e331]: Browse all flexible opportunities
+          - generic [ref=e332]: Opens in a new window.
+      - generic [ref=e340]:
+        - heading "What’s in it for you" [level=2] [ref=e341]:
+          - generic [ref=e342]: What’s in it for you
+        - paragraph [ref=e343]: "Work with great people, earn a competitive wage and get these benefits:"
+      - generic [ref=e348]:
+        - generic [ref=e363]:
+          - heading "Inclusive workplace" [level=3] [ref=e364]:
+            - generic [ref=e365]: Inclusive workplace
+          - paragraph [ref=e366]: Be who you are in a culture that welcomes diversity and community while removing barriers.
+        - generic [ref=e381]:
+          - heading "Health and wellness" [level=3] [ref=e382]:
+            - generic [ref=e383]: Health and wellness
+          - paragraph [ref=e384]: Enjoy a healthy work-life balance with organized activities, useful tools and helpful professional advice.
+        - generic [ref=e399]:
+          - heading "Employee discount program" [level=3] [ref=e400]:
+            - generic [ref=e401]: Employee discount program
+          - paragraph [ref=e402]: Save on computers, clothing, travel and just about everything else with our employee discount program.
+      - generic [ref=e407]:
+        - generic [ref=e422]:
+          - heading "Banking perks" [level=3] [ref=e423]:
+            - generic [ref=e424]: Banking perks
+          - paragraph [ref=e425]: Get free or discounted bank accounts, drafts, fund transfers, borrowing and investing.
+        - generic [ref=e440]:
+          - heading "Employee Share Purchase Plan" [level=3] [ref=e441]:
+            - generic [ref=e442]: Employee Share Purchase Plan
+          - paragraph [ref=e443]: Build your savings by investing in CIBC shares. We’ll match a portion of what you invest.
+        - generic [ref=e458]:
+          - heading "Career development" [level=3] [ref=e459]:
+            - generic [ref=e460]: Career development
+          - paragraph [ref=e461]: Grow your career with internal and external training and learning opportunities.
+      - heading "Bring your talent and perspective to your CIBC career. We'll bring everything else." [level=2] [ref=e470]:
+        - generic [ref=e471]: Bring your talent and perspective to your CIBC career. We'll bring everything else.
+      - generic [ref=e476]:
+        - generic:
+          - generic [ref=e491]:
+            - heading "We make your goals a priority" [level=3] [ref=e492]:
+              - generic [ref=e493]: We make your goals a priority
+            - paragraph [ref=e494]:
+              - generic [ref=e495]: You’ll focus on where you are and where you want to be.
+            - paragraph [ref=e496]:
+              - link "Learn more about our culture " [ref=e497] [cursor=pointer]:
+                - /url: /en/about-cibc/careers/why-work-at-cibc.html#ourculture
+          - generic [ref=e512]:
+            - heading "We empower you to excel" [level=3] [ref=e513]:
+              - generic [ref=e514]: We empower you to excel
+            - paragraph [ref=e515]:
+              - generic [ref=e516]: You'll have the right tools, team and leadership to make an impact.
+            - paragraph [ref=e517]:
+              - link "Learn more about how we work " [ref=e518] [cursor=pointer]:
+                - /url: /en/about-cibc/careers/why-work-at-cibc.html#howwework
+          - generic [ref=e533]:
+            - heading "We appreciate you" [level=3] [ref=e534]:
+              - generic [ref=e535]: We appreciate you
+            - paragraph [ref=e536]: You'll receive wellbeing support and recognition every step of the way.
+            - paragraph [ref=e537]:
+              - link "Learn more about your benefits and perks " [ref=e538] [cursor=pointer]:
+                - /url: /en/about-cibc/careers/why-work-at-cibc.html#yourbenefits
+      - link "Browse all opportunities Opens in a new window." [ref=e548] [cursor=pointer]:
+        - /url: https://cibc.wd3.myworkdayjobs.com/search
+        - generic [ref=e550]: Browse all opportunities
+        - generic [ref=e551]: Opens in a new window.
+      - generic [ref=e571]:
+        - heading "Start your CIBC career journey." [level=2] [ref=e572]:
+          - generic [ref=e573]: Start your CIBC career journey.
+        - heading "Explore your possibilities." [level=2] [ref=e574]:
+          - generic [ref=e575]: Explore your possibilities.
+        - paragraph [ref=e576]:
+          - generic [ref=e577]: At CIBC, you’ll learn from today’s leaders to become tomorrow’s. We’ll work hard to help your career flourish while encouraging you to reach your ambitions.
+        - paragraph [ref=e578]:
+          - generic [ref=e579]: Ready to start your career journey at CIBC?
+        - paragraph [ref=e580]:
+          - link "Learn more about our hiring process " [ref=e582] [cursor=pointer]:
+            - /url: /en/about-cibc/careers/hiring-process.html
+    - note [ref=e583]:
+      - button "Terms and conditions Show or hide terms and conditions. " [ref=e589] [cursor=pointer]:
+        - generic [ref=e590]: Terms and conditions
+        - generic [ref=e591]: Show or hide terms and conditions.
+        - generic [ref=e592]: 
+    - contentinfo [ref=e594]:
+      - generic [ref=e595]:
+        - generic [ref=e596]:
+          - generic [ref=e600]:
+            - generic "Find a Banking Centre or ATM" [ref=e601] [cursor=pointer]:
+              - generic [ref=e602]: 
+              - text: Find a Banking Centre or ATM
+            - textbox "Find a Banking Centre or ATM" [ref=e603]:
+              - /placeholder: Enter address or postal code
+            - button " for a CIBC banking centre or ATM. Opens a new window in your browser." [ref=e604] [cursor=pointer]:
+              - text: 
+              - generic [ref=e605]: for a CIBC banking centre or ATM. Opens a new window in your browser.
+          - generic [ref=e608]:
+            - paragraph [ref=e611]:
+              - generic [ref=e612]: 
+              - generic [ref=e613]: Need to meet?
+            - generic [ref=e616]:
+              - link "Meet with us Opens in a new window." [ref=e617] [cursor=pointer]:
+                - /url: https://www.cibconline.cibc.com/ebm-resources/public/auth-app-meetings/client/index.html#/client-guest?spId=SF&subSiteId=book&brand=cibc&channel=web&entryPoint=cibcdotcom&locale=en
+                - generic [ref=e618]: Meet with us
+                - generic [ref=e619]: Opens in a new window.
+              - link "Manage your meeting" [ref=e621] [cursor=pointer]:
+                - /url: https://www.cibconline.cibc.com/ebm-resources/public/auth-app-meetings/client/index.html#/client-guest?spId=SF&subSiteId=manage&brand=cibc&channel=web&entryPoint=cibcdotcom&locale=en
+        - generic [ref=e623]:
+          - separator [ref=e625]
+          - generic [ref=e627]:
+            - generic [ref=e629]:
+              - link "Contact Us Opens a new window." [ref=e631] [cursor=pointer]:
+                - /url: /en/contact-us.html
+                - generic [ref=e632]: Contact Us
+                - generic [ref=e633]: Opens a new window.
+              - link "Special Offers" [ref=e635] [cursor=pointer]:
+                - /url: /en/special-offers.html
+                - generic [ref=e636]: Special Offers
+            - generic [ref=e638]:
+              - link "Mortgages and Other Rates" [ref=e640] [cursor=pointer]:
+                - /url: /en/interest-rates/mortgage-rates.html
+                - generic [ref=e641]: Mortgages and Other Rates
+              - link "Apply Now" [ref=e643] [cursor=pointer]:
+                - /url: /en/apply.html
+          - separator [ref=e645]
+          - generic [ref=e655]:
+            - generic [ref=e661]:
+              - generic [ref=e664]:
+                - link "Personal Banking" [ref=e666] [cursor=pointer]:
+                  - /url: /en/personal-banking.html
+                - list "Personal Banking" [ref=e667]:
+                  - listitem [ref=e668]:
+                    - link "Bank Accounts" [ref=e669] [cursor=pointer]:
+                      - /url: /en/personal-banking/bank-accounts.html
+                  - listitem [ref=e670]:
+                    - link "Credit Cards" [ref=e671] [cursor=pointer]:
+                      - /url: /en/personal-banking/credit-cards.html
+                  - listitem [ref=e672]:
+                    - link "Mortgages" [ref=e673] [cursor=pointer]:
+                      - /url: /en/personal-banking/mortgages.html
+                  - listitem [ref=e674]:
+                    - link "Lending" [ref=e675] [cursor=pointer]:
+                      - /url: /en/personal-banking/loans-and-lines-of-credit.html
+                  - listitem [ref=e676]:
+                    - link "Investments" [ref=e677] [cursor=pointer]:
+                      - /url: /en/personal-banking/investments.html
+                  - listitem [ref=e678]:
+                    - link "Insurance" [ref=e679] [cursor=pointer]:
+                      - /url: /en/personal-banking/insurance.html
+                  - listitem [ref=e680]:
+                    - link "Ways to Bank" [ref=e681] [cursor=pointer]:
+                      - /url: /en/personal-banking/ways-to-bank.html
+                  - listitem [ref=e682]:
+                    - link "CIBC Smart Advice" [ref=e683] [cursor=pointer]:
+                      - /url: /en/personal-banking/smart-advice.html
+                  - listitem [ref=e684]:
+                    - link "Site Map" [ref=e685] [cursor=pointer]:
+                      - /url: /en/sitemap.html
+              - generic [ref=e686]:
+                - generic [ref=e688]:
+                  - paragraph [ref=e689]:
+                    - link "Business Banking" [ref=e691] [cursor=pointer]:
+                      - /url: /en/business.html
+                  - paragraph [ref=e692]:
+                    - link "Commercial" [ref=e694] [cursor=pointer]:
+                      - /url: /en/commercial.html
+                - generic [ref=e696]:
+                  - link "About CIBC" [ref=e698] [cursor=pointer]:
+                    - /url: /en/about-cibc.html
+                  - list "About CIBC" [ref=e699]:
+                    - listitem [ref=e700]:
+                      - link "Corporate Profile" [ref=e701] [cursor=pointer]:
+                        - /url: /en/about-cibc/corporate-profile.html
+                    - listitem [ref=e702]:
+                      - link "Corporate Responsibility" [ref=e703] [cursor=pointer]:
+                        - /url: /en/about-cibc/sustainability.html
+                    - listitem [ref=e704]:
+                      - link "Investor Relations" [ref=e705] [cursor=pointer]:
+                        - /url: /en/about-cibc/investor-relations.html
+                    - listitem [ref=e706]:
+                      - link "Media Centre" [ref=e707] [cursor=pointer]:
+                        - /url: /en/about-cibc/media-centre.html
+                    - listitem [ref=e708]:
+                      - link "Careers" [ref=e709] [cursor=pointer]:
+                        - /url: /en/about-cibc/careers.html
+            - generic [ref=e715]:
+              - generic [ref=e718]:
+                - link "CIBC Websites" [ref=e720] [cursor=pointer]:
+                  - /url: /en/cibc-websites.html
+                - list "CIBC Websites" [ref=e721]:
+                  - listitem [ref=e722]:
+                    - link "Imperial Service" [ref=e723] [cursor=pointer]:
+                      - /url: /en/imperial-service.html
+                  - listitem [ref=e724]:
+                    - link "Imperial Investor Service Opens a new window." [ref=e725] [cursor=pointer]:
+                      - /url: https://www.imperialinvestor.cibc.com/en/home.html
+                      - text: Imperial Investor Service
+                      - generic [ref=e726]: Opens a new window.
+                  - listitem [ref=e727]:
+                    - link "Investor's Edge Opens a new window." [ref=e728] [cursor=pointer]:
+                      - /url: https://www.investorsedge.cibc.com/en/home.html
+                      - text: Investor's Edge
+                      - generic [ref=e729]: Opens a new window.
+                  - listitem [ref=e730]:
+                    - link "Wood Gundy Opens a new window." [ref=e731] [cursor=pointer]:
+                      - /url: https://www.woodgundy.cibc.com/en/home.html
+                      - text: Wood Gundy
+                      - generic [ref=e732]: Opens a new window.
+                  - listitem [ref=e733]:
+                    - link "Private Wealth" [ref=e734] [cursor=pointer]:
+                      - /url: /en/private-wealth.html
+                  - listitem [ref=e735]:
+                    - link "CIBC Asset Management" [ref=e736] [cursor=pointer]:
+                      - /url: /en/asset-management/overview.html
+                  - listitem [ref=e737]:
+                    - link "CIBC Asset Management — Institutional" [ref=e738] [cursor=pointer]:
+                      - /url: /en/asset-management/institutional.html
+                  - listitem [ref=e739]:
+                    - link "Capital Markets Opens a new window." [ref=e740] [cursor=pointer]:
+                      - /url: https://cibccm.com/en
+                      - text: Capital Markets
+                      - generic [ref=e741]: Opens a new window.
+                  - listitem [ref=e742]:
+                    - link "CIBC Rewards Opens a new window." [ref=e743] [cursor=pointer]:
+                      - /url: https://rewards.cibcrewards.com/
+                      - text: CIBC Rewards
+                      - generic [ref=e744]: Opens a new window.
+                  - listitem [ref=e745]:
+                    - link "New to Canada" [ref=e746] [cursor=pointer]:
+                      - /url: /en/journeys/new-to-canada.html
+                  - listitem [ref=e747]:
+                    - link "CIBC U.S. Opens a new window." [ref=e748] [cursor=pointer]:
+                      - /url: https://us.cibc.com/en/home.html
+                      - text: CIBC U.S.
+                      - generic [ref=e749]: Opens a new window.
+              - generic [ref=e750]:
+                - paragraph [ref=e753]:
+                  - link "Feedback Opens in a dialog." [ref=e755] [cursor=pointer]:
+                    - /url: "#"
+                    - text: Feedback
+                    - generic [ref=e756]: Opens in a dialog.
+                - paragraph [ref=e759]:
+                  - link "Accessibility at CIBC" [ref=e762] [cursor=pointer]:
+                    - /url: /en/accessibility.html
+                - paragraph [ref=e765]:
+                  - link "Digital Preferences Policy" [ref=e768] [cursor=pointer]:
+                    - /url: /en/privacy-security/digital-preferences-policy.html
+        - generic [ref=e769]:
+          - separator [ref=e772]
+          - generic [ref=e774]:
+            - 'button "Current language: English Opens in a dialog." [ref=e777] [cursor=pointer]':
+              - generic [ref=e779]:
+                - generic [ref=e780]: 
+                - generic [ref=e781]: 
+                - generic [ref=e782]: 
+                - generic [ref=e783]: 
+              - generic [ref=e784]: "Current language:"
+              - text: English
+              - generic [ref=e785]: Opens in a dialog.
+            - list [ref=e788]:
+              - listitem [ref=e789]:
+                - link "CDIC Deposit Insurance Information" [ref=e790] [cursor=pointer]:
+                  - /url: /en/legal/deposit-insurance.html
+              - listitem [ref=e791]:
+                - link "AdChoices" [ref=e792] [cursor=pointer]:
+                  - /url: /en/privacy-security/internet-based-advertising.html
+              - listitem [ref=e793]:
+                - link "Privacy and Security" [ref=e794] [cursor=pointer]:
+                  - /url: /en/privacy-security.html
+              - listitem [ref=e795]:
+                - link "Legal" [ref=e796] [cursor=pointer]:
+                  - /url: /en/legal.html
+      - generic [ref=e798]:
+        - generic [ref=e800]:
+          - img "CIBC logo" [ref=e802]
+          - paragraph [ref=e804]: Canadian Imperial Bank of Commerce Website - Copyright © CIBC.
+        - generic [ref=e808]:
+          - text: "Connect with us:"
+          - link " on Facebook. Opens a new window." [ref=e809] [cursor=pointer]:
+            - /url: https://www.facebook.com/CIBC/
+            - generic [ref=e810]: 
+            - generic [ref=e811]: on Facebook. Opens a new window.
+          - link " on YouTube. Opens a new window." [ref=e812] [cursor=pointer]:
+            - /url: https://www.youtube.com/user/CIBCVideos
+            - generic [ref=e813]: 
+            - generic [ref=e814]: on YouTube. Opens a new window.
+          - link " on LinkedIn. Opens a new window." [ref=e815] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/cibc/
+            - generic [ref=e816]: 
+            - generic [ref=e817]: on LinkedIn. Opens a new window.
+  - dialog "Cookie Notice" [ref=e819]:
+    - generic [ref=e821]:
+      - generic [ref=e823]:
+        - heading "Cookie Notice" [level=2] [ref=e824]
+        - generic [ref=e825]:
+          - text: To learn about cookies and other tracking technologies, and how your information is processed and shared by CIBC and our partners, visit our
+          - link "Cookie Policy. Opens in a new window." [ref=e826] [cursor=pointer]:
+            - /url: https://us.cibc.com/en/privacy-security/cookie-policy.html
+            - text: Cookie Policy
+          - text: . By accepting cookies, continuing to browse the website, or exiting you agree to this processing and sharing. To customize your preferences, click “Manage Cookies Preferences."
+      - generic [ref=e828]:
+        - button "Manage cookie preferences, Opens the preference center dialog" [ref=e829] [cursor=pointer]: Manage cookie preferences
+        - button "Accept all cookies" [ref=e830] [cursor=pointer]
+    - button "Close" [ref=e832] [cursor=pointer]

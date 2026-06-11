@@ -1,0 +1,259 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - img "Schonfeld Logo" [ref=e5]
+      - generic [ref=e6]:
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - heading "Cybersecurity Analyst" [level=1] [ref=e10]
+            - generic [ref=e11]:
+              - img [ref=e12]
+              - generic [ref=e14]: New York, New York, United States
+          - button "Apply" [ref=e15] [cursor=pointer]
+        - generic [ref=e17]:
+          - paragraph [ref=e18]:
+            - strong [ref=e19]: The Role
+          - paragraph [ref=e20]: The Schonfeld Cybersecurity Operations team is seeking an analyst—a hands-on individual who sets the standard for incident response, threat management and risk mitigation while driving continuous improvement of our security controls. The Cybersecurity Analyst must proactively adapt to the evolving threat landscape and keep us ahead of emerging threats. This is not a passive career opportunity, but rather one that requires a passion for security and rigor to protect the business.
+          - paragraph [ref=e21]:
+            - strong [ref=e22]: What you’ll do
+            - strong [ref=e23]
+          - list [ref=e24]:
+            - listitem [ref=e25]:
+              - strong [ref=e26]: Incident Response
+              - text: – Prepare for and assist in incident response, including on-call rotation.
+            - listitem [ref=e27]:
+              - strong [ref=e28]: Threat Monitoring
+              - text: – Continuous review of security alerts in partnership with vendors.
+            - listitem [ref=e29]:
+              - strong [ref=e30]: Threat Hunting
+              - text: – Identify previously undetected attacks. Feed detection pipeline and improve security posture.
+            - listitem [ref=e31]:
+              - strong [ref=e32]: Threat Intelligence
+              - text: – Analyze and incorporate actionable intel within detection, monitoring and hunting disciplines. Track and model adversaries to focus program activities.
+            - listitem [ref=e33]:
+              - strong [ref=e34]: Vulnerability Management
+              - text: – Monitor internal/external attack surface, validate vulnerabilities, and prioritize remediation.
+            - listitem [ref=e35]:
+              - strong [ref=e36]: Security Posture
+              - text: – Assess risk of changes to IT and security systems. Maintain coverage of controls and implement preventative/detective measures. Conduct risk assessments.
+            - listitem [ref=e37]:
+              - strong [ref=e38]: Penetration Testing
+              - text: – Coordinate vendor testing. Drive finding remediation providing expert guidance and verification.
+            - listitem [ref=e39]:
+              - strong [ref=e40]: Threat Detection
+              - text: – Introduce new and enhance existing rules. Increase fidelity and create response runbooks.
+            - listitem [ref=e41]:
+              - strong [ref=e42]: Automation
+              - text: – Implement methods (SOAR and scripting) to speed delivery and maintain consistency.
+          - paragraph [ref=e43]
+          - paragraph [ref=e44]:
+            - strong [ref=e45]: What you’ll bring
+            - text: "What you need:"
+          - list [ref=e46]:
+            - listitem [ref=e47]: 2-3+ years of experience in a security operations role
+            - listitem [ref=e48]: Proven experience triaging and responding to a significant volume of security events and cyber incidents, ideally in a high-alert environment, utilizing processes aligned with industry standards such as NIST, SANS PICERL, or similar frameworks.
+            - listitem [ref=e49]: Hands-on experience managing, prioritizing, and remediating vulnerabilities specifically within large-scale Linux environments.
+            - listitem [ref=e50]: Expertise utilizing SIEM platforms to conduct advanced searches, build custom detections, and tune alerting logic.
+            - listitem [ref=e51]: Demonstrated experience developing and maintaining automated remediation workflows using SOAR platforms.
+            - listitem [ref=e52]: Demonstrated understanding of threat intelligence and threat hunting concepts, methodologies, and best practices.
+            - listitem [ref=e53]: "Strong foundational information technology knowledge: Windows, Active Directory/Entra, Linux, networks, cloud and mobile systems."
+            - listitem [ref=e54]: Experience conducting tabletop exercises and adversary emulation.
+          - paragraph [ref=e55]:
+            - strong [ref=e56]: "We’d love it if you had:"
+          - list [ref=e57]:
+            - listitem [ref=e58]: Financial services experience
+            - listitem [ref=e59]: Hands-on experience with Crowdstrike Next-Gen SIEM, Logscale/CQL, Falcon Fusion SOAR, Falcon Foundry.
+            - listitem [ref=e60]: Experience performing threat hunts in Linux and Windows environments, including cloud, on-premises, and containerized platforms such as Kubernetes.
+            - listitem [ref=e61]: Hands-on experience utilizing common penetration techniques and tools.
+            - listitem [ref=e62]: One or more scripting languages (e.g., Python & PowerShell).
+            - listitem [ref=e63]: Prior web application assessment experience.
+            - listitem [ref=e64]: "Certifications, including but not limited to: GCIH, GCIA, GCFA, GPEN, OSCP"
+          - paragraph:
+            - strong
+          - paragraph [ref=e65]:
+            - strong [ref=e66]: Who we are
+            - strong [ref=e67]
+          - paragraph [ref=e68]: "Schonfeld is a global multi-manager hedge fund that strives to deliver industry-leading risk-adjusted returns for our investors. We leverage both internal and external portfolio manager teams around the world, seeking to capitalize on inefficiencies and opportunities within the markets. We draw from decades of experience and a significant investment in proprietary technology, infrastructure and risk analytics to invest across four main strategies: Quant, Tactical, Fundamental Equity and Discretionary Macro & Fixed Income."
+          - paragraph [ref=e69]:
+            - strong [ref=e70]: Our Culture
+          - paragraph [ref=e71]: At Schonfeld, we’ll invest in you. Attracting and retaining top talent is at the heart of what we do, because we believe that exceptional outcomes begin with exceptional people. We foster a culture where talent is empowered to continually learn, innovate and pursue ambitious goals. We are teamwork-oriented, collaborative and encourage ideas—at all levels—to be shared. As an organization committed to investing in our people, we provide learning and educational offerings and opportunities to make an impact. We encourage community through internal networks, external partnerships and service initiatives that promote inclusion and purpose beyond the firm’s walls.
+          - paragraph [ref=e72]: The base pay for this role is expected to be between $120,000 and $135,000. The expected base pay range is based on information at the time this post was generated. This role may also be eligible for other forms of compensation such as a performance bonus and a competitive benefits package. Actual compensation for the successful candidate will be determined based on a variety of factors such as skills, qualifications, and experience.
+          - paragraph [ref=e73]:
+            - strong [ref=e74]
+          - paragraph:
+            - strong
+        - generic [ref=e75]:
+          - img [ref=e76]
+          - generic [ref=e78]:
+            - paragraph [ref=e79]: Create a Job Alert
+            - paragraph [ref=e80]: Interested in building your career at Schonfeld ? Get future opportunities sent straight to your email.
+            - link "Create alert" [ref=e81] [cursor=pointer]:
+              - /url: https://my.greenhouse.io/users/sign_in?job_board=schonfeld&source=job_alert_post
+      - separator [ref=e82]
+      - generic [ref=e83]:
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - heading "Apply for this job" [level=2] [ref=e87]
+            - generic [ref=e88]:
+              - paragraph [ref=e90]: "*"
+              - paragraph [ref=e91]: indicates a required field
+          - button "Quick Apply with MyGreenhouse" [ref=e94] [cursor=pointer]
+        - generic [ref=e95]:
+          - generic [ref=e96]:
+            - generic [ref=e99]:
+              - generic [ref=e100]: First Name*
+              - textbox "First Name" [ref=e101]
+            - generic [ref=e104]:
+              - generic [ref=e105]: Last Name*
+              - textbox "Last Name" [ref=e106]
+            - generic [ref=e109]:
+              - generic [ref=e110]: Email*
+              - textbox "Email" [ref=e111]
+            - group "Phone" [ref=e113]:
+              - generic [ref=e114]: Phone
+              - generic [ref=e117]:
+                - generic [ref=e118]: Country*
+                - generic [ref=e119]:
+                  - log [ref=e121]
+                  - generic [ref=e123]:
+                    - combobox "Country" [ref=e126]
+                    - button "Toggle flyout" [ref=e128] [cursor=pointer]:
+                      - img [ref=e129]
+                  - textbox
+              - generic [ref=e133]:
+                - generic [ref=e134]: Phone*
+                - textbox "Phone" [ref=e136]
+            - generic [ref=e137]:
+              - generic [ref=e139]:
+                - generic [ref=e140]: Location (City)*
+                - generic [ref=e141]:
+                  - log [ref=e143]
+                  - combobox "Location (City)" [ref=e148]
+                  - textbox
+              - button "Locate me" [ref=e149] [cursor=pointer]
+            - group "Resume/CV*" [ref=e151]:
+              - generic [ref=e152]: Resume/CV*
+              - generic [ref=e154]:
+                - generic [ref=e156]:
+                  - button "Attach" [ref=e157] [cursor=pointer]
+                  - generic [ref=e158]: Attach
+                  - button "Attach" [ref=e159]
+                - button "Dropbox" [ref=e161] [cursor=pointer]
+                - button "Google Drive" [ref=e163] [cursor=pointer]
+                - generic [ref=e165]:
+                  - button "Enter manually" [ref=e166] [cursor=pointer]
+                  - generic [ref=e167]: Enter manually
+                - paragraph [ref=e168]: "Accepted file types: pdf, doc, docx, txt, rtf"
+            - group "Cover Letter" [ref=e170]:
+              - generic [ref=e171]: Cover Letter
+              - generic [ref=e173]:
+                - generic [ref=e175]:
+                  - button "Attach" [ref=e176] [cursor=pointer]
+                  - generic [ref=e177]: Attach
+                  - button "Attach" [ref=e178]
+                - button "Dropbox" [ref=e180] [cursor=pointer]
+                - button "Google Drive" [ref=e182] [cursor=pointer]
+                - generic [ref=e184]:
+                  - button "Enter manually" [ref=e185] [cursor=pointer]
+                  - generic [ref=e186]: Enter manually
+                - paragraph [ref=e187]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e188]:
+            - separator [ref=e189]
+            - generic [ref=e192]:
+              - generic [ref=e193]: LinkedIn Profile
+              - textbox "LinkedIn Profile" [ref=e194]
+            - generic [ref=e197]:
+              - generic [ref=e198]: Website
+              - textbox "Website" [ref=e199]
+            - generic [ref=e202]:
+              - generic [ref=e203]: Are you currently authorized to work in the United States? *
+              - generic [ref=e204]:
+                - log [ref=e206]
+                - generic [ref=e208]:
+                  - generic [ref=e209]:
+                    - generic [ref=e210]: Select...
+                    - combobox "Are you currently authorized to work in the United States?" [ref=e212]
+                  - button "Toggle flyout" [ref=e214] [cursor=pointer]:
+                    - img [ref=e215]
+                - textbox
+            - generic [ref=e219]:
+              - generic [ref=e220]: Will you require sponsorship in the future to work in the United States? *
+              - generic [ref=e221]:
+                - log [ref=e223]
+                - generic [ref=e225]:
+                  - generic [ref=e226]:
+                    - generic [ref=e227]: Select...
+                    - combobox "Will you require sponsorship in the future to work in the United States?" [ref=e229]
+                  - button "Toggle flyout" [ref=e231] [cursor=pointer]:
+                    - img [ref=e232]
+                - textbox
+          - separator [ref=e234]
+          - generic [ref=e235]:
+            - heading "U.S. Demographic Information (Completion is voluntary)" [level=3] [ref=e236]
+            - generic [ref=e238]:
+              - paragraph [ref=e239]: Individuals seeking employment at Schonfeld are considered without regards to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, or sexual orientation.
+              - paragraph [ref=e240]: At Schonfeld, we strive to cultivate a sense of belonging throughout all of our employees with Diversity, Equity and Inclusion at the forefront of this mission. As a firm we are committed to creating a hiring process which is not only fair, but also welcoming and supportive. As a part of that, we want to encourage candidates to voluntarily complete the following survey which helps us keep track of how we are doing in our efforts.
+              - paragraph [ref=e241]:
+                - text: Completion of the form is entirely
+                - strong [ref=e242]: voluntary
+                - text: . Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.
+              - paragraph [ref=e243]: Please note that all options below are as per EEOC guidelines and definitions.
+              - paragraph [ref=e244]:
+                - text: Race & Ethnicity Definitions
+                - strong [ref=e245]: American Indian or Alaskan Native -
+                - text: A person having origins in any of the original peoples of North and South America (including Central America), and who maintain tribal affiliation or community attachment.
+                - strong [ref=e246]: Asian -
+                - text: A person having origins in any of the original peoples of the Far East, Southeast Asia, or the Indian Subcontinent, including, for example, Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam.
+                - strong [ref=e247]: Black or African American -
+                - text: A person having origins in any of the black racial groups of Africa.
+                - strong [ref=e248]: Hispanic or Latino
+                - text: "- A person of Cuban, Mexican, Puerto Rican, South or Central American, or"
+                - text: other Spanish culture or origin regardless of race.
+                - strong [ref=e249]: White
+                - text: "- A person having origins in any of the original peoples of Europe, the Middle East, or North Africa."
+                - strong [ref=e250]: Native Hawaiian or Other Pacific Islander
+                - text: "- A person having origins in any of the peoples of Hawaii, Guam, Samoa, or other Pacific Islands."
+                - strong [ref=e251]: Two or More Races
+                - text: "- All persons who identify with more than one of the above five races."
+              - paragraph [ref=e252]
+            - generic [ref=e254]:
+              - generic [ref=e255]: Please select your gender
+              - generic [ref=e256]:
+                - log [ref=e258]
+                - generic [ref=e260]:
+                  - generic [ref=e261]:
+                    - generic [ref=e262]: Select...
+                    - combobox "Please select your gender" [ref=e264]
+                  - button "Toggle flyout" [ref=e266] [cursor=pointer]:
+                    - img [ref=e267]
+            - generic [ref=e270]:
+              - generic [ref=e271]: Do you identify as Hispanic/Latino?
+              - generic [ref=e272]:
+                - log [ref=e274]
+                - generic [ref=e276]:
+                  - generic [ref=e277]:
+                    - generic [ref=e278]: Select...
+                    - combobox "Do you identify as Hispanic/Latino?" [ref=e280]
+                  - button "Toggle flyout" [ref=e282] [cursor=pointer]:
+                    - img [ref=e283]
+            - generic [ref=e286]:
+              - generic [ref=e287]: Please identify your race
+              - generic [ref=e288]:
+                - log [ref=e290]
+                - generic [ref=e292]:
+                  - generic [ref=e293]:
+                    - generic [ref=e294]: Select...
+                    - combobox "Please identify your race" [ref=e296]
+                  - button "Toggle flyout" [ref=e298] [cursor=pointer]:
+                    - img [ref=e299]
+          - button "Submit application" [ref=e302] [cursor=pointer]
+  - contentinfo [ref=e303]:
+    - generic [ref=e304]:
+      - paragraph [ref=e305]: Powered by
+      - link "Greenhouse logo" [ref=e306] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e307]
+  - iframe [ref=e321]:
+    - generic [ref=f78e6]:
+      - text: protected by
+      - strong [ref=f78e7]: reCAPTCHA

@@ -1,0 +1,415 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - img "The New York Times Logo" [ref=e5]
+      - generic [ref=e6]:
+        - link "Back to jobs" [ref=e7] [cursor=pointer]:
+          - /url: https://job-boards.greenhouse.io/thenewyorktimes
+          - img [ref=e8]
+          - text: Back to jobs
+        - generic [ref=e11]:
+          - generic [ref=e12]:
+            - heading "Analyst, Data & Insights, Marketing Analytics" [level=1] [ref=e13]
+            - generic [ref=e14]:
+              - img [ref=e15]
+              - generic [ref=e17]: New York, NY
+          - button "Apply" [ref=e18] [cursor=pointer]
+        - generic [ref=e19]:
+          - paragraph [ref=e25]:
+            - strong [ref=e26]:
+              - text: The
+              - link "mission" [ref=e27] [cursor=pointer]:
+                - /url: https://www.nytco.com/company/mission-and-values/
+              - text: of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It’s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It’s why we focus deeply on how our readers will experience our journalism, from print to audio to a world-class digital and app destination. And it’s why our business strategy centers on making journalism so good that it’s worth paying for.
+          - generic [ref=e28]:
+            - paragraph [ref=e29]:
+              - strong [ref=e30]: About the Role, Mission or Department Overview
+            - paragraph [ref=e31]: The Marketing Analytics team is looking for a Analyst to join our efforts to shape the future of journalism. As part of the Data and Insights Group (DIG), you will join a large community of experienced data analysts who partner with Product, Engineering, Design, and PMO teams across the business. You'll work with our Marketing and Media Team to find insights to help grow subscribers by increasing media efficiency.
+            - paragraph [ref=e32]: You'll operate at the intersection of paid media and journalism in all aspects of paid media measurement. In this role, you will play a critical role in driving the success of our marketing campaigns and initiatives by analyzing data, building data pipelines, identifying trends, setting up and reporting on the results of tests, and providing actionable insights to improve our marketing efforts.
+            - paragraph [ref=e33]: This role is based in our New York office and follows a hybrid (#LI-Hybrid) schedule. You will report to our Director, Marketing Analytics - Paid Marketing.
+            - paragraph [ref=e34]:
+              - strong [ref=e35]: "Responsibilities:"
+            - list [ref=e36]:
+              - listitem [ref=e37]: You will write SQL to pipeline and analyze big data
+              - listitem [ref=e38]: You will partner with out Media and Marketing teams on analysis of Paid Media Marketing
+              - listitem [ref=e39]: "You will lead all phases of analytic work: from problem definition to representation of results"
+              - listitem [ref=e40]:
+                - text: Demonstrate support and understanding of our
+                - link "value of journalistic independence" [ref=e41] [cursor=pointer]:
+                  - /url: https://www.nytco.com/company/mission-and-values/
+                - text: and a strong commitment to our mission to seek the truth and help people understand the world.
+            - paragraph [ref=e42]:
+              - strong [ref=e43]: "Basic Qualifications:"
+            - list [ref=e44]:
+              - listitem [ref=e45]: 1+ years of experience working with data teams to deliver analysis or a quantitative degree
+              - listitem [ref=e46]: Proficiency in SQL and experience working with relational databases
+              - listitem [ref=e47]: Experience with data visualization tools such as Mode, Tableau, or Looker
+            - paragraph [ref=e48]:
+              - strong [ref=e49]: "Preferred Qualifications:"
+            - list [ref=e50]:
+              - listitem [ref=e51]: Experience analyzing marketing efforts and familiarity with typical marketing KPIs.
+              - listitem [ref=e52]: Experience in Python or R
+            - paragraph [ref=e53]: REQ-020122
+          - generic [ref=e55]:
+            - paragraph [ref=e56]: "The annual base pay range for this role is between:"
+            - paragraph [ref=e57]: $88,000 - $95,000 USD
+          - generic [ref=e58]:
+            - paragraph [ref=e59]: For roles in the U.S., dependent on your role, you may be eligible for variable pay, such as an annual bonus and restricted stock. Benefits may include medical, dental and vision benefits, Flexible Spending Accounts (F.S.A.s), a company-matching 401(k) plan, paid vacation, paid sick days, paid parental leave, tuition reimbursement and professional development programs.
+            - paragraph [ref=e60]: For roles outside of the U.S., information on benefits will be provided during the interview process.
+            - paragraph [ref=e61]: We’re excited to learn more about you and your experience. To keep our hiring process as fair and authentic as possible, we ask that you submit your own work and not use GenAI tools to generate substantive content during the application and interview process.
+            - paragraph [ref=e62]: If you’re an Engineering candidate, we’ll let you know what specific GenAI tools you are permitted to use for your technical assessment.
+            - paragraph [ref=e63]: The New York Times Company is committed to being the world’s best source of independent, reliable and quality journalism. To do so, we embrace a diverse workforce that has a broad range of backgrounds and experiences across our ranks, at all levels of the organization. We encourage people from all backgrounds to apply.
+            - paragraph [ref=e64]:
+              - text: We are an Equal Opportunity Employer and do not discriminate on the basis of an individual's sex, age, race, color, creed, national origin, alienage, religion, marital status, pregnancy, sexual orientation or affectional preference, gender identity and expression, disability, genetic trait or predisposition, carrier status, citizenship, veteran or military status and other personal characteristics protected by law. All applications will receive consideration for employment without regard to legally protected characteristics. The U.S. Equal Employment Opportunity Commission (EEOC)’s Know Your Rights Poster is available
+              - link "here" [ref=e65] [cursor=pointer]:
+                - /url: https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal
+              - text: .
+            - paragraph [ref=e66]: The New York Times Company will provide reasonable accommodations as required by applicable federal, state, and/or local laws. Individuals seeking an accommodation for the application or interview process should email reasonable.accommodations@nytimes.com. Emails sent for unrelated issues, such as following up on an application, will not receive a response.
+            - paragraph [ref=e67]: The Company encourages those with criminal histories to apply, and will consider their applications in a manner consistent with applicable "Fair Chance" laws, including but not limited to the NYC Fair Chance Act, the Los Angeles Fair Chance Initiative for Hiring Ordinance, the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.
+            - paragraph [ref=e68]:
+              - text: For information about The New York Times' privacy practices for job applicants click
+              - link "here" [ref=e69] [cursor=pointer]:
+                - /url: https://nytco-assets.nytimes.com/2020/06/NYT_Applicant_Privacy_Policy.pdf
+              - text: .
+            - paragraph [ref=e70]:
+              - text: Please beware of fraudulent job postings. Scammers may post fraudulent job opportunities, and they may even make fraudulent employment offers. This is done by bad actors to collect personal information and money from victims. All legitimate job opportunities from The New York Times will be accessible through
+              - link "The New York Times careers site" [ref=e71] [cursor=pointer]:
+                - /url: https://www.nytco.com/careers/
+              - text: . The New York Times will not ask job applicants for financial information or for payment, and will not refer you to a third party to do so. You should never send money to anyone who suggests they can provide employment with The New York Times.
+            - paragraph [ref=e72]:
+              - text: If you see a fake or fraudulent job posting, or if you suspect you have received a fraudulent offer, you can report it to The New York Times at NYTapplicants@nytimes.com. You can also file a report with the
+              - link "Federal Trade Commission" [ref=e73] [cursor=pointer]:
+                - /url: https://reportfraud.ftc.gov/#/
+              - text: or your
+              - link "state attorney general" [ref=e74] [cursor=pointer]:
+                - /url: https://www.consumerresources.org/file-a-complaint/
+              - text: .
+            - paragraph [ref=e75]
+      - separator [ref=e76]
+      - generic [ref=e77]:
+        - generic [ref=e79]:
+          - heading "Apply for this job" [level=2] [ref=e81]
+          - generic [ref=e82]:
+            - paragraph [ref=e84]: "*"
+            - paragraph [ref=e85]: indicates a required field
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - generic [ref=e90]:
+              - generic [ref=e91]: First Name*
+              - textbox "First Name" [ref=e92]
+            - generic [ref=e95]:
+              - generic [ref=e96]: Last Name*
+              - textbox "Last Name" [ref=e97]
+            - generic [ref=e100]:
+              - generic [ref=e101]: Email*
+              - textbox "Email" [ref=e102]
+            - group "Phone" [ref=e104]:
+              - generic [ref=e105]: Phone
+              - generic [ref=e108]:
+                - generic [ref=e109]: Country*
+                - generic [ref=e110]:
+                  - log [ref=e112]
+                  - generic [ref=e114]:
+                    - combobox "Country" [ref=e117]
+                    - button "Toggle flyout" [ref=e119] [cursor=pointer]:
+                      - img [ref=e120]
+                  - textbox
+              - generic [ref=e124]:
+                - generic [ref=e125]: Phone*
+                - textbox "Phone" [ref=e126]
+            - group "Resume/CV*" [ref=e128]:
+              - generic [ref=e129]: Resume/CV*
+              - generic [ref=e131]:
+                - generic [ref=e133]:
+                  - button "Attach" [ref=e134] [cursor=pointer]
+                  - generic [ref=e135]: Attach
+                  - button "Attach" [ref=e136]
+                - button "Dropbox" [ref=e138] [cursor=pointer]
+                - button "Google Drive" [ref=e140] [cursor=pointer]
+                - generic [ref=e142]:
+                  - button "Enter manually" [ref=e143] [cursor=pointer]
+                  - generic [ref=e144]: Enter manually
+                - paragraph [ref=e145]: "Accepted file types: pdf, doc, docx, txt, rtf"
+            - group "Cover Letter" [ref=e147]:
+              - generic [ref=e148]: Cover Letter
+              - generic [ref=e150]:
+                - generic [ref=e152]:
+                  - button "Attach" [ref=e153] [cursor=pointer]
+                  - generic [ref=e154]: Attach
+                  - button "Attach" [ref=e155]
+                - button "Dropbox" [ref=e157] [cursor=pointer]
+                - button "Google Drive" [ref=e159] [cursor=pointer]
+                - generic [ref=e161]:
+                  - button "Enter manually" [ref=e162] [cursor=pointer]
+                  - generic [ref=e163]: Enter manually
+                - paragraph [ref=e164]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e165]:
+            - separator [ref=e166]
+            - generic [ref=e169]:
+              - generic [ref=e170]: After your review of the job description, do you meet each of the basic qualifications listed in the job?*
+              - generic [ref=e171]:
+                - log [ref=e173]
+                - generic [ref=e175]:
+                  - generic [ref=e176]:
+                    - generic [ref=e177]: Select...
+                    - combobox "After your review of the job description, do you meet each of the basic qualifications listed in the job?" [ref=e179]
+                  - button "Toggle flyout" [ref=e181] [cursor=pointer]:
+                    - img [ref=e182]
+                - textbox
+            - generic [ref=e186]:
+              - generic [ref=e187]: LinkedIn Profile*
+              - textbox "LinkedIn Profile" [ref=e188]
+            - generic [ref=e191]:
+              - generic [ref=e192]: Portfolio, Video, or Website Link
+              - textbox "Portfolio, Video, or Website Link" [ref=e193]
+            - generic [ref=e196]:
+              - generic [ref=e197]: Portfolio, Video, or Website Password
+              - textbox "Portfolio, Video, or Website Password" [ref=e198]
+            - generic [ref=e201]:
+              - generic [ref=e202]: How did you hear about this job?*
+              - generic [ref=e203]:
+                - log [ref=e205]
+                - generic [ref=e207]:
+                  - generic [ref=e208]:
+                    - generic [ref=e209]: Select...
+                    - combobox "How did you hear about this job?" [ref=e211]
+                  - button "Toggle flyout" [ref=e213] [cursor=pointer]:
+                    - img [ref=e214]
+                - textbox
+            - generic [ref=e218]:
+              - generic [ref=e219]: "If you chose 'referred by NYT employee', 'Social Media', 'Job Board', 'Event', 'Recruiting Agency' or 'Other', please specify here:"
+              - textbox "If you chose 'referred by NYT employee', 'Social Media', 'Job Board', 'Event', 'Recruiting Agency' or 'Other', please specify here:" [ref=e220]
+            - generic [ref=e223]:
+              - generic [ref=e224]: Have you ever been employed by The New York Times, or any of its affiliates or subsidiaries?*
+              - generic [ref=e225]:
+                - log [ref=e227]
+                - generic [ref=e229]:
+                  - generic [ref=e230]:
+                    - generic [ref=e231]: Select...
+                    - combobox "Have you ever been employed by The New York Times, or any of its affiliates or subsidiaries?" [ref=e233]
+                  - button "Toggle flyout" [ref=e235] [cursor=pointer]:
+                    - img [ref=e236]
+                - textbox
+            - generic [ref=e240]:
+              - generic [ref=e241]: "If you've selected \"Yes\", please select the affiliate/subsidiary with which you were employed:"
+              - generic [ref=e242]:
+                - log [ref=e244]
+                - generic [ref=e246]:
+                  - generic [ref=e247]:
+                    - generic [ref=e248]: Select...
+                    - combobox "If you've selected \"Yes\", please select the affiliate/subsidiary with which you were employed:" [ref=e250]
+                  - button "Toggle flyout" [ref=e252] [cursor=pointer]:
+                    - img [ref=e253]
+            - generic [ref=e257]:
+              - generic [ref=e258]: Desired Annual Salary?
+              - textbox "Desired Annual Salary?" [ref=e259]
+            - generic [ref=e262]:
+              - generic [ref=e263]: Legal Address:*
+              - textbox "Legal Address:" [ref=e264]
+            - generic [ref=e267]:
+              - generic [ref=e268]: Are you legally authorized to work in the Country specified for this position?*
+              - generic [ref=e269]:
+                - log [ref=e271]
+                - generic [ref=e273]:
+                  - generic [ref=e274]:
+                    - generic [ref=e275]: Select...
+                    - combobox "Are you legally authorized to work in the Country specified for this position?" [ref=e277]
+                  - button "Toggle flyout" [ref=e279] [cursor=pointer]:
+                    - img [ref=e280]
+                - textbox
+            - generic [ref=e284]:
+              - generic [ref=e285]: Will you now, or might you in the future, require sponsorship to legally work in the country specified for this position? For example, in the U.S. if you are an F1 OPT student, H1B, H1B1, TN, E3, or O1 visa holder.*
+              - generic [ref=e286]:
+                - log [ref=e288]
+                - generic [ref=e290]:
+                  - generic [ref=e291]:
+                    - generic [ref=e292]: Select...
+                    - combobox "Will you now, or might you in the future, require sponsorship to legally work in the country specified for this position? For example, in the U.S. if you are an F1 OPT student, H1B, H1B1, TN, E3, or O1 visa holder." [ref=e294]
+                  - button "Toggle flyout" [ref=e296] [cursor=pointer]:
+                    - img [ref=e297]
+                - textbox
+            - generic [ref=e301]:
+              - generic [ref=e302]: "If yes, please note your current visa status:"
+              - textbox "If yes, please note your current visa status:" [ref=e303]
+            - generic [ref=e306]:
+              - generic [ref=e307]: Do you have any relatives, spouses, partners or in-laws currently employed at The New York Times?*
+              - generic [ref=e308]:
+                - log [ref=e310]
+                - generic [ref=e312]:
+                  - generic [ref=e313]:
+                    - generic [ref=e314]: Select...
+                    - combobox "Do you have any relatives, spouses, partners or in-laws currently employed at The New York Times?" [ref=e316]
+                  - button "Toggle flyout" [ref=e318] [cursor=pointer]:
+                    - img [ref=e319]
+                - textbox
+            - generic [ref=e323]:
+              - generic [ref=e324]: "If yes, please provide name and relationship to current employee:"
+              - textbox "If yes, please provide name and relationship to current employee:" [ref=e325]
+            - generic [ref=e328]:
+              - generic [ref=e329]: Have you previously interviewed with The New York Times within the past year?*
+              - generic [ref=e330]:
+                - log [ref=e332]
+                - generic [ref=e334]:
+                  - generic [ref=e335]:
+                    - generic [ref=e336]: Select...
+                    - combobox "Have you previously interviewed with The New York Times within the past year?" [ref=e338]
+                  - button "Toggle flyout" [ref=e340] [cursor=pointer]:
+                    - img [ref=e341]
+                - textbox
+            - generic [ref=e345]:
+              - generic [ref=e346]: Are you prohibited or limited in your performance of any job duties for a company by any restrictive covenants not to compete, confidentiality agreements or any other contractual obligations?*
+              - generic [ref=e347]:
+                - log [ref=e349]
+                - generic [ref=e351]:
+                  - generic [ref=e352]:
+                    - generic [ref=e353]: Select...
+                    - combobox "Are you prohibited or limited in your performance of any job duties for a company by any restrictive covenants not to compete, confidentiality agreements or any other contractual obligations?" [ref=e355]
+                  - button "Toggle flyout" [ref=e357] [cursor=pointer]:
+                    - img [ref=e358]
+                - textbox
+            - generic [ref=e362]:
+              - generic [ref=e363]: If yes, can you provide the company with a copy of the agreement?
+              - textbox "If yes, can you provide the company with a copy of the agreement?" [ref=e364]
+            - generic [ref=e367]:
+              - generic [ref=e368]: Are you local to NYC or the Tri-State area and able to commute in for a Hybrid work schedule?*
+              - generic [ref=e369]:
+                - log [ref=e371]
+                - generic [ref=e373]:
+                  - generic [ref=e374]:
+                    - generic [ref=e375]: Select...
+                    - combobox "Are you local to NYC or the Tri-State area and able to commute in for a Hybrid work schedule?" [ref=e377]
+                  - button "Toggle flyout" [ref=e379] [cursor=pointer]:
+                    - img [ref=e380]
+                - textbox
+          - separator [ref=e382]
+          - generic [ref=e383]:
+            - heading "Voluntary Disclosures & Self Identify Questions" [level=3] [ref=e384]
+            - paragraph [ref=e387]: Individuals seeking employment are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, or sexual orientation. To ensure compliance with equal employment opportunity requirements, we invite you to complete the Voluntary Disclosure form below. All applications will receive consideration for employment without regard to legally protected characteristics. Whether you decide to disclose or not, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.
+            - generic [ref=e389]:
+              - generic [ref=e390]: Please select the gender which most accurately describes how you identify yourself
+              - generic [ref=e391]:
+                - log [ref=e393]
+                - generic [ref=e395]:
+                  - generic [ref=e396]:
+                    - generic [ref=e397]: Select...
+                    - combobox "Please select the gender which most accurately describes how you identify yourself" [ref=e399]
+                  - button "Toggle flyout" [ref=e401] [cursor=pointer]:
+                    - img [ref=e402]
+            - generic [ref=e405]:
+              - generic [ref=e406]: Please select the ethnicity which most accurately describes how you identify yourself
+              - generic [ref=e407]:
+                - log [ref=e409]
+                - generic [ref=e411]:
+                  - generic [ref=e412]:
+                    - generic [ref=e413]: Select...
+                    - combobox "Please select the ethnicity which most accurately describes how you identify yourself" [ref=e415]
+                  - button "Toggle flyout" [ref=e417] [cursor=pointer]:
+                    - img [ref=e418]
+          - generic [ref=e420]:
+            - separator [ref=e421]
+            - generic [ref=e422]:
+              - heading "Voluntary Self-Identification" [level=2] [ref=e423]
+              - paragraph [ref=e424]: For government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.
+              - paragraph [ref=e425]: As set forth in The New York Times’s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.
+            - generic [ref=e428]:
+              - generic [ref=e429]: Gender
+              - generic [ref=e430]:
+                - log [ref=e432]
+                - generic [ref=e434]:
+                  - generic [ref=e435]:
+                    - generic [ref=e436]: Select...
+                    - combobox "Gender" [ref=e438]
+                  - button "Toggle flyout" [ref=e440] [cursor=pointer]:
+                    - img [ref=e441]
+            - generic [ref=e443]:
+              - generic [ref=e445]:
+                - generic [ref=e446]: Are you Hispanic/Latino?
+                - generic [ref=e447]:
+                  - log [ref=e449]
+                  - generic [ref=e451]:
+                    - generic [ref=e452]:
+                      - generic [ref=e453]: Select...
+                      - combobox "Are you Hispanic/Latino?" [ref=e455]
+                    - button "Toggle flyout" [ref=e457] [cursor=pointer]:
+                      - img [ref=e458]
+              - link "Race & Ethnicity Definitions" [ref=e460] [cursor=pointer]:
+                - /url: https://job-boards.cdn.greenhouse.io/docs/2023/RaceEthnicityDefinitions.pdf
+            - generic [ref=e461]:
+              - paragraph [ref=e462]: "If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection. As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories is as follows:"
+              - paragraph [ref=e463]: "A \"disabled veteran\" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability."
+              - paragraph [ref=e464]: A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+              - paragraph [ref=e465]: An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+              - paragraph [ref=e466]: An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+            - generic [ref=e469]:
+              - generic [ref=e470]: Veteran Status
+              - generic [ref=e471]:
+                - log [ref=e473]
+                - generic [ref=e475]:
+                  - generic [ref=e476]:
+                    - generic [ref=e477]: Select...
+                    - combobox "Veteran Status" [ref=e479]
+                  - button "Toggle flyout" [ref=e481] [cursor=pointer]:
+                    - img [ref=e482]
+            - separator [ref=e484]
+            - generic [ref=e485]:
+              - heading "Voluntary Self-Identification of Disability" [level=2] [ref=e486]
+              - generic [ref=e487]:
+                - generic [ref=e488]:
+                  - generic [ref=e489]: Form CC-305
+                  - generic [ref=e490]: Page 1 of 1
+                - generic [ref=e491]:
+                  - generic [ref=e492]: OMB Control Number 1250-0005
+                  - generic [ref=e493]: Expires 04/30/2026
+              - strong [ref=e494]: Why are you being asked to complete this form?
+              - paragraph [ref=e495]: We are a federal contractor or subcontractor. The law requires us to provide equal employment opportunity to qualified people with disabilities. We have a goal of having at least 7% of our workers as people with disabilities. The law says we must measure our progress towards this goal. To do this, we must ask applicants and employees if they have a disability or have ever had one. People can become disabled, so we need to ask this question at least every five years.
+              - paragraph [ref=e496]:
+                - text: Completing this form is voluntary, and we hope that you will choose to do so. Your answer is confidential. No one who makes hiring decisions will see it. Your decision to complete the form and your answer will not harm you in any way. If you want to learn more about the law or this form, visit the U.S. Department of Labor’s Office of Federal Contract Compliance Programs (OFCCP) website at
+                - link "www.dol.gov/ofccp" [ref=e497] [cursor=pointer]:
+                  - /url: https://www.dol.gov/ofccp
+                - text: .
+              - strong [ref=e498]: How do you know if you have a disability?
+              - paragraph [ref=e499]:
+                - text: A disability is a condition that substantially limits one or more of your “major life activities.” If you have or have ever had such a condition, you are a person with a disability.
+                - strong [ref=e500]: "Disabilities include, but are not limited to:"
+              - list [ref=e501]:
+                - listitem [ref=e502]: Alcohol or other substance use disorder (not currently using drugs illegally)
+                - listitem [ref=e503]: Autoimmune disorder, for example, lupus, fibromyalgia, rheumatoid arthritis, HIV/AIDS
+                - listitem [ref=e504]: Blind or low vision
+                - listitem [ref=e505]: Cancer (past or present)
+                - listitem [ref=e506]: Cardiovascular or heart disease
+                - listitem [ref=e507]: Celiac disease
+                - listitem [ref=e508]: Cerebral palsy
+                - listitem [ref=e509]: Deaf or serious difficulty hearing
+                - listitem [ref=e510]: Diabetes
+                - listitem [ref=e511]: Disfigurement, for example, disfigurement caused by burns, wounds, accidents, or congenital disorders
+                - listitem [ref=e512]: Epilepsy or other seizure disorder
+                - listitem [ref=e513]: Gastrointestinal disorders, for example, Crohn's Disease, irritable bowel syndrome
+                - listitem [ref=e514]: Intellectual or developmental disability
+                - listitem [ref=e515]: Mental health conditions, for example, depression, bipolar disorder, anxiety disorder, schizophrenia, PTSD
+                - listitem [ref=e516]: Missing limbs or partially missing limbs
+                - listitem [ref=e517]: Mobility impairment, benefiting from the use of a wheelchair, scooter, walker, leg brace(s) and/or other supports
+                - listitem [ref=e518]: Nervous system condition, for example, migraine headaches, Parkinson’s disease, multiple sclerosis (MS)
+                - listitem [ref=e519]: Neurodivergence, for example, attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder, dyslexia, dyspraxia, other learning disabilities
+                - listitem [ref=e520]: Partial or complete paralysis (any cause)
+                - listitem [ref=e521]: Pulmonary or respiratory conditions, for example, tuberculosis, asthma, emphysema
+                - listitem [ref=e522]: Short stature (dwarfism)
+                - listitem [ref=e523]: Traumatic brain injury
+            - generic [ref=e526]:
+              - generic [ref=e527]: Disability Status
+              - generic [ref=e528]:
+                - log [ref=e530]
+                - generic [ref=e532]:
+                  - generic [ref=e533]:
+                    - generic [ref=e534]: Select...
+                    - combobox "Disability Status" [ref=e536]
+                  - button "Toggle flyout" [ref=e538] [cursor=pointer]:
+                    - img [ref=e539]
+            - paragraph [ref=e542]: "PUBLIC BURDEN STATEMENT: According to the Paperwork Reduction Act of 1995 no persons are required to respond to a collection of information unless such collection displays a valid OMB control number. This survey should take about 5 minutes to complete."
+          - separator [ref=e543]
+          - button "Submit application" [ref=e545] [cursor=pointer]
+  - contentinfo [ref=e546]:
+    - generic [ref=e547]:
+      - paragraph [ref=e548]: Powered by
+      - link "Greenhouse logo" [ref=e549] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e550]

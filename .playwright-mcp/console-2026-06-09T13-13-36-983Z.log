@@ -1,0 +1,4 @@
+[    7409ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://jobs.careers.gov.sg/api/jobs?agency=Monetary%20Authority%20of%20Singapore&limit=30:0
+[   12709ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://jobs.careers.gov.sg/api/search?keyword=analyst&agency=Monetary+Authority+of+Singapore:0
+[   27863ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://jobs.careers.gov.sg/api/search?query=analyst&agency=Monetary+Authority+of+Singapore&page=1&pageSize=20:0
+[   28145ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://jobs.careers.gov.sg/_next/data/build/search.json?query=analyst&agency=MAS:0

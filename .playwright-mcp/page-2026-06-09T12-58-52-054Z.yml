@@ -1,0 +1,643 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img [ref=e6]
+    - paragraph [ref=e8]: The job you are looking for is no longer open.
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - img "Mercury Logo" [ref=e12]
+      - heading "Current openings at Mercury" [level=1] [ref=e13]
+      - generic [ref=e15]:
+        - img [ref=e16]
+        - generic [ref=e18]:
+          - paragraph [ref=e19]: Create a Job Alert
+          - paragraph [ref=e20]: Level-up your career by having opportunities at Mercury sent directly to your inbox.
+          - link "Create alert" [ref=e21] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=mercury&source=job_alert_board
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: Search
+            - textbox "Search" [ref=e27]
+          - generic [ref=e29]:
+            - generic [ref=e30]: Department
+            - generic [ref=e31]:
+              - log [ref=e33]
+              - generic [ref=e35]:
+                - generic [ref=e36]:
+                  - generic [ref=e37]: Select...
+                  - combobox "Department" [ref=e39]
+                - button "Toggle flyout" [ref=e41] [cursor=pointer]:
+                  - img [ref=e42]
+          - generic [ref=e45]:
+            - generic [ref=e46]: Office
+            - generic [ref=e47]:
+              - log [ref=e49]
+              - generic [ref=e51]:
+                - generic [ref=e52]:
+                  - generic [ref=e53]: Select...
+                  - combobox "Office" [ref=e55]
+                - button "Toggle flyout" [ref=e57] [cursor=pointer]:
+                  - img [ref=e58]
+        - generic [ref=e60]:
+          - heading "59 jobs" [level=2] [ref=e61]
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - paragraph [ref=e65]: Business / Compliance
+              - heading "CRA Officer" [level=3] [ref=e66]
+              - table [ref=e68]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e69]:
+                      - paragraph [ref=e70]: Job
+                - rowgroup [ref=e71]:
+                  - row "Community Reinvestment Act (CRA) Officer Salt Lake City, UT" [ref=e72]:
+                    - cell "Community Reinvestment Act (CRA) Officer Salt Lake City, UT" [ref=e73]:
+                      - link "Community Reinvestment Act (CRA) Officer Salt Lake City, UT" [ref=e74] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5976613004
+                        - paragraph [ref=e75]: Community Reinvestment Act (CRA) Officer
+                        - paragraph [ref=e76]: Salt Lake City, UT
+            - generic [ref=e77]:
+              - paragraph [ref=e79]: Business / Credit
+              - heading "Credit Operations" [level=3] [ref=e80]
+              - table [ref=e82]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e83]:
+                      - paragraph [ref=e84]: Job
+                - rowgroup [ref=e85]:
+                  - row "Underwriting & Servicing Operations Manager - Cards San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e86]:
+                    - cell "Underwriting & Servicing Operations Manager - Cards San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e87]:
+                      - link "Underwriting & Servicing Operations Manager - Cards San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e88] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6008667004
+                        - paragraph [ref=e89]: Underwriting & Servicing Operations Manager - Cards
+                        - paragraph [ref=e90]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e91]:
+              - paragraph [ref=e93]: Business / Finance
+              - heading "Capital Markets" [level=3] [ref=e94]
+              - table [ref=e96]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e97]:
+                      - paragraph [ref=e98]: Job
+                - rowgroup [ref=e99]:
+                  - row "IRRBB Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e100]:
+                    - cell "IRRBB Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e101]:
+                      - link "IRRBB Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e102] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5990097004
+                        - paragraph [ref=e103]: IRRBB Manager
+                        - paragraph [ref=e104]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e105]:
+              - paragraph [ref=e107]: Business / Finance
+              - heading "Strategic Finance" [level=3] [ref=e108]
+              - table [ref=e110]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e111]:
+                      - paragraph [ref=e112]: Job
+                - rowgroup [ref=e113]:
+                  - row "Strategic Finance - GTM San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e114]:
+                    - cell "Strategic Finance - GTM San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e115]:
+                      - link "Strategic Finance - GTM San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e116] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5998488004
+                        - paragraph [ref=e117]: Strategic Finance - GTM
+                        - paragraph [ref=e118]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Strategic Finance - R&D/G&A San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e119]:
+                    - cell "Strategic Finance - R&D/G&A San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e120]:
+                      - link "Strategic Finance - R&D/G&A San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e121] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5997883004
+                        - paragraph [ref=e122]: Strategic Finance - R&D/G&A
+                        - paragraph [ref=e123]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e124]:
+              - paragraph [ref=e126]: Business / InfoSec
+              - heading "Information Security" [level=3] [ref=e127]
+              - table [ref=e129]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e130]:
+                      - paragraph [ref=e131]: Job
+                - rowgroup [ref=e132]:
+                  - row "Deputy Chief Information Security Officer - Bank New San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e133]:
+                    - cell "Deputy Chief Information Security Officer - Bank New San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e134]:
+                      - link "Deputy Chief Information Security Officer - Bank New San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e135] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6011827004
+                        - paragraph [ref=e136]:
+                          - text: Deputy Chief Information Security Officer - Bank
+                          - generic [ref=e138]: New
+                        - paragraph [ref=e139]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+                  - row "Senior IT Analyst San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e140]:
+                    - cell "Senior IT Analyst San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e141]:
+                      - link "Senior IT Analyst San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e142] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5995301004
+                        - paragraph [ref=e143]: Senior IT Analyst
+                        - paragraph [ref=e144]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Senior Privacy Program Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e145]:
+                    - cell "Senior Privacy Program Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e146]:
+                      - link "Senior Privacy Program Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e147] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6004707004
+                        - paragraph [ref=e148]: Senior Privacy Program Manager
+                        - paragraph [ref=e149]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e150]:
+              - paragraph [ref=e152]: Business / Internal Audit
+              - heading "Audit" [level=3] [ref=e153]
+              - table [ref=e155]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e156]:
+                      - paragraph [ref=e157]: Job
+                - rowgroup [ref=e158]:
+                  - row "Chief Audit Officer San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e159]:
+                    - cell "Chief Audit Officer San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e160]:
+                      - link "Chief Audit Officer San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e161] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5775685004
+                        - paragraph [ref=e162]: Chief Audit Officer
+                        - paragraph [ref=e163]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+                  - row "Senior Internal Auditor - Finance San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e164]:
+                    - cell "Senior Internal Auditor - Finance San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e165]:
+                      - link "Senior Internal Auditor - Finance San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e166] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5922062004
+                        - paragraph [ref=e167]: Senior Internal Auditor - Finance
+                        - paragraph [ref=e168]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e169]:
+              - paragraph [ref=e171]: Business / Legal
+              - heading "Legal Operations" [level=3] [ref=e172]
+              - table [ref=e174]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e175]:
+                      - paragraph [ref=e176]: Job
+                - rowgroup [ref=e177]:
+                  - row "Senior Legal Program Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e178]:
+                    - cell "Senior Legal Program Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e179]:
+                      - link "Senior Legal Program Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e180] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5780305004
+                        - paragraph [ref=e181]: Senior Legal Program Manager
+                        - paragraph [ref=e182]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e183]:
+              - paragraph [ref=e185]: Business / Legal
+              - heading "Policy & Government Affairs" [level=3] [ref=e186]
+              - table [ref=e188]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e189]:
+                      - paragraph [ref=e190]: Job
+                - rowgroup [ref=e191]:
+                  - row "Senior Model Risk Manager - AI/ML San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e192]:
+                    - cell "Senior Model Risk Manager - AI/ML San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e193]:
+                      - link "Senior Model Risk Manager - AI/ML San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e194] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6006491004
+                        - paragraph [ref=e195]: Senior Model Risk Manager - AI/ML
+                        - paragraph [ref=e196]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e197]:
+              - paragraph [ref=e199]: Business / Marketing
+              - heading "Brand" [level=3] [ref=e200]
+              - table [ref=e202]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e203]:
+                      - paragraph [ref=e204]: Job
+                - rowgroup [ref=e205]:
+                  - row "Head of Brand Marketing San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e206]:
+                    - cell "Head of Brand Marketing San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e207]:
+                      - link "Head of Brand Marketing San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e208] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5843996004
+                        - paragraph [ref=e209]: Head of Brand Marketing
+                        - paragraph [ref=e210]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e211]:
+              - paragraph [ref=e213]: Business / Marketing
+              - heading "Content Marketing" [level=3] [ref=e214]
+              - table [ref=e216]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e217]:
+                      - paragraph [ref=e218]: Job
+                - rowgroup [ref=e219]:
+                  - row "Video Lead - Stories San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e220]:
+                    - cell "Video Lead - Stories San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e221]:
+                      - link "Video Lead - Stories San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e222] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6000140004
+                        - paragraph [ref=e223]: Video Lead - Stories
+                        - paragraph [ref=e224]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+            - generic [ref=e225]:
+              - paragraph [ref=e227]: Business / Marketing
+              - heading "Growth Marketing" [level=3] [ref=e228]
+              - table [ref=e230]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e231]:
+                      - paragraph [ref=e232]: Job
+                - rowgroup [ref=e233]:
+                  - row "Head of Growth Marketing San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e234]:
+                    - cell "Head of Growth Marketing San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e235]:
+                      - link "Head of Growth Marketing San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e236] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5812238004
+                        - paragraph [ref=e237]: Head of Growth Marketing
+                        - paragraph [ref=e238]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e239]:
+              - paragraph [ref=e241]: Business / Marketing
+              - heading "Product Marketing" [level=3] [ref=e242]
+              - table [ref=e244]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e245]:
+                      - paragraph [ref=e246]: Job
+                - rowgroup [ref=e247]:
+                  - row "Senior Manager, Product Marketing - Growth & Revenue New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e248]:
+                    - cell "Senior Manager, Product Marketing - Growth & Revenue New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e249]:
+                      - link "Senior Manager, Product Marketing - Growth & Revenue New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e250] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6013499004
+                        - paragraph [ref=e251]:
+                          - text: Senior Manager, Product Marketing - Growth & Revenue
+                          - generic [ref=e253]: New
+                        - paragraph [ref=e254]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Senior Product Marketing Manager - API & Agentic Banking San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e255]:
+                    - cell "Senior Product Marketing Manager - API & Agentic Banking San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e256]:
+                      - link "Senior Product Marketing Manager - API & Agentic Banking San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e257] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5983426004
+                        - paragraph [ref=e258]: Senior Product Marketing Manager - API & Agentic Banking
+                        - paragraph [ref=e259]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e260]:
+              - paragraph [ref=e262]: Business / People
+              - heading "Benefits" [level=3] [ref=e263]
+              - table [ref=e265]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e266]:
+                      - paragraph [ref=e267]: Job
+                - rowgroup [ref=e268]:
+                  - row "Senior Benefits Consultant San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e269]:
+                    - cell "Senior Benefits Consultant San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e270]:
+                      - link "Senior Benefits Consultant San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e271] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5972922004
+                        - paragraph [ref=e272]: Senior Benefits Consultant
+                        - paragraph [ref=e273]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+            - generic [ref=e274]:
+              - paragraph [ref=e276]: Business / People
+              - heading "Compensation" [level=3] [ref=e277]
+              - table [ref=e279]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e280]:
+                      - paragraph [ref=e281]: Job
+                - rowgroup [ref=e282]:
+                  - row "Senior Analyst - Compensation & People Analytics San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e283]:
+                    - cell "Senior Analyst - Compensation & People Analytics San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e284]:
+                      - link "Senior Analyst - Compensation & People Analytics San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e285] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5847980004
+                        - paragraph [ref=e286]: Senior Analyst - Compensation & People Analytics
+                        - paragraph [ref=e287]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+            - generic [ref=e288]:
+              - paragraph [ref=e290]: Business / People
+              - heading "People Partner" [level=3] [ref=e291]
+              - table [ref=e293]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e294]:
+                      - paragraph [ref=e295]: Job
+                - rowgroup [ref=e296]:
+                  - row "Senior People Partner Generalist - Risk & Banking Ops San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e297]:
+                    - cell "Senior People Partner Generalist - Risk & Banking Ops San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e298]:
+                      - link "Senior People Partner Generalist - Risk & Banking Ops San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e299] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6007723004
+                        - paragraph [ref=e300]: Senior People Partner Generalist - Risk & Banking Ops
+                        - paragraph [ref=e301]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+                  - row "Senior People Partner - Legal, Compliance, & Risk San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e302]:
+                    - cell "Senior People Partner - Legal, Compliance, & Risk San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e303]:
+                      - link "Senior People Partner - Legal, Compliance, & Risk San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e304] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6007721004
+                        - paragraph [ref=e305]: Senior People Partner - Legal, Compliance, & Risk
+                        - paragraph [ref=e306]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+            - generic [ref=e307]:
+              - paragraph [ref=e309]: Business / People / Recruiting
+              - heading "Recruiter" [level=3] [ref=e310]
+              - table [ref=e312]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e313]:
+                      - paragraph [ref=e314]: Job
+                - rowgroup [ref=e315]:
+                  - row "Senior Recruiter - Compliance New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e316]:
+                    - cell "Senior Recruiter - Compliance New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e317]:
+                      - link "Senior Recruiter - Compliance New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e318] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6002883004
+                        - paragraph [ref=e319]:
+                          - text: Senior Recruiter - Compliance
+                          - generic [ref=e321]: New
+                        - paragraph [ref=e322]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Senior Technical Recruiter - Engineering San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e323]:
+                    - cell "Senior Technical Recruiter - Engineering San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e324]:
+                      - link "Senior Technical Recruiter - Engineering San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e325] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5832775004
+                        - paragraph [ref=e326]: Senior Technical Recruiter - Engineering
+                        - paragraph [ref=e327]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e328]:
+              - paragraph [ref=e330]: Business / Risk
+              - heading "Fraud" [level=3] [ref=e331]
+              - table [ref=e333]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e334]:
+                      - paragraph [ref=e335]: Job
+                - rowgroup [ref=e336]:
+                  - row "Manager - Account Fraud Enablement San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e337]:
+                    - cell "Manager - Account Fraud Enablement San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e338]:
+                      - link "Manager - Account Fraud Enablement San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e339] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5984547004
+                        - paragraph [ref=e340]: Manager - Account Fraud Enablement
+                        - paragraph [ref=e341]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e342]:
+              - paragraph [ref=e344]: Business / Risk
+              - heading "Risk Strategy" [level=3] [ref=e345]
+              - table [ref=e347]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e348]:
+                      - paragraph [ref=e349]: Job
+                - rowgroup [ref=e350]:
+                  - row "Senior Risk Strategist - Card Fraud San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e351]:
+                    - cell "Senior Risk Strategist - Card Fraud San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e352]:
+                      - link "Senior Risk Strategist - Card Fraud San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e353] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6007686004
+                        - paragraph [ref=e354]: Senior Risk Strategist - Card Fraud
+                        - paragraph [ref=e355]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Senior Risk Strategist - Fraud New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e356]:
+                    - cell "Senior Risk Strategist - Fraud New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e357]:
+                      - link "Senior Risk Strategist - Fraud New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e358] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6013670004
+                        - paragraph [ref=e359]:
+                          - text: Senior Risk Strategist - Fraud
+                          - generic [ref=e361]: New
+                        - paragraph [ref=e362]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e363]:
+              - paragraph [ref=e365]: Business / Sales & Partnerships
+              - heading "Partner Success" [level=3] [ref=e366]
+              - table [ref=e368]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e369]:
+                      - paragraph [ref=e370]: Job
+                - rowgroup [ref=e371]:
+                  - row "Head of Revenue Enablement San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e372]:
+                    - cell "Head of Revenue Enablement San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e373]:
+                      - link "Head of Revenue Enablement San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e374] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5789686004
+                        - paragraph [ref=e375]: Head of Revenue Enablement
+                        - paragraph [ref=e376]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+            - generic [ref=e377]:
+              - paragraph [ref=e379]: Business / Sales & Partnerships
+              - heading "Relationship Management" [level=3] [ref=e380]
+              - table [ref=e382]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e383]:
+                      - paragraph [ref=e384]: Job
+                - rowgroup [ref=e385]:
+                  - row "Account Development Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e386]:
+                    - cell "Account Development Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e387]:
+                      - link "Account Development Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e388] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5820682004
+                        - paragraph [ref=e389]: Account Development Manager
+                        - paragraph [ref=e390]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+                  - row "Senior Implementation Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e391]:
+                    - cell "Senior Implementation Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e392]:
+                      - link "Senior Implementation Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e393] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5973312004
+                        - paragraph [ref=e394]: Senior Implementation Manager
+                        - paragraph [ref=e395]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+                  - row "Senior Manager - Relationship Management San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e396]:
+                    - cell "Senior Manager - Relationship Management San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e397]:
+                      - link "Senior Manager - Relationship Management San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e398] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5999750004
+                        - paragraph [ref=e399]: Senior Manager - Relationship Management
+                        - paragraph [ref=e400]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+                  - row "Senior Relationship Manager - Accounting Partners San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e401]:
+                    - cell "Senior Relationship Manager - Accounting Partners San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e402]:
+                      - link "Senior Relationship Manager - Accounting Partners San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e403] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5999962004
+                        - paragraph [ref=e404]: Senior Relationship Manager - Accounting Partners
+                        - paragraph [ref=e405]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+                  - row "Strategic Relationship Manager - Crypto New New York, NY or San Francisco, CA" [ref=e406]:
+                    - cell "Strategic Relationship Manager - Crypto New New York, NY or San Francisco, CA" [ref=e407]:
+                      - link "Strategic Relationship Manager - Crypto New New York, NY or San Francisco, CA" [ref=e408] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6013497004
+                        - paragraph [ref=e409]:
+                          - text: Strategic Relationship Manager - Crypto
+                          - generic [ref=e411]: New
+                        - paragraph [ref=e412]: New York, NY or San Francisco, CA
+            - generic [ref=e413]:
+              - paragraph [ref=e415]: Business / Sales & Partnerships
+              - heading "Sales Development" [level=3] [ref=e416]
+              - table [ref=e418]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e419]:
+                      - paragraph [ref=e420]: Job
+                - rowgroup [ref=e421]:
+                  - row "Sales Development Representative San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e422]:
+                    - cell "Sales Development Representative San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e423]:
+                      - link "Sales Development Representative San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e424] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5841970004
+                        - paragraph [ref=e425]: Sales Development Representative
+                        - paragraph [ref=e426]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+            - generic [ref=e427]:
+              - paragraph [ref=e429]: Business / Sales & Partnerships
+              - heading "Sales Operations" [level=3] [ref=e430]
+              - table [ref=e432]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e433]:
+                      - paragraph [ref=e434]: Job
+                - rowgroup [ref=e435]:
+                  - row "Revenue Strategy San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e436]:
+                    - cell "Revenue Strategy San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e437]:
+                      - link "Revenue Strategy San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e438] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5848243004
+                        - paragraph [ref=e439]: Revenue Strategy
+                        - paragraph [ref=e440]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Revenue Technology - Data Strategy & Operations Lead San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e441]:
+                    - cell "Revenue Technology - Data Strategy & Operations Lead San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e442]:
+                      - link "Revenue Technology - Data Strategy & Operations Lead San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e443] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5806201004
+                        - paragraph [ref=e444]: Revenue Technology - Data Strategy & Operations Lead
+                        - paragraph [ref=e445]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e446]:
+              - paragraph [ref=e448]: Business
+              - heading "Support" [level=3] [ref=e449]
+              - table [ref=e451]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e452]:
+                      - paragraph [ref=e453]: Job
+                - rowgroup [ref=e454]:
+                  - row "Customer Support Specialist - Weekend San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e455]:
+                    - cell "Customer Support Specialist - Weekend San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e456]:
+                      - link "Customer Support Specialist - Weekend San Francisco, CA, New York, NY, Portland, OR, or Remote within United States" [ref=e457] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5825742004
+                        - paragraph [ref=e458]: Customer Support Specialist - Weekend
+                        - paragraph [ref=e459]: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States
+            - generic [ref=e460]:
+              - paragraph [ref=e462]: Business / Support
+              - heading "Customer Support" [level=3] [ref=e463]
+              - table [ref=e465]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e466]:
+                      - paragraph [ref=e467]: Job
+                - rowgroup [ref=e468]:
+                  - row "Customer Support Specialist - EMEA Dublin, Ireland" [ref=e469]:
+                    - cell "Customer Support Specialist - EMEA Dublin, Ireland" [ref=e470]:
+                      - link "Customer Support Specialist - EMEA Dublin, Ireland" [ref=e471] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6000972004
+                        - paragraph [ref=e472]: Customer Support Specialist - EMEA
+                        - paragraph [ref=e473]: Dublin, Ireland
+            - generic [ref=e474]:
+              - paragraph [ref=e476]: Business / Support
+              - heading "Support Program Management" [level=3] [ref=e477]
+              - table [ref=e479]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e480]:
+                      - paragraph [ref=e481]: Job
+                - rowgroup [ref=e482]:
+                  - row "Customer Support Strategic Program Manager New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e483]:
+                    - cell "Customer Support Strategic Program Manager New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e484]:
+                      - link "Customer Support Strategic Program Manager New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e485] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6013388004
+                        - paragraph [ref=e486]:
+                          - text: Customer Support Strategic Program Manager
+                          - generic [ref=e488]: New
+                        - paragraph [ref=e489]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e490]:
+              - paragraph [ref=e492]: Tech / Data
+              - heading "Data Science" [level=3] [ref=e493]
+              - table [ref=e495]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e496]:
+                      - paragraph [ref=e497]: Job
+                - rowgroup [ref=e498]:
+                  - row "Senior Data Science Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e499]:
+                    - cell "Senior Data Science Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e500]:
+                      - link "Senior Data Science Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e501] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5973037004
+                        - paragraph [ref=e502]: Senior Data Science Manager
+                        - paragraph [ref=e503]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e504]:
+              - paragraph [ref=e506]: Tech / Design
+              - heading "Brand Design" [level=3] [ref=e507]
+              - table [ref=e509]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e510]:
+                      - paragraph [ref=e511]: Job
+                - rowgroup [ref=e512]:
+                  - row "Art Director - Campaigns San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e513]:
+                    - cell "Art Director - Campaigns San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e514]:
+                      - link "Art Director - Campaigns San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e515] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5822668004
+                        - paragraph [ref=e516]: Art Director - Campaigns
+                        - paragraph [ref=e517]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Staff Brand Designer San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e518]:
+                    - cell "Staff Brand Designer San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e519]:
+                      - link "Staff Brand Designer San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e520] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5995303004
+                        - paragraph [ref=e521]: Staff Brand Designer
+                        - paragraph [ref=e522]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e523]:
+              - paragraph [ref=e525]: Tech / Design
+              - heading "Design Operations" [level=3] [ref=e526]
+              - table [ref=e528]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e529]:
+                      - paragraph [ref=e530]: Job
+                - rowgroup [ref=e531]:
+                  - row "Senior Design Operations Program Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e532]:
+                    - cell "Senior Design Operations Program Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e533]:
+                      - link "Senior Design Operations Program Manager San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e534] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5987513004
+                        - paragraph [ref=e535]: Senior Design Operations Program Manager
+                        - paragraph [ref=e536]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e537]:
+              - paragraph [ref=e539]: Tech / Design
+              - heading "Product Design" [level=3] [ref=e540]
+              - table [ref=e542]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e543]:
+                      - paragraph [ref=e544]: Job
+                - rowgroup [ref=e545]:
+                  - row "Senior Product Designer - Accounting Systems San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e546]:
+                    - cell "Senior Product Designer - Accounting Systems San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e547]:
+                      - link "Senior Product Designer - Accounting Systems San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e548] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/6001908004
+                        - paragraph [ref=e549]: Senior Product Designer - Accounting Systems
+                        - paragraph [ref=e550]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Senior Product Designer – Mobile San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e551]:
+                    - cell "Senior Product Designer – Mobile San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e552]:
+                      - link "Senior Product Designer – Mobile San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e553] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5843845004
+                        - paragraph [ref=e554]: Senior Product Designer – Mobile
+                        - paragraph [ref=e555]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+            - generic [ref=e556]:
+              - paragraph [ref=e558]: Tech / Engineering
+              - heading "Software Engineering" [level=3] [ref=e559]
+              - table [ref=e561]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e562]:
+                      - paragraph [ref=e563]: Job
+                - rowgroup [ref=e564]:
+                  - row "Senior Backend Engineer - Product San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e565]:
+                    - cell "Senior Backend Engineer - Product San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e566]:
+                      - link "Senior Backend Engineer - Product San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e567] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5520964004
+                        - paragraph [ref=e568]: Senior Backend Engineer - Product
+                        - paragraph [ref=e569]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Senior Design Engineer - Top of Funnel New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e570]:
+                    - cell "Senior Design Engineer - Top of Funnel New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e571]:
+                      - link "Senior Design Engineer - Top of Funnel New San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e572] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5986638004
+                        - paragraph [ref=e573]:
+                          - text: Senior Design Engineer - Top of Funnel
+                          - generic [ref=e575]: New
+                        - paragraph [ref=e576]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Senior Engineering Manager – Domestic Wires & Real-time Payments San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e577]:
+                    - cell "Senior Engineering Manager – Domestic Wires & Real-time Payments San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e578]:
+                      - link "Senior Engineering Manager – Domestic Wires & Real-time Payments San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e579] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5994222004
+                        - paragraph [ref=e580]: Senior Engineering Manager – Domestic Wires & Real-time Payments
+                        - paragraph [ref=e581]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Senior Engineering Manager - Release Engineering San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e582]:
+                    - cell "Senior Engineering Manager - Release Engineering San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e583]:
+                      - link "Senior Engineering Manager - Release Engineering San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e584] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5848405004
+                        - paragraph [ref=e585]: Senior Engineering Manager - Release Engineering
+                        - paragraph [ref=e586]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Senior Full-Stack Engineer San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e587]:
+                    - cell "Senior Full-Stack Engineer San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e588]:
+                      - link "Senior Full-Stack Engineer San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e589] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5493086004
+                        - paragraph [ref=e590]: Senior Full-Stack Engineer
+                        - paragraph [ref=e591]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+                  - row "Senior Software Engineer - AI Engineering San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e592]:
+                    - cell "Senior Software Engineer - AI Engineering San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e593]:
+                      - link "Senior Software Engineer - AI Engineering San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States" [ref=e594] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mercury/jobs/5850044004
+                        - paragraph [ref=e595]: Senior Software Engineer - AI Engineering
+                        - paragraph [ref=e596]: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+          - navigation "Pagination" [ref=e598]:
+            - button "Previous page" [disabled] [ref=e599]:
+              - img [ref=e600]
+            - list [ref=e602]:
+              - listitem [ref=e603]:
+                - button "Go to page 1": "1"
+              - listitem [ref=e604]:
+                - button "Go to page 2" [ref=e605] [cursor=pointer]: "2"
+            - button "Next page" [ref=e606] [cursor=pointer]:
+              - img [ref=e607]
+  - contentinfo [ref=e609]:
+    - generic [ref=e610]:
+      - paragraph [ref=e611]: Powered by
+      - link "Greenhouse logo" [ref=e612] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e613]

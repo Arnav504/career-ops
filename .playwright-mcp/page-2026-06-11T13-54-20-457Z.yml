@@ -1,0 +1,390 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#content"
+  - banner [ref=e3]:
+    - navigation "Menu" [ref=e9]:
+      - list [ref=e10]:
+        - listitem [ref=e11]:
+          - link "Talent Community" [ref=e12] [cursor=pointer]:
+            - /url: https://www.gem.com/form?formID=b17a531d-e73e-4f3c-a1da-2052dc7d936d
+        - listitem [ref=e13]:
+          - link "Internships" [ref=e14] [cursor=pointer]:
+            - /url: https://app.ripplematch.com/v2/public/company/fanduel
+        - listitem [ref=e15]:
+          - link "FanDuel.com" [ref=e16] [cursor=pointer]:
+            - /url: https://FanDuel.com
+        - listitem [ref=e17]:
+          - link "Benefits" [ref=e18] [cursor=pointer]:
+            - /url: https://fanduelbenefits.com/
+    - generic [ref=e20]:
+      - link "FanDuel" [ref=e24] [cursor=pointer]:
+        - /url: /
+        - img "FanDuel" [ref=e25]
+      - navigation [ref=e29]:
+        - text: 
+        - list [ref=e31]:
+          - listitem [ref=e32]
+          - listitem [ref=e33]
+          - listitem [ref=e34]
+          - listitem [ref=e35]
+          - listitem [ref=e36]
+      - generic [ref=e40]:
+        - link "navsearch-button" [ref=e41] [cursor=pointer]:
+          - /url: "#ekit_modal-popup-8ecf373"
+          - generic [ref=e42]: 
+        - text: 
+    - text:   
+  - generic [ref=e44]:
+    - heading "Sr. Data Governance Analyst" [level=1] [ref=e45]
+    - generic [ref=e46]:
+      - generic [ref=e47]: New York City
+      - generic [ref=e48]: Data Analytics
+    - generic [ref=e49]:
+      - paragraph [ref=e50]:
+        - strong [ref=e51]: THE POSITION
+        - text: Our roster has an opening with your name on it
+      - paragraph [ref=e52]: FanDuel is looking for a Senior Data Governance Analyst to drive data literacy across FanDuel.
+      - paragraph [ref=e53]: In addition to the specific responsibilities outlined above, employees may be required to perform other such duties as assigned by the Company. This ensures operational flexibility and allows the Company to meet evolving business needs.
+      - paragraph [ref=e54]:
+        - strong [ref=e55]: THE GAME PLAN
+        - text: Everyone on our team has a part to play
+      - list [ref=e56]:
+        - listitem [ref=e57]: Should Represent the Data Governance team in discussions with technical and business stakeholders globally as a subject matter expert on our toolkit and roadmap
+        - listitem [ref=e58]: Support metadata management processes and standards across all of the data domains to ensure data integrity and standardization
+        - listitem [ref=e59]: Promote a culture of data governance by developing partnerships with data owners and stewards to promote data governance best practices
+        - listitem [ref=e60]: Outline and help implement data governance performance and standards, while developing and implementing operating plans to achieve those standards via audits, automation and processes
+        - listitem [ref=e61]: Identify and communicate improvements in the design and effectiveness of key controls and processes including automation
+        - listitem [ref=e62]: Serve as a SME on product interface and capabilities for select data domains
+        - listitem [ref=e63]: Understand business requirements, translating them into actionable specifications including how data should be governed
+      - paragraph [ref=e64]
+      - paragraph [ref=e65]:
+        - strong [ref=e66]: THE STATS
+        - text: What we're looking for in our next teammate
+      - list [ref=e67]:
+        - listitem [ref=e68]: BA or BS in Information Systems, CS, Data Management or Analysis or similar is desired.
+        - listitem [ref=e69]: 5+ years’ experience in a data driven function and role such as a data governance analyst, quality assurance analyst, product owner, data analyst, or similar role diligently applying principles, practices, and theory
+        - listitem [ref=e70]: Strong sense of ownership over deliverables, as this role will have end-to-end responsibilities for certain processes and procedures
+        - listitem [ref=e71]: Good skills and knowledge of facilitation, situational awareness, conflict resolution, continual improvement, empowerment, and increasing transparency.
+        - listitem [ref=e72]: Excellent written and verbal communication skills. Able to communicate anywhere from the team level to C-level executives.
+        - listitem [ref=e73]: Excellent collaboration skills and the ability to communicate business value and obtain buy-in for process and culture changes
+      - paragraph [ref=e74]: "Preferred:"
+      - list [ref=e75]:
+        - listitem [ref=e76]: Minimum two years of experience in the technology industry, knowledge of clickstream datasets a plus.
+        - listitem [ref=e77]: Experience with Data Governance tools such as Alation, Collibra, Informatica, etc.
+        - listitem [ref=e78]: Experience with Data Quality tools and/or Data Classification tools
+        - listitem [ref=e79]: High familiarity with data platforms and applications such as S3, Databricks, Snowflake, Redshift, Airflow and BI Tools such as Tableau, Looker, Microstrategy
+        - listitem [ref=e80]: Proficiency with Python, Pyspark or SQL
+        - listitem [ref=e81]: Knowledge of sports and/or experience working within a heavily regulated industry is a plus
+        - listitem [ref=e82]: Don’t check all the boxes? That’s okay! We encourage you to still apply if you feel like you possess an adjacent skill set and are interested in learning more about this position.
+      - paragraph [ref=e83]:
+        - strong [ref=e84]: ABOUT FANDUEL
+      - paragraph [ref=e85]: "FanDuel Group is the premier mobile gaming company in the United States and Canada. FanDuel Group consists of a portfolio of leading brands across mobile wagering including: America’s #1 Sportsbook, FanDuel Sportsbook; its leading iGaming platform, FanDuel Casino; the industry’s unquestioned leader in horse racing and advance-deposit wagering, FanDuel Racing; and its daily fantasy sports product."
+      - paragraph [ref=e86]: In addition, FanDuel Group operates FanDuel TV, its broadly distributed linear cable television network and FanDuel TV+, its leading direct-to-consumer OTT platform. FanDuel Group has a presence across all 50 states, Canada, and Puerto Rico.
+      - paragraph [ref=e87]: The company is based in New York with US offices in Los Angeles, Atlanta, and Jersey City, as well as global offices in Canada and Scotland. The company’s affiliates have offices worldwide, including in Ireland, Portugal, Romania, and Australia.
+      - paragraph [ref=e88]: "FanDuel Group is a subsidiary of Flutter Entertainment, the world's largest sports betting and gaming operator with a portfolio of globally recognized brands and traded on the New York Stock Exchange (NYSE: FLUT)."
+      - paragraph [ref=e89]:
+        - strong [ref=e90]: PLAYER BENEFITS
+        - text: We treat our team right
+      - paragraph [ref=e91]:
+        - text: "We offer amazing benefits above and beyond the basics. We have an array of health plans to choose from (some as low as $0 per paycheck) that include programs for fertility and family planning, mental health support, and fitness benefits. We offer generous paid time off (PTO & sick leave), annual bonus and long-term incentive opportunities (based on performance), 401k with up to a 5% match, commuter benefits , pet insurance, and more - check out all our benefits here:"
+        - link "FanDuel Total Rewards" [ref=e92] [cursor=pointer]:
+          - /url: https://fanduelbenefits.com/
+          - strong [ref=e93]: FanDuel Total Rewards
+        - text: . *Benefits differ across location, role, and level.
+      - paragraph [ref=e94]: FanDuel is an equal opportunities employer and we believe, as one of our principles states, “We are One Team!”. As such, we are committed to equal employment opportunity regardless of race, color, ethnicity, ancestry, religion, creed, sex, national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, gender expression, veteran status, or any other characteristic protected by state, local or federal law. We believe FanDuel is strongest and best able to compete if all employees feel valued, respected, and included.
+      - paragraph [ref=e95]:
+        - strong [ref=e96]:
+          - emphasis [ref=e97]: "The applicable salary range for this position is $138,000 - $181,650 USD, which is dependent on a variety of factors including relevant experience, location, business needs and market demand. This role may offer the following benefits: medical, vision, and dental insurance; life insurance; disability insurance; a 401(k) matching program; among other employee benefits. This role may also be eligible for short-term or long-term incentive compensation, including, but not limited to, cash bonuses and stock program participation. This role includes paid personal time off and 14 paid company holidays. FanDuel offers paid sick time in accordance with all applicable state and federal laws."
+      - paragraph [ref=e98]:
+        - strong [ref=e99]:
+          - emphasis [ref=e100]:
+            - text: FanDuel is committed to providing reasonable accommodations for qualified individuals with disabilities. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please email
+            - link "Benefits@fanduel.com" [ref=e101] [cursor=pointer]:
+              - /url: mailto:Benefits@fanduel.com
+            - text: .
+      - paragraph [ref=e102]:
+        - strong [ref=e103]:
+          - emphasis [ref=e104]: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.
+      - paragraph [ref=e105]
+      - paragraph [ref=e106]: "#LI-Hybrid"
+    - generic [ref=e107]:
+      - heading "Apply for this position" [level=2] [ref=e108]
+      - iframe [ref=e110]:
+        - main [ref=f45e2]:
+          - generic [ref=f45e3]:
+            - link "FanDuel Logo" [ref=f45e5] [cursor=pointer]:
+              - /url: https://www.fanduel.careers/
+              - img "FanDuel Logo" [ref=f45e6]
+            - generic [ref=f45e8]:
+              - img [ref=f45e9]
+              - generic [ref=f45e11]:
+                - paragraph [ref=f45e12]: Create a Job Alert
+                - paragraph [ref=f45e13]: Interested in building your career at FanDuel? Get future opportunities sent straight to your email.
+                - button "Create alert" [ref=f45e14] [cursor=pointer]
+            - separator [ref=f45e15]
+            - generic [ref=f45e16]:
+              - generic [ref=f45e17]:
+                - generic [ref=f45e18]:
+                  - heading "Apply for this job" [level=2] [ref=f45e20]
+                  - generic [ref=f45e21]:
+                    - paragraph [ref=f45e23]: "*"
+                    - paragraph [ref=f45e24]: indicates a required field
+                - button "Quick Apply with MyGreenhouse" [ref=f45e27] [cursor=pointer]
+              - generic [ref=f45e28]:
+                - generic [ref=f45e29]:
+                  - generic [ref=f45e32]:
+                    - generic [ref=f45e33]: First Name*
+                    - textbox "First Name" [ref=f45e34]
+                  - generic [ref=f45e37]:
+                    - generic [ref=f45e38]: Last Name*
+                    - textbox "Last Name" [ref=f45e39]
+                  - generic [ref=f45e42]:
+                    - generic [ref=f45e43]: Email*
+                    - textbox "Email" [ref=f45e44]
+                  - group "Phone" [ref=f45e46]:
+                    - generic [ref=f45e47]: Phone
+                    - generic [ref=f45e50]:
+                      - generic [ref=f45e51]: Country*
+                      - generic [ref=f45e52]:
+                        - log [ref=f45e54]
+                        - generic [ref=f45e56]:
+                          - combobox "Country" [ref=f45e59]
+                          - button "Toggle flyout" [ref=f45e61] [cursor=pointer]:
+                            - img [ref=f45e62]
+                        - textbox
+                    - generic [ref=f45e66]:
+                      - generic [ref=f45e67]: Phone*
+                      - textbox "Phone" [ref=f45e68]
+                  - generic [ref=f45e69]:
+                    - generic [ref=f45e71]:
+                      - generic [ref=f45e72]: Location (City)
+                      - generic [ref=f45e73]:
+                        - log [ref=f45e75]
+                        - combobox "Location (City)" [ref=f45e80]
+                    - button "Locate me" [ref=f45e81] [cursor=pointer]
+                  - group "Resume/CV*" [ref=f45e83]:
+                    - generic [ref=f45e84]: Resume/CV*
+                    - generic [ref=f45e86]:
+                      - generic [ref=f45e88]:
+                        - button "Attach" [ref=f45e89] [cursor=pointer]
+                        - generic [ref=f45e90]: Attach
+                        - button "Attach" [ref=f45e91]
+                      - button "Dropbox" [ref=f45e93] [cursor=pointer]
+                      - generic [ref=f45e95]:
+                        - button "Enter manually" [ref=f45e96] [cursor=pointer]
+                        - generic [ref=f45e97]: Enter manually
+                      - paragraph [ref=f45e98]: "Accepted file types: pdf, doc, docx, txt, rtf"
+                  - group "Cover Letter" [ref=f45e100]:
+                    - generic [ref=f45e101]: Cover Letter
+                    - generic [ref=f45e103]:
+                      - generic [ref=f45e105]:
+                        - button "Attach" [ref=f45e106] [cursor=pointer]
+                        - generic [ref=f45e107]: Attach
+                        - button "Attach" [ref=f45e108]
+                      - button "Dropbox" [ref=f45e110] [cursor=pointer]
+                      - generic [ref=f45e112]:
+                        - button "Enter manually" [ref=f45e113] [cursor=pointer]
+                        - generic [ref=f45e114]: Enter manually
+                      - paragraph [ref=f45e115]: "Accepted file types: pdf, doc, docx, txt, rtf"
+                - generic [ref=f45e116]:
+                  - separator [ref=f45e117]
+                  - generic [ref=f45e120]:
+                    - generic [ref=f45e121]: Website
+                    - textbox "Website" [ref=f45e122]
+                  - generic [ref=f45e125]:
+                    - generic [ref=f45e126]: LinkedIn Profile
+                    - textbox "LinkedIn Profile" [ref=f45e127]
+                  - generic [ref=f45e130]:
+                    - generic [ref=f45e131]: Are you legally authorized to work in the United States?*
+                    - generic [ref=f45e132]:
+                      - log [ref=f45e134]
+                      - generic [ref=f45e136]:
+                        - generic [ref=f45e137]:
+                          - generic [ref=f45e138]: Select...
+                          - combobox "Are you legally authorized to work in the United States?" [ref=f45e140]
+                        - button "Toggle flyout" [ref=f45e142] [cursor=pointer]:
+                          - img [ref=f45e143]
+                      - textbox
+                  - generic [ref=f45e147]:
+                    - generic [ref=f45e148]: Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?*
+                    - generic [ref=f45e149]:
+                      - log [ref=f45e151]
+                      - generic [ref=f45e153]:
+                        - generic [ref=f45e154]:
+                          - generic [ref=f45e155]: Select...
+                          - combobox "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?" [ref=f45e157]
+                        - button "Toggle flyout" [ref=f45e159] [cursor=pointer]:
+                          - img [ref=f45e160]
+                      - textbox
+                  - generic [ref=f45e164]:
+                    - generic [ref=f45e165]: Are you an employee of Flutter or a Flutter brand?*
+                    - generic [ref=f45e166]:
+                      - log [ref=f45e168]
+                      - generic [ref=f45e170]:
+                        - generic [ref=f45e171]:
+                          - generic [ref=f45e172]: Select...
+                          - combobox "Are you an employee of Flutter or a Flutter brand?" [ref=f45e174]
+                        - button "Toggle flyout" [ref=f45e176] [cursor=pointer]:
+                          - img [ref=f45e177]
+                      - textbox
+                  - generic [ref=f45e181]:
+                    - generic [ref=f45e182]: What are your base salary expectations?*
+                    - textbox "What are your base salary expectations?" [ref=f45e183]
+                  - generic [ref=f45e186]:
+                    - generic [ref=f45e187]: What are your total compensation expectations?*
+                    - textbox "What are your total compensation expectations?" [ref=f45e188]
+                  - generic [ref=f45e191]:
+                    - generic [ref=f45e192]: Please list legal first and last name*
+                    - textbox "Please list legal first and last name" [ref=f45e193]
+                  - generic [ref=f45e196]:
+                    - generic [ref=f45e197]: What is your preferred name? *
+                    - textbox "What is your preferred name?" [ref=f45e198]
+                  - generic [ref=f45e201]:
+                    - generic [ref=f45e202]: Are you subject to a non-compete or any other agreements that may prohibit or restrict your employment with FanDuel? *
+                    - generic [ref=f45e203]:
+                      - log [ref=f45e205]
+                      - generic [ref=f45e207]:
+                        - generic [ref=f45e208]:
+                          - generic [ref=f45e209]: Select...
+                          - combobox "Are you subject to a non-compete or any other agreements that may prohibit or restrict your employment with FanDuel?" [ref=f45e211]
+                        - button "Toggle flyout" [ref=f45e213] [cursor=pointer]:
+                          - img [ref=f45e214]
+                      - textbox
+                  - generic [ref=f45e218]:
+                    - generic [ref=f45e219]: Are you located within 120 miles of the New York, Atlanta, Jersey City, Toronto or Los Angeles office? If so, which location? *
+                    - generic [ref=f45e220]:
+                      - log [ref=f45e222]
+                      - generic [ref=f45e224]:
+                        - generic [ref=f45e225]:
+                          - generic [ref=f45e226]: Select...
+                          - combobox "Are you located within 120 miles of the New York, Atlanta, Jersey City, Toronto or Los Angeles office? If so, which location?" [ref=f45e228]
+                        - button "Toggle flyout" [ref=f45e230] [cursor=pointer]:
+                          - img [ref=f45e231]
+                      - textbox
+                  - generic [ref=f45e235]:
+                    - generic [ref=f45e236]: If you are not located within 120 miles of this location, are you willing to relocate for this opportunity upon hire?*
+                    - generic [ref=f45e237]:
+                      - log [ref=f45e239]
+                      - generic [ref=f45e241]:
+                        - generic [ref=f45e242]:
+                          - generic [ref=f45e243]: Select...
+                          - combobox "If you are not located within 120 miles of this location, are you willing to relocate for this opportunity upon hire?" [ref=f45e245]
+                        - button "Toggle flyout" [ref=f45e247] [cursor=pointer]:
+                          - img [ref=f45e248]
+                      - textbox
+                  - generic [ref=f45e252]:
+                    - generic [ref=f45e253]: How did you hear about this role?*
+                    - generic [ref=f45e254]:
+                      - log [ref=f45e256]
+                      - generic [ref=f45e258]:
+                        - generic [ref=f45e259]:
+                          - generic [ref=f45e260]: Select...
+                          - combobox "How did you hear about this role?" [ref=f45e262]
+                        - button "Toggle flyout" [ref=f45e264] [cursor=pointer]:
+                          - img [ref=f45e265]
+                      - textbox
+                  - generic [ref=f45e269]:
+                    - generic [ref=f45e270]: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.*
+                    - generic [ref=f45e271]:
+                      - log [ref=f45e273]
+                      - generic [ref=f45e275]:
+                        - generic [ref=f45e276]:
+                          - generic [ref=f45e277]: Select...
+                          - combobox "It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability." [ref=f45e279]
+                        - button "Toggle flyout" [ref=f45e281] [cursor=pointer]:
+                          - img [ref=f45e282]
+                      - textbox
+                - separator [ref=f45e284]
+                - generic [ref=f45e285]:
+                  - heading "Standard Demographic Questions - US 2025" [level=3] [ref=f45e286]
+                  - paragraph [ref=f45e289]:
+                    - emphasis [ref=f45e290]: To track the effectiveness of our recruiting efforts, understand the make-up of our workforce, and ensure we consider the needs of all our employees, we are asking you to complete the below form. This self-identification is voluntary; there never has been, nor will there be, any adverse action taken against you if you choose not to reply to this survey. It will be maintained in the company’s personnel database solely for use in required government reporting, internal diversity reporting, and other legitimate business purposes.
+                  - generic [ref=f45e292]:
+                    - generic [ref=f45e293]: How would you describe your gender identity? (mark all that apply)
+                    - generic [ref=f45e294]:
+                      - log [ref=f45e296]
+                      - generic [ref=f45e298]:
+                        - generic [ref=f45e299]:
+                          - generic [ref=f45e300]: Select...
+                          - combobox "How would you describe your gender identity? (mark all that apply)" [ref=f45e302]
+                        - button "Toggle flyout" [ref=f45e304] [cursor=pointer]:
+                          - img [ref=f45e305]
+                  - generic [ref=f45e308]:
+                    - generic [ref=f45e309]: How would you describe your racial/ethnic background? (mark all that apply)
+                    - generic [ref=f45e310]:
+                      - log [ref=f45e312]
+                      - generic [ref=f45e314]:
+                        - generic [ref=f45e315]:
+                          - generic [ref=f45e316]: Select...
+                          - combobox "How would you describe your racial/ethnic background? (mark all that apply)" [ref=f45e318]
+                        - button "Toggle flyout" [ref=f45e320] [cursor=pointer]:
+                          - img [ref=f45e321]
+                - button "Submit application" [ref=f45e324] [cursor=pointer]
+  - contentinfo [ref=e111]:
+    - generic [ref=e117]:
+      - generic [ref=e118]:
+        - heading "FanDuel Careers" [level=2] [ref=e121]
+        - list [ref=e124]:
+          - listitem [ref=e125]:
+            - link "Applicant Privacy Notice" [ref=e126] [cursor=pointer]:
+              - /url: /applicant-privacy-notice/
+              - generic [ref=e127]: Applicant Privacy Notice
+          - listitem [ref=e128]:
+            - link "Cookie Policy" [ref=e129] [cursor=pointer]:
+              - /url: /cookie-policy
+              - generic [ref=e130]: Cookie Policy
+          - listitem [ref=e131]:
+            - link "Website Accessibility" [ref=e132] [cursor=pointer]:
+              - /url: /website-accessibility
+              - generic [ref=e133]: Website Accessibility
+      - generic [ref=e134]:
+        - heading "General" [level=2] [ref=e137]
+        - list [ref=e140]:
+          - listitem [ref=e141]:
+            - link "Governance" [ref=e142] [cursor=pointer]:
+              - /url: https://www.fanduel.com/legal
+              - generic [ref=e143]: Governance
+          - listitem [ref=e144]:
+            - link "Trust & Safety" [ref=e145] [cursor=pointer]:
+              - /url: https://www.fanduel.com/trust
+              - generic [ref=e146]: Trust & Safety
+          - listitem [ref=e147]:
+            - link "Security" [ref=e148] [cursor=pointer]:
+              - /url: https://www.fanduel.com/security
+              - generic [ref=e149]: Security
+      - list [ref=e157]:
+        - listitem [ref=e158]:
+          - link "Privacy Policy" [ref=e159] [cursor=pointer]:
+            - /url: https://www.fanduel.com/privacy
+            - generic [ref=e160]: Privacy Policy
+        - listitem [ref=e161]:
+          - link "Terms of Use" [ref=e162] [cursor=pointer]:
+            - /url: https://www.fanduel.com/terms
+            - generic [ref=e163]: Terms of Use
+        - listitem [ref=e164]:
+          - link "California Privacy Rights" [ref=e165] [cursor=pointer]:
+            - /url: https://www.fanduel.com/privacy#privacy_section_9
+            - generic [ref=e166]: California Privacy Rights
+      - list [ref=e174]:
+        - listitem [ref=e175]:
+          - link "Modern Slavery Statement" [ref=e176] [cursor=pointer]:
+            - /url: https://www.flutter.com/operating-responsibly/modern-slavery-statement
+            - generic [ref=e177]: Modern Slavery Statement
+        - listitem [ref=e178]:
+          - link "Press & Media" [ref=e179] [cursor=pointer]:
+            - /url: https://press.fanduel.com/
+            - generic [ref=e180]: Press & Media
+  - generic [ref=e181]: desktop
+  - dialog "Compliance by Hu-manity.co" [ref=e182]:
+    - generic [ref=e183]:
+      - generic [ref=e184]:
+        - text: FanDuel Careers and your data At FanDuel Careers we use cookies on our websites to improve the experience for our visitors. For more information on what we do with your personal data please check our
+        - link "Privacy Policy" [ref=e185] [cursor=pointer]:
+          - /url: https://www.fanduel.com/privacy
+        - text: . Please Accept our recommended settings or Manage them individually.
+      - button "Accept" [ref=e187] [cursor=pointer]
+      - button "No" [ref=e188] [cursor=pointer]
+  - iframe [ref=e191]:
+    - generic [ref=f42e6]:
+      - text: protected by
+      - strong [ref=f42e7]: reCAPTCHA

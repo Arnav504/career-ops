@@ -1,0 +1,168 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "EliseAI" [ref=e6] [cursor=pointer]:
+        - /url: https://www.eliseai.com/
+        - img "EliseAI" [ref=e7]
+    - listitem [ref=e8]:
+      - link "Back to EliseAI’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: /eliseai
+        - img [ref=e10]
+    - listitem
+  - generic [ref=e12]:
+    - heading "Governance, Compliance, and Risk Analyst" [level=1] [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Location" [level=2] [ref=e18]
+          - paragraph [ref=e19]: New York City
+        - generic [ref=e20]:
+          - heading "Employment Type" [level=2] [ref=e21]
+          - paragraph [ref=e22]: Full time
+        - generic [ref=e23]:
+          - heading "Location Type" [level=2] [ref=e24]
+          - paragraph [ref=e25]: On-site
+        - generic [ref=e26]:
+          - heading "Department" [level=2] [ref=e27]
+          - paragraph [ref=e28]:
+            - generic [ref=e29]: Compliance
+      - generic [ref=e30]:
+        - tablist [ref=e31]:
+          - tab "Overview" [selected] [ref=e32] [cursor=pointer]
+          - tab "Application" [ref=e33] [cursor=pointer]
+        - tabpanel "Overview" [ref=e35]:
+          - generic [ref=e36]:
+            - paragraph [ref=e37]:
+              - strong [ref=e38]: About EliseAI
+            - paragraph [ref=e39]:
+              - text: "At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be."
+              - text: By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.
+            - paragraph [ref=e40]
+            - list [ref=e41]:
+              - listitem [ref=e42]:
+                - paragraph [ref=e43]:
+                  - strong [ref=e44]: Housing
+                  - text: ": We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team—bringing everything they need for their home into one place."
+            - list [ref=e45]:
+              - listitem [ref=e46]:
+                - paragraph [ref=e47]:
+                  - strong [ref=e48]: Healthcare
+                  - text: ": We make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork."
+                - paragraph [ref=e49]
+            - paragraph [ref=e50]:
+              - text: With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. We recently raised a
+              - link "$250 million Series E round" [ref=e51] [cursor=pointer]:
+                - /url: https://www.eliseai.com/blog/eliseai-raises-250m-series-e
+              - text: led by Andreessen Horowitz to accelerate this mission.
+            - paragraph [ref=e52]
+            - paragraph [ref=e53]:
+              - strong [ref=e54]: About The Role
+            - paragraph [ref=e55]: We are seeking a Governance, Risk, and Compliance (GRC) Analyst to support and scale our security and compliance programs. This role will be instrumental in maintaining regulatory and audit readiness, managing third-party risk, and ensuring our policies and processes align with industry standards.
+            - paragraph [ref=e56]
+            - paragraph [ref=e57]: You will work cross-functionally with Security Engineering, Legal, and business stakeholders to operationalize compliance efforts, support audits, and respond to customer and vendor due diligence requests. This is a high-impact role with direct influence on our ability to meet critical compliance timelines and support the sales process.
+            - paragraph [ref=e58]
+            - paragraph [ref=e59]:
+              - strong [ref=e60]: Key Responsibilities
+            - list [ref=e61]:
+              - listitem [ref=e62]:
+                - paragraph [ref=e63]: Support and manage ongoing compliance programs across frameworks such as SOC 1, SOC 2, PCI, HITRUST, and HIPAA
+              - listitem [ref=e64]:
+                - paragraph [ref=e65]: Coordinate audit activities, including evidence collection, documentation preparation, and responses to auditor requests
+              - listitem [ref=e66]:
+                - paragraph [ref=e67]: Track compliance requirements and proactively follow up with stakeholders on outstanding items
+              - listitem [ref=e68]:
+                - paragraph [ref=e69]: Conduct vendor risk assessments and manage third-party due diligence processes
+              - listitem [ref=e70]:
+                - paragraph [ref=e71]: Complete first-pass reviews of vendor and client security questionnaires (DDQs) in collaboration with Security Engineering
+              - listitem [ref=e72]:
+                - paragraph [ref=e73]: Maintain and update security and compliance policies and supporting documentation
+              - listitem [ref=e74]:
+                - paragraph [ref=e75]: Review security-related legal documents, including security addenda, in partnership with Legal and Security teams
+              - listitem [ref=e76]:
+                - paragraph [ref=e77]: Attract top-tier talent to join our driven team
+            - paragraph [ref=e78]
+            - paragraph [ref=e79]:
+              - strong [ref=e80]: Move at rocket speed, build something massive.
+            - paragraph [ref=e81]: We’re scaling fast, solving real client problems with precision and ambition. Here, you own your impact; full autonomy, no micromanagement, no fluff.
+            - paragraph [ref=e82]: We hire the best, expect the best, and give you the masterclass of your career. It’s hard, it’s intense, and it’s the most rewarding work you’ll ever do. If you’re hungry, driven, and ready to build something massive, climb aboard.
+            - paragraph [ref=e83]
+            - paragraph [ref=e84]:
+              - strong [ref=e85]: Requirements
+            - list [ref=e86]:
+              - listitem [ref=e87]:
+                - paragraph [ref=e88]: 2–5 years of experience in Governance, Risk, and Compliance, Information Security, or a related field
+              - listitem [ref=e89]:
+                - paragraph [ref=e90]: Familiarity with common compliance frameworks such as SOC 2, PCI-DSS, HIPAA, or HITRUST
+              - listitem [ref=e91]:
+                - paragraph [ref=e92]: Experience supporting audits and managing evidence collection processes
+              - listitem [ref=e93]:
+                - paragraph [ref=e94]: Understanding of vendor risk management and third-party due diligence processes
+              - listitem [ref=e95]:
+                - paragraph [ref=e96]: Strong organizational skills with the ability to manage multiple concurrent deadlines
+              - listitem [ref=e97]:
+                - paragraph [ref=e98]: Excellent written and verbal communication skills, especially for cross-functional collaboration
+              - listitem [ref=e99]:
+                - paragraph [ref=e100]: Ability to work independently and proactively follow up on tasks
+              - listitem [ref=e101]:
+                - paragraph [ref=e102]: Willingness to work in person at our office 4-5 days a week
+            - paragraph [ref=e103]
+            - paragraph [ref=e104]:
+              - strong [ref=e105]: Why Join
+            - paragraph [ref=e106]:
+              - text: Growth and impact. It’s not often that you can get in on the ground floor of a funded (
+              - link "unicorn" [ref=e107] [cursor=pointer]:
+                - /url: https://www.eliseai.com/blog/eliseai-raises-250m-series-e
+              - text: "!) startup that’s scaling so fast. That means that instead of following a playbook, you’ll be writing it. Every single day you will be challenged to identify how we can scale and execute on it. You’ll learn what works when you succeed and what doesn’t when you fail. Either way, the rest of the team will be here to support you."
+            - paragraph [ref=e108]
+            - paragraph [ref=e109]:
+              - strong [ref=e110]: Benefits
+            - paragraph [ref=e111]: "In addition to the growth and impact you’ll have at EliseAI, we offer competitive salaries along with the following benefits:"
+            - list [ref=e112]:
+              - listitem [ref=e113]:
+                - paragraph [ref=e114]: Equity in the company
+              - listitem [ref=e115]:
+                - paragraph [ref=e116]: Medical, Dental and Vision premiums covered at 100%
+              - listitem [ref=e117]:
+                - paragraph [ref=e118]: Fully paid parental leave
+              - listitem [ref=e119]:
+                - paragraph [ref=e120]: Commuter benefits
+              - listitem [ref=e121]:
+                - paragraph [ref=e122]: 401k benefits
+              - listitem [ref=e123]:
+                - paragraph [ref=e124]: Fitness & home services stipend to cover part of your expenses so you can focus on what matters
+              - listitem [ref=e125]:
+                - paragraph [ref=e126]: A collaborative in-office environment with an open floor plan, fully stocked kitchen, and all meals covered in the office
+              - listitem [ref=e127]:
+                - paragraph [ref=e128]: Unlimited vacation and paid holidays
+              - listitem [ref=e129]:
+                - paragraph [ref=e130]: We'll cover relocation packages and make the move exciting, not painful!
+            - paragraph [ref=e131]
+            - paragraph [ref=e132]:
+              - strong [ref=e133]: Job Compensation Range
+            - paragraph [ref=e134]: The salary range for this role is $100,000 - $150,000. EliseAI offers a competitive total rewards package which includes base salary, equity, and a comprehensive benefits & perks package. Exact compensation is determined based on a number of factors including experience, skill level, location and qualifications which are assessed during the interview process. Additional details about total compensation and benefits will be provided by our Recruiting Team during the hiring process.
+            - paragraph [ref=e135]
+            - paragraph [ref=e136]: EliseAI provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+            - paragraph [ref=e137]
+            - paragraph [ref=e138]: Please note that employment with EliseAI is on an "at-will" basis, which means that either the employee or the company may terminate the employment relationship at any time, with or without cause or notice.
+            - paragraph [ref=e139]
+            - paragraph [ref=e140]: Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+            - paragraph [ref=e141]
+            - paragraph [ref=e142]:
+              - text: If you need assistance and/or a reasonable accommodation in the application or recruiting process due to a disability, please contact us at
+              - link "recruiting@eliseai.com" [ref=e143] [cursor=pointer]:
+                - /url: mailto:recruiting@eliseai.com
+          - link "Apply for this Job" [ref=e144] [cursor=pointer]:
+            - /url: /eliseai/28a31047-113c-4d12-8927-9a28c769c44a/application
+            - button "Apply for this Job" [ref=e145]
+  - contentinfo [ref=e146]:
+    - link "Learn more about Ashby" [ref=e147] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e148]: Powered by
+      - img "Ashby" [ref=e149]
+    - paragraph [ref=e155]:
+      - link "Privacy Policy" [ref=e156] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e157] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e158] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

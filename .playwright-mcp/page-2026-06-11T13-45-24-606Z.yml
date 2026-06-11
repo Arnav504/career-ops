@@ -1,0 +1,124 @@
+- generic [active] [ref=e1]:
+  - dialog "cookieconsent" [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: 🍪
+      - button "Dismiss" [ref=e7] [cursor=pointer]
+      - heading "Privacy Notice" [level=4] [ref=e8]
+      - paragraph [ref=e9]:
+        - text: This website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.
+        - link "Cookie Policy" [ref=e10] [cursor=pointer]:
+          - /url: https://mtch.com/the-privacy-policy-for-candidates-contractors-vendors-and-other-third-parties/
+  - link "Match Group logo" [ref=e13] [cursor=pointer]:
+    - /url: https://jobs.lever.co/matchgroup
+    - img "Match Group logo" [ref=e14]
+  - generic [ref=e16]:
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - heading "Product Analyst" [level=2] [ref=e20]
+        - generic [ref=e21]:
+          - generic [ref=e22]: New York, New York
+          - generic [ref=e23]: Tinder – Product Analytics /
+          - generic [ref=e24]: Full-time /
+          - generic [ref=e25]: Hybrid
+      - link "apply for this job" [ref=e27] [cursor=pointer]:
+        - /url: https://jobs.lever.co/matchgroup/5ebb103e-5c81-4772-aef5-0bf767f52157/apply
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - heading "Our Mission" [level=3] [ref=e30]:
+          - strong [ref=e31]: Our Mission
+        - paragraph [ref=e32]: As humans, there are few things more exciting than meeting someone new. At Tinder, we’re inspired by the challenge of keeping the magic of human connection alive. With tens of millions of users, hundreds of millions of downloads, 2+ billion swipes per day, 20+ million matches per day, and a presence in 190+ countries, our reach is expansive—and rapidly growing.
+        - paragraph [ref=e33]: We work together to solve complex problems. Behind the simplicity of every match, we think deeply about human relationships, behavioral science, network economics, AI and ML, online and real-world safety, cultural nuances, loneliness, love, sex, and more.
+        - heading "Our Values" [level=3] [ref=e34]:
+          - strong [ref=e35]: Our Values
+        - list [ref=e36]:
+          - listitem [ref=e37]:
+            - strong [ref=e38]: "Take the Lead:"
+            - text: We don't ghost our work or each other. Just as users don't leave their matches hanging, we don't let each other down.
+          - listitem [ref=e39]:
+            - strong [ref=e40]: "Move Fast:"
+            - text: We have a bias for action and urgency. Something that could be done tomorrow would be better if done today.
+          - listitem [ref=e41]:
+            - strong [ref=e42]: "Better Together:"
+            - text: We keep connection at the heart of dating and at the heart of how we work. Just as our users are better when they connect with others, so are we when we collaborate.
+          - listitem [ref=e43]:
+            - strong [ref=e44]: "Real Talk:"
+            - text: We say the hard thing the human way. Just as we ask our users to behave with kindness and candor in our community, we expect Team Tinder to do the same.
+          - listitem [ref=e45]:
+            - strong [ref=e46]: "Safety First:"
+            - text: We act with integrity, transparency, and consistency so people feel safe—whether they're swiping, matching, or working alongside us.
+          - listitem [ref=e47]:
+            - strong [ref=e48]: "Spark Fun:"
+            - text: We have fun to unlock creativity, fuel innovation, and help us build better experiences for daters.
+        - heading "The Role:" [level=1] [ref=e50]:
+          - strong [ref=e51]: "The Role:"
+        - paragraph [ref=e52]: Tinder brings people together. With tens of millions of users and a presence in every country on earth, our reach is expansive and rapidly growing.
+        - paragraph [ref=e53]: As a Product Analyst on the Integrity team, you will leverage data and automation to help Tinder solve impactful product and engineering problems such as understanding the impact of our user facing features, and creating metrics to better quantify the user experience.
+        - paragraph [ref=e54]: Our team provides Tinder with quantification and understanding of intent, behavior, value, and the potentially complicated ways in which they all interrelate. You will develop frameworks and models for how data should be leveraged in decision making and be a key stakeholder in delivering quantitative tools.
+        - paragraph [ref=e55]: An effective Product Analyst at Tinder must have a passion and aptitude for turning sophisticated problems into concrete hypotheses that can be answered through meticulous data analysis and A/B testing. You must be able to disseminate findings and recommendations to a variety of partners across the organization via presentations, reports, and dashboards. In this role, your insights will influence the performance of our business, the experience of our members, and the direction of analytics at Tinder.
+        - paragraph [ref=e56]:
+          - strong [ref=e57]: "Where you’ll work:"
+          - text: This is a hybrid role and requires in-office collaboration three times per week. This is a hybrid role and requires in-office collaboration three times per week in NYC.
+      - generic [ref=e59]:
+        - heading "You’ll need:" [level=3] [ref=e60]
+        - list [ref=e64]:
+          - listitem [ref=e65]:
+            - paragraph [ref=e66]: Bachelor’s degree or equivalent in a quantitative field, Master’s degree or PhD with a social science background preferred.
+          - listitem [ref=e67]:
+            - paragraph [ref=e68]: 1-2 years of professional working experience in Data Science and/or analytics preferred.
+          - listitem [ref=e69]:
+            - paragraph [ref=e70]: Experience with SQL and data visualization tools (e.g. Tableau or Mode) is a plus, not required.
+          - listitem [ref=e71]:
+            - paragraph [ref=e72]: Familiarity with scripting languages (e.g., Python or R) and applied statistical methods; experience with A/B testing is a plus.
+          - listitem [ref=e73]:
+            - paragraph [ref=e74]: Exposure to causal inference concepts or methods is a plus.
+          - listitem [ref=e75]:
+            - paragraph [ref=e76]: Ability to develop a nuanced business understanding, testable hypotheses, and significant findings from data.
+          - listitem [ref=e77]:
+            - paragraph [ref=e78]: Eagerness to identify and explore new product opportunities, potential improvements to our data infrastructure, and unanswered questions about member behavior.
+          - listitem [ref=e79]:
+            - paragraph [ref=e80]: Comfort using descriptive and inferential statistics.
+          - listitem [ref=e81]:
+            - paragraph [ref=e82]: Curiosity of how things work, from both a business and technical perspective.
+          - listitem [ref=e83]:
+            - paragraph [ref=e84]: A collaborative growth mindset with a dedication to community-based projects and partnerships.
+      - generic [ref=e86]:
+        - heading "As a full-time employee, you’ll enjoy:" [level=3] [ref=e87]
+        - list [ref=e91]:
+          - listitem [ref=e92]:
+            - paragraph [ref=e93]: Unlimited PTO (with no waiting period), 10 Sick Days
+          - listitem [ref=e94]:
+            - paragraph [ref=e95]: Time off to volunteer and charitable donations matching
+          - listitem [ref=e96]:
+            - paragraph [ref=e97]: Comprehensive health, vision, and dental coverage
+          - listitem [ref=e98]:
+            - paragraph [ref=e99]: 100% 401(k) employer match up to 10%, Employee Stock Purchase Plan (ESPP)
+          - listitem [ref=e100]:
+            - paragraph [ref=e101]: 100% paid parental leave (including for non-birthing parents), family forming benefits, and Milk Stork, which provides access to breast milk shipping for business travel, surrogacy, and employee relocation
+          - listitem [ref=e102]:
+            - paragraph [ref=e103]: "Investment in your development: mentorship through our MentorMatch program, access to 6,000+ online courses through Udemy, and an annual stipend for your professional development"
+          - listitem [ref=e104]:
+            - paragraph [ref=e105]: "Investment in your wellness: access to mental health support via Modern Health, and Insight Timer; paid concierge medical membership, pet insurance, fitness membership subsidy, and commuter subsidy"
+          - listitem [ref=e106]:
+            - paragraph [ref=e107]: Free premium subscriptions for several Match Group apps – including Tinder Platinum!
+      - generic [ref=e108]:
+        - generic [ref=e109]: $93,500 - $110,500 a year
+        - generic [ref=e111]: The salary range for this position is $93,500 - $110,000. Factors such as scope and responsibilities of the position, candidate's work experience, education/training, job-related skills, internal peer equity, as well as market and business considerations may influence base pay offered. This salary range is reflective of a position based in NYC. This salary will be subject to a geographic adjustment (according to a specific city and state), if an authorization is granted to work outside of the location listed in this posting.
+      - generic [ref=e112]:
+        - strong [ref=e114]: Commitment to Inclusion
+        - generic [ref=e116]:
+          - text: "At Tinder, we don’t just accept difference, we celebrate it. We strive to build a workplace that reflects the rich diversity of our members around the world, and we value unique perspectives and backgrounds. Even if you don’t meet all the listed qualifications, we invite you to apply and show us how your skills could transfer. Tinder is proud to be an equal opportunity workplace where we welcome people of all sexes, gender identities, races, ethnicities, disabilities, and other lived experiences. Learn more here:"
+          - link "https://www.lifeattinder.com/dei" [ref=e117] [cursor=pointer]:
+            - /url: https://www.lifeattinder.com/dei
+        - emphasis [ref=e120]: If you require reasonable accommodation to complete a job application, pre-employment testing, or a job interview or to otherwise participate in the hiring process, please speak to your Talent Acquisition Partner directly.
+        - emphasis [ref=e123]: "#Tinder"
+      - generic [ref=e125]: .
+      - link "apply for this job" [ref=e127] [cursor=pointer]:
+        - /url: https://jobs.lever.co/matchgroup/5ebb103e-5c81-4772-aef5-0bf767f52157/apply
+  - generic [ref=e129]:
+    - paragraph [ref=e130]:
+      - link "Match Group Home Page" [ref=e131] [cursor=pointer]:
+        - /url: https://mtch.com/careers/
+    - link "Jobs powered by Lever logo" [ref=e132] [cursor=pointer]:
+      - /url: https://www.lever.co/job-seeker-support/
+      - generic [ref=e133]: Jobs powered by
+      - img "Lever logo" [ref=e134]

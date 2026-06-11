@@ -1,0 +1,332 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link "Back to jobs" [ref=e5] [cursor=pointer]:
+          - /url: https://job-boards.greenhouse.io/ziprecruiter
+          - img [ref=e6]
+          - text: Back to jobs
+        - generic [ref=e9]:
+          - generic [ref=e10]:
+            - heading "Sr. Revenue Operations Business Analyst" [level=1] [ref=e11]
+            - generic [ref=e12]:
+              - img [ref=e13]
+              - generic [ref=e15]: New York, NY/Remote
+          - button "Apply" [ref=e16] [cursor=pointer]
+        - generic [ref=e17]:
+          - paragraph [ref=e19]:
+            - text: We offer a hybrid work environment. Most US-based positions can also
+            - strong [ref=e20]
+            - text: be
+            - strong [ref=e21]
+            - text: performed remotely (any exceptions will be noted in the Minimum Qualifications below.)
+          - generic [ref=e22]:
+            - paragraph [ref=e23]:
+              - strong [ref=e24]: "Our Mission:"
+            - paragraph [ref=e25]: To actively connect people to their next great opportunity.
+            - paragraph [ref=e26]:
+              - strong [ref=e27]: "Who We Are:"
+            - paragraph [ref=e28]: "ZipRecruiter is a leading online employment marketplace. Powered by AI-driven smart matching technology, the company actively connects job seekers with millions of businesses of all sizes through innovative mobile app, web, and email services, as well as partnerships with the best job sites on the web. ZipRecruiter has the #1 rated job search app on iOS & Android."
+            - paragraph [ref=e29]:
+              - strong [ref=e30]: "Summary:"
+            - paragraph [ref=e31]: This Senior Revenue Operations Business Analyst plays a key role in advancing the Revenue Operations team’s goal of transforming how internal teams leverage systems at ZipRecruiter. This role provides thought leadership and applies industry best practices to the Salesforce platform.
+            - paragraph [ref=e32]: This role works to understand business needs, capture project requirements, and collaborate with stakeholders to support the development and implementation of enablement technology. It is a hands-on role requiring a deep understanding of Salesforce combined with the ability to leverage data for practical business insights.
+            - paragraph [ref=e33]:
+              - text: This role operates between Product Owners and Technical Product Managers, supporting sprint status reporting, including Jira dashboard creation, updating, and monitoring, and contributing to Salesforce-related work tied to committed user stories.
+              - strong [ref=e34]: "Key focuses:"
+            - list [ref=e35]:
+              - listitem [ref=e36]: Facilitate meetings to understand business pain points, synthesize discussions, and communicate decisions and action items with clear objectives and success measures
+              - listitem [ref=e37]: Partner with business process experts to write business requirements and create process flows to translate into functional system design
+              - listitem [ref=e38]: Conduct gap analysis to provide recommendations, analytical insights, and process improvements through system automation
+              - listitem [ref=e39]: Lead system-related projects tied to Sales Enablement technology, including end-to-end implementation and planning
+              - listitem [ref=e40]: Organize and facilitate Agile ceremonies including standups, sprint planning, retrospectives, demos, and release planning
+              - listitem [ref=e41]: Partner with stakeholders to deliver solutions that improve user experience and reduce cost and time impact
+              - listitem [ref=e42]: Provide functional, technical, and system design documentation and support testing of Salesforce enhancements
+              - listitem [ref=e43]: Develop reports and dashboards, audit data integrity, and support backlog management including user story creation and prioritization
+            - paragraph [ref=e44]:
+              - strong [ref=e45]: Travel required
+            - paragraph [ref=e46]: Quarterly trips to Santa Monica or Tempe Arizona for strategic conversations may be required
+            - paragraph [ref=e47]:
+              - strong [ref=e48]: Minimum Qualifications
+            - list [ref=e49]:
+              - listitem [ref=e50]: Bachelor’s degree in a related field
+              - listitem [ref=e51]: 5+ years of Revenue Operations, Sales Operations, or related experience
+              - listitem [ref=e52]:
+                - text: 3+ years of Salesforce platform experience, including configuration, Sales Cloud, Service Cloud, and reporting/dashboarding
+                - strong [ref=e53]: (certifications required)
+              - listitem [ref=e54]: Strong leadership and cross-functional collaboration skills across business and technical teams
+              - listitem [ref=e55]: Experience with Scrum/Agile methodologies and tools such as Jira
+              - listitem [ref=e56]: Strong analytical and problem-solving skills with a focus on process improvement
+            - paragraph [ref=e57]:
+              - strong [ref=e58]: Preferred Qualifications
+            - list [ref=e59]:
+              - listitem [ref=e60]: Experience supporting high-growth environments
+              - listitem [ref=e61]: Advanced Salesforce experience (e.g., Flow, automation, integrations, or CPQ)
+              - listitem [ref=e62]: Experience partnering with Product and Engineering teams
+              - listitem [ref=e63]: Familiarity with BI or data tools such as SQL or Tableau
+              - listitem [ref=e64]: Experience leading system implementations or transformation initiatives
+            - paragraph [ref=e65]:
+              - strong [ref=e66]: "As part of our team you’ll enjoy:"
+            - list [ref=e67]:
+              - listitem [ref=e68]: Competitive salary
+              - listitem [ref=e69]: Exceptional benefits package
+              - listitem [ref=e70]: Flexible Vacation & Paid Time Off
+              - listitem [ref=e71]: Employer-matched 401(k) plan
+              - listitem [ref=e72]: A fun environment where work-life balance is valued
+            - paragraph [ref=e73]: "#LI-Remote"
+            - paragraph [ref=e74]: The US base pay range for this full-time position is $110,000-$127,500. Our pay ranges are determined by role, level, and location, and the range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations. Within the range, individual pay is determined by work location, role-related knowledge and skills, depth of experience, relevant education or training, and additional role-related considerations.
+            - paragraph [ref=e75]: Depending on the position offered, equity, bonuses, commission, or other forms of compensation may also be provided as part of a total compensation package, in addition to a full range of medical, financial, and other benefits.
+            - paragraph [ref=e76]
+            - paragraph [ref=e77]
+          - generic [ref=e78]:
+            - paragraph [ref=e79]: ZipRecruiter is proud to be an equal opportunity employer and provides equal employment opportunities (EEO) to all employees and applicants without regard to race, color, religion, sex, national origin, age, disability, veteran status, sexual orientation, gender identity or genetics.
+            - paragraph [ref=e80]:
+              - strong [ref=e81]: "Privacy Notice:"
+              - text: "For information about ZipRecruiter's collection and processing of job applicant personal data for this job, please see our Privacy Notice at:"
+              - link "https://www.ziprecruiter.com/careers/job-applicant-privacy-notice" [ref=e82] [cursor=pointer]:
+                - /url: https://www.ziprecruiter.com/careers/job-applicant-privacy-notice
+      - separator [ref=e83]
+      - generic [ref=e84]:
+        - generic [ref=e86]:
+          - heading "Apply for this job" [level=2] [ref=e88]
+          - generic [ref=e89]:
+            - paragraph [ref=e91]: "*"
+            - paragraph [ref=e92]: indicates a required field
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - generic [ref=e97]:
+              - generic [ref=e98]: First Name*
+              - textbox "First Name" [ref=e99]
+            - generic [ref=e102]:
+              - generic [ref=e103]: Last Name*
+              - textbox "Last Name" [ref=e104]
+            - generic [ref=e107]:
+              - generic [ref=e108]: Email*
+              - textbox "Email" [ref=e109]
+            - group "Phone" [ref=e111]:
+              - generic [ref=e112]: Phone
+              - generic [ref=e115]:
+                - generic [ref=e116]: Country*
+                - generic [ref=e117]:
+                  - log [ref=e119]
+                  - generic [ref=e121]:
+                    - combobox "Country" [ref=e124]
+                    - button "Toggle flyout" [ref=e126] [cursor=pointer]:
+                      - img [ref=e127]
+                  - textbox
+              - generic [ref=e131]:
+                - generic [ref=e132]: Phone*
+                - textbox "Phone" [ref=e134]
+            - generic [ref=e135]:
+              - generic [ref=e137]:
+                - generic [ref=e138]: Location (City)*
+                - generic [ref=e139]:
+                  - log [ref=e141]
+                  - combobox "Location (City)" [ref=e146]
+                  - textbox
+              - button "Locate me" [ref=e147] [cursor=pointer]
+            - group "Resume/CV*" [ref=e149]:
+              - generic [ref=e150]: Resume/CV*
+              - generic [ref=e152]:
+                - generic [ref=e154]:
+                  - button "Attach" [ref=e155] [cursor=pointer]
+                  - generic [ref=e156]: Attach
+                  - button "Attach" [ref=e157]
+                - button "Dropbox" [ref=e159] [cursor=pointer]
+                - button "Google Drive" [ref=e161] [cursor=pointer]
+                - generic [ref=e163]:
+                  - button "Enter manually" [ref=e164] [cursor=pointer]
+                  - generic [ref=e165]: Enter manually
+                - paragraph [ref=e166]: "Accepted file types: pdf, doc, docx, txt, rtf"
+            - group "Cover Letter" [ref=e168]:
+              - generic [ref=e169]: Cover Letter
+              - generic [ref=e171]:
+                - generic [ref=e173]:
+                  - button "Attach" [ref=e174] [cursor=pointer]
+                  - generic [ref=e175]: Attach
+                  - button "Attach" [ref=e176]
+                - button "Dropbox" [ref=e178] [cursor=pointer]
+                - button "Google Drive" [ref=e180] [cursor=pointer]
+                - generic [ref=e182]:
+                  - button "Enter manually" [ref=e183] [cursor=pointer]
+                  - generic [ref=e184]: Enter manually
+                - paragraph [ref=e185]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e186]:
+            - generic [ref=e187]:
+              - separator [ref=e188]
+              - paragraph [ref=e190]: Education
+              - generic [ref=e192]:
+                - generic [ref=e193]: School
+                - generic [ref=e194]:
+                  - log [ref=e196]
+                  - generic [ref=e198]:
+                    - generic [ref=e199]:
+                      - generic [ref=e200]: Select...
+                      - combobox "School" [ref=e202]
+                    - button "Toggle flyout" [ref=e204] [cursor=pointer]:
+                      - img [ref=e205]
+              - generic [ref=e208]:
+                - generic [ref=e209]: Degree
+                - generic [ref=e210]:
+                  - log [ref=e212]
+                  - generic [ref=e214]:
+                    - generic [ref=e215]:
+                      - generic [ref=e216]: Select...
+                      - combobox "Degree" [ref=e218]
+                    - button "Toggle flyout" [ref=e220] [cursor=pointer]:
+                      - img [ref=e221]
+              - generic [ref=e224]:
+                - generic [ref=e225]: Discipline
+                - generic [ref=e226]:
+                  - log [ref=e228]
+                  - generic [ref=e230]:
+                    - generic [ref=e231]:
+                      - generic [ref=e232]: Select...
+                      - combobox "Discipline" [ref=e234]
+                    - button "Toggle flyout" [ref=e236] [cursor=pointer]:
+                      - img [ref=e237]
+            - button "Add another" [ref=e239] [cursor=pointer]
+          - generic [ref=e240]:
+            - separator [ref=e241]
+            - generic [ref=e244]:
+              - generic [ref=e245]: Are you legally authorized to work in the United States for our Company?*
+              - generic [ref=e246]:
+                - log [ref=e248]
+                - generic [ref=e250]:
+                  - generic [ref=e251]:
+                    - generic [ref=e252]: Select...
+                    - combobox "Are you legally authorized to work in the United States for our Company?" [ref=e254]
+                  - button "Toggle flyout" [ref=e256] [cursor=pointer]:
+                    - img [ref=e257]
+                - textbox
+            - generic [ref=e261]:
+              - generic [ref=e262]: Will you now, or in the future, require sponsorship (i.e. H-1B visa, etc.) to legally work in the U.S.?*
+              - generic [ref=e263]:
+                - log [ref=e265]
+                - generic [ref=e267]:
+                  - generic [ref=e268]:
+                    - generic [ref=e269]: Select...
+                    - combobox "Will you now, or in the future, require sponsorship (i.e. H-1B visa, etc.) to legally work in the U.S.?" [ref=e271]
+                  - button "Toggle flyout" [ref=e273] [cursor=pointer]:
+                    - img [ref=e274]
+                - textbox
+            - generic [ref=e278]:
+              - generic [ref=e279]: How did you hear about this opportunity?
+              - generic [ref=e280]:
+                - log [ref=e282]
+                - generic [ref=e284]:
+                  - generic [ref=e285]:
+                    - generic [ref=e286]: Select...
+                    - combobox "How did you hear about this opportunity?" [ref=e288]
+                  - button "Toggle flyout" [ref=e290] [cursor=pointer]:
+                    - img [ref=e291]
+            - generic [ref=e295]:
+              - generic [ref=e296]: Please list all active Salesforce certifications you currently hold, including certification name(s)*
+              - textbox "Please list all active Salesforce certifications you currently hold, including certification name(s)" [ref=e297]
+          - generic [ref=e298]:
+            - separator [ref=e299]
+            - generic [ref=e300]:
+              - heading "Voluntary Self-Identification" [level=2] [ref=e301]
+              - paragraph [ref=e302]: For government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.
+              - paragraph [ref=e303]: As set forth in ZipRecruiter’s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.
+            - generic [ref=e306]:
+              - generic [ref=e307]: Gender
+              - generic [ref=e308]:
+                - log [ref=e310]
+                - generic [ref=e312]:
+                  - generic [ref=e313]:
+                    - generic [ref=e314]: Select...
+                    - combobox "Gender" [ref=e316]
+                  - button "Toggle flyout" [ref=e318] [cursor=pointer]:
+                    - img [ref=e319]
+            - generic [ref=e321]:
+              - generic [ref=e323]:
+                - generic [ref=e324]: Are you Hispanic/Latino?
+                - generic [ref=e325]:
+                  - log [ref=e327]
+                  - generic [ref=e329]:
+                    - generic [ref=e330]:
+                      - generic [ref=e331]: Select...
+                      - combobox "Are you Hispanic/Latino?" [ref=e333]
+                    - button "Toggle flyout" [ref=e335] [cursor=pointer]:
+                      - img [ref=e336]
+              - link "Race & Ethnicity Definitions" [ref=e338] [cursor=pointer]:
+                - /url: https://job-boards.cdn.greenhouse.io/docs/2023/RaceEthnicityDefinitions.pdf
+            - generic [ref=e339]:
+              - paragraph [ref=e340]: "If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection. As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories is as follows:"
+              - paragraph [ref=e341]: "A \"disabled veteran\" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability."
+              - paragraph [ref=e342]: A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+              - paragraph [ref=e343]: An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+              - paragraph [ref=e344]: An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+            - generic [ref=e347]:
+              - generic [ref=e348]: Veteran Status
+              - generic [ref=e349]:
+                - log [ref=e351]
+                - generic [ref=e353]:
+                  - generic [ref=e354]:
+                    - generic [ref=e355]: Select...
+                    - combobox "Veteran Status" [ref=e357]
+                  - button "Toggle flyout" [ref=e359] [cursor=pointer]:
+                    - img [ref=e360]
+            - separator [ref=e362]
+            - generic [ref=e363]:
+              - heading "Voluntary Self-Identification of Disability" [level=2] [ref=e364]
+              - generic [ref=e365]:
+                - generic [ref=e366]:
+                  - generic [ref=e367]: Form CC-305
+                  - generic [ref=e368]: Page 1 of 1
+                - generic [ref=e369]:
+                  - generic [ref=e370]: OMB Control Number 1250-0005
+                  - generic [ref=e371]: Expires 04/30/2026
+              - strong [ref=e372]: Why are you being asked to complete this form?
+              - paragraph [ref=e373]: We are a federal contractor or subcontractor. The law requires us to provide equal employment opportunity to qualified people with disabilities. We have a goal of having at least 7% of our workers as people with disabilities. The law says we must measure our progress towards this goal. To do this, we must ask applicants and employees if they have a disability or have ever had one. People can become disabled, so we need to ask this question at least every five years.
+              - paragraph [ref=e374]:
+                - text: Completing this form is voluntary, and we hope that you will choose to do so. Your answer is confidential. No one who makes hiring decisions will see it. Your decision to complete the form and your answer will not harm you in any way. If you want to learn more about the law or this form, visit the U.S. Department of Labor’s Office of Federal Contract Compliance Programs (OFCCP) website at
+                - link "www.dol.gov/ofccp" [ref=e375] [cursor=pointer]:
+                  - /url: https://www.dol.gov/ofccp
+                - text: .
+              - strong [ref=e376]: How do you know if you have a disability?
+              - paragraph [ref=e377]:
+                - text: A disability is a condition that substantially limits one or more of your “major life activities.” If you have or have ever had such a condition, you are a person with a disability.
+                - strong [ref=e378]: "Disabilities include, but are not limited to:"
+              - list [ref=e379]:
+                - listitem [ref=e380]: Alcohol or other substance use disorder (not currently using drugs illegally)
+                - listitem [ref=e381]: Autoimmune disorder, for example, lupus, fibromyalgia, rheumatoid arthritis, HIV/AIDS
+                - listitem [ref=e382]: Blind or low vision
+                - listitem [ref=e383]: Cancer (past or present)
+                - listitem [ref=e384]: Cardiovascular or heart disease
+                - listitem [ref=e385]: Celiac disease
+                - listitem [ref=e386]: Cerebral palsy
+                - listitem [ref=e387]: Deaf or serious difficulty hearing
+                - listitem [ref=e388]: Diabetes
+                - listitem [ref=e389]: Disfigurement, for example, disfigurement caused by burns, wounds, accidents, or congenital disorders
+                - listitem [ref=e390]: Epilepsy or other seizure disorder
+                - listitem [ref=e391]: Gastrointestinal disorders, for example, Crohn's Disease, irritable bowel syndrome
+                - listitem [ref=e392]: Intellectual or developmental disability
+                - listitem [ref=e393]: Mental health conditions, for example, depression, bipolar disorder, anxiety disorder, schizophrenia, PTSD
+                - listitem [ref=e394]: Missing limbs or partially missing limbs
+                - listitem [ref=e395]: Mobility impairment, benefiting from the use of a wheelchair, scooter, walker, leg brace(s) and/or other supports
+                - listitem [ref=e396]: Nervous system condition, for example, migraine headaches, Parkinson’s disease, multiple sclerosis (MS)
+                - listitem [ref=e397]: Neurodivergence, for example, attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder, dyslexia, dyspraxia, other learning disabilities
+                - listitem [ref=e398]: Partial or complete paralysis (any cause)
+                - listitem [ref=e399]: Pulmonary or respiratory conditions, for example, tuberculosis, asthma, emphysema
+                - listitem [ref=e400]: Short stature (dwarfism)
+                - listitem [ref=e401]: Traumatic brain injury
+            - generic [ref=e404]:
+              - generic [ref=e405]: Disability Status
+              - generic [ref=e406]:
+                - log [ref=e408]
+                - generic [ref=e410]:
+                  - generic [ref=e411]:
+                    - generic [ref=e412]: Select...
+                    - combobox "Disability Status" [ref=e414]
+                  - button "Toggle flyout" [ref=e416] [cursor=pointer]:
+                    - img [ref=e417]
+            - paragraph [ref=e420]: "PUBLIC BURDEN STATEMENT: According to the Paperwork Reduction Act of 1995 no persons are required to respond to a collection of information unless such collection displays a valid OMB control number. This survey should take about 5 minutes to complete."
+          - button "Submit application" [ref=e422] [cursor=pointer]
+  - contentinfo [ref=e423]:
+    - generic [ref=e424]:
+      - paragraph [ref=e425]: Powered by
+      - link "Greenhouse logo" [ref=e426] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e427]

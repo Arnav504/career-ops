@@ -1,0 +1,541 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - img "ACLU - National Office Logo" [ref=e5]
+      - heading "Current openings at ACLU - National Office" [level=1] [ref=e6]
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - generic [ref=e11]:
+            - generic [ref=e12]: Search
+            - textbox "Search" [ref=e13]
+          - generic [ref=e15]:
+            - generic [ref=e16]: Department
+            - generic [ref=e17]:
+              - log [ref=e19]
+              - generic [ref=e21]:
+                - generic [ref=e22]:
+                  - generic [ref=e23]: Select...
+                  - combobox "Department" [ref=e25]
+                - button "Toggle flyout" [ref=e27] [cursor=pointer]:
+                  - img [ref=e28]
+          - generic [ref=e31]:
+            - generic [ref=e32]: Office
+            - generic [ref=e33]:
+              - log [ref=e35]
+              - generic [ref=e37]:
+                - generic [ref=e38]:
+                  - generic [ref=e39]: Select...
+                  - combobox "Office" [ref=e41]
+                - button "Toggle flyout" [ref=e43] [cursor=pointer]:
+                  - img [ref=e44]
+        - generic [ref=e46]:
+          - heading "55 jobs" [level=2] [ref=e47]
+          - generic [ref=e48]:
+            - generic [ref=e49]:
+              - heading "Administration and Finance" [level=3] [ref=e50]
+              - table [ref=e52]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e53]:
+                      - paragraph [ref=e54]: Job
+                - rowgroup [ref=e55]:
+                  - row "Endpoint Engineer New York, New York, United States" [ref=e56]:
+                    - cell "Endpoint Engineer New York, New York, United States" [ref=e57]:
+                      - link "Endpoint Engineer New York, New York, United States" [ref=e58] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8399183002
+                        - paragraph [ref=e59]: Endpoint Engineer
+                        - paragraph [ref=e60]: New York, New York, United States
+                  - row "Information Security Officer, Affiliate Technology Services New York, New York, United States; Washington, District of Columbia, United States" [ref=e61]:
+                    - cell "Information Security Officer, Affiliate Technology Services New York, New York, United States; Washington, District of Columbia, United States" [ref=e62]:
+                      - link "Information Security Officer, Affiliate Technology Services New York, New York, United States; Washington, District of Columbia, United States" [ref=e63] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8482030002
+                        - paragraph [ref=e64]: Information Security Officer, Affiliate Technology Services
+                        - paragraph [ref=e65]: New York, New York, United States; Washington, District of Columbia, United States
+                  - row "Learning & Development Specialist, Privacy & Data Governance (Term-Limited) New York, New York, United States" [ref=e66]:
+                    - cell "Learning & Development Specialist, Privacy & Data Governance (Term-Limited) New York, New York, United States" [ref=e67]:
+                      - link "Learning & Development Specialist, Privacy & Data Governance (Term-Limited) New York, New York, United States" [ref=e68] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8495601002
+                        - paragraph [ref=e69]: Learning & Development Specialist, Privacy & Data Governance (Term-Limited)
+                        - paragraph [ref=e70]: New York, New York, United States
+                  - row "Manager, Facilities Construction (Term-Limited) Washington, District of Columbia, United States" [ref=e71]:
+                    - cell "Manager, Facilities Construction (Term-Limited) Washington, District of Columbia, United States" [ref=e72]:
+                      - link "Manager, Facilities Construction (Term-Limited) Washington, District of Columbia, United States" [ref=e73] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8477069002
+                        - paragraph [ref=e74]: Manager, Facilities Construction (Term-Limited)
+                        - paragraph [ref=e75]: Washington, District of Columbia, United States
+                  - row "Senior Accountant New York, New York, United States" [ref=e76]:
+                    - cell "Senior Accountant New York, New York, United States" [ref=e77]:
+                      - link "Senior Accountant New York, New York, United States" [ref=e78] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8355269002
+                        - paragraph [ref=e79]: Senior Accountant
+                        - paragraph [ref=e80]: New York, New York, United States
+                  - row "Senior Accountant Tax and Pension Benefits New York, New York, United States" [ref=e81]:
+                    - cell "Senior Accountant Tax and Pension Benefits New York, New York, United States" [ref=e82]:
+                      - link "Senior Accountant Tax and Pension Benefits New York, New York, United States" [ref=e83] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8446937002
+                        - paragraph [ref=e84]: Senior Accountant Tax and Pension Benefits
+                        - paragraph [ref=e85]: New York, New York, United States
+                  - row "Technical Project Manager (Term-Limited) New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e86]:
+                    - cell "Technical Project Manager (Term-Limited) New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e87]:
+                      - link "Technical Project Manager (Term-Limited) New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e88] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8497100002
+                        - paragraph [ref=e89]: Technical Project Manager (Term-Limited)
+                        - paragraph [ref=e90]: New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States
+            - generic [ref=e91]:
+              - paragraph [ref=e93]: Administration and Finance
+              - heading "Business Operations and Support Services" [level=3] [ref=e94]
+              - table [ref=e96]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e97]:
+                      - paragraph [ref=e98]: Job
+                - rowgroup [ref=e99]:
+                  - row "Confidential Assistant to the Deputy Chief Operating Officer and the Chief Financial Officer New New York, New York, United States" [ref=e100]:
+                    - cell "Confidential Assistant to the Deputy Chief Operating Officer and the Chief Financial Officer New New York, New York, United States" [ref=e101]:
+                      - link "Confidential Assistant to the Deputy Chief Operating Officer and the Chief Financial Officer New New York, New York, United States" [ref=e102] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8573213002
+                        - paragraph [ref=e103]:
+                          - text: Confidential Assistant to the Deputy Chief Operating Officer and the Chief Financial Officer
+                          - generic [ref=e105]: New
+                        - paragraph [ref=e106]: New York, New York, United States
+                  - row "Disability, Accessibility & Inclusion Manager New York, New York, United States" [ref=e107]:
+                    - cell "Disability, Accessibility & Inclusion Manager New York, New York, United States" [ref=e108]:
+                      - link "Disability, Accessibility & Inclusion Manager New York, New York, United States" [ref=e109] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8510380002
+                        - paragraph [ref=e110]: Disability, Accessibility & Inclusion Manager
+                        - paragraph [ref=e111]: New York, New York, United States
+                  - row "Nationwide Shared Services Program Manager New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e112]:
+                    - cell "Nationwide Shared Services Program Manager New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e113]:
+                      - link "Nationwide Shared Services Program Manager New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e114] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8574963002
+                        - paragraph [ref=e115]: Nationwide Shared Services Program Manager
+                        - paragraph [ref=e116]: New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States
+            - generic [ref=e117]:
+              - paragraph [ref=e119]: Administration and Finance / Digital, Tech, and Analytics
+              - heading "Product & Technology" [level=3] [ref=e120]
+              - table [ref=e122]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e123]:
+                      - paragraph [ref=e124]: Job
+                - rowgroup [ref=e125]:
+                  - row "Product Manager II, Discovery (Term-Limited) New York, New York, United States" [ref=e126]:
+                    - cell "Product Manager II, Discovery (Term-Limited) New York, New York, United States" [ref=e127]:
+                      - link "Product Manager II, Discovery (Term-Limited) New York, New York, United States" [ref=e128] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8482872002
+                        - paragraph [ref=e129]: Product Manager II, Discovery (Term-Limited)
+                        - paragraph [ref=e130]: New York, New York, United States
+                  - row "Software Engineer II, CRM New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e131]:
+                    - cell "Software Engineer II, CRM New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e132]:
+                      - link "Software Engineer II, CRM New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e133] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8509074002
+                        - paragraph [ref=e134]: Software Engineer II, CRM
+                        - paragraph [ref=e135]: New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States
+                  - row "Technical Program Manager, Engagement Platform(s) New York, New York, United States" [ref=e136]:
+                    - cell "Technical Program Manager, Engagement Platform(s) New York, New York, United States" [ref=e137]:
+                      - link "Technical Program Manager, Engagement Platform(s) New York, New York, United States" [ref=e138] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8505820002
+                        - paragraph [ref=e139]: Technical Program Manager, Engagement Platform(s)
+                        - paragraph [ref=e140]: New York, New York, United States
+            - generic [ref=e141]:
+              - paragraph [ref=e143]: Administration and Finance
+              - heading "Human Resources" [level=3] [ref=e144]
+              - table [ref=e146]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e147]:
+                      - paragraph [ref=e148]: Job
+                - rowgroup [ref=e149]:
+                  - row "Confidential Assistant to Chief Human Resources Officer New York, New York, United States" [ref=e150]:
+                    - cell "Confidential Assistant to Chief Human Resources Officer New York, New York, United States" [ref=e151]:
+                      - link "Confidential Assistant to Chief Human Resources Officer New York, New York, United States" [ref=e152] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8568784002
+                        - paragraph [ref=e153]: Confidential Assistant to Chief Human Resources Officer
+                        - paragraph [ref=e154]: New York, New York, United States
+            - generic [ref=e155]:
+              - heading "Affiliate Offices" [level=3] [ref=e156]
+              - table [ref=e158]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e159]:
+                      - paragraph [ref=e160]: Job
+                - rowgroup [ref=e161]:
+                  - row "Racial Justice Center Director New York, NY" [ref=e162]:
+                    - cell "Racial Justice Center Director New York, NY" [ref=e163]:
+                      - link "Racial Justice Center Director New York, NY" [ref=e164] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/6233764002
+                        - paragraph [ref=e165]: Racial Justice Center Director
+                        - paragraph [ref=e166]: New York, NY
+            - generic [ref=e167]:
+              - heading "Affiliate Support & Nationwide Initiatives" [level=3] [ref=e168]
+              - table [ref=e170]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e171]:
+                      - paragraph [ref=e172]: Job
+                - rowgroup [ref=e173]:
+                  - row "Senior Advisor, Affiliate Strategic Planning New York, New York, United States" [ref=e174]:
+                    - cell "Senior Advisor, Affiliate Strategic Planning New York, New York, United States" [ref=e175]:
+                      - link "Senior Advisor, Affiliate Strategic Planning New York, New York, United States" [ref=e176] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8505915002
+                        - paragraph [ref=e177]: Senior Advisor, Affiliate Strategic Planning
+                        - paragraph [ref=e178]: New York, New York, United States
+            - generic [ref=e179]:
+              - heading "Communications & Marketing" [level=3] [ref=e180]
+              - table [ref=e182]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e183]:
+                      - paragraph [ref=e184]: Job
+                - rowgroup [ref=e185]:
+                  - row "Director of Strategic Communications, Integrated Comms Strategy New York, New York, United States; Washington, District of Columbia, United States" [ref=e186]:
+                    - cell "Director of Strategic Communications, Integrated Comms Strategy New York, New York, United States; Washington, District of Columbia, United States" [ref=e187]:
+                      - link "Director of Strategic Communications, Integrated Comms Strategy New York, New York, United States; Washington, District of Columbia, United States" [ref=e188] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8332558002
+                        - paragraph [ref=e189]: Director of Strategic Communications, Integrated Comms Strategy
+                        - paragraph [ref=e190]: New York, New York, United States; Washington, District of Columbia, United States
+                  - row "Earned Media Strategist (Term-Limited) Washington, District of Columbia, United States" [ref=e191]:
+                    - cell "Earned Media Strategist (Term-Limited) Washington, District of Columbia, United States" [ref=e192]:
+                      - link "Earned Media Strategist (Term-Limited) Washington, District of Columbia, United States" [ref=e193] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8519316002
+                        - paragraph [ref=e194]: Earned Media Strategist (Term-Limited)
+                        - paragraph [ref=e195]: Washington, District of Columbia, United States
+                  - row "Senior Content Strategist (Term-Limited) New York, New York, United States; Washington, District of Columbia, United States" [ref=e196]:
+                    - cell "Senior Content Strategist (Term-Limited) New York, New York, United States; Washington, District of Columbia, United States" [ref=e197]:
+                      - link "Senior Content Strategist (Term-Limited) New York, New York, United States; Washington, District of Columbia, United States" [ref=e198] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8516657002
+                        - paragraph [ref=e199]: Senior Content Strategist (Term-Limited)
+                        - paragraph [ref=e200]: New York, New York, United States; Washington, District of Columbia, United States
+            - generic [ref=e201]:
+              - heading "Development" [level=3] [ref=e202]
+              - table [ref=e204]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e205]:
+                      - paragraph [ref=e206]: Job
+                - rowgroup [ref=e207]:
+                  - row "Associate, Digital Marketing & Production [Term-Limited] New York, New York, United States" [ref=e208]:
+                    - cell "Associate, Digital Marketing & Production [Term-Limited] New York, New York, United States" [ref=e209]:
+                      - link "Associate, Digital Marketing & Production [Term-Limited] New York, New York, United States" [ref=e210] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8531474002
+                        - paragraph [ref=e211]: Associate, Digital Marketing & Production [Term-Limited]
+                        - paragraph [ref=e212]: New York, New York, United States
+                  - row "Business Analyst [Term-Limited] New York, New York, United States" [ref=e213]:
+                    - cell "Business Analyst [Term-Limited] New York, New York, United States" [ref=e214]:
+                      - link "Business Analyst [Term-Limited] New York, New York, United States" [ref=e215] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8536502002
+                        - paragraph [ref=e216]: Business Analyst [Term-Limited]
+                        - paragraph [ref=e217]: New York, New York, United States
+                  - row "Deputy Director, Support Transition (Term-Limited) New York, New York, United States" [ref=e218]:
+                    - cell "Deputy Director, Support Transition (Term-Limited) New York, New York, United States" [ref=e219]:
+                      - link "Deputy Director, Support Transition (Term-Limited) New York, New York, United States" [ref=e220] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8520829002
+                        - paragraph [ref=e221]: Deputy Director, Support Transition (Term-Limited)
+                        - paragraph [ref=e222]: New York, New York, United States
+                  - row "Manager, Growth & Stewardship New York, New York, United States" [ref=e223]:
+                    - cell "Manager, Growth & Stewardship New York, New York, United States" [ref=e224]:
+                      - link "Manager, Growth & Stewardship New York, New York, United States" [ref=e225] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8530304002
+                        - paragraph [ref=e226]: Manager, Growth & Stewardship
+                        - paragraph [ref=e227]: New York, New York, United States
+                  - row "Visual Design Associate [Term-Limited] New York, New York, United States" [ref=e228]:
+                    - cell "Visual Design Associate [Term-Limited] New York, New York, United States" [ref=e229]:
+                      - link "Visual Design Associate [Term-Limited] New York, New York, United States" [ref=e230] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8545258002
+                        - paragraph [ref=e231]: Visual Design Associate [Term-Limited]
+                        - paragraph [ref=e232]: New York, New York, United States
+            - generic [ref=e233]:
+              - heading "Exec" [level=3] [ref=e234]
+              - table [ref=e236]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e237]:
+                      - paragraph [ref=e238]: Job
+                - rowgroup [ref=e239]:
+                  - row "Confidential Assistant, Program, Strategy and Culture New York, New York, United States" [ref=e240]:
+                    - cell "Confidential Assistant, Program, Strategy and Culture New York, New York, United States" [ref=e241]:
+                      - link "Confidential Assistant, Program, Strategy and Culture New York, New York, United States" [ref=e242] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8573304002
+                        - paragraph [ref=e243]: Confidential Assistant, Program, Strategy and Culture
+                        - paragraph [ref=e244]: New York, New York, United States
+                  - row "Confidential Assistant to the ACLU President and Board Chair (Term-Limited) New York, New York, United States" [ref=e245]:
+                    - cell "Confidential Assistant to the ACLU President and Board Chair (Term-Limited) New York, New York, United States" [ref=e246]:
+                      - link "Confidential Assistant to the ACLU President and Board Chair (Term-Limited) New York, New York, United States" [ref=e247] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8508155002
+                        - paragraph [ref=e248]: Confidential Assistant to the ACLU President and Board Chair (Term-Limited)
+                        - paragraph [ref=e249]: New York, New York, United States
+            - generic [ref=e250]:
+              - heading "Legal" [level=3] [ref=e251]
+              - table [ref=e253]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e254]:
+                      - paragraph [ref=e255]: Job
+                - rowgroup [ref=e256]:
+                  - row "Fall 2027 Fellowship Sponsorship, State Supreme Court Initiative New York, New York, United States; Washington, District of Columbia, United States" [ref=e257]:
+                    - cell "Fall 2027 Fellowship Sponsorship, State Supreme Court Initiative New York, New York, United States; Washington, District of Columbia, United States" [ref=e258]:
+                      - link "Fall 2027 Fellowship Sponsorship, State Supreme Court Initiative New York, New York, United States; Washington, District of Columbia, United States" [ref=e259] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8562499002
+                        - paragraph [ref=e260]: Fall 2027 Fellowship Sponsorship, State Supreme Court Initiative
+                        - paragraph [ref=e261]: New York, New York, United States; Washington, District of Columbia, United States
+                  - row "Fall 2027 Marvin M. Karpatkin Fellowship, Racial Justice Program New York, New York, United States" [ref=e262]:
+                    - cell "Fall 2027 Marvin M. Karpatkin Fellowship, Racial Justice Program New York, New York, United States" [ref=e263]:
+                      - link "Fall 2027 Marvin M. Karpatkin Fellowship, Racial Justice Program New York, New York, United States" [ref=e264] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8531703002
+                        - paragraph [ref=e265]: Fall 2027 Marvin M. Karpatkin Fellowship, Racial Justice Program
+                        - paragraph [ref=e266]: New York, New York, United States
+                  - row "Paralegal, Immigrants' Rights Project New York, New York, United States" [ref=e267]:
+                    - cell "Paralegal, Immigrants' Rights Project New York, New York, United States" [ref=e268]:
+                      - link "Paralegal, Immigrants' Rights Project New York, New York, United States" [ref=e269] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8395211002
+                        - paragraph [ref=e270]: Paralegal, Immigrants' Rights Project
+                        - paragraph [ref=e271]: New York, New York, United States
+                  - row "Paralegal, State Supreme Court Initiative (SSCI) Washington, District of Columbia, United States" [ref=e272]:
+                    - cell "Paralegal, State Supreme Court Initiative (SSCI) Washington, District of Columbia, United States" [ref=e273]:
+                      - link "Paralegal, State Supreme Court Initiative (SSCI) Washington, District of Columbia, United States" [ref=e274] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8551448002
+                        - paragraph [ref=e275]: Paralegal, State Supreme Court Initiative (SSCI)
+                        - paragraph [ref=e276]: Washington, District of Columbia, United States
+                  - row "Paralegal, Women's Rights Project & Abortion Criminal Defense Initiative New York, New York, United States" [ref=e277]:
+                    - cell "Paralegal, Women's Rights Project & Abortion Criminal Defense Initiative New York, New York, United States" [ref=e278]:
+                      - link "Paralegal, Women's Rights Project & Abortion Criminal Defense Initiative New York, New York, United States" [ref=e279] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8545278002
+                        - paragraph [ref=e280]: Paralegal, Women's Rights Project & Abortion Criminal Defense Initiative
+                        - paragraph [ref=e281]: New York, New York, United States
+                  - row "Staff Attorney, Senior Staff Attorney or Senior Counsel, National Prison Project San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e282]:
+                    - cell "Staff Attorney, Senior Staff Attorney or Senior Counsel, National Prison Project San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e283]:
+                      - link "Staff Attorney, Senior Staff Attorney or Senior Counsel, National Prison Project San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e284] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8439726002
+                        - paragraph [ref=e285]: Staff Attorney, Senior Staff Attorney or Senior Counsel, National Prison Project
+                        - paragraph [ref=e286]: San Francisco, California, United States; Washington, District of Columbia, United States
+                  - row "Staff Attorney, Senior Staff Attorney, or Senior Counsel, Ruth Bader Ginsburg Center for Liberty [Term-Limited] New York, New York, United States; Washington, District of Columbia, United States" [ref=e287]:
+                    - cell "Staff Attorney, Senior Staff Attorney, or Senior Counsel, Ruth Bader Ginsburg Center for Liberty [Term-Limited] New York, New York, United States; Washington, District of Columbia, United States" [ref=e288]:
+                      - link "Staff Attorney, Senior Staff Attorney, or Senior Counsel, Ruth Bader Ginsburg Center for Liberty [Term-Limited] New York, New York, United States; Washington, District of Columbia, United States" [ref=e289] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8526940002
+                        - paragraph [ref=e290]: Staff Attorney, Senior Staff Attorney, or Senior Counsel, Ruth Bader Ginsburg Center for Liberty [Term-Limited]
+                        - paragraph [ref=e291]: New York, New York, United States; Washington, District of Columbia, United States
+            - generic [ref=e292]:
+              - paragraph [ref=e294]: Legal / Center for Democracy
+              - heading "Immigrants' Rights Project" [level=3] [ref=e295]
+              - table [ref=e297]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e298]:
+                      - paragraph [ref=e299]: Job
+                - rowgroup [ref=e300]:
+                  - row "Fall 2027 Fellowship Sponsorship, Immigrants' Rights Project New York, New York, United States; San Francisco, California, United States" [ref=e301]:
+                    - cell "Fall 2027 Fellowship Sponsorship, Immigrants' Rights Project New York, New York, United States; San Francisco, California, United States" [ref=e302]:
+                      - link "Fall 2027 Fellowship Sponsorship, Immigrants' Rights Project New York, New York, United States; San Francisco, California, United States" [ref=e303] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8562462002
+                        - paragraph [ref=e304]: Fall 2027 Fellowship Sponsorship, Immigrants' Rights Project
+                        - paragraph [ref=e305]: New York, New York, United States; San Francisco, California, United States
+                  - row "Paralegal, Immigrants' Rights Project San Francisco, California, United States" [ref=e306]:
+                    - cell "Paralegal, Immigrants' Rights Project San Francisco, California, United States" [ref=e307]:
+                      - link "Paralegal, Immigrants' Rights Project San Francisco, California, United States" [ref=e308] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8558671002
+                        - paragraph [ref=e309]: Paralegal, Immigrants' Rights Project
+                        - paragraph [ref=e310]: San Francisco, California, United States
+                  - row "Staff Attorney, Senior Staff Attorney or Senior Counsel, Immigrants' Rights Project [Term-Limited] New York, New York, United States; San Francisco, California, United States" [ref=e311]:
+                    - cell "Staff Attorney, Senior Staff Attorney or Senior Counsel, Immigrants' Rights Project [Term-Limited] New York, New York, United States; San Francisco, California, United States" [ref=e312]:
+                      - link "Staff Attorney, Senior Staff Attorney or Senior Counsel, Immigrants' Rights Project [Term-Limited] New York, New York, United States; San Francisco, California, United States" [ref=e313] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8545484002
+                        - paragraph [ref=e314]: Staff Attorney, Senior Staff Attorney or Senior Counsel, Immigrants' Rights Project [Term-Limited]
+                        - paragraph [ref=e315]: New York, New York, United States; San Francisco, California, United States
+            - generic [ref=e316]:
+              - paragraph [ref=e318]: Legal / Center for Democracy
+              - heading "National Security Project" [level=3] [ref=e319]
+              - table [ref=e321]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e322]:
+                      - paragraph [ref=e323]: Job
+                - rowgroup [ref=e324]:
+                  - row "Fall 2027 Fellowship Sponsorship, National Prison Project San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e325]:
+                    - cell "Fall 2027 Fellowship Sponsorship, National Prison Project San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e326]:
+                      - link "Fall 2027 Fellowship Sponsorship, National Prison Project San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e327] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8562698002
+                        - paragraph [ref=e328]: Fall 2027 Fellowship Sponsorship, National Prison Project
+                        - paragraph [ref=e329]: San Francisco, California, United States; Washington, District of Columbia, United States
+            - generic [ref=e330]:
+              - paragraph [ref=e332]: Legal / Center for Democracy
+              - heading "Speech, Privacy & Technology Project" [level=3] [ref=e333]
+              - table [ref=e335]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e336]:
+                      - paragraph [ref=e337]: Job
+                - rowgroup [ref=e338]:
+                  - row "Paralegal, Speech, Privacy, and Technology New York, New York, United States" [ref=e339]:
+                    - cell "Paralegal, Speech, Privacy, and Technology New York, New York, United States" [ref=e340]:
+                      - link "Paralegal, Speech, Privacy, and Technology New York, New York, United States" [ref=e341] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8555596002
+                        - paragraph [ref=e342]: Paralegal, Speech, Privacy, and Technology
+                        - paragraph [ref=e343]: New York, New York, United States
+            - generic [ref=e344]:
+              - paragraph [ref=e346]: Legal / Center for Democracy
+              - heading "Voting Rights Project" [level=3] [ref=e347]
+              - table [ref=e349]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e350]:
+                      - paragraph [ref=e351]: Job
+                - rowgroup [ref=e352]:
+                  - row "Fall 2027 Fellowship Sponsorship, Voting Rights Project New York, New York, United States" [ref=e353]:
+                    - cell "Fall 2027 Fellowship Sponsorship, Voting Rights Project New York, New York, United States" [ref=e354]:
+                      - link "Fall 2027 Fellowship Sponsorship, Voting Rights Project New York, New York, United States" [ref=e355] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8562802002
+                        - paragraph [ref=e356]: Fall 2027 Fellowship Sponsorship, Voting Rights Project
+                        - paragraph [ref=e357]: New York, New York, United States
+                  - row "Paralegal, Voting Rights Project New York, New York, United States" [ref=e358]:
+                    - cell "Paralegal, Voting Rights Project New York, New York, United States" [ref=e359]:
+                      - link "Paralegal, Voting Rights Project New York, New York, United States" [ref=e360] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8486969002
+                        - paragraph [ref=e361]: Paralegal, Voting Rights Project
+                        - paragraph [ref=e362]: New York, New York, United States
+                  - row "Staff Attorney, Senior Staff Attorney or Senior Counsel, Voting Rights Project [Term-Limited] New York, New York, United States; Washington, District of Columbia, United States" [ref=e363]:
+                    - cell "Staff Attorney, Senior Staff Attorney or Senior Counsel, Voting Rights Project [Term-Limited] New York, New York, United States; Washington, District of Columbia, United States" [ref=e364]:
+                      - link "Staff Attorney, Senior Staff Attorney or Senior Counsel, Voting Rights Project [Term-Limited] New York, New York, United States; Washington, District of Columbia, United States" [ref=e365] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8545398002
+                        - paragraph [ref=e366]: Staff Attorney, Senior Staff Attorney or Senior Counsel, Voting Rights Project [Term-Limited]
+                        - paragraph [ref=e367]: New York, New York, United States; Washington, District of Columbia, United States
+            - generic [ref=e368]:
+              - paragraph [ref=e370]: Legal
+              - heading "Center for Liberty" [level=3] [ref=e371]
+              - table [ref=e373]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e374]:
+                      - paragraph [ref=e375]: Job
+                - rowgroup [ref=e376]:
+                  - row "Fall 2027 Fellowship Sponsorship, Center for Liberty New York, New York, United States; Washington, District of Columbia, United States" [ref=e377]:
+                    - cell "Fall 2027 Fellowship Sponsorship, Center for Liberty New York, New York, United States; Washington, District of Columbia, United States" [ref=e378]:
+                      - link "Fall 2027 Fellowship Sponsorship, Center for Liberty New York, New York, United States; Washington, District of Columbia, United States" [ref=e379] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8562441002
+                        - paragraph [ref=e380]: Fall 2027 Fellowship Sponsorship, Center for Liberty
+                        - paragraph [ref=e381]: New York, New York, United States; Washington, District of Columbia, United States
+            - generic [ref=e382]:
+              - paragraph [ref=e384]: Legal / Center for Liberty
+              - heading "Disability Rights Program" [level=3] [ref=e385]
+              - table [ref=e387]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e388]:
+                      - paragraph [ref=e389]: Job
+                - rowgroup [ref=e390]:
+                  - row "Fall 2027 Fellowship Sponsorship, Disability Rights Program San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e391]:
+                    - cell "Fall 2027 Fellowship Sponsorship, Disability Rights Program San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e392]:
+                      - link "Fall 2027 Fellowship Sponsorship, Disability Rights Program San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e393] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8562416002
+                        - paragraph [ref=e394]: Fall 2027 Fellowship Sponsorship, Disability Rights Program
+                        - paragraph [ref=e395]: San Francisco, California, United States; Washington, District of Columbia, United States
+            - generic [ref=e396]:
+              - paragraph [ref=e398]: Legal / Center for Liberty
+              - heading "Program on Freedom of Religion & Belief" [level=3] [ref=e399]
+              - table [ref=e401]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e402]:
+                      - paragraph [ref=e403]: Job
+                - rowgroup [ref=e404]:
+                  - row "Fall 2027 Fellowship Sponsorship, Program on Freedom of Religion and Belief Washington, District of Columbia, United States" [ref=e405]:
+                    - cell "Fall 2027 Fellowship Sponsorship, Program on Freedom of Religion and Belief Washington, District of Columbia, United States" [ref=e406]:
+                      - link "Fall 2027 Fellowship Sponsorship, Program on Freedom of Religion and Belief Washington, District of Columbia, United States" [ref=e407] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8562392002
+                        - paragraph [ref=e408]: Fall 2027 Fellowship Sponsorship, Program on Freedom of Religion and Belief
+                        - paragraph [ref=e409]: Washington, District of Columbia, United States
+            - generic [ref=e410]:
+              - paragraph [ref=e412]: Legal / Center for Liberty
+              - heading "Reproductive Freedom Project" [level=3] [ref=e413]
+              - table [ref=e415]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e416]:
+                      - paragraph [ref=e417]: Job
+                - rowgroup [ref=e418]:
+                  - row "Fall 2027 Fellowship Sponsorship, Abortion Criminal Defense Initiative (ACDI) New York, New York, United States; Washington, District of Columbia, United States" [ref=e419]:
+                    - cell "Fall 2027 Fellowship Sponsorship, Abortion Criminal Defense Initiative (ACDI) New York, New York, United States; Washington, District of Columbia, United States" [ref=e420]:
+                      - link "Fall 2027 Fellowship Sponsorship, Abortion Criminal Defense Initiative (ACDI) New York, New York, United States; Washington, District of Columbia, United States" [ref=e421] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8562731002
+                        - paragraph [ref=e422]: Fall 2027 Fellowship Sponsorship, Abortion Criminal Defense Initiative (ACDI)
+                        - paragraph [ref=e423]: New York, New York, United States; Washington, District of Columbia, United States
+                  - row "Fall 2027 Fellowship Sponsorship, Reproductive Freedom Project New York, New York, United States" [ref=e424]:
+                    - cell "Fall 2027 Fellowship Sponsorship, Reproductive Freedom Project New York, New York, United States" [ref=e425]:
+                      - link "Fall 2027 Fellowship Sponsorship, Reproductive Freedom Project New York, New York, United States" [ref=e426] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8562690002
+                        - paragraph [ref=e427]: Fall 2027 Fellowship Sponsorship, Reproductive Freedom Project
+                        - paragraph [ref=e428]: New York, New York, United States
+            - generic [ref=e429]:
+              - paragraph [ref=e431]: Legal / Center for Liberty
+              - heading "Women's Rights Project" [level=3] [ref=e432]
+              - table [ref=e434]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e435]:
+                      - paragraph [ref=e436]: Job
+                - rowgroup [ref=e437]:
+                  - row "Fall 2027 Fellowship Sponsorship, Women's Rights Project New York, New York, United States" [ref=e438]:
+                    - cell "Fall 2027 Fellowship Sponsorship, Women's Rights Project New York, New York, United States" [ref=e439]:
+                      - link "Fall 2027 Fellowship Sponsorship, Women's Rights Project New York, New York, United States" [ref=e440] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8562604002
+                        - paragraph [ref=e441]: Fall 2027 Fellowship Sponsorship, Women's Rights Project
+                        - paragraph [ref=e442]: New York, New York, United States
+            - generic [ref=e443]:
+              - paragraph [ref=e445]: Legal
+              - heading "Trone Center for Justice & Equality" [level=3] [ref=e446]
+              - table [ref=e448]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e449]:
+                      - paragraph [ref=e450]: Job
+                - rowgroup [ref=e451]:
+                  - row "Deputy Legal Director/ Director of the Trone Center for Justice and Equality New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e452]:
+                    - cell "Deputy Legal Director/ Director of the Trone Center for Justice and Equality New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e453]:
+                      - link "Deputy Legal Director/ Director of the Trone Center for Justice and Equality New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States" [ref=e454] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8558212002
+                        - paragraph [ref=e455]: Deputy Legal Director/ Director of the Trone Center for Justice and Equality
+                        - paragraph [ref=e456]: New York, New York, United States; San Francisco, California, United States; Washington, District of Columbia, United States
+            - generic [ref=e457]:
+              - paragraph [ref=e459]: Legal / Trone Center for Justice & Equality
+              - heading "Criminal Law Reform Project" [level=3] [ref=e460]
+              - table [ref=e462]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e463]:
+                      - paragraph [ref=e464]: Job
+                - rowgroup [ref=e465]:
+                  - row "Fall 2027 Fellowship Sponsorship, Criminal Law Reform Project New York, New York, United States; San Francisco, California, United States" [ref=e466]:
+                    - cell "Fall 2027 Fellowship Sponsorship, Criminal Law Reform Project New York, New York, United States; San Francisco, California, United States" [ref=e467]:
+                      - link "Fall 2027 Fellowship Sponsorship, Criminal Law Reform Project New York, New York, United States; San Francisco, California, United States" [ref=e468] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8562522002
+                        - paragraph [ref=e469]: Fall 2027 Fellowship Sponsorship, Criminal Law Reform Project
+                        - paragraph [ref=e470]: New York, New York, United States; San Francisco, California, United States
+            - generic [ref=e471]:
+              - heading "National Political & Advocacy" [level=3] [ref=e472]
+              - table [ref=e474]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e475]:
+                      - paragraph [ref=e476]: Job
+                - rowgroup [ref=e477]:
+                  - row "Director, National Campaigns, Abuse of Power Washington, District of Columbia, United States" [ref=e478]:
+                    - cell "Director, National Campaigns, Abuse of Power Washington, District of Columbia, United States" [ref=e479]:
+                      - link "Director, National Campaigns, Abuse of Power Washington, District of Columbia, United States" [ref=e480] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/aclu/jobs/8511065002
+                        - paragraph [ref=e481]: Director, National Campaigns, Abuse of Power
+                        - paragraph [ref=e482]: Washington, District of Columbia, United States
+          - navigation "Pagination" [ref=e484]:
+            - button "Previous page" [disabled] [ref=e485]:
+              - img [ref=e486]
+            - list [ref=e488]:
+              - listitem [ref=e489]:
+                - button "Go to page 1": "1"
+              - listitem [ref=e490]:
+                - button "Go to page 2" [ref=e491] [cursor=pointer]: "2"
+            - button "Next page" [ref=e492] [cursor=pointer]:
+              - img [ref=e493]
+  - contentinfo [ref=e495]:
+    - generic [ref=e496]:
+      - paragraph [ref=e497]: Powered by
+      - link "Greenhouse logo" [ref=e498] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e499]

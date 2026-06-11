@@ -1,0 +1,422 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - link "PitchBook Data Logo" [ref=e5] [cursor=pointer]:
+        - /url: https://pitchbook.com/careers
+        - img "PitchBook Data Logo" [ref=e6]
+      - generic [ref=e7]:
+        - generic [ref=e9]:
+          - generic [ref=e10]:
+            - heading "Data Analyst" [level=1] [ref=e11]
+            - generic [ref=e12]:
+              - img [ref=e13]
+              - generic [ref=e15]: New York, New York, United States
+          - button "Apply" [ref=e16] [cursor=pointer]
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - paragraph [ref=e19]: At PitchBook, a Morningstar company, we are always looking forward. We continue to innovate, evolve, and invest in ourselves to bring out the best in everyone. We’re deeply collaborative and thrive on the excitement, energy, and fun that reverberates throughout the company.
+            - paragraph [ref=e20]: Our extensive learning programs and mentorship opportunities help us create a culture of curiosity that pushes us to always find new solutions and better ways of doing things. The combination of a rapidly evolving industry and our high ambitions means there’s going to be some ambiguity along the way, but we excel when we challenge ourselves. We’re willing to take risks, fail fast, and do it all over again in the pursuit of excellence.
+            - paragraph [ref=e21]: If you have a good attitude and are willing to roll up your sleeves to get things done, PitchBook is the place for you.
+          - generic [ref=e22]:
+            - paragraph [ref=e23]:
+              - strong [ref=e25]: "About the Role:"
+            - paragraph [ref=e26]:
+              - generic [ref=e29]: PitchBook Institutional Research Group is a provider of research services to private market investors, advisors, and market participants. The group provides Investment strategy, fund performance, and industry research through a differentiated, framework-driven approach. In addition, the group provides custom research and data analysis support to subscribing clients.
+            - paragraph [ref=e30]:
+              - generic [ref=e33]: PitchBook’s Data Analyst works with private markets transaction data to develop meaningful insights into a fascinating industry and power our industry leading private equity, M&A, venture capital, and emerging technology research. In addition, you’ll leverage your analysis skills to interpret client data requests and deliver packaged analytics used by some of the largest private capital investors, investment banks, and service providers globally. Our team utilizes technical data analysis skills in conjunction with deep financial and private capital markets industry knowledge to deliver the most accurate and digestible information to our clients.
+            - paragraph [ref=e34]:
+              - strong [ref=e36]: "Primary Job Responsibilities:"
+            - list [ref=e37]:
+              - listitem [ref=e38]: Utilize strong Microsoft Excel, SQL, and other programming language skills to provide high-quality data analysis and support to clients, internal stakeholders, and select media outlets
+              - listitem [ref=e39]: Serve as data expert for all use cases that utilize PitchBook’s broad database
+              - listitem [ref=e40]: Contribute to research and analysis across our core private equity, M&A, venture capital, and emerging technology coverage areas
+              - listitem [ref=e41]: Work closely with research analysts to identify unique data points to support research, while also identifying unique tables and graphs to clearly illustrate that information
+              - listitem [ref=e42]: Manage and complete time-sensitive custom research requests for clients
+              - listitem [ref=e43]: Contribute to and provide data support to broader editorial teams as they develop content for blog posts, data-graphics, and newsletter stories
+              - listitem [ref=e44]: Manage and respond to inquiries from clients, press, internal colleagues, and the general public regarding data requests and published research
+              - listitem [ref=e45]: Support the vision and values of the company through role modeling and encouraging desired behaviors
+              - listitem [ref=e46]: Participate in various company initiatives and projects as requested
+            - paragraph [ref=e47]:
+              - strong [ref=e49]: "Skills and Qualifications:"
+            - list [ref=e50]:
+              - listitem [ref=e51]: Bachelor’s degree with a concentration in Finance, Business Administration, or Economics preferred
+              - listitem [ref=e52]: Strong understanding of financial concepts such as valuation techniques (Discounted Cash Flow, comps, etc.), Internal Rate of Return, asset allocations, and more
+              - listitem [ref=e53]: 3+ years of experience in a financial services role or experience working with large datasets
+              - listitem [ref=e54]: Strong Excel proficiency and experience in SQL is a plus
+              - listitem [ref=e55]: Experience using Python or other programming languages is a plus
+              - listitem [ref=e56]: Strong interest in M&A and private financial markets
+              - listitem [ref=e57]: Critical thinker
+              - listitem [ref=e58]: Detail oriented with an analytical mindset
+              - listitem [ref=e59]: Strong communication skills, both verbal and written
+              - listitem [ref=e60]: Experience with PitchBook Platform is a plus
+              - listitem [ref=e61]: Proficiency with the Microsoft Office suite including in-depth knowledge of Outlook, Word, and Excel with the ability to pick up new systems and software easily
+              - listitem [ref=e62]: Must be authorized to work in the United States without the need for visa sponsorship now or in the future
+            - paragraph [ref=e63]:
+              - strong [ref=e65]: "Benefits + Compensation at PitchBook:"
+            - paragraph [ref=e66]: Physical Health
+            - list [ref=e67]:
+              - listitem [ref=e68]: Comprehensive health benefits
+              - listitem [ref=e69]: Additional medical wellness incentives
+              - listitem [ref=e70]: STD, LTD, AD&D, and life insurance
+            - paragraph [ref=e71]: Emotional Health
+            - list [ref=e72]:
+              - listitem [ref=e73]: Paid sabbatical program after four years
+              - listitem [ref=e74]: Paid family and paternity leave
+              - listitem [ref=e75]: Annual educational stipend
+              - listitem [ref=e76]: Ability to apply for tuition reimbursement
+              - listitem [ref=e77]: CFA exam stipend
+              - listitem [ref=e78]: Robust training programs on industry and soft skills
+              - listitem [ref=e79]: Employee assistance program
+              - listitem [ref=e80]: Generous allotment of vacation days, sick days, and volunteer days
+            - paragraph [ref=e81]: Social Health
+            - list [ref=e82]:
+              - listitem [ref=e83]: Matching gifts program
+              - listitem [ref=e84]: Employee resource groups
+              - listitem [ref=e85]: Subsidized emergency childcare
+              - listitem [ref=e86]: Dependent Care FSA
+              - listitem [ref=e87]: Company-wide events
+              - listitem [ref=e88]: Employee referral bonus program
+              - listitem [ref=e89]: Quarterly team building events
+            - paragraph [ref=e90]: Financial Health
+            - list [ref=e91]:
+              - listitem [ref=e92]: 401k match
+              - listitem [ref=e93]: Shared ownership employee stock program
+              - listitem [ref=e94]: Monthly transportation stipend
+            - paragraph [ref=e95]:
+              - generic [ref=e96]:
+                - emphasis [ref=e98]: "*Please be aware the above PitchBook benefit and perk offerings are subject to corresponding plan and policy documents and may change during the course of your employment."
+                - emphasis [ref=e100]
+            - paragraph [ref=e101]: Compensation
+            - list [ref=e102]:
+              - listitem [ref=e103]: "Annual base salary: $85,000-$100,000"
+              - listitem [ref=e104]: "Target annual bonus percentage: 7.5%"
+            - paragraph [ref=e105]:
+              - strong [ref=e107]: "Working Conditions:"
+            - paragraph [ref=e108]: At the heart of our company is a belief in the power of in-person collaboration. Being together in the office fuels our creativity, strengthens our connections, and drives the innovation that sets us apart. Our culture is built on spontaneous moments—those hallway conversations, whiteboard brainstorms, and shared celebrations in each of our global offices—that simply can’t be replicated remotely. This role is expected to be in the office 5 days a week.
+            - paragraph [ref=e109]: The job conditions for this position are in a standard office setting. Employees in this position use PC and phone on an on-going basis throughout the day. Limited corporate travel may be required to remote offices or other business meetings and events.
+            - paragraph [ref=e110]: We are excited to get to know you and your background. Concerned that you might not meet every requirement? We encourage you to still apply as you might be the right candidate for the role or other roles at PitchBook.
+            - paragraph [ref=e111]: "#LI-MS1"
+            - paragraph [ref=e112]: "#LI-Onsite"
+            - paragraph [ref=e113]
+        - generic [ref=e114]:
+          - img [ref=e115]
+          - generic [ref=e117]:
+            - paragraph [ref=e118]: Create a Job Alert
+            - paragraph [ref=e119]: Interested in building your career at PitchBook Data? Get future opportunities sent straight to your email.
+            - button "Create alert" [ref=e120] [cursor=pointer]
+      - separator [ref=e121]
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - generic [ref=e124]:
+            - heading "Apply for this job" [level=2] [ref=e126]
+            - generic [ref=e127]:
+              - paragraph [ref=e129]: "*"
+              - paragraph [ref=e130]: indicates a required field
+          - button "Quick Apply with MyGreenhouse" [ref=e133] [cursor=pointer]
+        - generic [ref=e134]:
+          - generic [ref=e135]:
+            - generic [ref=e138]:
+              - generic [ref=e139]: First Name*
+              - textbox "First Name" [ref=e140]
+            - generic [ref=e143]:
+              - generic [ref=e144]: Last Name*
+              - textbox "Last Name" [ref=e145]
+            - generic [ref=e148]:
+              - generic [ref=e149]: Email*
+              - textbox "Email" [ref=e150]
+            - group "Phone" [ref=e152]:
+              - generic [ref=e153]: Phone
+              - generic [ref=e156]:
+                - generic [ref=e157]: Country*
+                - generic [ref=e158]:
+                  - log [ref=e160]
+                  - generic [ref=e162]:
+                    - combobox "Country" [ref=e165]
+                    - button "Toggle flyout" [ref=e167] [cursor=pointer]:
+                      - img [ref=e168]
+                  - textbox
+              - generic [ref=e172]:
+                - generic [ref=e173]: Phone*
+                - textbox "Phone" [ref=e174]
+            - generic [ref=e175]:
+              - generic [ref=e177]:
+                - generic [ref=e178]: Location (City)*
+                - generic [ref=e179]:
+                  - log [ref=e181]
+                  - combobox "Location (City)" [ref=e186]
+                  - textbox
+              - button "Locate me" [ref=e187] [cursor=pointer]
+            - group "Resume/CV*" [ref=e189]:
+              - generic [ref=e190]: Resume/CV*
+              - generic [ref=e192]:
+                - generic [ref=e194]:
+                  - button "Attach" [ref=e195] [cursor=pointer]
+                  - generic [ref=e196]: Attach
+                  - button "Attach" [ref=e197]
+                - button "Dropbox" [ref=e199] [cursor=pointer]
+                - button "Google Drive" [ref=e201] [cursor=pointer]
+                - generic [ref=e203]:
+                  - button "Enter manually" [ref=e204] [cursor=pointer]
+                  - generic [ref=e205]: Enter manually
+                - paragraph [ref=e206]: "Accepted file types: pdf, doc, docx, txt, rtf"
+            - group "Cover Letter" [ref=e208]:
+              - generic [ref=e209]: Cover Letter
+              - generic [ref=e211]:
+                - generic [ref=e213]:
+                  - button "Attach" [ref=e214] [cursor=pointer]
+                  - generic [ref=e215]: Attach
+                  - button "Attach" [ref=e216]
+                - button "Dropbox" [ref=e218] [cursor=pointer]
+                - button "Google Drive" [ref=e220] [cursor=pointer]
+                - generic [ref=e222]:
+                  - button "Enter manually" [ref=e223] [cursor=pointer]
+                  - generic [ref=e224]: Enter manually
+                - paragraph [ref=e225]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e226]:
+            - generic [ref=e227]:
+              - separator [ref=e228]
+              - paragraph [ref=e230]: Education
+              - generic [ref=e232]:
+                - generic [ref=e233]: School
+                - generic [ref=e234]:
+                  - log [ref=e236]
+                  - generic [ref=e238]:
+                    - generic [ref=e239]:
+                      - generic [ref=e240]: Select...
+                      - combobox "School" [ref=e242]
+                    - button "Toggle flyout" [ref=e244] [cursor=pointer]:
+                      - img [ref=e245]
+              - generic [ref=e248]:
+                - generic [ref=e249]: Degree
+                - generic [ref=e250]:
+                  - log [ref=e252]
+                  - generic [ref=e254]:
+                    - generic [ref=e255]:
+                      - generic [ref=e256]: Select...
+                      - combobox "Degree" [ref=e258]
+                    - button "Toggle flyout" [ref=e260] [cursor=pointer]:
+                      - img [ref=e261]
+            - button "Add another" [ref=e263] [cursor=pointer]
+          - generic [ref=e264]:
+            - separator [ref=e265]
+            - generic [ref=e268]:
+              - generic [ref=e269]: Preferred first name*
+              - textbox "Preferred first name" [ref=e270]
+            - generic [ref=e273]:
+              - generic [ref=e274]: "Are you currently authorized to work permanently in the United States? (I.e. Are you one of the following: a United States citizen; a Lawful Permanent Resident (\"green card\" holder); a Conditional Permanent Resident; a Temporary Permanent Resident; a Refugee; or an Asylee?)*"
+              - generic [ref=e275]:
+                - log [ref=e277]
+                - generic [ref=e279]:
+                  - generic [ref=e280]:
+                    - generic [ref=e281]: Select...
+                    - 'combobox "Are you currently authorized to work permanently in the United States? (I.e. Are you one of the following: a United States citizen; a Lawful Permanent Resident (\"green card\" holder); a Conditional Permanent Resident; a Temporary Permanent Resident; a Refugee; or an Asylee?)" [ref=e283]'
+                  - button "Toggle flyout" [ref=e285] [cursor=pointer]:
+                    - img [ref=e286]
+                - textbox
+            - generic [ref=e290]:
+              - generic [ref=e291]: Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, H-4, L-1, L-2, TN, etc.) with PitchBook in the United States?*
+              - generic [ref=e292]:
+                - log [ref=e294]
+                - generic [ref=e296]:
+                  - generic [ref=e297]:
+                    - generic [ref=e298]: Select...
+                    - combobox "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, H-4, L-1, L-2, TN, etc.) with PitchBook in the United States?" [ref=e300]
+                  - button "Toggle flyout" [ref=e302] [cursor=pointer]:
+                    - img [ref=e303]
+                - textbox
+            - generic [ref=e307]:
+              - generic [ref=e308]: Do you now, or have you in the past, worked for PitchBook or our parent company, Morningstar?*
+              - generic [ref=e309]:
+                - log [ref=e311]
+                - generic [ref=e313]:
+                  - generic [ref=e314]:
+                    - generic [ref=e315]: Select...
+                    - combobox "Do you now, or have you in the past, worked for PitchBook or our parent company, Morningstar?" [ref=e317]
+                  - button "Toggle flyout" [ref=e319] [cursor=pointer]:
+                    - img [ref=e320]
+                - textbox
+            - generic [ref=e324]:
+              - generic [ref=e325]: "What is your desired total compensation: Base, bonus, commissions, etc.? *"
+              - 'textbox "What is your desired total compensation: Base, bonus, commissions, etc.?" [ref=e326]'
+            - generic [ref=e329]:
+              - generic [ref=e330]: How did you hear about us?*
+              - generic [ref=e331]:
+                - log [ref=e333]
+                - generic [ref=e335]:
+                  - generic [ref=e336]:
+                    - generic [ref=e337]: Select...
+                    - combobox "How did you hear about us?" [ref=e339]
+                  - button "Toggle flyout" [ref=e341] [cursor=pointer]:
+                    - img [ref=e342]
+                - textbox
+            - generic [ref=e346]:
+              - generic [ref=e347]: After receiving an offer, what would be your availability to start a new position?*
+              - textbox "After receiving an offer, what would be your availability to start a new position?" [ref=e348]
+            - generic [ref=e351]:
+              - generic [ref=e352]: LinkedIn Profile*
+              - textbox "LinkedIn Profile" [ref=e353]
+            - generic [ref=e356]:
+              - generic [ref=e357]: Website
+              - textbox "Website" [ref=e358]
+            - generic [ref=e361]:
+              - generic [ref=e362]: If you are not located in the listed metropolitan area on this post, are you comfortable relocating without financial assistance?*
+              - generic [ref=e363]:
+                - log [ref=e365]
+                - generic [ref=e367]:
+                  - generic [ref=e368]:
+                    - generic [ref=e369]: Select...
+                    - combobox "If you are not located in the listed metropolitan area on this post, are you comfortable relocating without financial assistance?" [ref=e371]
+                  - button "Toggle flyout" [ref=e373] [cursor=pointer]:
+                    - img [ref=e374]
+                - textbox
+            - generic [ref=e378]:
+              - generic [ref=e379]: Is any current Morningstar or PitchBook employee either your family member or romantic partner?*
+              - generic [ref=e380]:
+                - log [ref=e382]
+                - generic [ref=e384]:
+                  - generic [ref=e385]:
+                    - generic [ref=e386]: Select...
+                    - combobox "Is any current Morningstar or PitchBook employee either your family member or romantic partner?" [ref=e388]
+                  - button "Toggle flyout" [ref=e390] [cursor=pointer]:
+                    - img [ref=e391]
+                - textbox
+            - generic [ref=e395]:
+              - generic [ref=e396]: If yes, please include the employee's name.
+              - textbox "If yes, please include the employee's name." [ref=e397]
+            - generic [ref=e400]:
+              - generic [ref=e401]: PitchBook is an office-first environment. Most roles are expected to be onsite full-time. Are you able to comply with onsite expectations?*
+              - generic [ref=e402]:
+                - log [ref=e404]
+                - generic [ref=e406]:
+                  - generic [ref=e407]:
+                    - generic [ref=e408]: Select...
+                    - combobox "PitchBook is an office-first environment. Most roles are expected to be onsite full-time. Are you able to comply with onsite expectations?" [ref=e410]
+                  - button "Toggle flyout" [ref=e412] [cursor=pointer]:
+                    - img [ref=e413]
+                - textbox
+            - generic [ref=e415]:
+              - generic [ref=e417]:
+                - generic [ref=e418]: By submitting my information to PitchBook, I agree to PitchBook's privacy policy (linked below).*
+                - generic [ref=e419]:
+                  - log [ref=e421]
+                  - generic [ref=e423]:
+                    - generic [ref=e424]:
+                      - generic [ref=e425]: Select...
+                      - combobox "By submitting my information to PitchBook, I agree to PitchBook's privacy policy (linked below)." [ref=e427]
+                    - button "Toggle flyout" [ref=e429] [cursor=pointer]:
+                      - img [ref=e430]
+                  - textbox
+              - paragraph [ref=e434]:
+                - link "PitchBook's privacy policy" [ref=e435] [cursor=pointer]:
+                  - /url: https://pitchbook.com/privacy-policy
+          - generic [ref=e436]:
+            - separator [ref=e437]
+            - generic [ref=e438]:
+              - heading "Voluntary Self-Identification" [level=2] [ref=e439]
+              - paragraph [ref=e440]: For government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.
+              - paragraph [ref=e441]: As set forth in PitchBook Data’s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.
+            - generic [ref=e444]:
+              - generic [ref=e445]: Gender*
+              - generic [ref=e446]:
+                - log [ref=e448]
+                - generic [ref=e450]:
+                  - generic [ref=e451]:
+                    - generic [ref=e452]: Select...
+                    - combobox "Gender" [ref=e454]
+                  - button "Toggle flyout" [ref=e456] [cursor=pointer]:
+                    - img [ref=e457]
+                - textbox
+            - generic [ref=e459]:
+              - generic [ref=e461]:
+                - generic [ref=e462]: Are you Hispanic/Latino?*
+                - generic [ref=e463]:
+                  - log [ref=e465]
+                  - generic [ref=e467]:
+                    - generic [ref=e468]:
+                      - generic [ref=e469]: Select...
+                      - combobox "Are you Hispanic/Latino?" [ref=e471]
+                    - button "Toggle flyout" [ref=e473] [cursor=pointer]:
+                      - img [ref=e474]
+                  - textbox
+              - link "Race & Ethnicity Definitions" [ref=e476] [cursor=pointer]:
+                - /url: https://job-boards.cdn.greenhouse.io/docs/2023/RaceEthnicityDefinitions.pdf
+            - generic [ref=e477]:
+              - paragraph [ref=e478]: "If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection. As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories is as follows:"
+              - paragraph [ref=e479]: "A \"disabled veteran\" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability."
+              - paragraph [ref=e480]: A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+              - paragraph [ref=e481]: An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+              - paragraph [ref=e482]: An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+            - generic [ref=e485]:
+              - generic [ref=e486]: Veteran Status*
+              - generic [ref=e487]:
+                - log [ref=e489]
+                - generic [ref=e491]:
+                  - generic [ref=e492]:
+                    - generic [ref=e493]: Select...
+                    - combobox "Veteran Status" [ref=e495]
+                  - button "Toggle flyout" [ref=e497] [cursor=pointer]:
+                    - img [ref=e498]
+                - textbox
+            - separator [ref=e500]
+            - generic [ref=e501]:
+              - heading "Voluntary Self-Identification of Disability" [level=2] [ref=e502]
+              - generic [ref=e503]:
+                - generic [ref=e504]:
+                  - generic [ref=e505]: Form CC-305
+                  - generic [ref=e506]: Page 1 of 1
+                - generic [ref=e507]:
+                  - generic [ref=e508]: OMB Control Number 1250-0005
+                  - generic [ref=e509]: Expires 04/30/2026
+              - strong [ref=e510]: Why are you being asked to complete this form?
+              - paragraph [ref=e511]: We are a federal contractor or subcontractor. The law requires us to provide equal employment opportunity to qualified people with disabilities. We have a goal of having at least 7% of our workers as people with disabilities. The law says we must measure our progress towards this goal. To do this, we must ask applicants and employees if they have a disability or have ever had one. People can become disabled, so we need to ask this question at least every five years.
+              - paragraph [ref=e512]:
+                - text: Completing this form is voluntary, and we hope that you will choose to do so. Your answer is confidential. No one who makes hiring decisions will see it. Your decision to complete the form and your answer will not harm you in any way. If you want to learn more about the law or this form, visit the U.S. Department of Labor’s Office of Federal Contract Compliance Programs (OFCCP) website at
+                - link "www.dol.gov/ofccp" [ref=e513] [cursor=pointer]:
+                  - /url: https://www.dol.gov/ofccp
+                - text: .
+              - strong [ref=e514]: How do you know if you have a disability?
+              - paragraph [ref=e515]:
+                - text: A disability is a condition that substantially limits one or more of your “major life activities.” If you have or have ever had such a condition, you are a person with a disability.
+                - strong [ref=e516]: "Disabilities include, but are not limited to:"
+              - list [ref=e517]:
+                - listitem [ref=e518]: Alcohol or other substance use disorder (not currently using drugs illegally)
+                - listitem [ref=e519]: Autoimmune disorder, for example, lupus, fibromyalgia, rheumatoid arthritis, HIV/AIDS
+                - listitem [ref=e520]: Blind or low vision
+                - listitem [ref=e521]: Cancer (past or present)
+                - listitem [ref=e522]: Cardiovascular or heart disease
+                - listitem [ref=e523]: Celiac disease
+                - listitem [ref=e524]: Cerebral palsy
+                - listitem [ref=e525]: Deaf or serious difficulty hearing
+                - listitem [ref=e526]: Diabetes
+                - listitem [ref=e527]: Disfigurement, for example, disfigurement caused by burns, wounds, accidents, or congenital disorders
+                - listitem [ref=e528]: Epilepsy or other seizure disorder
+                - listitem [ref=e529]: Gastrointestinal disorders, for example, Crohn's Disease, irritable bowel syndrome
+                - listitem [ref=e530]: Intellectual or developmental disability
+                - listitem [ref=e531]: Mental health conditions, for example, depression, bipolar disorder, anxiety disorder, schizophrenia, PTSD
+                - listitem [ref=e532]: Missing limbs or partially missing limbs
+                - listitem [ref=e533]: Mobility impairment, benefiting from the use of a wheelchair, scooter, walker, leg brace(s) and/or other supports
+                - listitem [ref=e534]: Nervous system condition, for example, migraine headaches, Parkinson’s disease, multiple sclerosis (MS)
+                - listitem [ref=e535]: Neurodivergence, for example, attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder, dyslexia, dyspraxia, other learning disabilities
+                - listitem [ref=e536]: Partial or complete paralysis (any cause)
+                - listitem [ref=e537]: Pulmonary or respiratory conditions, for example, tuberculosis, asthma, emphysema
+                - listitem [ref=e538]: Short stature (dwarfism)
+                - listitem [ref=e539]: Traumatic brain injury
+            - generic [ref=e542]:
+              - generic [ref=e543]: Disability Status*
+              - generic [ref=e544]:
+                - log [ref=e546]
+                - generic [ref=e548]:
+                  - generic [ref=e549]:
+                    - generic [ref=e550]: Select...
+                    - combobox "Disability Status" [ref=e552]
+                  - button "Toggle flyout" [ref=e554] [cursor=pointer]:
+                    - img [ref=e555]
+                - textbox
+            - paragraph [ref=e558]: "PUBLIC BURDEN STATEMENT: According to the Paperwork Reduction Act of 1995 no persons are required to respond to a collection of information unless such collection displays a valid OMB control number. This survey should take about 5 minutes to complete."
+          - button "Submit application" [ref=e560] [cursor=pointer]
+  - contentinfo [ref=e561]:
+    - generic [ref=e562]:
+      - paragraph [ref=e563]: Powered by
+      - link "Greenhouse logo" [ref=e564] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e565]

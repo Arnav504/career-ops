@@ -1,0 +1,57 @@
+- generic [active] [ref=e1]:
+  - link "CertiK logo" [ref=e4] [cursor=pointer]:
+    - /url: https://jobs.lever.co/certik
+    - img "CertiK logo" [ref=e5]
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - heading "Senior Data Analyst" [level=2] [ref=e11]
+        - generic [ref=e12]:
+          - generic [ref=e13]: New York, New York
+          - generic [ref=e14]: Operations /
+          - generic [ref=e15]: Full-time /
+          - generic [ref=e16]: On-site
+      - link "apply for this job" [ref=e18] [cursor=pointer]:
+        - /url: https://jobs.lever.co/certik/20ea2502-dd24-40f9-a2e7-59a96d37ec88/apply
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - strong [ref=e22]: About the Company
+        - generic [ref=e23]: Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions including smart contract audits, penetration testing, on-chain monitoring, incident response, and compliance services for some of the largest projects in the digital asset ecosystem.
+        - paragraph [ref=e25]: Today, CertiK supports thousands of enterprise clients and Web3 projects globally, with a distributed international team spanning North America, Asia, and Europe. The company is backed by leading investors including Coatue, Goldman Sachs, Insight Partners, and Sequoia Capital, and has been recognized by organizations such as the World Economic Forum and CB Insights for its contributions to blockchain security innovation.
+        - strong [ref=e28]: About the Role
+        - paragraph [ref=e30]: The primary responsibility of this role is to build/maintain ETL pipelines & process large datasets from APIs/databases/third-party platforms to enable real-time team analytics and automate data preprocessing (cleaning/normalization/validation) for client accounts using rule-based logic/statistical checks to ensure data quality & prepare analysis-ready datasets for modeling/reporting.
+      - generic [ref=e32]:
+        - heading "Responsibilities" [level=3] [ref=e33]
+        - list [ref=e36]:
+          - listitem [ref=e37]: Develop data models to extract/classify/summarize metadata from unstructured documents to forecast market dynamics & support data-driven strategy.
+          - listitem [ref=e38]: Design interactive Tableau dashboards to visualize KPIs/trends/progress & interpret key patterns to support data-driven decisions for stakeholders.
+          - listitem [ref=e39]: Conduct data analysis on large datasets & apply segmentation/clustering/regression/EDA to support client management/market intelligence/pricing strategies.
+          - listitem [ref=e40]: Collaborate with business/product/finance/engineering teams to translate business challenges into data projects (e.g., churn prediction, sales funnel analysis) & provide growth/retention recommendations to leadership.
+      - generic [ref=e43]:
+        - heading "Requirements" [level=3] [ref=e44]
+        - list [ref=e47]:
+          - listitem [ref=e48]: Master of Science in Data Science, Business Analytics, or a related field
+          - listitem [ref=e49]: Minimum 1-year work experience in large-scale data processing/quality management/predictive modeling & working with cloud-based data platforms (Databricks, AWS)/Agile environments using project management tools like Jira/Confluence
+          - listitem [ref=e50]: Expertise in designing interactive dashboards with Tableau
+          - listitem [ref=e51]: Familiar with Scikit-learn/XGBoost/LightGBM/NLP
+          - listitem [ref=e52]: Proficient in Python, SQL (PostgreSQL/MySQL/NoSQL) & ETL tools (Apache Airflow)
+      - generic [ref=e53]:
+        - paragraph [ref=e55]: Target annual salary compensation for this role performed is $110,000 to $125,000. The exact compensation at which this job is filled will be determined by the skills and experience of qualified candidates.
+        - generic [ref=e57]: CertiK is proud to offer medical, vision, and dental insurance, 401(k) plan with company matching, life and accidental death and dismemberment insurance, HSA (with high deductible plan), FSA, and other benefits to all full-time employees, along with flexible paid time off and holidays. CertiK also offers a variable commission program for business development sales roles.
+        - generic [ref=e59]: In compliance with federal law, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required employment eligibility verification form upon hire.
+        - generic [ref=e61]: CertiK is proud to be an equal opportunity employer. We will not discriminate against any applicant or employee on the basis of age, race, color, creed, religion, sex, sexual orientation, gender, gender identity or expression, medical condition, national origin, ancestry, citizenship, marital status or civil partnership/union status, physical or mental disability, pregnancy, childbirth, genetic information, military and veteran status, or any other basis prohibited by applicable federal, state or local law.
+        - generic [ref=e63]: CertiK will consider for employment qualified applicants with criminal histories in a manner consistent with local and federal requirements.
+        - link "https://www.eeoc.gov/sites/default/files/migrated_files/employers/poster_screen_reader_optimized.pdf" [ref=e65] [cursor=pointer]:
+          - /url: https://www.eeoc.gov/sites/default/files/migrated_files/employers/poster_screen_reader_optimized.pdf
+        - generic [ref=e67]: All CertiK employees are expected to actively support diversity on their teams, and in the Company.
+      - generic [ref=e69]: We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.
+      - link "apply for this job" [ref=e71] [cursor=pointer]:
+        - /url: https://jobs.lever.co/certik/20ea2502-dd24-40f9-a2e7-59a96d37ec88/apply
+  - generic [ref=e73]:
+    - paragraph [ref=e74]:
+      - link "CertiK Home Page" [ref=e75] [cursor=pointer]:
+        - /url: http://certik.io
+    - link "Jobs powered by Lever logo" [ref=e76] [cursor=pointer]:
+      - /url: https://www.lever.co/job-seeker-support/
+      - generic [ref=e77]: Jobs powered by
+      - img "Lever logo" [ref=e78]

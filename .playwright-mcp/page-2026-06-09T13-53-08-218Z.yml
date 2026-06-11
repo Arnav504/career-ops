@@ -1,0 +1,168 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Brigit" [ref=e6] [cursor=pointer]:
+        - /url: https://www.hellobrigit.com/
+        - img "Brigit" [ref=e7]
+    - listitem [ref=e8]:
+      - link "Back to Brigit’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: /brigit
+        - img [ref=e10]
+    - listitem
+  - generic [ref=e12]:
+    - heading "Lead Data Analyst, Product" [level=1] [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Location" [level=2] [ref=e18]
+          - paragraph [ref=e19]: New York City (Hybrid)
+        - generic [ref=e20]:
+          - heading "Employment Type" [level=2] [ref=e21]
+          - paragraph [ref=e22]: Full time
+        - generic [ref=e23]:
+          - heading "Location Type" [level=2] [ref=e24]
+          - paragraph [ref=e25]: Hybrid
+        - generic [ref=e26]:
+          - heading "Department" [level=2] [ref=e27]
+          - paragraph [ref=e28]: Data
+      - generic [ref=e29]:
+        - tablist [ref=e30]:
+          - tab "Overview" [selected] [ref=e31] [cursor=pointer]
+          - tab "Application" [ref=e32] [cursor=pointer]
+        - tabpanel "Overview" [ref=e34]:
+          - generic [ref=e35]:
+            - paragraph [ref=e36]: Hi, we're Brigit! A holistic financial health company helping everyday Americans build a brighter financial future. With a business model that is aligned with our customers, we create transparent, fair, and simple financial products that put money back in the hands of our members, help them spend wisely, avoid unfair fees and build their credit quickly. If autonomy, ownership, and having meaningful input at the company you work for is important to you, come join our growing team!
+            - paragraph [ref=e37]
+            - paragraph [ref=e38]: "Brigit is doing innovative and exciting work, but don’t just take our word for it, our work is being recognized by others:"
+            - list [ref=e39]:
+              - listitem [ref=e40]:
+                - paragraph [ref=e41]:
+                  - link "Built In's 2026 Best Midsize Companies to Work For in New York City" [ref=e42] [cursor=pointer]:
+                    - /url: https://builtin.com/awards/new-york-city/2026/best-midsize-places-to-work#brigit
+              - listitem [ref=e43]:
+                - paragraph [ref=e44]:
+                  - link "Built In's 2025 Best Places to Work For In New York City" [ref=e45] [cursor=pointer]:
+                    - /url: https://builtin.com/awards/new-york-city/2025/best-places-to-work#brigit
+              - listitem [ref=e46]:
+                - paragraph [ref=e47]:
+                  - link "Built In’s 2024 & 2025 Best Startups to Work For In the U.S." [ref=e48] [cursor=pointer]:
+                    - /url: https://builtin.com/awards/us/2025/best-startup-places-to-work#brigit
+              - listitem [ref=e49]:
+                - paragraph [ref=e50]:
+                  - link "Built In’s 2023 - 2025 Best Startups to Work For In New York City" [ref=e51] [cursor=pointer]:
+                    - /url: https://builtin.com/awards/new-york-city/2025/best-startup-places-to-work#brigit
+              - listitem [ref=e52]:
+                - paragraph [ref=e53]:
+                  - link "Fast Company’s Most Innovative Companies of 2022" [ref=e54] [cursor=pointer]:
+                    - /url: https://www.fastcompany.com/90724459/most-innovative-companies-personal-finance-2022
+              - listitem [ref=e55]:
+                - paragraph [ref=e56]:
+                  - link "Business Insider’s Most Promising Consumer Startups 2022" [ref=e57] [cursor=pointer]:
+                    - /url: https://www.businessinsider.com/most-promising-consumer-tech-startups-of-2022-8#brigit-a-automated-money-lender-5
+              - listitem [ref=e58]:
+                - paragraph [ref=e59]:
+                  - link "Forbes Fintech 50 2022" [ref=e60] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/isabelcontreras/2022/06/07/the-future-of-personal-finance-fintech-50-2022/?sh=1fbbd36d5235
+            - paragraph [ref=e61]
+            - paragraph [ref=e62]:
+              - strong [ref=e63]: "Role Overview:"
+            - paragraph [ref=e64]: The Membership pod owns our cross-product customer experience. As the Lead Product Analyst embedded with the team, you will have a huge impact. You will help identify opportunities, prioritize initiatives and influence strategy by leveraging your analytics expertise, keen product sense and knack for pattern recognition.
+            - paragraph [ref=e65]: As the Lead Product Analyst, you are also responsible for the technical architecture of our experimentation framework and the integrity of our growth metrics. You will build data models, automation workflows, and statistical tests that drive our product roadmap.
+            - paragraph [ref=e66]
+            - paragraph [ref=e67]:
+              - strong [ref=e68]: "What you'll be doing:"
+            - list [ref=e69]:
+              - listitem [ref=e70]:
+                - paragraph [ref=e71]: Act as a core product thinker within the membership pod. Analyze user journeys to identify friction points and proactively recommend product changes that drive retention and LTV.
+              - listitem [ref=e72]:
+                - paragraph [ref=e73]: Become embedded with the product, design and engineering teams to define key metrics and answer important questions and influence product roadmap.
+              - listitem [ref=e74]:
+                - paragraph [ref=e75]: Conduct analysis and opportunity sizing to find opportunities for improvement and turn the hypothesis into actionable and well-designed experiments (A/B Testing)
+              - listitem [ref=e76]:
+                - paragraph [ref=e77]: Identify KPIs and develop dashboards to monitor the metrics, the progress we’ve made towards our goals and the key levers
+              - listitem [ref=e78]:
+                - paragraph [ref=e79]: Communicate results through written and verbal presentations, influence stakeholders, and be the trusted thought partner for the product, design and engineering
+              - listitem [ref=e80]:
+                - paragraph [ref=e81]: Build and maintain the dbt transformation layer and semantic models to ensure a single source of truth for membership KPIs.
+              - listitem [ref=e82]:
+                - paragraph [ref=e83]: Develop agentic analytics workflows to automate trend detection, anomaly alerting, and standard reporting allowing you to spend more time on deep-dive strategic analysis.
+              - listitem [ref=e84]:
+                - paragraph [ref=e85]: Lend your expertise to help your teammates and coworkers to improve processes and performance.
+            - paragraph [ref=e86]
+            - paragraph [ref=e87]:
+              - strong [ref=e88]: "What you have:"
+            - list [ref=e89]:
+              - listitem [ref=e90]:
+                - paragraph [ref=e91]: Bachelor’s degree in Business, Finance, Economics, Statistics, or equivalent quantitative field
+              - listitem [ref=e92]:
+                - paragraph [ref=e93]: 7 years experience in Business Intelligence, Analytics, Data Science or quantitative analysis related fields.
+              - listitem [ref=e94]:
+                - paragraph [ref=e95]: Experience with SQL and scripting in one or more languages (Python or R) for automation and data manipulation
+              - listitem [ref=e96]:
+                - paragraph [ref=e97]: Ability to synthesize often ambiguous problems into a hypothesis-driven data investigation to weave a story together.
+              - listitem [ref=e98]:
+                - paragraph [ref=e99]: Ability to then present the story employing data visualization to improve stakeholder understanding and steer strategic initiatives.
+              - listitem [ref=e100]:
+                - paragraph [ref=e101]: Ability to communicate qualitative and quantitative results in verbal and written communications for technical, business and executive audiences.
+              - listitem [ref=e102]:
+                - paragraph [ref=e103]: Experience translating user behavior data into specific product improvements
+              - listitem [ref=e104]:
+                - paragraph [ref=e105]: Demonstrated capacity to manage collaborative relationships and assert influence without authority, particularly when working with product managers, design, marketing and engineering teams.
+              - listitem [ref=e106]:
+                - paragraph [ref=e107]: Ability to succeed in a fast-paced and often ambiguous work environment
+              - listitem [ref=e108]:
+                - paragraph [ref=e109]: Ability to thrive in a remote and sometimes ambiguous environment.
+                - paragraph [ref=e110]
+            - paragraph [ref=e111]: The anticipated annual base salary for this position is $155,000 - $170,000. This range does not include any other compensation components or other benefits for which an individual may be eligible (other benefits listed below). The actual base salary offered depends on a variety of factors, which may include as applicable, the qualifications of the individual applicant for the position, years of relevant experience, specific and unique skills, level of education attained, certifications or other professional licenses held, and the location in which the applicant lives and/or from which they will be performing the job.
+            - paragraph [ref=e113]:
+              - strong [ref=e114]: "Our Benefits & Team:"
+            - list [ref=e115]:
+              - listitem [ref=e116]:
+                - paragraph [ref=e117]: Medical, dental, and vision insurance
+              - listitem [ref=e118]:
+                - paragraph [ref=e119]: Flexible PTO Policy
+              - listitem [ref=e120]:
+                - paragraph [ref=e121]: 401k plan
+              - listitem [ref=e122]:
+                - paragraph [ref=e123]: Paid Parental Leave
+              - listitem [ref=e124]:
+                - paragraph [ref=e125]: Physical and mental wellbeing benefits including Wellhub for access to virtual workouts and discounted gym memberships, and Headspace for covered virtual therapy sessions and unlimited on demand health support
+              - listitem [ref=e126]:
+                - paragraph [ref=e127]: Monthly reimbursements to use against wifi and cell phone bills
+              - listitem [ref=e128]:
+                - paragraph [ref=e129]: Annual reimbursement for Learning & Development
+              - listitem [ref=e130]:
+                - paragraph [ref=e131]: Help hard working Americans build a brighter financial future
+              - listitem [ref=e132]:
+                - paragraph [ref=e133]: High-growth company
+              - listitem [ref=e134]:
+                - paragraph [ref=e135]: A dynamic, flexible and collaborative start-up work environment with a highly talented team
+            - paragraph [ref=e136]: Brigit is committed to providing equal employment opportunities for all applicants and employees without regard to race, religion, color, sex, pregnancy (including breast feeding and related medical conditions), national origin, citizenship status, uniform service member status, age, genetic information, disability, or any other protected status in accordance with all applicable federal, state and local laws. We are proud to be an equal opportunity workplace.
+            - paragraph [ref=e137]
+            - paragraph [ref=e138]: If you require reasonable accommodation in completing an application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please email accommodations@hellobrigit.com.
+            - paragraph [ref=e139]
+            - paragraph [ref=e140]: "Disclosures:"
+            - list [ref=e141]:
+              - listitem [ref=e142]:
+                - paragraph [ref=e143]:
+                  - text: For information on our data privacy policies, see the
+                  - link "Brigit California Personnel Privacy Policy" [ref=e144] [cursor=pointer]:
+                    - /url: https://www.hellobrigit.com/careers/personnel-privacy-policy
+                  - text: .
+              - listitem [ref=e145]:
+                - paragraph [ref=e146]: Brigit uses E-Verify for employment authorization. See the E-Verify and Department of Justice websites for more details.
+          - link "Apply for this Job" [ref=e147] [cursor=pointer]:
+            - /url: /brigit/d5b9418c-023d-47c5-aebb-154686b11c9d/application
+            - button "Apply for this Job" [ref=e148]
+  - contentinfo [ref=e149]:
+    - link "Learn more about Ashby" [ref=e150] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e151]: Powered by
+      - img "Ashby" [ref=e152]
+    - paragraph [ref=e158]:
+      - link "Privacy Policy" [ref=e159] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e160] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e161] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

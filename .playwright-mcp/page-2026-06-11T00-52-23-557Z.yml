@@ -1,0 +1,76 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - heading "Current openings at Rhymetec" [level=1] [ref=e4]
+      - generic [ref=e6]:
+        - img [ref=e7]
+        - generic [ref=e9]:
+          - paragraph [ref=e10]: Create a Job Alert
+          - paragraph [ref=e11]: Level-up your career by having opportunities at Rhymetec sent directly to your inbox.
+          - link "Create alert" [ref=e12] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=rhymetec&source=job_alert_board
+      - generic [ref=e13]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Search
+          - textbox "Search" [ref=e18]
+        - generic [ref=e19]:
+          - heading "6 jobs" [level=2] [ref=e20]
+          - generic [ref=e21]:
+            - generic [ref=e22]:
+              - heading "Sales" [level=3] [ref=e23]
+              - table [ref=e25]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e26]:
+                      - paragraph [ref=e27]: Job
+                - rowgroup [ref=e28]:
+                  - row "Business Development Representative London, England, United Kingdom" [ref=e29]:
+                    - cell "Business Development Representative London, England, United Kingdom" [ref=e30]:
+                      - link "Business Development Representative London, England, United Kingdom" [ref=e31] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/rhymetec/jobs/4806054008
+                        - paragraph [ref=e32]: Business Development Representative
+                        - paragraph [ref=e33]: London, England, United Kingdom
+                  - row "Customer Success Manager New York, United States" [ref=e34]:
+                    - cell "Customer Success Manager New York, United States" [ref=e35]:
+                      - link "Customer Success Manager New York, United States" [ref=e36] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/rhymetec/jobs/5231478008
+                        - paragraph [ref=e37]: Customer Success Manager
+                        - paragraph [ref=e38]: New York, United States
+            - generic [ref=e39]:
+              - heading "Security" [level=3] [ref=e40]
+              - table [ref=e42]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e43]:
+                      - paragraph [ref=e44]: Job
+                - rowgroup [ref=e45]:
+                  - row "Administrative Assistant New York City, New York, United States" [ref=e46]:
+                    - cell "Administrative Assistant New York City, New York, United States" [ref=e47]:
+                      - link "Administrative Assistant New York City, New York, United States" [ref=e48] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/rhymetec/jobs/4949621008
+                        - paragraph [ref=e49]: Administrative Assistant
+                        - paragraph [ref=e50]: New York City, New York, United States
+                  - row "Cyber Security Analyst New York City, New York, United States" [ref=e51]:
+                    - cell "Cyber Security Analyst New York City, New York, United States" [ref=e52]:
+                      - link "Cyber Security Analyst New York City, New York, United States" [ref=e53] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/rhymetec/jobs/4250554008
+                        - paragraph [ref=e54]: Cyber Security Analyst
+                        - paragraph [ref=e55]: New York City, New York, United States
+                  - row "Federal Cyber Security Analyst New York City, New York, United States" [ref=e56]:
+                    - cell "Federal Cyber Security Analyst New York City, New York, United States" [ref=e57]:
+                      - link "Federal Cyber Security Analyst New York City, New York, United States" [ref=e58] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/rhymetec/jobs/5240464008
+                        - paragraph [ref=e59]: Federal Cyber Security Analyst
+                        - paragraph [ref=e60]: New York City, New York, United States
+                  - row "Security Program Manager New York City, New York, United States" [ref=e61]:
+                    - cell "Security Program Manager New York City, New York, United States" [ref=e62]:
+                      - link "Security Program Manager New York City, New York, United States" [ref=e63] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/rhymetec/jobs/4135459008
+                        - paragraph [ref=e64]: Security Program Manager
+                        - paragraph [ref=e65]: New York City, New York, United States
+  - contentinfo [ref=e66]:
+    - generic [ref=e67]:
+      - paragraph [ref=e68]: Powered by
+      - link "Greenhouse logo" [ref=e69] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e70]

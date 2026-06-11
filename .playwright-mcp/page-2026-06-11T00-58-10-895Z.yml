@@ -1,0 +1,150 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Rogo" [ref=e6] [cursor=pointer]:
+        - /url: https://rogodata.com/
+        - img "Rogo" [ref=e7]
+    - listitem [ref=e8]:
+      - link "Back to Rogo’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: /rogo
+        - img [ref=e10]
+    - listitem
+  - generic [ref=e12]:
+    - heading "GRC Analyst" [level=1] [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Location" [level=2] [ref=e18]
+          - paragraph [ref=e19]: New York City
+        - generic [ref=e20]:
+          - heading "Employment Type" [level=2] [ref=e21]
+          - paragraph [ref=e22]: Full time
+        - generic [ref=e23]:
+          - heading "Location Type" [level=2] [ref=e24]
+          - paragraph [ref=e25]: On-site
+        - generic [ref=e26]:
+          - heading "Department" [level=2] [ref=e27]
+          - paragraph [ref=e28]: Security
+      - generic [ref=e29]:
+        - tablist [ref=e30]:
+          - tab "Overview" [selected] [ref=e31] [cursor=pointer]
+          - tab "Application" [ref=e32] [cursor=pointer]
+        - tabpanel "Overview" [ref=e34]:
+          - generic [ref=e35]:
+            - paragraph [ref=e36]:
+              - strong [ref=e37]: Why Rogo
+            - paragraph [ref=e38]: Our mission is to transform global finance by empowering professionals at the world's top investment banks, private equity funds, and investment firms with AI that delivers unparalleled speed, accuracy, and insight. We're not just improving financial workflows; we're redefining them.
+            - paragraph [ref=e39]: This is a unique opportunity to join a generational company driving transformation in one of the most important industries in the world. . With a rapidly growing, global client base, proven product-market fit, and backing from world-class investors, we are scaling quickly and defining a new category of enterprise AI.
+            - paragraph [ref=e40]: Our team is sharp, motivated, and deeply committed to Rogo’s mission. We take ownership of complex problems and stay relentlessly focused on our users. If you thrive in a fast-paced environment, demand excellence, and want to help build the future of finance, we invite you to join us.
+            - heading "The Role" [level=2] [ref=e41]:
+              - strong [ref=e42]: The Role
+            - paragraph [ref=e43]: Rogo is hiring a GRC Analyst to support our customer trust, security assurance, and compliance programs as we scale globally. This role plays a critical part in how Rogo communicates its security and privacy posture to customers, partners, and internal stakeholders.
+            - paragraph [ref=e44]: You will work closely with security, engineering, legal, and go-to-market teams to ensure Rogo’s controls, risk posture, and security practices are clearly understood and accurately represented. This is a hands-on role requiring strong written communication, technical curiosity, and continuous improvement across frameworks relevant to the UK, EU, US, and beyond.
+            - heading "What You Will Own" [level=2] [ref=e45]:
+              - strong [ref=e46]: What You Will Own
+            - list [ref=e47]:
+              - listitem [ref=e48]:
+                - paragraph [ref=e49]: Support Rogo’s customer trust and security assurance processes, including responding to customer security inquiries and risk assessments.
+              - listitem [ref=e50]:
+                - paragraph [ref=e51]: Serve as a key point of contact for customer security reviews, partnering with internal teams to provide accurate, consistent, and timely responses.
+              - listitem [ref=e52]:
+                - paragraph [ref=e53]: Maintain and improve Rogo’s security documentation and response materials, ensuring alignment with current systems and controls.
+              - listitem [ref=e54]:
+                - paragraph [ref=e55]: Collaborate with security and engineering teams to understand and articulate technical controls in a customer-facing context.
+              - listitem [ref=e56]:
+                - paragraph [ref=e57]: Support compliance initiatives across frameworks such as SOC 2, ISO 27001, ISO 42001, EU AI Act, UK Cyber Essentials, and GDPR, including evidence collection and audit readiness.
+              - listitem [ref=e58]:
+                - paragraph [ref=e59]: Identify common themes and gaps surfaced through customer inquiries and contribute to continuous improvement of security and compliance practices.
+              - listitem [ref=e60]:
+                - paragraph [ref=e61]: Help streamline and scale trust-related workflows as customer volume and enterprise requirements grow.
+            - heading "What You Will Need" [level=2] [ref=e62]:
+              - strong [ref=e63]: What You Will Need
+            - list [ref=e64]:
+              - listitem [ref=e65]:
+                - paragraph [ref=e66]: Experience supporting customer-facing security, compliance, or trust functions at a SaaS or cloud-native company.
+              - listitem [ref=e67]:
+                - paragraph [ref=e68]: Experience translating technical security concepts into clear, concise written responses.
+              - listitem [ref=e69]:
+                - paragraph [ref=e70]: An understanding of common enterprise security expectations across areas such as cloud infrastructure, access control, data protection, and incident response.
+              - listitem [ref=e71]:
+                - paragraph [ref=e72]: Strong attention to detail and the ability to manage multiple parallel requests without sacrificing quality.
+              - listitem [ref=e73]:
+                - paragraph [ref=e74]: Clear communication skills with both technical and non-technical stakeholders.
+              - listitem [ref=e75]:
+                - paragraph [ref=e76]: Sound judgment when handling sensitive or ambiguous security questions.
+              - listitem [ref=e77]:
+                - paragraph [ref=e78]: Interest in operating at the intersection of security, compliance, and customer engagement.
+            - paragraph [ref=e79]:
+              - strong [ref=e80]: "Bonus:"
+            - list [ref=e81]:
+              - listitem [ref=e82]:
+                - paragraph [ref=e83]: Experience working with security questionnaires, audits, or third-party risk assessments.
+              - listitem [ref=e84]:
+                - paragraph [ref=e85]: Exposure to cloud security concepts (AWS/GCP, Kubernetes, IAM).
+              - listitem [ref=e86]:
+                - paragraph [ref=e87]: Experience improving or scaling trust, GRC, or compliance processes in growing organizations.
+              - listitem [ref=e88]:
+                - paragraph [ref=e89]: Prior experience supporting enterprise customers.
+              - listitem [ref=e90]:
+                - paragraph [ref=e91]: Comfort engaging with financial services customers on security, risk, and compliance topics.
+            - heading "Who You Are" [level=2] [ref=e92]:
+              - strong [ref=e93]: Who You Are
+            - list [ref=e94]:
+              - listitem [ref=e95]:
+                - paragraph [ref=e96]:
+                  - strong [ref=e97]: You thrive in fast-paced environments.
+                  - text: You are high-intensity and care a lot about what you do, and you're ecstatic to work at a startup.
+              - listitem [ref=e98]:
+                - paragraph [ref=e99]:
+                  - strong [ref=e100]: You are ambitious.
+                  - text: You have fun solving problems that others think are impossible.
+              - listitem [ref=e101]:
+                - paragraph [ref=e102]:
+                  - strong [ref=e103]: You are curious.
+                  - text: You find joy in learning about AI, technology, and finance.
+              - listitem [ref=e104]:
+                - paragraph [ref=e105]:
+                  - strong [ref=e106]: You are an owner.
+                  - text: You are autonomous, self-directed, and comfortable working with ambiguity.
+              - listitem [ref=e107]:
+                - paragraph [ref=e108]:
+                  - strong [ref=e109]: You are collaborative, organized, thoughtful, and kind
+                  - text: .
+            - heading "Why Join Rogo?" [level=2] [ref=e110]:
+              - strong [ref=e111]: Why Join Rogo?
+            - list [ref=e112]:
+              - listitem [ref=e113]:
+                - paragraph [ref=e114]:
+                  - strong [ref=e115]: "Up and to the right:"
+                  - text: Rogo has strong product adoption with the world's leading financial institutions, and we are still early. The upside is enormous.
+              - listitem [ref=e116]:
+                - paragraph [ref=e117]:
+                  - strong [ref=e118]: "Extraordinary team:"
+                  - text: we take talent density seriously. You'll do the best work of your career alongside some of the sharpest people in AI and finance.
+              - listitem [ref=e119]:
+                - paragraph [ref=e120]:
+                  - strong [ref=e121]: "A one-of-one problem:"
+                  - text: bringing AI to the core of how Wall Street works is one of the most ambitious, technically demanding, and consequential problems today. There is nowhere else you can work on it at this scale.
+              - listitem [ref=e122]:
+                - paragraph [ref=e123]:
+                  - strong [ref=e124]: Real ownership
+                  - text: ": You'll own real surface area and watch the world's most sophisticated users rely on your work."
+              - listitem [ref=e125]:
+                - paragraph [ref=e126]:
+                  - strong [ref=e127]: "Always at the frontier:"
+                  - text: we work at the edge of what the best models can do and turn it into products people trust. If you're obsessed with AI, this is where it's happening.
+          - link "Apply for this Job" [ref=e128] [cursor=pointer]:
+            - /url: /rogo/5c6f6e86-fa24-4011-8928-5fb8244e39d7/application
+            - button "Apply for this Job" [ref=e129]
+  - contentinfo [ref=e130]:
+    - link "Learn more about Ashby" [ref=e131] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e132]: Powered by
+      - img "Ashby" [ref=e133]
+    - paragraph [ref=e139]:
+      - link "Privacy Policy" [ref=e140] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e141] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e142] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

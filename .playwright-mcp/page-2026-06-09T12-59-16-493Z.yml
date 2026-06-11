@@ -1,0 +1,195 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img [ref=e6]
+    - paragraph [ref=e8]: The job you are looking for is no longer open.
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - heading "Current openings at Jencap" [level=1] [ref=e11]
+      - generic [ref=e13]:
+        - img [ref=e14]
+        - generic [ref=e16]:
+          - paragraph [ref=e17]: Create a Job Alert
+          - paragraph [ref=e18]: Level-up your career by having opportunities at Jencap sent directly to your inbox.
+          - link "Create alert" [ref=e19] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=jencapinc&source=job_alert_board
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e23]:
+            - generic [ref=e24]: Search
+            - textbox "Search" [ref=e25]
+          - generic [ref=e27]:
+            - generic [ref=e28]: Department
+            - generic [ref=e29]:
+              - log [ref=e31]
+              - generic [ref=e33]:
+                - generic [ref=e34]:
+                  - generic [ref=e35]: Select...
+                  - combobox "Department" [ref=e37]
+                - button "Toggle flyout" [ref=e39] [cursor=pointer]:
+                  - img [ref=e40]
+        - generic [ref=e42]:
+          - heading "18 jobs" [level=2] [ref=e43]
+          - generic [ref=e44]:
+            - generic [ref=e45]:
+              - paragraph [ref=e47]: Jencap
+              - heading "HRMP" [level=3] [ref=e48]
+              - table [ref=e50]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e51]:
+                      - paragraph [ref=e52]: Job
+                - rowgroup [ref=e53]:
+                  - row "Senior Underwriter - Medical Stop Loss Avon, CT; Houston, TX; Phoenix, AZ" [ref=e54]:
+                    - cell "Senior Underwriter - Medical Stop Loss Avon, CT; Houston, TX; Phoenix, AZ" [ref=e55]:
+                      - link "Senior Underwriter - Medical Stop Loss Avon, CT; Houston, TX; Phoenix, AZ" [ref=e56] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5130492007
+                        - paragraph [ref=e57]: Senior Underwriter - Medical Stop Loss
+                        - paragraph [ref=e58]: Avon, CT; Houston, TX; Phoenix, AZ
+            - generic [ref=e59]:
+              - paragraph [ref=e61]: Jencap
+              - heading "Jencap Insurance Services" [level=3] [ref=e62]
+              - table [ref=e64]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e65]:
+                      - paragraph [ref=e66]: Job
+                - rowgroup [ref=e67]:
+                  - row "Associate Underwriter Atlanta, GA" [ref=e68]:
+                    - cell "Associate Underwriter Atlanta, GA" [ref=e69]:
+                      - link "Associate Underwriter Atlanta, GA" [ref=e70] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5084613007
+                        - paragraph [ref=e71]: Associate Underwriter
+                        - paragraph [ref=e72]: Atlanta, GA
+                  - row "New Business Underwriter - P&C Binding, Houston Houston, TX" [ref=e73]:
+                    - cell "New Business Underwriter - P&C Binding, Houston Houston, TX" [ref=e74]:
+                      - link "New Business Underwriter - P&C Binding, Houston Houston, TX" [ref=e75] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/4466090007
+                        - paragraph [ref=e76]: New Business Underwriter - P&C Binding, Houston
+                        - paragraph [ref=e77]: Houston, TX
+                  - row "Renewal Underwriter Springfield, MO" [ref=e78]:
+                    - cell "Renewal Underwriter Springfield, MO" [ref=e79]:
+                      - link "Renewal Underwriter Springfield, MO" [ref=e80] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/4752128007
+                        - paragraph [ref=e81]: Renewal Underwriter
+                        - paragraph [ref=e82]: Springfield, MO
+                  - row "Renewal Underwriter, P&C Binding-Hybrid Houston, TX" [ref=e83]:
+                    - cell "Renewal Underwriter, P&C Binding-Hybrid Houston, TX" [ref=e84]:
+                      - link "Renewal Underwriter, P&C Binding-Hybrid Houston, TX" [ref=e85] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5094993007
+                        - paragraph [ref=e86]: Renewal Underwriter, P&C Binding-Hybrid
+                        - paragraph [ref=e87]: Houston, TX
+            - generic [ref=e88]:
+              - paragraph [ref=e90]: Jencap
+              - heading "Jencap Partners" [level=3] [ref=e91]
+              - table [ref=e93]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e94]:
+                      - paragraph [ref=e95]: Job
+                - rowgroup [ref=e96]:
+                  - row "Staff Accountant - GL Worcester, MA" [ref=e97]:
+                    - cell "Staff Accountant - GL Worcester, MA" [ref=e98]:
+                      - link "Staff Accountant - GL Worcester, MA" [ref=e99] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5134518007
+                        - paragraph [ref=e100]: Staff Accountant - GL
+                        - paragraph [ref=e101]: Worcester, MA
+                  - row "Talent Acquisition Associate - Jr. Recruiter - Commercial Insurance Industry Atlanta, GA; Red Bank, NJ; REMOTE" [ref=e102]:
+                    - cell "Talent Acquisition Associate - Jr. Recruiter - Commercial Insurance Industry Atlanta, GA; Red Bank, NJ; REMOTE" [ref=e103]:
+                      - link "Talent Acquisition Associate - Jr. Recruiter - Commercial Insurance Industry Atlanta, GA; Red Bank, NJ; REMOTE" [ref=e104] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5131428007
+                        - paragraph [ref=e105]: Talent Acquisition Associate - Jr. Recruiter - Commercial Insurance Industry
+                        - paragraph [ref=e106]: Atlanta, GA; Red Bank, NJ; REMOTE
+                  - row "Talent Acquisition Sourcing & Candidate Experience – Insurance/Brokerage Industry New REMOTE" [ref=e107]:
+                    - cell "Talent Acquisition Sourcing & Candidate Experience – Insurance/Brokerage Industry New REMOTE" [ref=e108]:
+                      - link "Talent Acquisition Sourcing & Candidate Experience – Insurance/Brokerage Industry New REMOTE" [ref=e109] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5157869007
+                        - paragraph [ref=e110]:
+                          - text: Talent Acquisition Sourcing & Candidate Experience – Insurance/Brokerage Industry
+                          - generic [ref=e112]: New
+                        - paragraph [ref=e113]: REMOTE
+            - generic [ref=e114]:
+              - paragraph [ref=e116]: Jencap
+              - heading "Jencap Specialty Insurance Services" [level=3] [ref=e117]
+              - table [ref=e119]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e120]:
+                      - paragraph [ref=e121]: Job
+                - rowgroup [ref=e122]:
+                  - row "Associate Underwriter - Commercial Lines Red Bank, NJ" [ref=e123]:
+                    - cell "Associate Underwriter - Commercial Lines Red Bank, NJ" [ref=e124]:
+                      - link "Associate Underwriter - Commercial Lines Red Bank, NJ" [ref=e125] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5102688007
+                        - paragraph [ref=e126]: Associate Underwriter - Commercial Lines
+                        - paragraph [ref=e127]: Red Bank, NJ
+                  - row "Claims Assistant-Red Bank, NJ Red Bank, NJ" [ref=e128]:
+                    - cell "Claims Assistant-Red Bank, NJ Red Bank, NJ" [ref=e129]:
+                      - link "Claims Assistant-Red Bank, NJ Red Bank, NJ" [ref=e130] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5102894007
+                        - paragraph [ref=e131]: Claims Assistant-Red Bank, NJ
+                        - paragraph [ref=e132]: Red Bank, NJ
+                  - row "Program Underwriter-Construction New Red Bank, NJ" [ref=e133]:
+                    - cell "Program Underwriter-Construction New Red Bank, NJ" [ref=e134]:
+                      - link "Program Underwriter-Construction New Red Bank, NJ" [ref=e135] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5102724007
+                        - paragraph [ref=e136]:
+                          - text: Program Underwriter-Construction
+                          - generic [ref=e138]: New
+                        - paragraph [ref=e139]: Red Bank, NJ
+                  - row "Sr Associate Broker Atlanta, GA; New York, NY" [ref=e140]:
+                    - cell "Sr Associate Broker Atlanta, GA; New York, NY" [ref=e141]:
+                      - link "Sr Associate Broker Atlanta, GA; New York, NY" [ref=e142] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5039173007
+                        - paragraph [ref=e143]: Sr Associate Broker
+                        - paragraph [ref=e144]: Atlanta, GA; New York, NY
+                  - row "Sr Associate Broker Atlanta, GA" [ref=e145]:
+                    - cell "Sr Associate Broker Atlanta, GA" [ref=e146]:
+                      - link "Sr Associate Broker Atlanta, GA" [ref=e147] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5042696007
+                        - paragraph [ref=e148]: Sr Associate Broker
+                        - paragraph [ref=e149]: Atlanta, GA
+                  - row "Technical Assistant - Commercial Lines Red Bank, NJ" [ref=e150]:
+                    - cell "Technical Assistant - Commercial Lines Red Bank, NJ" [ref=e151]:
+                      - link "Technical Assistant - Commercial Lines Red Bank, NJ" [ref=e152] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5102715007
+                        - paragraph [ref=e153]: Technical Assistant - Commercial Lines
+                        - paragraph [ref=e154]: Red Bank, NJ
+                  - row "Underwriting Assistant - Binding & Programs Red Bank, NJ" [ref=e155]:
+                    - cell "Underwriting Assistant - Binding & Programs Red Bank, NJ" [ref=e156]:
+                      - link "Underwriting Assistant - Binding & Programs Red Bank, NJ" [ref=e157] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5102694007
+                        - paragraph [ref=e158]: Underwriting Assistant - Binding & Programs
+                        - paragraph [ref=e159]: Red Bank, NJ
+                  - row "Underwriting Operations Assistant (Commercial Insurance Programs) Red Bank, NJ" [ref=e160]:
+                    - cell "Underwriting Operations Assistant (Commercial Insurance Programs) Red Bank, NJ" [ref=e161]:
+                      - link "Underwriting Operations Assistant (Commercial Insurance Programs) Red Bank, NJ" [ref=e162] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5102758007
+                        - paragraph [ref=e163]: Underwriting Operations Assistant (Commercial Insurance Programs)
+                        - paragraph [ref=e164]: Red Bank, NJ
+            - generic [ref=e165]:
+              - paragraph [ref=e167]: Jencap
+              - heading "MiniCo" [level=3] [ref=e168]
+              - table [ref=e170]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e171]:
+                      - paragraph [ref=e172]: Job
+                - rowgroup [ref=e173]:
+                  - row "Commercial Property Claims Adjuster Phoenix, AZ" [ref=e174]:
+                    - cell "Commercial Property Claims Adjuster Phoenix, AZ" [ref=e175]:
+                      - link "Commercial Property Claims Adjuster Phoenix, AZ" [ref=e176] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5134219007
+                        - paragraph [ref=e177]: Commercial Property Claims Adjuster
+                        - paragraph [ref=e178]: Phoenix, AZ
+                  - row "Underwriting Assistant - Commercial Programs Bothell, WA" [ref=e179]:
+                    - cell "Underwriting Assistant - Commercial Programs Bothell, WA" [ref=e180]:
+                      - link "Underwriting Assistant - Commercial Programs Bothell, WA" [ref=e181] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jencapinc/jobs/5142449007
+                        - paragraph [ref=e182]: Underwriting Assistant - Commercial Programs
+                        - paragraph [ref=e183]: Bothell, WA
+  - contentinfo [ref=e184]:
+    - generic [ref=e185]:
+      - paragraph [ref=e186]: Powered by
+      - link "Greenhouse logo" [ref=e187] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e188]

@@ -1,0 +1,617 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - img "The New York Times Logo" [ref=e5]
+      - heading "Current openings at The New York Times" [level=1] [ref=e6]
+      - generic [ref=e10]:
+        - paragraph [ref=e11]:
+          - strong [ref=e12]: At The Times, our mission is to seek the truth and help people understand the world. Having a diverse staff with a broad range of backgrounds and experiences is vital to ensuring we cover the world fully and fairly and offering products that have a wide appeal.
+        - paragraph [ref=e13]:
+          - strong [ref=e14]: Our vision is to become the essential subscription for every curious person seeking to understand and engage with the world. This work is supported by our journalists and a range of dedicated individuals, from data scientists to marketers, designers, engineers and more.
+        - paragraph [ref=e15]:
+          - strong [ref=e16]: Our cutting-edge journalism reaches 150 million readers each month, and is produced by journalists reporting on the ground from more than 170 countries.
+        - paragraph [ref=e17]:
+          - strong [ref=e18]: If you find our mission and vision inspiring, we invite you to apply for any of our open positions. And if you are a current Times employee, please apply on our internal job board.
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e22]:
+            - generic [ref=e23]: Search
+            - textbox "Search" [ref=e24]
+          - generic [ref=e26]:
+            - generic [ref=e27]: Department
+            - generic [ref=e28]:
+              - log [ref=e30]
+              - generic [ref=e32]:
+                - generic [ref=e33]:
+                  - generic [ref=e34]: Select...
+                  - combobox "Department" [ref=e36]
+                - button "Toggle flyout" [ref=e38] [cursor=pointer]:
+                  - img [ref=e39]
+          - generic [ref=e42]:
+            - generic [ref=e43]: Office
+            - generic [ref=e44]:
+              - log [ref=e46]
+              - generic [ref=e48]:
+                - generic [ref=e49]:
+                  - generic [ref=e50]: Select...
+                  - combobox "Office" [ref=e52]
+                - button "Toggle flyout" [ref=e54] [cursor=pointer]:
+                  - img [ref=e55]
+        - generic [ref=e57]:
+          - heading "163 jobs" [level=2] [ref=e58]
+          - generic [ref=e59]:
+            - generic [ref=e60]:
+              - paragraph [ref=e62]: Administrative Services
+              - heading "Administrative Support" [level=3] [ref=e63]
+              - table [ref=e65]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e66]:
+                      - paragraph [ref=e67]: Job
+                - rowgroup [ref=e68]:
+                  - row "Chief of Staff, Opinion New York, NY" [ref=e69]:
+                    - cell "Chief of Staff, Opinion New York, NY" [ref=e70]:
+                      - link "Chief of Staff, Opinion New York, NY" [ref=e71] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4696536005
+                        - paragraph [ref=e72]: Chief of Staff, Opinion
+                        - paragraph [ref=e73]: New York, NY
+                  - row "Executive Assistant New York, NY" [ref=e74]:
+                    - cell "Executive Assistant New York, NY" [ref=e75]:
+                      - link "Executive Assistant New York, NY" [ref=e76] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4693210005
+                        - paragraph [ref=e77]: Executive Assistant
+                        - paragraph [ref=e78]: New York, NY
+                  - row "Executive Assistant to Chief Executive Officer New York, NY" [ref=e79]:
+                    - cell "Executive Assistant to Chief Executive Officer New York, NY" [ref=e80]:
+                      - link "Executive Assistant to Chief Executive Officer New York, NY" [ref=e81] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4635338005
+                        - paragraph [ref=e82]: Executive Assistant to Chief Executive Officer
+                        - paragraph [ref=e83]: New York, NY
+                  - row "Executive Assistant, Visuals New York, NY" [ref=e84]:
+                    - cell "Executive Assistant, Visuals New York, NY" [ref=e85]:
+                      - link "Executive Assistant, Visuals New York, NY" [ref=e86] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4692996005
+                        - paragraph [ref=e87]: Executive Assistant, Visuals
+                        - paragraph [ref=e88]: New York, NY
+                  - row "Newsroom Operations Manager - National New York, NY" [ref=e89]:
+                    - cell "Newsroom Operations Manager - National New York, NY" [ref=e90]:
+                      - link "Newsroom Operations Manager - National New York, NY" [ref=e91] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4688866005
+                        - paragraph [ref=e92]: Newsroom Operations Manager - National
+                        - paragraph [ref=e93]: New York, NY
+            - generic [ref=e94]:
+              - paragraph [ref=e96]: Advertising and Sales
+              - heading "Direct Sales" [level=3] [ref=e97]
+              - table [ref=e99]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e100]:
+                      - paragraph [ref=e101]: Job
+                - rowgroup [ref=e102]:
+                  - row "Head of Industry, Entertainment & Culture New York, NY" [ref=e103]:
+                    - cell "Head of Industry, Entertainment & Culture New York, NY" [ref=e104]:
+                      - link "Head of Industry, Entertainment & Culture New York, NY" [ref=e105] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4671665005
+                        - paragraph [ref=e106]: Head of Industry, Entertainment & Culture
+                        - paragraph [ref=e107]: New York, NY
+            - generic [ref=e108]:
+              - paragraph [ref=e110]: Advertising and Sales
+              - heading "Non Direct Sales" [level=3] [ref=e111]
+              - table [ref=e113]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e114]:
+                      - paragraph [ref=e115]: Job
+                - rowgroup [ref=e116]:
+                  - row "Senior Director, Programmatic Strategy & Operations New York, NY" [ref=e117]:
+                    - cell "Senior Director, Programmatic Strategy & Operations New York, NY" [ref=e118]:
+                      - link "Senior Director, Programmatic Strategy & Operations New York, NY" [ref=e119] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4701865005
+                        - paragraph [ref=e120]: Senior Director, Programmatic Strategy & Operations
+                        - paragraph [ref=e121]: New York, NY
+            - generic [ref=e122]:
+              - paragraph [ref=e124]: Advertising and Sales
+              - heading "Sales and Account Management" [level=3] [ref=e125]
+              - table [ref=e127]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e128]:
+                      - paragraph [ref=e129]: Job
+                - rowgroup [ref=e130]:
+                  - row "Part-Time Sales Associate (Outbound) – The Times Center Remote - USA" [ref=e131]:
+                    - cell "Part-Time Sales Associate (Outbound) – The Times Center Remote - USA" [ref=e132]:
+                      - link "Part-Time Sales Associate (Outbound) – The Times Center Remote - USA" [ref=e133] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4690251005
+                        - paragraph [ref=e134]: Part-Time Sales Associate (Outbound) – The Times Center
+                        - paragraph [ref=e135]: Remote - USA
+            - generic [ref=e136]:
+              - paragraph [ref=e138]: Communications
+              - heading "Corporate Communications" [level=3] [ref=e139]
+              - table [ref=e141]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e142]:
+                      - paragraph [ref=e143]: Job
+                - rowgroup [ref=e144]:
+                  - row "Associate Manager, Supplier Operations NYT Wirecutter (Temporary) New York, NY" [ref=e145]:
+                    - cell "Associate Manager, Supplier Operations NYT Wirecutter (Temporary) New York, NY" [ref=e146]:
+                      - link "Associate Manager, Supplier Operations NYT Wirecutter (Temporary) New York, NY" [ref=e147] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4699935005
+                        - paragraph [ref=e148]: Associate Manager, Supplier Operations NYT Wirecutter (Temporary)
+                        - paragraph [ref=e149]: New York, NY
+                  - row "Director, Digital Media & Communications Los Angeles, CA; New York, NY; San Francisco, CA" [ref=e150]:
+                    - cell "Director, Digital Media & Communications Los Angeles, CA; New York, NY; San Francisco, CA" [ref=e151]:
+                      - link "Director, Digital Media & Communications Los Angeles, CA; New York, NY; San Francisco, CA" [ref=e152] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4695088005
+                        - paragraph [ref=e153]: Director, Digital Media & Communications
+                        - paragraph [ref=e154]: Los Angeles, CA; New York, NY; San Francisco, CA
+                  - row "Senior Manager, External Communications, Business (Temporary) New York, NY" [ref=e155]:
+                    - cell "Senior Manager, External Communications, Business (Temporary) New York, NY" [ref=e156]:
+                      - link "Senior Manager, External Communications, Business (Temporary) New York, NY" [ref=e157] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4701950005
+                        - paragraph [ref=e158]: Senior Manager, External Communications, Business (Temporary)
+                        - paragraph [ref=e159]: New York, NY
+            - generic [ref=e160]:
+              - paragraph [ref=e162]: Communications
+              - heading "Internal Communication" [level=3] [ref=e163]
+              - table [ref=e165]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e166]:
+                      - paragraph [ref=e167]: Job
+                - rowgroup [ref=e168]:
+                  - row "Director, Communications Content & Creative Operations New New York, NY" [ref=e169]:
+                    - cell "Director, Communications Content & Creative Operations New New York, NY" [ref=e170]:
+                      - link "Director, Communications Content & Creative Operations New New York, NY" [ref=e171] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4702399005
+                        - paragraph [ref=e172]:
+                          - text: Director, Communications Content & Creative Operations
+                          - generic [ref=e174]: New
+                        - paragraph [ref=e175]: New York, NY
+            - generic [ref=e176]:
+              - paragraph [ref=e178]: Creative
+              - heading "Creative Generalist" [level=3] [ref=e179]
+              - table [ref=e181]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e182]:
+                      - paragraph [ref=e183]: Job
+                - rowgroup [ref=e184]:
+                  - row "Associate Creative Director, Earned Marketing (Temporary) New York, NY" [ref=e185]:
+                    - cell "Associate Creative Director, Earned Marketing (Temporary) New York, NY" [ref=e186]:
+                      - link "Associate Creative Director, Earned Marketing (Temporary) New York, NY" [ref=e187] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4695192005
+                        - paragraph [ref=e188]: Associate Creative Director, Earned Marketing (Temporary)
+                        - paragraph [ref=e189]: New York, NY
+                  - row "Managing Director, Writing, Marketing New York, NY" [ref=e190]:
+                    - cell "Managing Director, Writing, Marketing New York, NY" [ref=e191]:
+                      - link "Managing Director, Writing, Marketing New York, NY" [ref=e192] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4634992005
+                        - paragraph [ref=e193]: Managing Director, Writing, Marketing
+                        - paragraph [ref=e194]: New York, NY
+                  - row "Senior Strategist New York, NY" [ref=e195]:
+                    - cell "Senior Strategist New York, NY" [ref=e196]:
+                      - link "Senior Strategist New York, NY" [ref=e197] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4696968005
+                        - paragraph [ref=e198]: Senior Strategist
+                        - paragraph [ref=e199]: New York, NY
+            - generic [ref=e200]:
+              - paragraph [ref=e202]: Creative
+              - heading "Digital Content Management/Production" [level=3] [ref=e203]
+              - table [ref=e205]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e206]:
+                      - paragraph [ref=e207]: Job
+                - rowgroup [ref=e208]:
+                  - row "Marketing Project Manager (Temporary) New York, NY" [ref=e209]:
+                    - cell "Marketing Project Manager (Temporary) New York, NY" [ref=e210]:
+                      - link "Marketing Project Manager (Temporary) New York, NY" [ref=e211] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4691886005
+                        - paragraph [ref=e212]: Marketing Project Manager (Temporary)
+                        - paragraph [ref=e213]: New York, NY
+            - generic [ref=e214]:
+              - paragraph [ref=e216]: Creative
+              - heading "Graphic/Visual Design" [level=3] [ref=e217]
+              - table [ref=e219]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e220]:
+                      - paragraph [ref=e221]: Job
+                - rowgroup [ref=e222]:
+                  - row "Creative Director Luxury, T Brand Studio New York, NY" [ref=e223]:
+                    - cell "Creative Director Luxury, T Brand Studio New York, NY" [ref=e224]:
+                      - link "Creative Director Luxury, T Brand Studio New York, NY" [ref=e225] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4681296005
+                        - paragraph [ref=e226]: Creative Director Luxury, T Brand Studio
+                        - paragraph [ref=e227]: New York, NY
+            - generic [ref=e228]:
+              - paragraph [ref=e230]: Data and Insights
+              - heading "Data Analytics" [level=3] [ref=e231]
+              - table [ref=e233]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e234]:
+                      - paragraph [ref=e235]: Job
+                - rowgroup [ref=e236]:
+                  - row "Analyst, Data & Insights, Marketing Analytics New York, NY" [ref=e237]:
+                    - cell "Analyst, Data & Insights, Marketing Analytics New York, NY" [ref=e238]:
+                      - link "Analyst, Data & Insights, Marketing Analytics New York, NY" [ref=e239] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4696602005
+                        - paragraph [ref=e240]: Analyst, Data & Insights, Marketing Analytics
+                        - paragraph [ref=e241]: New York, NY
+                  - row "Lead Data Taxonomist New York, NY" [ref=e242]:
+                    - cell "Lead Data Taxonomist New York, NY" [ref=e243]:
+                      - link "Lead Data Taxonomist New York, NY" [ref=e244] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4672515005
+                        - paragraph [ref=e245]: Lead Data Taxonomist
+                        - paragraph [ref=e246]: New York, NY
+                  - row "Manager, Data and Insights, Growth New York, NY" [ref=e247]:
+                    - cell "Manager, Data and Insights, Growth New York, NY" [ref=e248]:
+                      - link "Manager, Data and Insights, Growth New York, NY" [ref=e249] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4680056005
+                        - paragraph [ref=e250]: Manager, Data and Insights, Growth
+                        - paragraph [ref=e251]: New York, NY
+                  - row "Senior Analyst, Data & Insights, Enterprise Analytics New York, NY" [ref=e252]:
+                    - cell "Senior Analyst, Data & Insights, Enterprise Analytics New York, NY" [ref=e253]:
+                      - link "Senior Analyst, Data & Insights, Enterprise Analytics New York, NY" [ref=e254] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4680052005
+                        - paragraph [ref=e255]: Senior Analyst, Data & Insights, Enterprise Analytics
+                        - paragraph [ref=e256]: New York, NY
+                  - row "Senior Analyst, Data & Insights, Growth (Algorithmic Targeting) New York, NY" [ref=e257]:
+                    - cell "Senior Analyst, Data & Insights, Growth (Algorithmic Targeting) New York, NY" [ref=e258]:
+                      - link "Senior Analyst, Data & Insights, Growth (Algorithmic Targeting) New York, NY" [ref=e259] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4696606005
+                        - paragraph [ref=e260]: Senior Analyst, Data & Insights, Growth (Algorithmic Targeting)
+                        - paragraph [ref=e261]: New York, NY
+                  - row "Senior Analyst, Data & Insights, Growth (Conversion) New York, NY" [ref=e262]:
+                    - cell "Senior Analyst, Data & Insights, Growth (Conversion) New York, NY" [ref=e263]:
+                      - link "Senior Analyst, Data & Insights, Growth (Conversion) New York, NY" [ref=e264] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4699765005
+                        - paragraph [ref=e265]: Senior Analyst, Data & Insights, Growth (Conversion)
+                        - paragraph [ref=e266]: New York, NY
+                  - row "Senior Analytics Engineer, Data Platform New York, NY" [ref=e267]:
+                    - cell "Senior Analytics Engineer, Data Platform New York, NY" [ref=e268]:
+                      - link "Senior Analytics Engineer, Data Platform New York, NY" [ref=e269] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4659940005
+                        - paragraph [ref=e270]: Senior Analytics Engineer, Data Platform
+                        - paragraph [ref=e271]: New York, NY
+            - generic [ref=e272]:
+              - paragraph [ref=e274]: Data and Insights
+              - heading "Data Science" [level=3] [ref=e275]
+              - table [ref=e277]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e278]:
+                      - paragraph [ref=e279]: Job
+                - rowgroup [ref=e280]:
+                  - row "Machine Learning Scientist New York, NY" [ref=e281]:
+                    - cell "Machine Learning Scientist New York, NY" [ref=e282]:
+                      - link "Machine Learning Scientist New York, NY" [ref=e283] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4690108005
+                        - paragraph [ref=e284]: Machine Learning Scientist
+                        - paragraph [ref=e285]: New York, NY
+                  - row "Machine Learning Scientist, Algorithmic Recommendations (Email Targeting) New York, NY" [ref=e286]:
+                    - cell "Machine Learning Scientist, Algorithmic Recommendations (Email Targeting) New York, NY" [ref=e287]:
+                      - link "Machine Learning Scientist, Algorithmic Recommendations (Email Targeting) New York, NY" [ref=e288] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4699761005
+                        - paragraph [ref=e289]: Machine Learning Scientist, Algorithmic Recommendations (Email Targeting)
+                        - paragraph [ref=e290]: New York, NY
+                  - row "Machine Learning Scientist, Marketing New York, NY" [ref=e291]:
+                    - cell "Machine Learning Scientist, Marketing New York, NY" [ref=e292]:
+                      - link "Machine Learning Scientist, Marketing New York, NY" [ref=e293] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4687007005
+                        - paragraph [ref=e294]: Machine Learning Scientist, Marketing
+                        - paragraph [ref=e295]: New York, NY
+            - generic [ref=e296]:
+              - paragraph [ref=e298]: Finance
+              - heading "Tax" [level=3] [ref=e299]
+              - table [ref=e301]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e302]:
+                      - paragraph [ref=e303]: Job
+                - rowgroup [ref=e304]:
+                  - row "Director, International Tax New York, NY" [ref=e305]:
+                    - cell "Director, International Tax New York, NY" [ref=e306]:
+                      - link "Director, International Tax New York, NY" [ref=e307] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4694974005
+                        - paragraph [ref=e308]: Director, International Tax
+                        - paragraph [ref=e309]: New York, NY
+            - generic [ref=e310]:
+              - paragraph [ref=e312]: Human Resources
+              - heading "Business Partners" [level=3] [ref=e313]
+              - table [ref=e315]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e316]:
+                      - paragraph [ref=e317]: Job
+                - rowgroup [ref=e318]:
+                  - row "Senior Manager, HR Business Partner, Product, Design, PMO New York, NY" [ref=e319]:
+                    - cell "Senior Manager, HR Business Partner, Product, Design, PMO New York, NY" [ref=e320]:
+                      - link "Senior Manager, HR Business Partner, Product, Design, PMO New York, NY" [ref=e321] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4683571005
+                        - paragraph [ref=e322]: Senior Manager, HR Business Partner, Product, Design, PMO
+                        - paragraph [ref=e323]: New York, NY
+            - generic [ref=e324]:
+              - paragraph [ref=e326]: Human Resources
+              - heading "Compensation and Benefits" [level=3] [ref=e327]
+              - table [ref=e329]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e330]:
+                      - paragraph [ref=e331]: Job
+                - rowgroup [ref=e332]:
+                  - row "Compensation Analyst New York, NY" [ref=e333]:
+                    - cell "Compensation Analyst New York, NY" [ref=e334]:
+                      - link "Compensation Analyst New York, NY" [ref=e335] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4668703005
+                        - paragraph [ref=e336]: Compensation Analyst
+                        - paragraph [ref=e337]: New York, NY
+                  - row "Senior Director, Global Benefits New York, NY" [ref=e338]:
+                    - cell "Senior Director, Global Benefits New York, NY" [ref=e339]:
+                      - link "Senior Director, Global Benefits New York, NY" [ref=e340] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4680089005
+                        - paragraph [ref=e341]: Senior Director, Global Benefits
+                        - paragraph [ref=e342]: New York, NY
+            - generic [ref=e343]:
+              - paragraph [ref=e345]: Human Resources
+              - heading "Talent Acquisition" [level=3] [ref=e346]
+              - table [ref=e348]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e349]:
+                      - paragraph [ref=e350]: Job
+                - rowgroup [ref=e351]:
+                  - row "Senior Recruiter, Corporate Functions (Temporary) New York, NY" [ref=e352]:
+                    - cell "Senior Recruiter, Corporate Functions (Temporary) New York, NY" [ref=e353]:
+                      - link "Senior Recruiter, Corporate Functions (Temporary) New York, NY" [ref=e354] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4699409005
+                        - paragraph [ref=e355]: Senior Recruiter, Corporate Functions (Temporary)
+                        - paragraph [ref=e356]: New York, NY
+            - generic [ref=e357]:
+              - paragraph [ref=e359]: Human Resources
+              - heading "Talent Management" [level=3] [ref=e360]
+              - table [ref=e362]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e363]:
+                      - paragraph [ref=e364]: Job
+                - rowgroup [ref=e365]:
+                  - row "Director, People Analytics New York, NY" [ref=e366]:
+                    - cell "Director, People Analytics New York, NY" [ref=e367]:
+                      - link "Director, People Analytics New York, NY" [ref=e368] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4625713005
+                        - paragraph [ref=e369]: Director, People Analytics
+                        - paragraph [ref=e370]: New York, NY
+            - generic [ref=e371]:
+              - paragraph [ref=e373]: INYT
+              - heading "Administration/Operations" [level=3] [ref=e374]
+              - table [ref=e376]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e377]:
+                      - paragraph [ref=e378]: Job
+                - rowgroup [ref=e379]:
+                  - row "Vendor Manager Guatemala City, Guatemala" [ref=e380]:
+                    - cell "Vendor Manager Guatemala City, Guatemala" [ref=e381]:
+                      - link "Vendor Manager Guatemala City, Guatemala" [ref=e382] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4700268005
+                        - paragraph [ref=e383]: Vendor Manager
+                        - paragraph [ref=e384]: Guatemala City, Guatemala
+            - generic [ref=e385]:
+              - paragraph [ref=e387]: INYT
+              - heading "Content/Creative" [level=3] [ref=e388]
+              - table [ref=e390]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e391]:
+                      - paragraph [ref=e392]: Job
+                - rowgroup [ref=e393]:
+                  - row "Director of Video, T Brand Studio International London, United Kingdom" [ref=e394]:
+                    - cell "Director of Video, T Brand Studio International London, United Kingdom" [ref=e395]:
+                      - link "Director of Video, T Brand Studio International London, United Kingdom" [ref=e396] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4676824005
+                        - paragraph [ref=e397]: Director of Video, T Brand Studio International
+                        - paragraph [ref=e398]: London, United Kingdom
+            - generic [ref=e399]:
+              - paragraph [ref=e401]: INYT
+              - heading "Correspondents" [level=3] [ref=e402]
+              - table [ref=e404]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e405]:
+                      - paragraph [ref=e406]: Job
+                - rowgroup [ref=e407]:
+                  - row "China Correspondent, Science Seoul, Korea; Taipei, Taiwan" [ref=e408]:
+                    - cell "China Correspondent, Science Seoul, Korea; Taipei, Taiwan" [ref=e409]:
+                      - link "China Correspondent, Science Seoul, Korea; Taipei, Taiwan" [ref=e410] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4697797005
+                        - paragraph [ref=e411]: China Correspondent, Science
+                        - paragraph [ref=e412]: Seoul, Korea; Taipei, Taiwan
+                  - row "Correspondent, Business & Economics (Persian Gulf) Dubai, United Arab Emirates" [ref=e413]:
+                    - cell "Correspondent, Business & Economics (Persian Gulf) Dubai, United Arab Emirates" [ref=e414]:
+                      - link "Correspondent, Business & Economics (Persian Gulf) Dubai, United Arab Emirates" [ref=e415] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4699399005
+                        - paragraph [ref=e416]: Correspondent, Business & Economics (Persian Gulf)
+                        - paragraph [ref=e417]: Dubai, United Arab Emirates
+            - generic [ref=e418]:
+              - paragraph [ref=e420]: INYT
+              - heading "Design (INYT)" [level=3] [ref=e421]
+              - table [ref=e423]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e424]:
+                      - paragraph [ref=e425]: Job
+                - rowgroup [ref=e426]:
+                  - row "Senior Designer London, United Kingdom" [ref=e427]:
+                    - cell "Senior Designer London, United Kingdom" [ref=e428]:
+                      - link "Senior Designer London, United Kingdom" [ref=e429] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4692994005
+                        - paragraph [ref=e430]: Senior Designer
+                        - paragraph [ref=e431]: London, United Kingdom
+            - generic [ref=e432]:
+              - paragraph [ref=e434]: INYT
+              - heading "Editor" [level=3] [ref=e435]
+              - table [ref=e437]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e438]:
+                      - paragraph [ref=e439]: Job
+                - rowgroup [ref=e440]:
+                  - row "Associate Editor, T Brand Studio (6-month FTC) London, United Kingdom" [ref=e441]:
+                    - cell "Associate Editor, T Brand Studio (6-month FTC) London, United Kingdom" [ref=e442]:
+                      - link "Associate Editor, T Brand Studio (6-month FTC) London, United Kingdom" [ref=e443] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4696932005
+                        - paragraph [ref=e444]: Associate Editor, T Brand Studio (6-month FTC)
+                        - paragraph [ref=e445]: London, United Kingdom
+                  - row "Social Media Editor Seoul, Korea" [ref=e446]:
+                    - cell "Social Media Editor Seoul, Korea" [ref=e447]:
+                      - link "Social Media Editor Seoul, Korea" [ref=e448] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4691625005
+                        - paragraph [ref=e449]: Social Media Editor
+                        - paragraph [ref=e450]: Seoul, Korea
+            - generic [ref=e451]:
+              - paragraph [ref=e453]: INYT
+              - heading "Reporter" [level=3] [ref=e454]
+              - table [ref=e456]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e457]:
+                      - paragraph [ref=e458]: Job
+                - rowgroup [ref=e459]:
+                  - row "Express Reporter, Western Canada New Western Canada" [ref=e460]:
+                    - cell "Express Reporter, Western Canada New Western Canada" [ref=e461]:
+                      - link "Express Reporter, Western Canada New Western Canada" [ref=e462] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4703175005
+                        - paragraph [ref=e463]:
+                          - text: Express Reporter, Western Canada
+                          - generic [ref=e465]: New
+                        - paragraph [ref=e466]: Western Canada
+            - generic [ref=e467]:
+              - heading "Journalism" [level=3] [ref=e468]
+              - table [ref=e470]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e471]:
+                      - paragraph [ref=e472]: Job
+                - rowgroup [ref=e473]:
+                  - row "Local Investigations Fellowship Expression of Interest Remote - USA" [ref=e474]:
+                    - cell "Local Investigations Fellowship Expression of Interest Remote - USA" [ref=e475]:
+                      - link "Local Investigations Fellowship Expression of Interest Remote - USA" [ref=e476] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4637331005
+                        - paragraph [ref=e477]: Local Investigations Fellowship Expression of Interest
+                        - paragraph [ref=e478]: Remote - USA
+                  - row "Reporter Fellow, Local Investigations Louisiana; Mississippi" [ref=e479]:
+                    - cell "Reporter Fellow, Local Investigations Louisiana; Mississippi" [ref=e480]:
+                      - link "Reporter Fellow, Local Investigations Louisiana; Mississippi" [ref=e481] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4630306005
+                        - paragraph [ref=e482]: Reporter Fellow, Local Investigations
+                        - paragraph [ref=e483]: Louisiana; Mississippi
+            - generic [ref=e484]:
+              - paragraph [ref=e486]: Journalism
+              - heading "Art and Layout" [level=3] [ref=e487]
+              - table [ref=e489]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e490]:
+                      - paragraph [ref=e491]: Job
+                - rowgroup [ref=e492]:
+                  - row "Art Director (Temporary) New York, NY" [ref=e493]:
+                    - cell "Art Director (Temporary) New York, NY" [ref=e494]:
+                      - link "Art Director (Temporary) New York, NY" [ref=e495] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4683484005
+                        - paragraph [ref=e496]: Art Director (Temporary)
+                        - paragraph [ref=e497]: New York, NY
+                  - row "Art Director, Visuals New York, NY" [ref=e498]:
+                    - cell "Art Director, Visuals New York, NY" [ref=e499]:
+                      - link "Art Director, Visuals New York, NY" [ref=e500] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4689783005
+                        - paragraph [ref=e501]: Art Director, Visuals
+                        - paragraph [ref=e502]: New York, NY
+            - generic [ref=e503]:
+              - paragraph [ref=e505]: Journalism
+              - heading "Audience and Programming" [level=3] [ref=e506]
+              - table [ref=e508]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e509]:
+                      - paragraph [ref=e510]: Job
+                - rowgroup [ref=e511]:
+                  - row "Audience Deputy, Off-platform New York, NY" [ref=e512]:
+                    - cell "Audience Deputy, Off-platform New York, NY" [ref=e513]:
+                      - link "Audience Deputy, Off-platform New York, NY" [ref=e514] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4686145005
+                        - paragraph [ref=e515]: Audience Deputy, Off-platform
+                        - paragraph [ref=e516]: New York, NY
+            - generic [ref=e517]:
+              - paragraph [ref=e519]: Journalism
+              - heading "Audio" [level=3] [ref=e520]
+              - table [ref=e522]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e523]:
+                      - paragraph [ref=e524]: Job
+                - rowgroup [ref=e525]:
+                  - row "Editor, Cannonball New York, NY" [ref=e526]:
+                    - cell "Editor, Cannonball New York, NY" [ref=e527]:
+                      - link "Editor, Cannonball New York, NY" [ref=e528] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4696552005
+                        - paragraph [ref=e529]: Editor, Cannonball
+                        - paragraph [ref=e530]: New York, NY
+            - generic [ref=e531]:
+              - paragraph [ref=e533]: Journalism
+              - heading "Design" [level=3] [ref=e534]
+              - table [ref=e536]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e537]:
+                      - paragraph [ref=e538]: Job
+                - rowgroup [ref=e539]:
+                  - row "Data Graphics/Multimedia Editor, The Upshot New York, NY" [ref=e540]:
+                    - cell "Data Graphics/Multimedia Editor, The Upshot New York, NY" [ref=e541]:
+                      - link "Data Graphics/Multimedia Editor, The Upshot New York, NY" [ref=e542] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4669945005
+                        - paragraph [ref=e543]: Data Graphics/Multimedia Editor, The Upshot
+                        - paragraph [ref=e544]: New York, NY
+                  - row "Design Director, Opinion New York, NY" [ref=e545]:
+                    - cell "Design Director, Opinion New York, NY" [ref=e546]:
+                      - link "Design Director, Opinion New York, NY" [ref=e547] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4548916005
+                        - paragraph [ref=e548]: Design Director, Opinion
+                        - paragraph [ref=e549]: New York, NY
+            - generic [ref=e550]:
+              - paragraph [ref=e552]: Journalism
+              - heading "Editing" [level=3] [ref=e553]
+              - table [ref=e555]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e556]:
+                      - paragraph [ref=e557]: Job
+                - rowgroup [ref=e558]:
+                  - row "Assistant Editor, Space New York, NY" [ref=e559]:
+                    - cell "Assistant Editor, Space New York, NY" [ref=e560]:
+                      - link "Assistant Editor, Space New York, NY" [ref=e561] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4683061005
+                        - paragraph [ref=e562]: Assistant Editor, Space
+                        - paragraph [ref=e563]: New York, NY
+          - navigation "Pagination" [ref=e565]:
+            - button "Previous page" [disabled] [ref=e566]:
+              - img [ref=e567]
+            - list [ref=e569]:
+              - listitem [ref=e570]:
+                - button "Go to page 1": "1"
+              - listitem [ref=e571]:
+                - button "Go to page 2" [ref=e572] [cursor=pointer]: "2"
+              - listitem [ref=e573]:
+                - button "Go to page 3" [ref=e574] [cursor=pointer]: "3"
+              - listitem [ref=e575]:
+                - button "Go to page 4" [ref=e576] [cursor=pointer]: "4"
+            - button "Next page" [ref=e577] [cursor=pointer]:
+              - img [ref=e578]
+  - contentinfo [ref=e580]:
+    - generic [ref=e581]:
+      - paragraph [ref=e582]: Powered by
+      - link "Greenhouse logo" [ref=e583] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e584]

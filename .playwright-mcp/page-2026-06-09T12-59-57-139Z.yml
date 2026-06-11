@@ -1,0 +1,23 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Hims & Hers" [ref=e6] [cursor=pointer]:
+        - /url: https://www.hims.com
+        - img "Hims & Hers" [ref=e7]
+    - listitem [ref=e8]:
+      - link "Back to Hims & Hers’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: /hims-and-hers
+        - img [ref=e10]
+    - listitem
+  - contentinfo [ref=e12]:
+    - link "Learn more about Ashby" [ref=e13] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e14]: Powered by
+      - img "Ashby" [ref=e15]
+    - paragraph [ref=e21]:
+      - link "Privacy Policy" [ref=e22] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e23] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e24] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

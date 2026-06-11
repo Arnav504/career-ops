@@ -1,0 +1,144 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#maincontent"
+  - text:            
+  - generic [ref=e4]:
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - link "Morgan Stanley" [ref=e10] [cursor=pointer]:
+          - /url: /
+          - img "Morgan Stanley" [ref=e11]
+        - generic [ref=e12]:
+          - navigation "Utility Navigation" [ref=e15]:
+            - list "Utility Navigation" [ref=e16]:
+              - listitem [ref=e17]:
+                - link "Investor Relations" [ref=e18] [cursor=pointer]:
+                  - /url: /about-us-ir
+              - listitem [ref=e19]:
+                - link "Media Relations" [ref=e20] [cursor=pointer]:
+                  - /url: /about-us-newsroom#-536583991-tab
+              - listitem [ref=e21]:
+                - link "Alumni" [ref=e22] [cursor=pointer]:
+                  - /url: /about-us/alumni-network
+              - listitem [ref=e23]:
+                - link "Client Login " [ref=e24] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                  - text: Client Login
+                  - generic [ref=e25]: 
+                - text:  
+          - generic [ref=e26]:
+            - navigation "Primary Navigation" [ref=e28]:
+              - list "Primary Navigation" [ref=e29]:
+                - listitem [ref=e30]:
+                  - link "Our Insights" [ref=e31] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                  - text:  
+                - listitem [ref=e32]:
+                  - link "What We Do" [ref=e33] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                  - text:  
+                - listitem [ref=e34]:
+                  - link "About Us" [ref=e35] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                  - text:  
+                - listitem [ref=e36]:
+                  - link "Careers" [ref=e37] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                  - text:  
+            - button "Search Bar" [ref=e38] [cursor=pointer]:
+              - generic [ref=e39]: 
+        - text: 
+    - main [ref=e40]:
+      - generic [ref=e42]:
+        - heading "Career Opportunities" [level=1] [ref=e52]
+        - generic [ref=e56]:
+          - generic [ref=e57]: Help us find an opportunity best fit for you.
+          - heading "What are you looking for?" [level=2] [ref=e58]
+          - generic [ref=e59]:
+            - link "Jobs for Experienced Professionals" [ref=e61] [cursor=pointer]:
+              - /url: "#"
+              - text: Jobs for
+              - text: Experienced Professionals
+            - paragraph [ref=e63]: You've honed your skill set. Now, use it to your full potential at Morgan Stanley.
+            - link "Opportunities for Students and Graduates" [ref=e65] [cursor=pointer]:
+              - /url: "#"
+              - text: Opportunities for
+              - text: Students and Graduates
+            - paragraph [ref=e67]: Ready to launch your career with us? Learn about our internships, analyst programs and job openings.
+        - paragraph [ref=e75]:
+          - text: To explore opportunities in Mainland China,
+          - link "click here (opens in a new tab)" [ref=e76] [cursor=pointer]:
+            - /url: https://careers.morganstanley.com.cn/
+            - text: click here
+            - img [ref=e78]
+            - generic [ref=e85]: (opens in a new tab)
+          - text: .
+    - contentinfo [ref=e94]:
+      - navigation [ref=e97]:
+        - list [ref=e98]:
+          - listitem [ref=e99]:
+            - link "linkedin" [ref=e100] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/morgan-stanley
+              - generic [ref=e101]: (opens in a new tab)
+          - listitem [ref=e102]:
+            - link "instagram" [ref=e103] [cursor=pointer]:
+              - /url: https://www.instagram.com/morgan.stanley
+              - generic [ref=e104]: (opens in a new tab)
+          - listitem [ref=e105]:
+            - link "twitter" [ref=e106] [cursor=pointer]:
+              - /url: https://www.twitter.com/morganstanley
+              - generic [ref=e107]: (opens in a new tab)
+          - listitem [ref=e108]:
+            - link "facebook" [ref=e109] [cursor=pointer]:
+              - /url: https://www.facebook.com/morganstanley
+              - generic [ref=e110]: (opens in a new tab)
+          - listitem [ref=e111]:
+            - link "youtube" [ref=e112] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/mgstnly
+              - generic [ref=e113]: (opens in a new tab)
+      - separator [ref=e115]
+      - navigation [ref=e118]:
+        - list [ref=e119]:
+          - listitem [ref=e120]:
+            - link "Disclosures" [ref=e121] [cursor=pointer]:
+              - /url: /disclosures
+          - listitem [ref=e122]:
+            - link "Investor Relations" [ref=e123] [cursor=pointer]:
+              - /url: /about-us-ir
+          - listitem [ref=e124]:
+            - link "Corporate Governance" [ref=e125] [cursor=pointer]:
+              - /url: /about-us-governance
+          - listitem [ref=e126]:
+            - link "Newsroom" [ref=e127] [cursor=pointer]:
+              - /url: /about-us-newsroom#-536583991-tab
+          - listitem [ref=e128]:
+            - link "Careers" [ref=e129] [cursor=pointer]:
+              - /url: /people
+      - separator [ref=e131]
+      - navigation [ref=e134]:
+        - list [ref=e135]:
+          - listitem [ref=e136]:
+            - link "Contact Us" [ref=e137] [cursor=pointer]:
+              - /url: /contact-us
+          - listitem [ref=e138]:
+            - link "Global Offices" [ref=e139] [cursor=pointer]:
+              - /url: /about-us/global-offices
+          - listitem [ref=e140]:
+            - link "Equal Employment Opportunity" [ref=e141] [cursor=pointer]:
+              - /url: /people-opportunities/eeo
+          - listitem [ref=e142]:
+            - link "Cybersecurity" [ref=e143] [cursor=pointer]:
+              - /url: /about-us/cybersecurity-and-fraud-awareness
+          - listitem [ref=e144]:
+            - link "Terms of Use" [ref=e145] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=e146]:
+            - link "Privacy & Cookies" [ref=e147] [cursor=pointer]:
+              - /url: /privacy-pledge
+          - listitem [ref=e148]:
+            - link "Your Privacy Choices Your Privacy Choices" [ref=e149] [cursor=pointer]:
+              - /url: javascript:window.OneTrust.ToggleInfoDisplay();
+              - text: Your Privacy Choices
+              - img "Your Privacy Choices" [ref=e150]
+      - separator [ref=e152]
+      - paragraph [ref=e154]: © 2026 Morgan Stanley. All rights reserved.

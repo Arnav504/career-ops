@@ -1,0 +1,366 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "OpenAI" [ref=e6] [cursor=pointer]:
+        - /url: https://openai.com/
+        - img "OpenAI" [ref=e7]
+    - link "Back to OpenAI’s Job Listings" [ref=e8] [cursor=pointer]:
+      - /url: https://openai.com/careers/search/
+      - img [ref=e9]
+    - listitem
+  - generic [ref=e11]:
+    - heading "AI Emerging Risks Analyst" [level=1] [ref=e13]
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - heading "Location" [level=2] [ref=e17]
+          - paragraph [ref=e18]: San Francisco
+        - generic [ref=e19]:
+          - heading "Employment Type" [level=2] [ref=e20]
+          - paragraph [ref=e21]: Full time
+        - generic [ref=e22]:
+          - heading "Location Type" [level=2] [ref=e23]
+          - paragraph [ref=e24]: Hybrid
+        - generic [ref=e25]:
+          - heading "Department" [level=2] [ref=e26]
+          - paragraph [ref=e27]: Intelligence & Investigations
+        - generic [ref=e28]:
+          - heading "Compensation" [level=2] [ref=e29]
+          - list [ref=e30]:
+            - listitem [ref=e31]:
+              - generic [ref=e32]: $198K – $320K • Offers Equity
+          - generic [ref=e33]:
+            - paragraph [ref=e34]: The base pay offered may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and experience. If the role is non-exempt, overtime pay will be provided consistent with applicable laws. In addition to the salary range listed above, total compensation also includes generous equity, performance-related bonus(es) for eligible employees, and the following benefits.
+            - list [ref=e35]:
+              - listitem [ref=e36]:
+                - paragraph [ref=e37]: Medical, dental, and vision insurance for you and your family, with employer contributions to Health Savings Accounts
+              - listitem [ref=e38]:
+                - paragraph [ref=e39]: Pre-tax accounts for Health FSA, Dependent Care FSA, and commuter expenses (parking and transit)
+              - listitem [ref=e40]:
+                - paragraph [ref=e41]: 401(k) retirement plan with employer match
+              - listitem [ref=e42]:
+                - paragraph [ref=e43]: Paid parental leave (up to 24 weeks for birth parents and 20 weeks for non-birthing parents), plus paid medical and caregiver leave (up to 8 weeks)
+              - listitem [ref=e44]:
+                - paragraph [ref=e45]: "Paid time off: flexible PTO for exempt employees and up to 15 days annually for non-exempt employees"
+              - listitem [ref=e46]:
+                - paragraph [ref=e47]: 13+ paid company holidays, and multiple paid coordinated company office closures throughout the year for focus and recharge, plus paid sick or safe time (1 hour per 30 hours worked, or more, as required by applicable state or local law)
+              - listitem [ref=e48]:
+                - paragraph [ref=e49]: Mental health and wellness support
+              - listitem [ref=e50]:
+                - paragraph [ref=e51]: Employer-paid basic life and disability coverage
+              - listitem [ref=e52]:
+                - paragraph [ref=e53]: Annual learning and development stipend to fuel your professional growth
+              - listitem [ref=e54]:
+                - paragraph [ref=e55]: Daily meals in our offices, and meal delivery credits as eligible
+              - listitem [ref=e56]:
+                - paragraph [ref=e57]: Relocation support for eligible employees
+              - listitem [ref=e58]:
+                - paragraph [ref=e59]: Additional taxable fringe benefits, such as charitable donation matching and wellness stipends, may also be provided.
+            - paragraph [ref=e60]: More details about our benefits are available to candidates during the hiring process.
+            - paragraph [ref=e61]: This role is at-will and OpenAI reserves the right to modify base pay and other compensation components at any time based on individual performance, team or company results, or market conditions.
+      - generic [ref=e62]:
+        - tablist [ref=e63]:
+          - tab "Overview" [ref=e64] [cursor=pointer]
+          - tab "Application" [selected] [ref=e65] [cursor=pointer]
+        - tabpanel "Application" [ref=e67]:
+          - generic [ref=e68]:
+            - button "Choose File" [ref=e69]
+            - generic [ref=e71]:
+              - generic [ref=e72]:
+                - img [ref=e74]
+                - heading "Autofill from resume" [level=3] [ref=e76]
+              - paragraph [ref=e77]: Upload your resume here to autofill key application fields.
+              - button "Upload file" [ref=e79] [cursor=pointer]
+          - generic [ref=e81]:
+            - generic [ref=e82] [cursor=pointer]:
+              - img [ref=e83]
+              - generic [ref=e85]: This job has application limits
+              - img [ref=e86]
+            - paragraph [ref=e90]: "Please Note: we have set up limits for applications across roles. Candidates may not apply more than 5 times in any 180 day span."
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - generic [ref=e93]:
+                - generic [ref=e94]: Legal Name*
+                - paragraph [ref=e96]: Please enter your legal name exactly as shown on your government-issued ID. This helps keep records accurate for later hiring steps.
+                - textbox "Legal Name*" [ref=e98] [cursor=pointer]:
+                  - /placeholder: Type here...
+              - generic [ref=e99]:
+                - generic [ref=e100]: Preferred Name (if applicable)
+                - textbox "Preferred Name (if applicable)" [ref=e102] [cursor=pointer]:
+                  - /placeholder: Type here...
+              - generic [ref=e103]:
+                - generic [ref=e104]: Email*
+                - textbox "Email*" [ref=e106] [cursor=pointer]:
+                  - /placeholder: hello@example.com...
+              - generic [ref=e107]:
+                - generic [ref=e108]: Resume*
+                - button "Resume*" [ref=e109]
+                - generic [ref=e110]:
+                  - button "Upload File" [ref=e111] [cursor=pointer]:
+                    - img [ref=e112]
+                    - generic [ref=e114]: Upload File
+                  - paragraph [ref=e115]: or drag and drop here
+              - generic [ref=e116]:
+                - generic [ref=e117]: Phone Number*
+                - textbox "Phone Number*" [ref=e118] [cursor=pointer]:
+                  - /placeholder: 1-415-555-1234...
+              - generic [ref=e119]:
+                - generic [ref=e120]: Where are you currently located?*
+                - generic [ref=e121]:
+                  - combobox "Start typing..." [ref=e122] [cursor=pointer]
+                  - button [ref=e123] [cursor=pointer]:
+                    - img [ref=e124]
+              - generic [ref=e126]:
+                - generic [ref=e127]: When can you start a new role?*
+                - textbox "Pick date..." [ref=e130] [cursor=pointer]
+              - generic [ref=e131]:
+                - generic [ref=e132]: Are you authorized to work in the country where the job is located?*
+                - generic [ref=e133]:
+                  - button "Yes" [ref=e134] [cursor=pointer]
+                  - button "No" [ref=e135] [cursor=pointer]
+              - generic [ref=e136]:
+                - generic [ref=e137]: Will you now or in the future require sponsorship for employment visa status in this country?*
+                - paragraph [ref=e139]: We may provide immigration and sponsorship support to new employees based on their unique circumstances.
+                - generic [ref=e140]:
+                  - button "Yes" [ref=e141] [cursor=pointer]
+                  - button "No" [ref=e142] [cursor=pointer]
+              - generic [ref=e143]:
+                - generic [ref=e144]: Are you able to work from our US office three days per week?*
+                - generic [ref=e145]:
+                  - button "Yes" [ref=e146] [cursor=pointer]
+                  - button "No" [ref=e147] [cursor=pointer]
+              - generic [ref=e148]:
+                - generic [ref=e149]: Additional Information
+                - paragraph [ref=e151]: Please share anything else you want us to know, such as your motivation to apply or additional context for your application.
+                - textbox "Additional Information" [ref=e152] [cursor=pointer]:
+                  - /placeholder: Type here...
+            - generic [ref=e153]:
+              - group [ref=e155]:
+                - generic [ref=e156]: Applicant Arbitration Agreement Acknowledgement*
+                - paragraph [ref=e158]:
+                  - link "Applicant Arbitration Agreement" [ref=e159] [cursor=pointer]:
+                    - /url: https://cdn.openai.com/pdf/applicant-arbitration-agreement.pdf
+                - generic [ref=e160]:
+                  - generic [ref=e161] [cursor=pointer]:
+                    - img [ref=e162]
+                    - checkbox "I acknowledge that I have opened, read, and understood the Arbitration Agreement. I understand that by submitting my application, I am agreeing to be bound by the terms of the Arbitration Agreement." [ref=e164]
+                  - generic [ref=e165]: I acknowledge that I have opened, read, and understood the Arbitration Agreement. I understand that by submitting my application, I am agreeing to be bound by the terms of the Arbitration Agreement.
+              - group [ref=e167]:
+                - generic [ref=e168]: I hereby certify that I have not knowingly withheld any information that might adversely affect my chances for employment and that the answers given by me are true and correct to the best of my knowledge. I further certify that I, the undersigned applicant, have personally completed this application. I understand that, to the extent permitted by applicable law, any omission or misstatement of material fact on this application or on any document used to secure employment shall be grounds for rejection of this application or for immediate discharge if I am employed, regardless of the time elapsed before discovery. *
+                - paragraph [ref=e170]:
+                  - strong [ref=e171]: OpenAI is not seeking, nor should you disclose, any information that may be subject to confidentiality obligations to third parties, including but not limited to, your current employer.
+                - generic [ref=e172]:
+                  - generic [ref=e173] [cursor=pointer]:
+                    - img [ref=e174]
+                    - checkbox "I confirm I have read the above." [ref=e176]
+                  - generic [ref=e177]: I confirm I have read the above.
+          - generic [ref=e179]:
+            - generic [ref=e180]:
+              - generic [ref=e182]:
+                - paragraph [ref=e183]:
+                  - strong [ref=e184]: U.S. EQUAL EMPLOYMENT OPPORTUNITY INFORMATION
+                  - text: (Completion is voluntary and will not subject you to adverse treatment)
+                - paragraph [ref=e185]
+                - paragraph [ref=e186]: OpenAI provides equal employment opportunities to applicants and employees without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, or disability.
+                - paragraph [ref=e187]
+                - paragraph [ref=e188]: OpenAI is a federal contractor or subcontractor subject to certain governmental recordkeeping and reporting requirements for the administration of civil right laws and regulations. Employment decisions are made on the basis of job-related criteria without regard to race, ethnicity, color, religion, sex, sexual orientation, gender identity, marital status, age, genetic information, national origin, disability, military, or veteran status, or any other classification protected by applicable law.
+                - paragraph [ref=e189]
+                - paragraph [ref=e190]: We invite all applicants to voluntarily self-identify their race, ethnicity, and gender. Submission of the information on this form is strictly voluntary and refusal to provide it will not subject you to any adverse treatment. Information obtained will be retained in a confidential file and separate from personnel records. This information may only be used in accordance with the provision of applicable federal laws, executive orders, and regulations. If you want more information about any of the sections, please check with a company representative.
+              - group [ref=e192]:
+                - generic [ref=e193]: Gender
+                - paragraph [ref=e195]: Input gender
+                - generic [ref=e196]:
+                  - radio "Male" [ref=e199] [cursor=pointer]
+                  - generic [ref=e200]: Male
+                - generic [ref=e201]:
+                  - radio "Female" [ref=e204] [cursor=pointer]
+                  - generic [ref=e205]: Female
+                - generic [ref=e206]:
+                  - radio "Decline to self-identify" [ref=e209] [cursor=pointer]
+                  - generic [ref=e210]: Decline to self-identify
+              - group [ref=e212]:
+                - generic [ref=e213]: Race
+                - generic [ref=e214]:
+                  - list [ref=e215]:
+                    - listitem [ref=e216]:
+                      - paragraph [ref=e217]:
+                        - strong [ref=e218]: Hispanic or Latino
+                        - text: "- A person of Cuban, Mexican, Puerto Rican, South or Central American, or other Spanish culture or origin regardless of race."
+                  - list [ref=e219]:
+                    - listitem [ref=e220]:
+                      - paragraph [ref=e221]:
+                        - strong [ref=e222]: White
+                        - text: (Not Hispanic or Latino) - A person having origins in any of the original peoples of Europe, the Middle East, or North Africa.
+                    - listitem [ref=e223]:
+                      - paragraph [ref=e224]:
+                        - strong [ref=e225]: Black or African American
+                        - text: (Not Hispanic or Latino) - A person having origins in any of the black racial groups of Africa.
+                    - listitem [ref=e226]:
+                      - paragraph [ref=e227]:
+                        - strong [ref=e228]: Native Hawaiian or Other Pacific Islander
+                        - text: (Not Hispanic or Latino) - A person having origins in any of the peoples of Hawaii, Guam, Samoa, or other Pacific Islands.
+                    - listitem [ref=e229]:
+                      - paragraph [ref=e230]:
+                        - strong [ref=e231]: Asian
+                        - text: (Not Hispanic or Latino) - A person having origins in any of the original peoples of the Far East, Southeast Asia, or the Indian Subcontinent, including, for example, Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam.
+                    - listitem [ref=e232]:
+                      - paragraph [ref=e233]:
+                        - strong [ref=e234]: American Indian or Alaska Native
+                        - text: (Not Hispanic or Latino) - A person having origins in any of the original peoples of North and South America (including Central America), and who maintain tribal affiliation or community attachment.
+                    - listitem [ref=e235]:
+                      - paragraph [ref=e236]:
+                        - strong [ref=e237]: Two or More Races
+                        - text: (Not Hispanic or Latino) - All persons who identify with more than one of the above five races.
+                - generic [ref=e238]:
+                  - radio "Hispanic or Latino" [ref=e241] [cursor=pointer]
+                  - generic [ref=e242]: Hispanic or Latino
+                - generic [ref=e243]:
+                  - radio "White (Not Hispanic or Latino)" [ref=e246] [cursor=pointer]
+                  - generic [ref=e247]: White (Not Hispanic or Latino)
+                - generic [ref=e248]:
+                  - radio "Black or African American (Not Hispanic or Latino)" [ref=e251] [cursor=pointer]
+                  - generic [ref=e252]: Black or African American (Not Hispanic or Latino)
+                - generic [ref=e253]:
+                  - radio "Native Hawaiian or Other Pacific Islander (Not Hispanic or Latino)" [ref=e256] [cursor=pointer]
+                  - generic [ref=e257]: Native Hawaiian or Other Pacific Islander (Not Hispanic or Latino)
+                - generic [ref=e258]:
+                  - radio "Asian (Not Hispanic or Latino)" [ref=e261] [cursor=pointer]
+                  - generic [ref=e262]: Asian (Not Hispanic or Latino)
+                - generic [ref=e263]:
+                  - radio "American Indian or Alaska Native (Not Hispanic or Latino)" [ref=e266] [cursor=pointer]
+                  - generic [ref=e267]: American Indian or Alaska Native (Not Hispanic or Latino)
+                - generic [ref=e268]:
+                  - radio "Two or More Races (Not Hispanic or Latino)" [ref=e271] [cursor=pointer]
+                  - generic [ref=e272]: Two or More Races (Not Hispanic or Latino)
+                - generic [ref=e273]:
+                  - radio "Decline to self-identify" [ref=e276] [cursor=pointer]
+                  - generic [ref=e277]: Decline to self-identify
+            - generic [ref=e278]:
+              - generic [ref=e280]:
+                - paragraph [ref=e281]:
+                  - strong [ref=e282]: SELF-IDENTIFICATION OF VETERAN STATUS
+                  - text: (Completion is voluntary and will not subject you to adverse treatment)
+                - paragraph [ref=e283]: OpenAI is a Government contractor subject to the Section 4212 of the Vietnam Era Veterans’ Readjustment Assistance Act of 1974, as amended by the Jobs for Veterans Act of 2002, which requires Government contractors to take affirmative action to employ and advance in employment protected veterans. If you believe that you belong to any of the following categories of protected veterans, please indicate by making the appropriate selection.
+                - list [ref=e284]:
+                  - listitem [ref=e285]:
+                    - paragraph [ref=e286]:
+                      - strong [ref=e287]: Disabled veteran
+                      - text: – A veteran who served on active duty in the U.S. military and is entitled to disability compensation (or who but for the receipt of military retired pay would be entitled to disability compensation) under laws administered by the Secretary of Veterans Affairs, or was discharged or released from active duty because of a service-connected disability
+                  - listitem [ref=e288]:
+                    - paragraph [ref=e289]:
+                      - strong [ref=e290]: Recently separated veteran
+                      - text: – A veteran separated during the three-year period beginning on the date of the veteran's discharge or release from active duty in the U.S military, ground, naval, or air service
+                  - listitem [ref=e291]:
+                    - paragraph [ref=e292]:
+                      - strong [ref=e293]: Active duty wartime or campaign badge veteran
+                      - text: – A veteran who served on active duty in the U.S. military during a war, or in a campaign or expedition for which a campaign badge was authorized under the laws administered by the Department of Defense
+                  - listitem [ref=e294]:
+                    - paragraph [ref=e295]:
+                      - strong [ref=e296]: Armed forces service medal veteran
+                      - text: "- Armed forces service medal veteran – A veteran who, while serving on active duty in the U.S. military ground, naval, or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985 (61 Fed. Reg. 1209)."
+              - group [ref=e298]:
+                - generic [ref=e299]: Veteran Status
+                - generic [ref=e300]:
+                  - radio "I identify as one or more of the classifications of protected veteran listed above" [ref=e303] [cursor=pointer]
+                  - generic [ref=e304]: I identify as one or more of the classifications of protected veteran listed above
+                - generic [ref=e305]:
+                  - radio "I am not a protected veteran" [ref=e308] [cursor=pointer]
+                  - generic [ref=e309]: I am not a protected veteran
+                - generic [ref=e310]:
+                  - radio "I decline to self-identify for protected veteran status" [ref=e313] [cursor=pointer]
+                  - generic [ref=e314]: I decline to self-identify for protected veteran status
+            - generic [ref=e315]:
+              - generic [ref=e317]:
+                - paragraph [ref=e318]:
+                  - strong [ref=e319]: VOLUNTARY SELF-IDENTIFICATION OF DISABILITY
+                - paragraph [ref=e320]:
+                  - emphasis [ref=e321]: Form CC-305, OMB Control Number 1250-0005, Expires 4/30/2026
+                - paragraph [ref=e322]:
+                  - strong [ref=e323]: Why are you being asked to complete this form?
+                - paragraph [ref=e324]: We are a federal contractor or subcontractor. The law requires us to provide equal employment opportunity to qualified people with disabilities. We have a goal of having at least 7% of our workers as people with disabilities. The law says we must measure our progress towards this goal. To do this, we must ask applicants and employees if they have a disability or have ever had one. People can become disabled, so we need to ask this question at least every five years.
+                - paragraph [ref=e325]:
+                  - text: Completing this form is voluntary, and we hope that you will choose to do so. Your answer is confidential. No one who makes hiring decisions will see it. Your decision to complete the form and your answer will not harm you in any way. If you want to learn more about the law or this form, visit the U.S. Department of Labor’s Office of Federal Contract Compliance Programs (OFCCP) website at
+                  - link "www.dol.gov/ofccp" [ref=e326] [cursor=pointer]:
+                    - /url: http://www.dol.gov/ofccp
+                  - text: .
+                - paragraph [ref=e327]:
+                  - strong [ref=e328]: How do you know if you have a disability?
+                - paragraph [ref=e329]:
+                  - text: A disability is a condition that substantially limits one or more of your “major life activities.” If you have or have ever had such a condition, you are a person with a disability.
+                  - strong [ref=e330]: "Disabilities include, but are not limited to:"
+                - list [ref=e331]:
+                  - listitem [ref=e332]:
+                    - paragraph [ref=e333]: Alcohol or other substance use disorder (not currently using drugs illegally)
+                  - listitem [ref=e334]:
+                    - paragraph [ref=e335]: Autoimmune disorder, for example, lupus, fibromyalgia, rheumatoid arthritis, HIV/AIDS
+                  - listitem [ref=e336]:
+                    - paragraph [ref=e337]: Blind or low vision
+                  - listitem [ref=e338]:
+                    - paragraph [ref=e339]: Cancer (past or present)
+                  - listitem [ref=e340]:
+                    - paragraph [ref=e341]: Cardiovascular or heart disease
+                  - listitem [ref=e342]:
+                    - paragraph [ref=e343]: Celiac disease
+                  - listitem [ref=e344]:
+                    - paragraph [ref=e345]: Cerebral palsy
+                  - listitem [ref=e346]:
+                    - paragraph [ref=e347]: Deaf or serious difficulty hearing
+                  - listitem [ref=e348]:
+                    - paragraph [ref=e349]: Diabetes
+                  - listitem [ref=e350]:
+                    - paragraph [ref=e351]: Disfigurement, for example, disfigurement caused by burns, wounds, accidents, or congenital disorders
+                  - listitem [ref=e352]:
+                    - paragraph [ref=e353]: Epilepsy or other seizure disorder
+                  - listitem [ref=e354]:
+                    - paragraph [ref=e355]: Gastrointestinal disorders, for example, Crohn's Disease, irritable bowel syndrome
+                  - listitem [ref=e356]:
+                    - paragraph [ref=e357]: Intellectual or developmental disability
+                  - listitem [ref=e358]:
+                    - paragraph [ref=e359]: Mental health conditions, for example, depression, bipolar disorder, anxiety disorder, schizophrenia, PTSD
+                  - listitem [ref=e360]:
+                    - paragraph [ref=e361]: Missing limbs or partially missing limbs
+                  - listitem [ref=e362]:
+                    - paragraph [ref=e363]: Mobility impairment, benefiting from the use of a wheelchair, scooter, walker, leg brace(s) and/or other supports
+                  - listitem [ref=e364]:
+                    - paragraph [ref=e365]: Nervous system condition, for example, migraine headaches, Parkinson’s disease, multiple sclerosis (MS)
+                  - listitem [ref=e366]:
+                    - paragraph [ref=e367]: Neurodivergence, for example, attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder, dyslexia, dyspraxia, other learning disabilities
+                  - listitem [ref=e368]:
+                    - paragraph [ref=e369]: Partial or complete paralysis (any cause)
+                  - listitem [ref=e370]:
+                    - paragraph [ref=e371]: Pulmonary or respiratory conditions, for example, tuberculosis, asthma, emphysema
+                  - listitem [ref=e372]:
+                    - paragraph [ref=e373]: Short stature (dwarfism)
+                  - listitem [ref=e374]:
+                    - paragraph [ref=e375]: Traumatic brain injury
+                - paragraph [ref=e376]: "PUBLIC BURDEN STATEMENT: According to the Paperwork Reduction Act of 1995 no persons are required to respond to a collection of information unless such collection displays a valid OMB control number. This survey should take about 5 minutes to complete."
+              - group [ref=e378]:
+                - generic [ref=e379]: Disability Status
+                - generic [ref=e380]:
+                  - radio "Yes, I have a disability, or have had one in the past" [ref=e383] [cursor=pointer]
+                  - generic [ref=e384]: Yes, I have a disability, or have had one in the past
+                - generic [ref=e385]:
+                  - radio "No, I don't have a disability and have not had one in the past" [ref=e388] [cursor=pointer]
+                  - generic [ref=e389]: No, I don't have a disability and have not had one in the past
+                - generic [ref=e390]:
+                  - radio "I do not want to answer" [ref=e393] [cursor=pointer]
+                  - generic [ref=e394]: I do not want to answer
+          - button "Submit Application" [ref=e395] [cursor=pointer]:
+            - text: Submit Application
+            - img [ref=e396]
+          - paragraph [ref=e398]:
+            - text: OpenAI may use Artificial Intelligence with this application.
+            - link "Learn more." [ref=e399] [cursor=pointer]:
+              - /url: /openai/automation-notice
+  - contentinfo [ref=e400]:
+    - link "Learn more about Ashby" [ref=e401] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e402]: Powered by
+      - img "Ashby" [ref=e403]
+    - paragraph [ref=e409]:
+      - link "Privacy Policy" [ref=e410] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e411] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e412] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

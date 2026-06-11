@@ -1,0 +1,179 @@
+- generic [active] [ref=e1]:
+  - img "Banner" [ref=e3]
+  - generic [ref=e6]:
+    - img [ref=e8]
+    - paragraph [ref=e10]: The job you are looking for is no longer open.
+  - main [ref=e11]:
+    - generic [ref=e12]:
+      - generic [ref=e16]:
+        - 'heading "At Branch, we value a diversity of opinions and working styles, but there are three practices we try to collectively put in action: Think Big, Move Fast, Win Together. We''re looking for talented individuals to help us build and deliver more inclusive, transparent, and frictionless financial products." [level=3] [ref=e17]'
+        - heading "Explore our open positions to see how your skills might contribute to Branch's mission of helping working Americans grow financially!" [level=3] [ref=e18]
+      - generic [ref=e19]:
+        - img [ref=e20]
+        - generic [ref=e22]:
+          - paragraph [ref=e23]: Create a Job Alert
+          - paragraph [ref=e24]: Level-up your career by having opportunities at Branch sent directly to your inbox.
+          - link "Create alert" [ref=e25] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=branch&source=job_alert_board
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e29]:
+            - generic [ref=e30]: Search
+            - textbox "Search" [ref=e31]
+          - generic [ref=e33]:
+            - generic [ref=e34]: Department
+            - generic [ref=e35]:
+              - log [ref=e37]
+              - generic [ref=e39]:
+                - generic [ref=e40]:
+                  - generic [ref=e41]: Select...
+                  - combobox "Department" [ref=e43]
+                - button "Toggle flyout" [ref=e45] [cursor=pointer]:
+                  - img [ref=e46]
+        - generic [ref=e48]:
+          - heading "11 jobs" [level=2] [ref=e49]
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - heading "Cloud Operations" [level=3] [ref=e52]
+              - table [ref=e54]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e55]:
+                      - paragraph [ref=e56]: Job
+                - rowgroup [ref=e57]:
+                  - row "Cloud Operations Engineer New Remote, US" [ref=e58]:
+                    - cell "Cloud Operations Engineer New Remote, US" [ref=e59]:
+                      - link "Cloud Operations Engineer New Remote, US" [ref=e60] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/branch/jobs/7764056003
+                        - paragraph [ref=e61]:
+                          - text: Cloud Operations Engineer
+                          - generic [ref=e63]: New
+                        - paragraph [ref=e64]: Remote, US
+                  - row "Staff Cloud Operations Engineer New Remote, US" [ref=e65]:
+                    - cell "Staff Cloud Operations Engineer New Remote, US" [ref=e66]:
+                      - link "Staff Cloud Operations Engineer New Remote, US" [ref=e67] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/branch/jobs/7764041003
+                        - paragraph [ref=e68]:
+                          - text: Staff Cloud Operations Engineer
+                          - generic [ref=e70]: New
+                        - paragraph [ref=e71]: Remote, US
+            - generic [ref=e72]:
+              - heading "Data" [level=3] [ref=e73]
+              - table [ref=e75]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e76]:
+                      - paragraph [ref=e77]: Job
+                - rowgroup [ref=e78]:
+                  - row "Senior Data Engineer New Remote, US" [ref=e79]:
+                    - cell "Senior Data Engineer New Remote, US" [ref=e80]:
+                      - link "Senior Data Engineer New Remote, US" [ref=e81] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/branch/jobs/7764002003
+                        - paragraph [ref=e82]:
+                          - text: Senior Data Engineer
+                          - generic [ref=e84]: New
+                        - paragraph [ref=e85]: Remote, US
+            - generic [ref=e86]:
+              - heading "Legal" [level=3] [ref=e87]
+              - table [ref=e89]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e90]:
+                      - paragraph [ref=e91]: Job
+                - rowgroup [ref=e92]:
+                  - row "Assistant General Counsel New Remote, US" [ref=e93]:
+                    - cell "Assistant General Counsel New Remote, US" [ref=e94]:
+                      - link "Assistant General Counsel New Remote, US" [ref=e95] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/branch/jobs/7766915003
+                        - paragraph [ref=e96]:
+                          - text: Assistant General Counsel
+                          - generic [ref=e98]: New
+                        - paragraph [ref=e99]: Remote, US
+            - generic [ref=e100]:
+              - heading "Marketing" [level=3] [ref=e101]
+              - table [ref=e103]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e104]:
+                      - paragraph [ref=e105]: Job
+                - rowgroup [ref=e106]:
+                  - row "Marketing Strategist Remote, US" [ref=e107]:
+                    - cell "Marketing Strategist Remote, US" [ref=e108]:
+                      - link "Marketing Strategist Remote, US" [ref=e109] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/branch/jobs/7605992003
+                        - paragraph [ref=e110]: Marketing Strategist
+                        - paragraph [ref=e111]: Remote, US
+            - generic [ref=e112]:
+              - heading "Revenue Operations" [level=3] [ref=e113]
+              - table [ref=e115]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e116]:
+                      - paragraph [ref=e117]: Job
+                - rowgroup [ref=e118]:
+                  - row "GTM Engineer (Marketing) Remote, US" [ref=e119]:
+                    - cell "GTM Engineer (Marketing) Remote, US" [ref=e120]:
+                      - link "GTM Engineer (Marketing) Remote, US" [ref=e121] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/branch/jobs/7743278003
+                        - paragraph [ref=e122]: GTM Engineer (Marketing)
+                        - paragraph [ref=e123]: Remote, US
+            - generic [ref=e124]:
+              - heading "Sales" [level=3] [ref=e125]
+              - table [ref=e127]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e128]:
+                      - paragraph [ref=e129]: Job
+                - rowgroup [ref=e130]:
+                  - row "Sales Development Representative Tampa, FL (Hybrid)" [ref=e131]:
+                    - cell "Sales Development Representative Tampa, FL (Hybrid)" [ref=e132]:
+                      - link "Sales Development Representative Tampa, FL (Hybrid)" [ref=e133] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/branch/jobs/7563605003
+                        - paragraph [ref=e134]: Sales Development Representative
+                        - paragraph [ref=e135]: Tampa, FL (Hybrid)
+                  - row "Senior Sales Engineer Remote, US" [ref=e136]:
+                    - cell "Senior Sales Engineer Remote, US" [ref=e137]:
+                      - link "Senior Sales Engineer Remote, US" [ref=e138] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/branch/jobs/7510788003
+                        - paragraph [ref=e139]: Senior Sales Engineer
+                        - paragraph [ref=e140]: Remote, US
+            - generic [ref=e141]:
+              - heading "Security" [level=3] [ref=e142]
+              - table [ref=e144]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e145]:
+                      - paragraph [ref=e146]: Job
+                - rowgroup [ref=e147]:
+                  - row "Corporate Security Engineer Remote, US" [ref=e148]:
+                    - cell "Corporate Security Engineer Remote, US" [ref=e149]:
+                      - link "Corporate Security Engineer Remote, US" [ref=e150] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/branch/jobs/7733142003
+                        - paragraph [ref=e151]: Corporate Security Engineer
+                        - paragraph [ref=e152]: Remote, US
+                  - row "Senior Application Security Engineer Remote, US" [ref=e153]:
+                    - cell "Senior Application Security Engineer Remote, US" [ref=e154]:
+                      - link "Senior Application Security Engineer Remote, US" [ref=e155] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/branch/jobs/7701734003
+                        - paragraph [ref=e156]: Senior Application Security Engineer
+                        - paragraph [ref=e157]: Remote, US
+            - generic [ref=e158]:
+              - heading "Support Operations" [level=3] [ref=e159]
+              - table [ref=e161]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e162]:
+                      - paragraph [ref=e163]: Job
+                - rowgroup [ref=e164]:
+                  - row "Customer Success Operations Manager Remote, US" [ref=e165]:
+                    - cell "Customer Success Operations Manager Remote, US" [ref=e166]:
+                      - link "Customer Success Operations Manager Remote, US" [ref=e167] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/branch/jobs/7689620003
+                        - paragraph [ref=e168]: Customer Success Operations Manager
+                        - paragraph [ref=e169]: Remote, US
+  - contentinfo [ref=e170]:
+    - generic [ref=e171]:
+      - paragraph [ref=e172]: Powered by
+      - link "Greenhouse logo" [ref=e173] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e174]

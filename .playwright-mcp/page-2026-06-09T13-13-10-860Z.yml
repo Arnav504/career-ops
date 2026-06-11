@@ -1,0 +1,21 @@
+- banner [ref=e2]:
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "Careers@Gov":
+        - /url: https://www.careers.gov.sg/
+      - link "Singapore Government" [ref=e8] [cursor=pointer]:
+        - /url: https://www.gov.sg
+        - img "Singapore Government" [ref=e9]
+    - navigation "Careers@Gov main navigation" [ref=e11]:
+      - list [ref=e12]:
+        - listitem [ref=e13]:
+          - generic "Home" [ref=e14]
+        - listitem [ref=e15]:
+          - generic "Find A Job/ Internship" [ref=e16]
+        - listitem [ref=e17]:
+          - generic "FAQs" [ref=e18]: FAQ
+        - listitem [ref=e19]:
+          - generic "Contact Us" [ref=e20]: CONTACT US
+        - listitem
+        - listitem
+        - listitem

@@ -1,0 +1,44 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img [ref=e6]
+    - paragraph [ref=e8]: The job you are looking for is no longer open.
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - link "Privacy Logo" [ref=e12] [cursor=pointer]:
+        - /url: https://privacy.com/
+        - img "Privacy Logo" [ref=e13]
+      - heading "Current openings at Privacy" [level=1] [ref=e14]
+      - paragraph [ref=e19]: Privacy is dedicated to building a suite of easy-to-use tools that give our users’ better control and protection over their spending. We are a team of engineers, designers, and operators with extensive financial technology, regulatory, legal and compliance, and product expertise. We are also a group of content creators, runners, comedians, musicians, artists, chefs, dog lovers, gamers, plant caretakers, coffee connoisseurs, photographers, volunteers, and world travelers who leverage our diverse backgrounds and experiences to build both amazing products and an inclusive company. Come join us.
+      - generic [ref=e20]:
+        - img [ref=e21]
+        - generic [ref=e23]:
+          - paragraph [ref=e24]: Create a Job Alert
+          - paragraph [ref=e25]: Level-up your career by having opportunities at Privacy sent directly to your inbox.
+          - link "Create alert" [ref=e26] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=privacy&source=job_alert_board
+      - generic [ref=e27]:
+        - generic [ref=e30]:
+          - generic [ref=e31]: Search
+          - textbox "Search" [ref=e32]
+        - generic [ref=e33]:
+          - heading "1 job" [level=2] [ref=e34]
+          - generic [ref=e36]:
+            - heading "Engineering" [level=3] [ref=e37]
+            - table [ref=e39]:
+              - rowgroup:
+                - row "Job":
+                  - columnheader "Job" [ref=e40]:
+                    - paragraph [ref=e41]: Job
+              - rowgroup [ref=e42]:
+                - row "Senior Software Engineer, Privacy.com Remote" [ref=e43]:
+                  - cell "Senior Software Engineer, Privacy.com Remote" [ref=e44]:
+                    - link "Senior Software Engineer, Privacy.com Remote" [ref=e45] [cursor=pointer]:
+                      - /url: https://job-boards.greenhouse.io/privacy/jobs/5997321004
+                      - paragraph [ref=e46]: Senior Software Engineer, Privacy.com
+                      - paragraph [ref=e47]: Remote
+  - contentinfo [ref=e48]:
+    - generic [ref=e49]:
+      - paragraph [ref=e50]: Powered by
+      - link "Greenhouse logo" [ref=e51] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e52]

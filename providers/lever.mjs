@@ -5,6 +5,11 @@
 // Auto-detects from careers_url pattern `https://jobs.lever.co/<slug>`.
 
 function resolveApiUrl(entry) {
+  if (entry.api && String(entry.api).includes('api.lever.co')) {
+    return String(entry.api).replace(/\?.*$/, '');
+  }
+  const slug = entry.api_slug || entry.lever_slug;
+  if (slug) return `https://api.lever.co/v0/postings/${slug}`;
   const url = entry.careers_url || '';
   const match = url.match(/jobs\.lever\.co\/([^/?#]+)/);
   if (!match) return null;

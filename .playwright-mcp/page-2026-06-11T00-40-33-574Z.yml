@@ -1,0 +1,32 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - list [ref=e5]:
+      - listitem [ref=e6]:
+        - link "Clay Labs" [ref=e7] [cursor=pointer]:
+          - /url: https://www.clay.com/
+          - img "Clay Labs" [ref=e8]
+      - listitem [ref=e9]:
+        - link "Back to Clay Labs’s Job Listings" [ref=e10] [cursor=pointer]:
+          - /url: /claylabs
+          - img [ref=e11]
+      - listitem
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - heading "Job not found" [level=1] [ref=e15]
+        - paragraph [ref=e16]: The job you requested was not found.
+      - link "View all open positions" [ref=e18] [cursor=pointer]:
+        - /url: /claylabs
+        - img [ref=e19]
+        - text: View all open positions
+  - contentinfo [ref=e21]:
+    - link "Learn more about Ashby" [ref=e22] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e23]: Powered by
+      - img "Ashby" [ref=e24]
+    - paragraph [ref=e30]:
+      - link "Privacy Policy" [ref=e31] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e32] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e33] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

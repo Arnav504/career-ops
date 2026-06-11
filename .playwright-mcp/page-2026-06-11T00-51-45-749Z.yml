@@ -1,0 +1,136 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - img "MLB (Job Board Only) Logo" [ref=e5]
+      - heading "Current openings at MLB (Job Board Only)" [level=1] [ref=e6]
+      - paragraph [ref=e11]: This job board is for applicants provided by Hiring Managers who did not apply through an external job post.
+      - generic [ref=e12]:
+        - generic [ref=e15]:
+          - generic [ref=e16]: Search
+          - textbox "Search" [ref=e17]
+        - generic [ref=e18]:
+          - heading "10 jobs" [level=2] [ref=e19]
+          - generic [ref=e20]:
+            - generic [ref=e21]:
+              - heading "Content" [level=3] [ref=e22]
+              - table [ref=e24]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e25]:
+                      - paragraph [ref=e26]: Job
+                - rowgroup [ref=e27]:
+                  - row "MLB Live Content Creator (Seasonal) New York, New York" [ref=e28]:
+                    - cell "MLB Live Content Creator (Seasonal) New York, New York" [ref=e29]:
+                      - link "MLB Live Content Creator (Seasonal) New York, New York" [ref=e30] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mlbevents/jobs/7606944
+                        - paragraph [ref=e31]: MLB Live Content Creator (Seasonal)
+                        - paragraph [ref=e32]: New York, New York
+            - generic [ref=e33]:
+              - heading "Global Events" [level=3] [ref=e34]
+              - table [ref=e36]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e37]:
+                      - paragraph [ref=e38]: Job
+                - rowgroup [ref=e39]:
+                  - row "ASG - Attraction Manager Multiple Locations" [ref=e40]:
+                    - cell "ASG - Attraction Manager Multiple Locations" [ref=e41]:
+                      - link "ASG - Attraction Manager Multiple Locations" [ref=e42] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mlbevents/jobs/7871137
+                        - paragraph [ref=e43]: ASG - Attraction Manager
+                        - paragraph [ref=e44]: Multiple Locations
+                  - row "ASG - General Application Multiple Locations" [ref=e45]:
+                    - cell "ASG - General Application Multiple Locations" [ref=e46]:
+                      - link "ASG - General Application Multiple Locations" [ref=e47] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mlbevents/jobs/7889219
+                        - paragraph [ref=e48]: ASG - General Application
+                        - paragraph [ref=e49]: Multiple Locations
+            - generic [ref=e50]:
+              - heading "PR & Communications" [level=3] [ref=e51]
+              - table [ref=e53]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e54]:
+                      - paragraph [ref=e55]: Job
+                - rowgroup [ref=e56]:
+                  - row "2026 MLB Official Scorer Multiple MLB Markets" [ref=e57]:
+                    - cell "2026 MLB Official Scorer Multiple MLB Markets" [ref=e58]:
+                      - link "2026 MLB Official Scorer Multiple MLB Markets" [ref=e59] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mlbevents/jobs/7516968
+                        - paragraph [ref=e60]: 2026 MLB Official Scorer
+                        - paragraph [ref=e61]: Multiple MLB Markets
+            - generic [ref=e62]:
+              - heading "Social Impact" [level=3] [ref=e63]
+              - table [ref=e65]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e66]:
+                      - paragraph [ref=e67]: Job
+                - rowgroup [ref=e68]:
+                  - row "2025 MLB Scout & Coaching Development Program Various" [ref=e69]:
+                    - cell "2025 MLB Scout & Coaching Development Program Various" [ref=e70]:
+                      - link "2025 MLB Scout & Coaching Development Program Various" [ref=e71] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mlbevents/jobs/6988231
+                        - paragraph [ref=e72]: 2025 MLB Scout & Coaching Development Program
+                        - paragraph [ref=e73]: Various
+                  - row "Billy Bean Fellowship Multiple Locations" [ref=e74]:
+                    - cell "Billy Bean Fellowship Multiple Locations" [ref=e75]:
+                      - link "Billy Bean Fellowship Multiple Locations" [ref=e76] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mlbevents/jobs/7298832
+                        - paragraph [ref=e77]: Billy Bean Fellowship
+                        - paragraph [ref=e78]: Multiple Locations
+            - generic [ref=e79]:
+              - heading "Technology" [level=3] [ref=e80]
+              - table [ref=e82]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e83]:
+                      - paragraph [ref=e84]: Job
+                - rowgroup [ref=e85]:
+                  - row "Gameday Monitor, MLB New York, New York" [ref=e86]:
+                    - cell "Gameday Monitor, MLB New York, New York" [ref=e87]:
+                      - link "Gameday Monitor, MLB New York, New York" [ref=e88] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mlbevents/jobs/7743021
+                        - paragraph [ref=e89]: Gameday Monitor, MLB
+                        - paragraph [ref=e90]: New York, New York
+                  - row "Senior Analyst New York, New York" [ref=e91]:
+                    - cell "Senior Analyst New York, New York" [ref=e92]:
+                      - link "Senior Analyst New York, New York" [ref=e93] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mlbevents/jobs/7895816
+                        - paragraph [ref=e94]: Senior Analyst
+                        - paragraph [ref=e95]: New York, New York
+            - generic [ref=e96]:
+              - paragraph [ref=e98]: Z_Archived
+              - heading "Office of the Commissioner" [level=3] [ref=e99]
+              - table [ref=e101]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e102]:
+                      - paragraph [ref=e103]: Job
+                - rowgroup [ref=e104]:
+                  - row "2026 MLB Voices Fellowship Program Virtual" [ref=e105]:
+                    - cell "2026 MLB Voices Fellowship Program Virtual" [ref=e106]:
+                      - link "2026 MLB Voices Fellowship Program Virtual" [ref=e107] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mlbevents/jobs/7554772
+                        - paragraph [ref=e108]: 2026 MLB Voices Fellowship Program
+                        - paragraph [ref=e109]: Virtual
+            - generic [ref=e110]:
+              - heading "2025 National Girls & Women in Sports Day" [level=3] [ref=e111]
+              - table [ref=e113]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e114]:
+                      - paragraph [ref=e115]: Job
+                - rowgroup [ref=e116]:
+                  - row "2025 National Girls & Women in Sports Day Networking Event New York, NY" [ref=e117]:
+                    - cell "2025 National Girls & Women in Sports Day Networking Event New York, NY" [ref=e118]:
+                      - link "2025 National Girls & Women in Sports Day Networking Event New York, NY" [ref=e119] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/mlbevents/jobs/6488858
+                        - paragraph [ref=e120]: 2025 National Girls & Women in Sports Day Networking Event
+                        - paragraph [ref=e121]: New York, NY
+  - contentinfo [ref=e122]:
+    - generic [ref=e123]:
+      - paragraph [ref=e124]: Powered by
+      - link "Greenhouse logo" [ref=e125] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e126]

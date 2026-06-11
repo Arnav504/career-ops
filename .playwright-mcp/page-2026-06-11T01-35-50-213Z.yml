@@ -1,0 +1,186 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - img "Reach Financial Logo" [ref=e5]
+      - generic [ref=e6]:
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - heading "Credit Risk Analyst" [level=1] [ref=e10]
+            - generic [ref=e11]:
+              - img [ref=e12]
+              - generic [ref=e14]: New York, NY
+          - button "Apply" [ref=e15] [cursor=pointer]
+        - generic [ref=e17]:
+          - paragraph [ref=e18]:
+            - strong [ref=e19]:
+              - text: "Job Title:"
+              - emphasis [ref=e20]
+            - emphasis [ref=e21]: Credit Risk
+            - strong [ref=e22]:
+              - emphasis [ref=e23]
+            - emphasis [ref=e24]: Analyst/Associate
+          - paragraph [ref=e25]:
+            - strong [ref=e26]: "Location:"
+            - text: NYC (3-4 days in office; EST hours)
+          - paragraph [ref=e27]:
+            - strong [ref=e28]: "Compensation:"
+            - text: $90,000 – $110,000 (depending on experience level) + bonus
+          - paragraph [ref=e29]:
+            - strong [ref=e30]: What is Reach Financial?
+          - paragraph [ref=e31]: Reach Financial is a FinTech platform helping people outsmart debt for good.
+          - paragraph [ref=e32]: We are building innovative products and best-in-class support that enable our customers to take control of their debt and de-mystify their personal finances. Our products and tools empower our customers to turn their financial goals into a reality.
+          - paragraph [ref=e33]: Reach Financial launched in 2015 and has helped our customers pay off over $1 billion in debt. We offer debt consolidation loans and personal loans; together, these markets represent a $1.5T opportunity. In time, we will expand beyond these products to offer solutions for a variety of our customers' personal finance challenges.
+          - paragraph [ref=e34]: We are a fast-growing and fast-paced FinTech startup with the stability of an established firm. You will have a front-row seat at a rapidly growing company innovating the FinTech industry.
+          - paragraph [ref=e35]:
+            - strong [ref=e36]: "About the Department:"
+          - paragraph [ref=e37]: Reach Financial’s Risk and Decision Science team consists of a group of Data Scientists and Analytics Professionals covering all the lending products. We are passionate about data and cutting-edge technology. Our goal is to leverage the data to drive the business growth agenda. The Risk and Decision Science team works cross functionally with other business units to ideate, hypothesize, analyze and test, formalize, implement, maintain, and track progresses for all initiatives.
+          - paragraph [ref=e38]:
+            - strong [ref=e39]: "What You’ll Do:"
+          - list [ref=e40]:
+            - listitem [ref=e41]: Perform data analysis across various marketing channels to optimize credit risk, origination volume and funnel conversion.
+            - listitem [ref=e42]: Utilize statistical and segmentation tools to develop data driven business strategies for personal loan products, that balances volume and risk-return targets.
+            - listitem [ref=e43]: Retrieve data and conduct data driven analytics from internal database and external vendor data, utilizing various analytical tools, software and techniques.
+            - listitem [ref=e44]: Forecast delinquency and loss curves for consumer lending products.
+            - listitem [ref=e45]: Develop processes and tools to track, analyze and report monthly portfolio performance of various acquisition channels & drive credit insights.
+            - listitem [ref=e46]: Present the analyses, findings and recommendations to stakeholders across the organization.
+            - listitem [ref=e47]: Execute on a wide range of analyses- descriptive measurement and reporting, dashboarding, ad hoc inquisitive problem solving and predictive forecasting.
+            - listitem [ref=e48]: Help design experiments & A/B test different credit & marketing strategies, create data-backed recommendations to balance credit risk & volume to help make strategic business decision.
+            - listitem [ref=e49]: Engage in model building and feature engineering exercises.
+            - listitem [ref=e50]: Collaborate and work with cross functional team including data science, marketing, product and operations.
+          - paragraph [ref=e51]:
+            - strong [ref=e52]: "What You Should Have:"
+          - list [ref=e53]:
+            - listitem [ref=e54]: Bachelor’s Degree in Mathematics, Statistics, Econometrics, Operation Research, Computer Science, or other quantitative fields.
+            - listitem [ref=e55]: Proficient using Python to manipulate data and draw insights from large data set
+            - listitem [ref=e56]: Proficiency in SQL, Snowflake, Tableau is a plus
+            - listitem [ref=e57]: Skilled in Excel and PowerPoint
+            - listitem [ref=e58]: Good communication and presentation skills
+            - listitem [ref=e59]: Experience in data analytics or lending products is a plus
+            - listitem [ref=e60]: Experience in model training, deployment, and monitoring is a plus
+          - paragraph [ref=e61]:
+            - strong [ref=e62]: What is it like working at Reach Financial?
+          - paragraph [ref=e63]: Our culture is built around advancing our teams, and we are dedicated to the success and growth of every team member. We believe in retaining a high-performing workforce and we prioritize diversity, intellectual curiosity, and continued learning. Our generous benefits packages reflect that.
+          - paragraph [ref=e64]: We’ve been hard at work perfecting our product for years, and now we’re growing faster than ever before. Our strong foundation and company culture is readily equipped for this growth, and we believe that with the right people, our products will continue to help customers make real changes in their financial lives.
+          - paragraph [ref=e65]:
+            - strong [ref=e66]: What benefits will you receive?
+          - list [ref=e67]:
+            - listitem [ref=e68]: Healthcare, Life Insurance, 401k Match
+            - listitem [ref=e69]: Paid Time Off, Paid 12-week Parental Leave
+            - listitem [ref=e70]: Disability (short-term, long-term), Employee Assistance Program
+            - listitem [ref=e71]: Spending Accounts (Transit/Parking, Medical, Dependent Care)
+            - listitem [ref=e72]: Insurance Discounts (home, auto, pet)
+          - paragraph [ref=e73]: Reach Financial is an equal opportunity employer that is committed to diversity and inclusion in the workplace. We prohibit discrimination and harassment of any kind based on race, color, sex, religion, sexual orientation, national origin, disability, genetic information, pregnancy, or any other protected characteristic as outlined by federal, state, or local laws. This policy applies to all employment practices within our organization, including hiring, recruiting, promotion, termination, layoff, recall, leave of absence, compensation, benefits, training, and apprenticeship. Reach Financial makes hiring decisions based solely on qualifications, merit, and business needs at the time.
+          - paragraph [ref=e74]
+      - separator [ref=e75]
+      - generic [ref=e76]:
+        - generic [ref=e78]:
+          - heading "Apply for this job" [level=2] [ref=e80]
+          - generic [ref=e81]:
+            - paragraph [ref=e83]: "*"
+            - paragraph [ref=e84]: indicates a required field
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - generic [ref=e89]:
+              - generic [ref=e90]: First Name*
+              - textbox "First Name" [ref=e91]: Arnav
+            - generic [ref=e94]:
+              - generic [ref=e95]: Last Name*
+              - textbox "Last Name" [ref=e96]: Sahai
+            - generic [ref=e99]:
+              - generic [ref=e100]: Preferred First Name
+              - textbox "Preferred First Name" [ref=e101]
+            - generic [ref=e104]:
+              - generic [ref=e105]: Email*
+              - textbox "Email" [ref=e106]: arnav.sahai@columbia.edu
+            - group "Phone" [ref=e108]:
+              - generic [ref=e109]: Phone
+              - generic [ref=e112]:
+                - generic [ref=e113]: Country*
+                - generic [ref=e114]:
+                  - log [ref=e116]
+                  - generic [ref=e118]:
+                    - combobox "Country" [ref=e121]
+                    - button "Toggle flyout" [ref=e123] [cursor=pointer]:
+                      - img [ref=e124]
+                  - textbox
+              - generic [ref=e128]:
+                - generic [ref=e129]: Phone*
+                - textbox "Phone" [ref=e130]: "6463166402"
+            - generic [ref=e131]:
+              - generic [ref=e133]:
+                - generic [ref=e134]: Location (City)*
+                - generic [ref=e135]:
+                  - log [ref=e137]
+                  - combobox "Location (City)" [ref=e142]
+                  - textbox
+              - button "Locate me" [ref=e143] [cursor=pointer]
+            - group "Resume/CV*" [ref=e145]:
+              - generic [ref=e146]: Resume/CV*
+              - generic [ref=e260]:
+                - img [ref=e261]
+                - paragraph [ref=e265]: cv-arnav-sahai-reach-financial-2026-06-10.pdf
+                - button "Remove file" [ref=e266] [cursor=pointer]:
+                  - img [ref=e267]
+            - group "Cover Letter" [ref=e164]:
+              - generic [ref=e165]: Cover Letter
+              - generic [ref=e167]:
+                - generic [ref=e169]:
+                  - button "Attach" [ref=e170] [cursor=pointer]
+                  - generic [ref=e171]: Attach
+                  - button "Attach" [ref=e172]
+                - button "Dropbox" [ref=e174] [cursor=pointer]
+                - button "Google Drive" [ref=e176] [cursor=pointer]
+                - generic [ref=e178]:
+                  - button "Enter manually" [ref=e179] [cursor=pointer]
+                  - generic [ref=e180]: Enter manually
+                - paragraph [ref=e181]: "Accepted file types: pdf, doc, docx, txt, rtf"
+              - textbox "Enter manually" [ref=e271]: "Arnav Sahai arnav.sahai@columbia.edu | +1 (646) 316-6402 | New York, NY linkedin.com/in/arnav-sahai-370702116 June 10, 2026 Hiring Team Reach Financial Re: Credit Risk Analyst Reach Financial's Risk and Decision Science team does exactly the kind of work I want to do: turning messy loan data into credit strategies that balance volume and risk-return targets. I'm a Columbia SIPA MPA graduate (Data Science for Policy, Finance) with a B.Tech in Computer Science, and I've spent the past two years building quantitative risk models, ETL pipelines, and structured analysis across finance, international development, and enterprise technology. Three proof points that map directly to this role: Quantitative risk modeling. At Sinclair Capital, I built a portfolio-level financial risk model quantifying the impact of climate-driven extreme weather on insurance cost transitions for a theoretical S&P 500 portfolio — scenario planning, financial analysis, and loss estimation under uncertainty. That's the same core muscle as delinquency and loss curve forecasting. Python and SQL data analysis at scale. At the IFC (World Bank Group), I built and maintained sector-specific ETL pipelines across 15+ projects — data cleaning, deduplication, validation, and structured deliverables for senior economists. My Python toolkit (Pandas, NumPy, scikit-learn) and SQL are production-ready, not just academic. Cross-functional risk frameworks. For JPMorgan Chase, I developed a firmwide cyber risk taxonomy using MITRE ATT&CK, ISO 27001, and NIST — quantitative likelihood and impact assessments, residual risk scoring, and board-ready presentation of findings. The skill set (risk model to stakeholder communication to strategic recommendation) translates directly to your credit risk and origination analytics work. I'm in New York, available 3-4 days in office, and can start immediately on F-1 OPT (STEM OPT eligible, approximately three years of work authorization without immediate sponsorship). I'd welcome the chance to walk through my risk modeling work in more detail. Arnav Sahai"
+          - generic [ref=e182]:
+            - separator [ref=e183]
+            - generic [ref=e186]:
+              - generic [ref=e187]: LinkedIn Profile*
+              - textbox "LinkedIn Profile" [ref=e188]: https://www.linkedin.com/in/arnav-sahai-370702116/
+            - generic [ref=e191]:
+              - generic [ref=e192]: Where are you currently located?*
+              - textbox "Where are you currently located?" [ref=e193]: New York, NY
+            - generic [ref=e196]:
+              - generic [ref=e197]: Have you been referred by a team member of Reach Financial? If so, please provide their full name.
+              - textbox "Have you been referred by a team member of Reach Financial? If so, please provide their full name." [ref=e198]
+            - generic [ref=e201]:
+              - generic [ref=e202]: Will you now or in the future require sponsorship for employment visa status?*
+              - generic [ref=e203]:
+                - log [ref=e205]
+                - generic [ref=e207]:
+                  - generic [ref=e208]:
+                    - generic [ref=e276]: "Yes"
+                    - combobox "Will you now or in the future require sponsorship for employment visa status?" [ref=e211]
+                  - generic [ref=e212]:
+                    - button "Clear selections" [ref=e278] [cursor=pointer]:
+                      - img [ref=e279]
+                    - button "Toggle flyout" [ref=e213] [cursor=pointer]:
+                      - img [ref=e214]
+            - generic [ref=e218]:
+              - generic [ref=e219]: Are you willing to come into the office 3-4 days/week?*
+              - generic [ref=e220]:
+                - log [ref=e222]: Yes, 1 of 2.2 results available.Use Up and Down to choose options, press Enter to select the currently focused option, press Escape to exit the menu, press Tab to select the option and exit the menu.
+                - generic [ref=e224]:
+                  - generic [ref=e225]:
+                    - generic [ref=e226]: Select...
+                    - combobox "Are you willing to come into the office 3-4 days/week?" [expanded] [active] [ref=e228]
+                  - button "Toggle flyout" [ref=e230] [cursor=pointer]:
+                    - img [ref=e231]
+                - listbox [ref=e282]:
+                  - option "Yes" [ref=e283]
+                  - option "No" [ref=e284]
+                - textbox
+          - button "Submit application" [ref=e234] [cursor=pointer]
+  - contentinfo [ref=e235]:
+    - generic [ref=e236]:
+      - paragraph [ref=e237]: Powered by
+      - link "Greenhouse logo" [ref=e238] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e239]
+  - iframe [ref=e254]:
+    - generic [ref=f107e6]:
+      - text: protected by
+      - strong [ref=f107e7]: reCAPTCHA

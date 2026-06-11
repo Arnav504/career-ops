@@ -1,0 +1,10 @@
+[    1911ms] [WARNING] Failed to decode downloaded font: https://morganstanley.tal.net/SAN/live/bespoke/system/341/06deac04-85a5-4bcf-bef4-9ecfc70f8d31/css/brand/2/fonts/Karla-Bold.woff @ https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate:0
+[    1911ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147413490 @ https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate:0
+[    2102ms] [LOG] JQMIGRATE: Migrate is installed with logging active, version 3.4.0 @ https://morganstanley.tal.net/dist/cb-1779871272/js/cand-legacy-bundle-foot.js:34
+[    2110ms] [WARNING] JQMIGRATE: jQuery.fn.mousedown() event shorthand is deprecated @ https://morganstanley.tal.net/dist/cb-1779871272/js/cand-legacy-bundle-foot.js:34
+[    2110ms] [WARNING] JQMIGRATE: jQuery.fn.bind() is deprecated @ https://morganstanley.tal.net/dist/cb-1779871272/js/cand-legacy-bundle-foot.js:34
+[    2133ms] [WARNING] JQMIGRATE: jQuery.fn.mouseover() event shorthand is deprecated @ https://morganstanley.tal.net/dist/cb-1779871272/js/cand-legacy-bundle-foot.js:34
+[    2134ms] [WARNING] JQMIGRATE: jQuery.fn.submit() event shorthand is deprecated @ https://morganstanley.tal.net/dist/cb-1779871272/js/cand-legacy-bundle-foot.js:34
+[    2134ms] [WARNING] JQMIGRATE: jQuery.fn.click() event shorthand is deprecated @ https://morganstanley.tal.net/dist/cb-1779871272/js/cand-legacy-bundle-foot.js:34
+[    2134ms] [WARNING] JQMIGRATE: jQuery.fn.resize() event shorthand is deprecated @ https://morganstanley.tal.net/dist/cb-1779871272/js/cand-legacy-bundle-foot.js:34
+[    2141ms] [WARNING] JQMIGRATE: jQuery.fn.delegate() is deprecated @ https://morganstanley.tal.net/dist/cb-1779871272/js/cand-legacy-bundle-foot.js:34

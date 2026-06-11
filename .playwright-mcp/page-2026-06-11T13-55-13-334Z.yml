@@ -1,0 +1,417 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - img "AlphaSense Logo" [ref=e5]
+      - heading "Current openings at AlphaSense" [level=1] [ref=e6]
+      - generic [ref=e10]:
+        - heading "About AlphaSense:" [level=2] [ref=e11]:
+          - strong [ref=e12]: "About AlphaSense:"
+        - paragraph [ref=e13]: The world’s most sophisticated companies rely on AlphaSense to remove uncertainty from decision-making. With market intelligence and search built on proven AI, AlphaSense delivers insights that matter from content you can trust. Our universe of public and private content includes equity research, company filings, event transcripts, expert calls, news, trade journals, and clients’ own research content.
+        - paragraph [ref=e14]: The acquisition of Tegus by AlphaSense in 2024 advances our shared mission to empower professionals to make smarter decisions through AI-driven market intelligence. Together, AlphaSense and Tegus will accelerate growth, innovation, and content expansion, with complementary product and content capabilities that enable users to unearth even more comprehensive insights from thousands of content sets. Our platform is trusted by over 6,000 enterprise customers, including a majority of the S&P 500. Founded in 2011, AlphaSense is headquartered in New York City with more than 2,000 employees across the globe and offices in the U.S., U.K., Finland, India, Singapore, Canada, and Ireland. Come join us!
+      - generic [ref=e15]:
+        - img [ref=e16]
+        - generic [ref=e18]:
+          - paragraph [ref=e19]: Create a Job Alert
+          - paragraph [ref=e20]: Level-up your career by having opportunities at AlphaSense sent directly to your inbox.
+          - button "Create alert" [ref=e21] [cursor=pointer]
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: Search
+            - textbox "Search" [ref=e27]
+          - generic [ref=e29]:
+            - generic [ref=e30]: Department
+            - generic [ref=e31]:
+              - log [ref=e33]
+              - generic [ref=e35]:
+                - generic [ref=e36]:
+                  - generic [ref=e37]: Select...
+                  - combobox "Department" [ref=e39]
+                - button "Toggle flyout" [ref=e41] [cursor=pointer]:
+                  - img [ref=e42]
+          - generic [ref=e45]:
+            - generic [ref=e46]: Office
+            - generic [ref=e47]:
+              - log [ref=e49]
+              - generic [ref=e51]:
+                - generic [ref=e52]:
+                  - generic [ref=e53]: Select...
+                  - combobox "Office" [ref=e55]
+                - button "Toggle flyout" [ref=e57] [cursor=pointer]:
+                  - img [ref=e58]
+        - generic [ref=e60]:
+          - heading "213 jobs" [level=2] [ref=e61]
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - heading "Customer Success" [level=3] [ref=e64]
+              - table [ref=e66]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e67]:
+                      - paragraph [ref=e68]: Job
+                - rowgroup [ref=e69]:
+                  - row "Account Director, Corporate New York, New York, United States" [ref=e70]:
+                    - cell "Account Director, Corporate New York, New York, United States" [ref=e71]:
+                      - link "Account Director, Corporate New York, New York, United States" [ref=e72] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8490313002
+                        - paragraph [ref=e73]: Account Director, Corporate
+                        - paragraph [ref=e74]: New York, New York, United States
+                  - row "Account Director, Financial Services New New York, New York, United States" [ref=e75]:
+                    - cell "Account Director, Financial Services New New York, New York, United States" [ref=e76]:
+                      - link "Account Director, Financial Services New New York, New York, United States" [ref=e77] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8506679002
+                        - paragraph [ref=e78]:
+                          - text: Account Director, Financial Services
+                          - generic [ref=e80]: New
+                        - paragraph [ref=e81]: New York, New York, United States
+                  - row "Account Manager, Corporate Remote - United States" [ref=e82]:
+                    - cell "Account Manager, Corporate Remote - United States" [ref=e83]:
+                      - link "Account Manager, Corporate Remote - United States" [ref=e84] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8518108002
+                        - paragraph [ref=e85]: Account Manager, Corporate
+                        - paragraph [ref=e86]: Remote - United States
+                  - row "Account Manager, Corporate London, Greater London, England, United Kingdom" [ref=e87]:
+                    - cell "Account Manager, Corporate London, Greater London, England, United Kingdom" [ref=e88]:
+                      - link "Account Manager, Corporate London, Greater London, England, United Kingdom" [ref=e89] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8576741002
+                        - paragraph [ref=e90]: Account Manager, Corporate
+                        - paragraph [ref=e91]: London, Greater London, England, United Kingdom
+                  - row "Account Manager, Financial Services New York, New York, United States" [ref=e92]:
+                    - cell "Account Manager, Financial Services New York, New York, United States" [ref=e93]:
+                      - link "Account Manager, Financial Services New York, New York, United States" [ref=e94] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8393285002
+                        - paragraph [ref=e95]: Account Manager, Financial Services
+                        - paragraph [ref=e96]: New York, New York, United States
+                  - row "Account Manager, Financial Services New London, Greater London, England, United Kingdom" [ref=e97]:
+                    - cell "Account Manager, Financial Services New London, Greater London, England, United Kingdom" [ref=e98]:
+                      - link "Account Manager, Financial Services New London, Greater London, England, United Kingdom" [ref=e99] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8583836002
+                        - paragraph [ref=e100]:
+                          - text: Account Manager, Financial Services
+                          - generic [ref=e102]: New
+                        - paragraph [ref=e103]: London, Greater London, England, United Kingdom
+                  - row "Analyst, Customer & Product Support Pune" [ref=e104]:
+                    - cell "Analyst, Customer & Product Support Pune" [ref=e105]:
+                      - link "Analyst, Customer & Product Support Pune" [ref=e106] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8568272002
+                        - paragraph [ref=e107]: Analyst, Customer & Product Support
+                        - paragraph [ref=e108]: Pune
+                  - row "Analyst, Customer & Product Support Delhi" [ref=e109]:
+                    - cell "Analyst, Customer & Product Support Delhi" [ref=e110]:
+                      - link "Analyst, Customer & Product Support Delhi" [ref=e111] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8568273002
+                        - paragraph [ref=e112]: Analyst, Customer & Product Support
+                        - paragraph [ref=e113]: Delhi
+                  - row "Analyst, Customer & Product Support Bengaluru" [ref=e114]:
+                    - cell "Analyst, Customer & Product Support Bengaluru" [ref=e115]:
+                      - link "Analyst, Customer & Product Support Bengaluru" [ref=e116] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8568277002
+                        - paragraph [ref=e117]: Analyst, Customer & Product Support
+                        - paragraph [ref=e118]: Bengaluru
+                  - row "Analyst, Financial Modeling Pune" [ref=e119]:
+                    - cell "Analyst, Financial Modeling Pune" [ref=e120]:
+                      - link "Analyst, Financial Modeling Pune" [ref=e121] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8444022002
+                        - paragraph [ref=e122]: Analyst, Financial Modeling
+                        - paragraph [ref=e123]: Pune
+                  - row "Analyst, Financial Modeling Bengaluru" [ref=e124]:
+                    - cell "Analyst, Financial Modeling Bengaluru" [ref=e125]:
+                      - link "Analyst, Financial Modeling Bengaluru" [ref=e126] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8444023002
+                        - paragraph [ref=e127]: Analyst, Financial Modeling
+                        - paragraph [ref=e128]: Bengaluru
+                  - row "Analyst, Financial Modeling Delhi" [ref=e129]:
+                    - cell "Analyst, Financial Modeling Delhi" [ref=e130]:
+                      - link "Analyst, Financial Modeling Delhi" [ref=e131] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8444025002
+                        - paragraph [ref=e132]: Analyst, Financial Modeling
+                        - paragraph [ref=e133]: Delhi
+                  - row "Associate, Customer & Product Support Remote - Canada" [ref=e134]:
+                    - cell "Associate, Customer & Product Support Remote - Canada" [ref=e135]:
+                      - link "Associate, Customer & Product Support Remote - Canada" [ref=e136] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8531634002
+                        - paragraph [ref=e137]: Associate, Customer & Product Support
+                        - paragraph [ref=e138]: Remote - Canada
+                  - row "Cloud Support Engineer Pune" [ref=e139]:
+                    - cell "Cloud Support Engineer Pune" [ref=e140]:
+                      - link "Cloud Support Engineer Pune" [ref=e141] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8556009002
+                        - paragraph [ref=e142]: Cloud Support Engineer
+                        - paragraph [ref=e143]: Pune
+                  - row "Cloud Support Engineer Singapore, Central, Singapore" [ref=e144]:
+                    - cell "Cloud Support Engineer Singapore, Central, Singapore" [ref=e145]:
+                      - link "Cloud Support Engineer Singapore, Central, Singapore" [ref=e146] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8556012002
+                        - paragraph [ref=e147]: Cloud Support Engineer
+                        - paragraph [ref=e148]: Singapore, Central, Singapore
+                  - row "Cloud Support Engineer Delhi" [ref=e149]:
+                    - cell "Cloud Support Engineer Delhi" [ref=e150]:
+                      - link "Cloud Support Engineer Delhi" [ref=e151] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8556014002
+                        - paragraph [ref=e152]: Cloud Support Engineer
+                        - paragraph [ref=e153]: Delhi
+                  - row "Cloud Support Engineer Bengaluru" [ref=e154]:
+                    - cell "Cloud Support Engineer Bengaluru" [ref=e155]:
+                      - link "Cloud Support Engineer Bengaluru" [ref=e156] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8556018002
+                        - paragraph [ref=e157]: Cloud Support Engineer
+                        - paragraph [ref=e158]: Bengaluru
+                  - row "Cloud Support Engineer Singapore, Central, Singapore" [ref=e159]:
+                    - cell "Cloud Support Engineer Singapore, Central, Singapore" [ref=e160]:
+                      - link "Cloud Support Engineer Singapore, Central, Singapore" [ref=e161] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8495273002
+                        - paragraph [ref=e162]: Cloud Support Engineer
+                        - paragraph [ref=e163]: Singapore, Central, Singapore
+                  - row "Customer Success Manager, Corporate London, Greater London, England, United Kingdom" [ref=e164]:
+                    - cell "Customer Success Manager, Corporate London, Greater London, England, United Kingdom" [ref=e165]:
+                      - link "Customer Success Manager, Corporate London, Greater London, England, United Kingdom" [ref=e166] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8576742002
+                        - paragraph [ref=e167]: Customer Success Manager, Corporate
+                        - paragraph [ref=e168]: London, Greater London, England, United Kingdom
+                  - row "Customer Success Manager, Financial Services Singapore, Central, Singapore" [ref=e169]:
+                    - cell "Customer Success Manager, Financial Services Singapore, Central, Singapore" [ref=e170]:
+                      - link "Customer Success Manager, Financial Services Singapore, Central, Singapore" [ref=e171] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8529425002
+                        - paragraph [ref=e172]: Customer Success Manager, Financial Services
+                        - paragraph [ref=e173]: Singapore, Central, Singapore
+                  - row "Director, Account Management (Corporate) New York, New York, United States" [ref=e174]:
+                    - cell "Director, Account Management (Corporate) New York, New York, United States" [ref=e175]:
+                      - link "Director, Account Management (Corporate) New York, New York, United States" [ref=e176] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8448470002
+                        - paragraph [ref=e177]: Director, Account Management (Corporate)
+                        - paragraph [ref=e178]: New York, New York, United States
+                  - row "Enterprise Intelligence Application Specialist London, Greater London, England, United Kingdom" [ref=e179]:
+                    - cell "Enterprise Intelligence Application Specialist London, Greater London, England, United Kingdom" [ref=e180]:
+                      - link "Enterprise Intelligence Application Specialist London, Greater London, England, United Kingdom" [ref=e181] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8169764002
+                        - paragraph [ref=e182]: Enterprise Intelligence Application Specialist
+                        - paragraph [ref=e183]: London, Greater London, England, United Kingdom
+                  - row "Financial Data Application Specialist New York, New York, United States" [ref=e184]:
+                    - cell "Financial Data Application Specialist New York, New York, United States" [ref=e185]:
+                      - link "Financial Data Application Specialist New York, New York, United States" [ref=e186] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8550374002
+                        - paragraph [ref=e187]: Financial Data Application Specialist
+                        - paragraph [ref=e188]: New York, New York, United States
+                  - row "Manager, Pre-Sales Consultant London, Greater London, England, United Kingdom" [ref=e189]:
+                    - cell "Manager, Pre-Sales Consultant London, Greater London, England, United Kingdom" [ref=e190]:
+                      - link "Manager, Pre-Sales Consultant London, Greater London, England, United Kingdom" [ref=e191] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8533559002
+                        - paragraph [ref=e192]: Manager, Pre-Sales Consultant
+                        - paragraph [ref=e193]: London, Greater London, England, United Kingdom
+                  - row "Sales Engineer, Enterprise Intelligence London, Greater London, England, United Kingdom" [ref=e194]:
+                    - cell "Sales Engineer, Enterprise Intelligence London, Greater London, England, United Kingdom" [ref=e195]:
+                      - link "Sales Engineer, Enterprise Intelligence London, Greater London, England, United Kingdom" [ref=e196] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8478595002
+                        - paragraph [ref=e197]: Sales Engineer, Enterprise Intelligence
+                        - paragraph [ref=e198]: London, Greater London, England, United Kingdom
+                  - row "Senior Cloud Support Engineer Remote - United Kingdom" [ref=e199]:
+                    - cell "Senior Cloud Support Engineer Remote - United Kingdom" [ref=e200]:
+                      - link "Senior Cloud Support Engineer Remote - United Kingdom" [ref=e201] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8472085002
+                        - paragraph [ref=e202]: Senior Cloud Support Engineer
+                        - paragraph [ref=e203]: Remote - United Kingdom
+                  - row "Senior Customer Success Manager New York, New York, United States" [ref=e204]:
+                    - cell "Senior Customer Success Manager New York, New York, United States" [ref=e205]:
+                      - link "Senior Customer Success Manager New York, New York, United States" [ref=e206] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8515702002
+                        - paragraph [ref=e207]: Senior Customer Success Manager
+                        - paragraph [ref=e208]: New York, New York, United States
+                  - row "Senior Director, Customer Success New York, New York, United States; Remote - United States" [ref=e209]:
+                    - cell "Senior Director, Customer Success New York, New York, United States; Remote - United States" [ref=e210]:
+                      - link "Senior Director, Customer Success New York, New York, United States; Remote - United States" [ref=e211] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8433749002
+                        - paragraph [ref=e212]: Senior Director, Customer Success
+                        - paragraph [ref=e213]: New York, New York, United States; Remote - United States
+                  - row "Senior Director, Customer Success London, Greater London, England, United Kingdom; Remote - United Kingdom" [ref=e214]:
+                    - cell "Senior Director, Customer Success London, Greater London, England, United Kingdom; Remote - United Kingdom" [ref=e215]:
+                      - link "Senior Director, Customer Success London, Greater London, England, United Kingdom; Remote - United Kingdom" [ref=e216] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8576901002
+                        - paragraph [ref=e217]: Senior Director, Customer Success
+                        - paragraph [ref=e218]: London, Greater London, England, United Kingdom; Remote - United Kingdom
+                  - row "Senior Manager, Pre-Sales Consultants New York, New York, United States" [ref=e219]:
+                    - cell "Senior Manager, Pre-Sales Consultants New York, New York, United States" [ref=e220]:
+                      - link "Senior Manager, Pre-Sales Consultants New York, New York, United States" [ref=e221] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8477246002
+                        - paragraph [ref=e222]: Senior Manager, Pre-Sales Consultants
+                        - paragraph [ref=e223]: New York, New York, United States
+                  - row "Senior Manager, Revenue Support Team New York, New York, United States" [ref=e224]:
+                    - cell "Senior Manager, Revenue Support Team New York, New York, United States" [ref=e225]:
+                      - link "Senior Manager, Revenue Support Team New York, New York, United States" [ref=e226] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8511279002
+                        - paragraph [ref=e227]: Senior Manager, Revenue Support Team
+                        - paragraph [ref=e228]: New York, New York, United States
+                  - row "Senior Manager, Solutions Sales New York, New York, United States" [ref=e229]:
+                    - cell "Senior Manager, Solutions Sales New York, New York, United States" [ref=e230]:
+                      - link "Senior Manager, Solutions Sales New York, New York, United States" [ref=e231] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8511179002
+                        - paragraph [ref=e232]: Senior Manager, Solutions Sales
+                        - paragraph [ref=e233]: New York, New York, United States
+            - generic [ref=e234]:
+              - paragraph [ref=e236]: Customer Success
+              - heading "Pre & Post Sales" [level=3] [ref=e237]
+              - table [ref=e239]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e240]:
+                      - paragraph [ref=e241]: Job
+                - rowgroup [ref=e242]:
+                  - row "Customer Success Manager, Financial Services New London, Greater London, England, United Kingdom" [ref=e243]:
+                    - cell "Customer Success Manager, Financial Services New London, Greater London, England, United Kingdom" [ref=e244]:
+                      - link "Customer Success Manager, Financial Services New London, Greater London, England, United Kingdom" [ref=e245] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8583831002
+                        - paragraph [ref=e246]:
+                          - text: Customer Success Manager, Financial Services
+                          - generic [ref=e248]: New
+                        - paragraph [ref=e249]: London, Greater London, England, United Kingdom
+                  - row "Customer Success Manager, Financial Services - High Growth New York, New York, United States" [ref=e250]:
+                    - cell "Customer Success Manager, Financial Services - High Growth New York, New York, United States" [ref=e251]:
+                      - link "Customer Success Manager, Financial Services - High Growth New York, New York, United States" [ref=e252] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8550698002
+                        - paragraph [ref=e253]: Customer Success Manager, Financial Services - High Growth
+                        - paragraph [ref=e254]: New York, New York, United States
+                  - row "Customer Success Manager, Financial Services - Strategic New York, New York, United States" [ref=e255]:
+                    - cell "Customer Success Manager, Financial Services - Strategic New York, New York, United States" [ref=e256]:
+                      - link "Customer Success Manager, Financial Services - Strategic New York, New York, United States" [ref=e257] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8550718002
+                        - paragraph [ref=e258]: Customer Success Manager, Financial Services - Strategic
+                        - paragraph [ref=e259]: New York, New York, United States
+                  - row "Pre-Sales Consultant, Corporate London, Greater London, England, United Kingdom" [ref=e260]:
+                    - cell "Pre-Sales Consultant, Corporate London, Greater London, England, United Kingdom" [ref=e261]:
+                      - link "Pre-Sales Consultant, Corporate London, Greater London, England, United Kingdom" [ref=e262] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8576743002
+                        - paragraph [ref=e263]: Pre-Sales Consultant, Corporate
+                        - paragraph [ref=e264]: London, Greater London, England, United Kingdom
+                  - row "Pre-Sales Consultant, Financial Services New York, New York, United States" [ref=e265]:
+                    - cell "Pre-Sales Consultant, Financial Services New York, New York, United States" [ref=e266]:
+                      - link "Pre-Sales Consultant, Financial Services New York, New York, United States" [ref=e267] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8192097002
+                        - paragraph [ref=e268]: Pre-Sales Consultant, Financial Services
+                        - paragraph [ref=e269]: New York, New York, United States
+                  - row "Pre-Sales Consultant, Financial Services (German Speaking) New London, Greater London, England, United Kingdom" [ref=e270]:
+                    - cell "Pre-Sales Consultant, Financial Services (German Speaking) New London, Greater London, England, United Kingdom" [ref=e271]:
+                      - link "Pre-Sales Consultant, Financial Services (German Speaking) New London, Greater London, England, United Kingdom" [ref=e272] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8583825002
+                        - paragraph [ref=e273]:
+                          - text: Pre-Sales Consultant, Financial Services (German Speaking)
+                          - generic [ref=e275]: New
+                        - paragraph [ref=e276]: London, Greater London, England, United Kingdom
+            - generic [ref=e277]:
+              - paragraph [ref=e279]: General & Administrative
+              - heading "Compliance" [level=3] [ref=e280]
+              - table [ref=e282]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e283]:
+                      - paragraph [ref=e284]: Job
+                - rowgroup [ref=e285]:
+                  - row "Compliance Analyst Chicago" [ref=e286]:
+                    - cell "Compliance Analyst Chicago" [ref=e287]:
+                      - link "Compliance Analyst Chicago" [ref=e288] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/7915503002
+                        - paragraph [ref=e289]: Compliance Analyst
+                        - paragraph [ref=e290]: Chicago
+                  - row "Compliance Analyst Pune" [ref=e291]:
+                    - cell "Compliance Analyst Pune" [ref=e292]:
+                      - link "Compliance Analyst Pune" [ref=e293] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8564306002
+                        - paragraph [ref=e294]: Compliance Analyst
+                        - paragraph [ref=e295]: Pune
+                  - row "Compliance Analyst Bengaluru" [ref=e296]:
+                    - cell "Compliance Analyst Bengaluru" [ref=e297]:
+                      - link "Compliance Analyst Bengaluru" [ref=e298] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8564309002
+                        - paragraph [ref=e299]: Compliance Analyst
+                        - paragraph [ref=e300]: Bengaluru
+                  - row "Compliance Analyst Delhi" [ref=e301]:
+                    - cell "Compliance Analyst Delhi" [ref=e302]:
+                      - link "Compliance Analyst Delhi" [ref=e303] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8564311002
+                        - paragraph [ref=e304]: Compliance Analyst
+                        - paragraph [ref=e305]: Delhi
+            - generic [ref=e306]:
+              - paragraph [ref=e308]: General & Administrative
+              - heading "Corporate Services, Technology, & Security" [level=3] [ref=e309]
+              - table [ref=e311]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e312]:
+                      - paragraph [ref=e313]: Job
+                - rowgroup [ref=e314]:
+                  - row "Cloud Reliability & Recovery Engineer Remote - India" [ref=e315]:
+                    - cell "Cloud Reliability & Recovery Engineer Remote - India" [ref=e316]:
+                      - link "Cloud Reliability & Recovery Engineer Remote - India" [ref=e317] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8535619002
+                        - paragraph [ref=e318]: Cloud Reliability & Recovery Engineer
+                        - paragraph [ref=e319]: Remote - India
+                  - row "Desktop Software Engineering Manager Chicago" [ref=e320]:
+                    - cell "Desktop Software Engineering Manager Chicago" [ref=e321]:
+                      - link "Desktop Software Engineering Manager Chicago" [ref=e322] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8538783002
+                        - paragraph [ref=e323]: Desktop Software Engineering Manager
+                        - paragraph [ref=e324]: Chicago
+                  - row "Desktop System Software Engineer II Chicago; New York, New York, United States" [ref=e325]:
+                    - cell "Desktop System Software Engineer II Chicago; New York, New York, United States" [ref=e326]:
+                      - link "Desktop System Software Engineer II Chicago; New York, New York, United States" [ref=e327] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8538785002
+                        - paragraph [ref=e328]: Desktop System Software Engineer II
+                        - paragraph [ref=e329]: Chicago; New York, New York, United States
+                  - row "Engineer II - Information Engineer New Remote - India" [ref=e330]:
+                    - cell "Engineer II - Information Engineer New Remote - India" [ref=e331]:
+                      - link "Engineer II - Information Engineer New Remote - India" [ref=e332] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8576246002
+                        - paragraph [ref=e333]:
+                          - text: Engineer II - Information Engineer
+                          - generic [ref=e335]: New
+                        - paragraph [ref=e336]: Remote - India
+                  - row "Engineer II - Information Engineer New Delhi" [ref=e337]:
+                    - cell "Engineer II - Information Engineer New Delhi" [ref=e338]:
+                      - link "Engineer II - Information Engineer New Delhi" [ref=e339] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8576243002
+                        - paragraph [ref=e340]:
+                          - text: Engineer II - Information Engineer
+                          - generic [ref=e342]: New
+                        - paragraph [ref=e343]: Delhi
+                  - row "Engineer II - Information Engineer New Pune" [ref=e344]:
+                    - cell "Engineer II - Information Engineer New Pune" [ref=e345]:
+                      - link "Engineer II - Information Engineer New Pune" [ref=e346] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8576239002
+                        - paragraph [ref=e347]:
+                          - text: Engineer II - Information Engineer
+                          - generic [ref=e349]: New
+                        - paragraph [ref=e350]: Pune
+                  - row "Engineer II - Information Engineer New Bengaluru" [ref=e351]:
+                    - cell "Engineer II - Information Engineer New Bengaluru" [ref=e352]:
+                      - link "Engineer II - Information Engineer New Bengaluru" [ref=e353] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8576244002
+                        - paragraph [ref=e354]:
+                          - text: Engineer II - Information Engineer
+                          - generic [ref=e356]: New
+                        - paragraph [ref=e357]: Bengaluru
+                  - row "Security Operations Analyst Remote - India" [ref=e358]:
+                    - cell "Security Operations Analyst Remote - India" [ref=e359]:
+                      - link "Security Operations Analyst Remote - India" [ref=e360] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alphasense/jobs/8546944002
+                        - paragraph [ref=e361]: Security Operations Analyst
+                        - paragraph [ref=e362]: Remote - India
+          - navigation "Pagination" [ref=e364]:
+            - button "Previous page" [disabled] [ref=e365]:
+              - img [ref=e366]
+            - list [ref=e368]:
+              - listitem [ref=e369]:
+                - button "Go to page 1": "1"
+              - listitem [ref=e370]:
+                - button "Go to page 2" [ref=e371] [cursor=pointer]: "2"
+              - listitem [ref=e372]:
+                - button "Go to page 3" [ref=e373] [cursor=pointer]: "3"
+              - listitem [ref=e374]:
+                - button "Go to page 4" [ref=e375] [cursor=pointer]: "4"
+              - listitem [ref=e376]:
+                - button "Go to page 5" [ref=e377] [cursor=pointer]: "5"
+            - button "Next page" [ref=e378] [cursor=pointer]:
+              - img [ref=e379]
+  - contentinfo [ref=e381]:
+    - generic [ref=e382]:
+      - paragraph [ref=e383]: Powered by
+      - link "Greenhouse logo" [ref=e384] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e385]

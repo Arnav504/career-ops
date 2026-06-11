@@ -1,0 +1,169 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Junior AI" [ref=e6] [cursor=pointer]:
+        - /url: https://junior.ai/
+        - img "Junior AI" [ref=e7]
+    - listitem [ref=e8]:
+      - link "Back to Junior AI’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: /junior
+        - img [ref=e10]
+    - listitem
+  - generic [ref=e12]:
+    - heading "Data Scientist - Commercial Analytics" [level=1] [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Location" [level=2] [ref=e18]
+          - paragraph [ref=e19]: London
+        - generic [ref=e20]:
+          - heading "Employment Type" [level=2] [ref=e21]
+          - paragraph [ref=e22]: Full time
+        - generic [ref=e23]:
+          - heading "Location Type" [level=2] [ref=e24]
+          - paragraph [ref=e25]: On-site
+        - generic [ref=e26]:
+          - heading "Department" [level=2] [ref=e27]
+          - paragraph [ref=e28]: Engineering
+        - generic [ref=e29]:
+          - heading "Compensation" [level=2] [ref=e30]
+          - list [ref=e31]:
+            - listitem [ref=e32]:
+              - generic [ref=e33]: £80K – £100K
+      - generic [ref=e34]:
+        - tablist [ref=e35]:
+          - tab "Overview" [selected] [ref=e36] [cursor=pointer]
+          - tab "Application" [ref=e37] [cursor=pointer]
+        - tabpanel "Overview" [ref=e39]:
+          - generic [ref=e40]:
+            - heading [level=2]
+            - heading "👶 About Junior" [level=2] [ref=e41]
+            - paragraph [ref=e42]: "We're building cutting-edge LLM-powered tools that supercharge investment research for the world's most demanding deal teams. Our clients include several of the top 10 global private equity firms, Big 4 professional services firms, and leading consulting practices: organisations responsible for deploying billions of dollars annually."
+            - paragraph [ref=e43]: We're a profitable, bootstrapped company with a growing team of ~45 people based in London and New York. We 10x'd our revenue in 2025 and are on track to grow 2-3x this year. Junior saves clients an average of 10 hours per week, and we're expanding fast into new verticals including investment banking, hedge funds, and research firms.
+            - paragraph [ref=e44]
+            - heading "💡 Role Description" [level=2] [ref=e45]
+            - paragraph [ref=e46]: As our first dedicated data hire, you’ll build the analytics foundation that helps us understand what’s really driving the business - what users love, what makes customers retain, where deals are won/lost, and where we should focus next. This is a foundational role with massive visibility and ownership.
+            - paragraph [ref=e47]
+            - heading "🔧 Sample set of projects" [level=2] [ref=e48]
+            - list [ref=e49]:
+              - listitem [ref=e50]:
+                - paragraph [ref=e51]:
+                  - strong [ref=e52]: Feature adoption & engagement analysis
+                  - text: ": identify which features drive retention and which are dead weight - slice by firm type, user role, and tenure to give our Product team clear prioritisation signals."
+              - listitem [ref=e53]:
+                - paragraph [ref=e54]:
+                  - strong [ref=e55]: Churn & health scoring
+                  - text: ": build a customer health model that scores accounts by risk using product usage signals (logins, feature depth, search volume) and flags at-risk accounts to Customer Success before they churn."
+              - listitem [ref=e56]:
+                - paragraph [ref=e57]:
+                  - strong [ref=e58]: CRM data quality & enrichment
+                  - text: ": audit and clean our CRM data, build pipelines to keep it in sync with product usage, and ensure our Sales team always has accurate, up-to-date context on every account."
+              - listitem [ref=e59]:
+                - paragraph [ref=e60]:
+                  - strong [ref=e61]: Sales funnel analysis
+                  - text: ": map our full acquisition funnel from first touch to closed-won, identify where deals are stalling, and surface the product usage patterns that predict conversion."
+              - listitem [ref=e62]:
+                - paragraph [ref=e63]:
+                  - strong [ref=e64]: Executive reporting
+                  - text: ": build a weekly data digest for leadership covering revenue, usage, pipeline health and key anomalies - replacing ad hoc spreadsheets with a reliable, automated view of the business."
+            - paragraph [ref=e65]
+            - heading "🔥 About You" [level=2] [ref=e66]
+            - paragraph [ref=e67]: "We’re looking for a data scientist who loves getting into the detail of how a product is actually being used and translating that into decisions:"
+            - list [ref=e68]:
+              - listitem [ref=e69]:
+                - paragraph [ref=e70]:
+                  - strong [ref=e71]: Based in LDN,
+                  - text: and excited to be in office 5 days / week
+              - listitem [ref=e72]:
+                - paragraph [ref=e73]: Strong data analytics skillset
+                - list [ref=e74]:
+                  - listitem [ref=e75]:
+                    - paragraph [ref=e76]:
+                      - strong [ref=e77]: SQL
+                  - listitem [ref=e78]:
+                    - paragraph [ref=e79]:
+                      - strong [ref=e80]: Python
+                      - text: for data wrangling, analysis and visualization (pandas, matplotlib / plotly etc)
+                  - listitem [ref=e81]:
+                    - paragraph [ref=e82]:
+                      - strong [ref=e83]: BI or dashboarding tool
+                      - text: "- Metabase, Looker, Tableau, or similar"
+              - listitem [ref=e84]:
+                - paragraph [ref=e85]:
+                  - strong [ref=e86]: "AI-forward:"
+                  - text: experience vibe coding and using AI tools
+                - paragraph [ref=e87]
+            - heading "Relevant prior experience" [level=2] [ref=e88]:
+              - strong [ref=e89]: Relevant prior experience
+            - list [ref=e90]:
+              - listitem [ref=e91]:
+                - paragraph [ref=e92]:
+                  - text: Has worked with
+                  - strong [ref=e93]: product analytics platforms
+                  - text: like Amplitude, Mixpanel, or equivalent - comfortable with event-level data and funnel analysis
+              - listitem [ref=e94]:
+                - paragraph [ref=e95]:
+                  - text: Experience working directly with
+                  - strong [ref=e96]: CRM or similar data
+              - listitem [ref=e97]:
+                - paragraph [ref=e98]:
+                  - emphasis [ref=e99]:
+                    - text: Bonus points for experience in
+                    - strong [ref=e100]: B2B SaaS, fintech, or enterprise software
+                    - text: where usage data is complex and customer segments vary widely
+            - list [ref=e101]:
+              - listitem [ref=e102]:
+                - paragraph [ref=e103]:
+                  - strong [ref=e104]: Strong communicator who can tell a clear story with data
+                  - text: "- our commercial stakeholders are smart but non-technical, and they’ll rely on you to make the numbers make sense"
+            - paragraph [ref=e105]:
+              - strong [ref=e106]: Self-directed and comfortable with ambiguity
+              - text: "- there’s no existing data team to hand off to; you’ll define the questions as often as you answer them"
+            - paragraph [ref=e107]
+            - heading "Why This Role" [level=2] [ref=e108]
+            - list [ref=e109]:
+              - listitem [ref=e110]:
+                - paragraph [ref=e111]:
+                  - strong [ref=e112]: "Real ownership:"
+                  - text: You’ll be the first data hire. You’re not inheriting legacy dashboards or maintaining old reports - you’re building the foundation from scratch.
+              - listitem [ref=e113]:
+                - paragraph [ref=e114]:
+                  - strong [ref=e115]: "Direct impact:"
+                  - text: Your work will influence product roadmap, sales strategy, customer success, and executive decision-making.
+              - listitem [ref=e116]:
+                - paragraph [ref=e117]:
+                  - strong [ref=e118]: Massive upside
+                  - text: ": We’re already at $15M+ ARR and scaling quickly. The systems you build now will support the next 10x of growth."
+              - listitem [ref=e119]:
+                - paragraph [ref=e120]:
+                  - strong [ref=e121]: "Strong business fundamentals:"
+                  - text: Profitable, bootstrapped, and growing fast - no investor theatre, no fluff, just real traction.
+                - paragraph [ref=e122]
+                - heading "🌵 Benefits" [level=2] [ref=e123]:
+                  - strong [ref=e124]: 🌵 Benefits
+                - paragraph [ref=e125]: All the usual benefits (competitive pay, equity, etc) +
+                - list [ref=e126]:
+                  - listitem [ref=e127]:
+                    - paragraph [ref=e128]:
+                      - text: • Private health insurance
+                      - text: • Gym membership (
+                      - strong [ref=e129]: Third Space
+                      - text: )
+                      - text: • Dinner in office
+                      - text: • Frequent team offsites (Crete 🇬🇷, Upstate NY 🇺🇸, Cancun 🇲🇽)
+                - paragraph [ref=e130]: If you're excited about the opportunity to drive innovation at Junior, we'd love to hear from you! We can't wait to meet you! 🙌
+          - link "Apply for this Job" [ref=e131] [cursor=pointer]:
+            - /url: /junior/2d07928e-fbea-4941-893c-ab652932b85f/application
+            - button "Apply for this Job" [ref=e132]
+  - contentinfo [ref=e133]:
+    - link "Learn more about Ashby" [ref=e134] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e135]: Powered by
+      - img "Ashby" [ref=e136]
+    - paragraph [ref=e142]:
+      - link "Privacy Policy" [ref=e143] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e144] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e145] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

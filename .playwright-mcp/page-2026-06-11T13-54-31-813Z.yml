@@ -1,0 +1,134 @@
+- generic [active] [ref=e1]:
+  - link "The Information Lab logo" [ref=e4] [cursor=pointer]:
+    - /url: https://jobs.lever.co/theinformationlab
+    - img "The Information Lab logo" [ref=e5]
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - heading "The Data School NY - Data Analyst Consultant" [level=2] [ref=e11]
+        - generic [ref=e12]:
+          - generic [ref=e13]: New York City
+          - generic [ref=e14]: The Data School US /
+          - generic [ref=e15]: Contract - 2.5 years /
+          - generic [ref=e16]: On-site
+      - link "apply for this job" [ref=e18] [cursor=pointer]:
+        - /url: https://jobs.lever.co/theinformationlab/eaa64bb6-30b9-44bf-a490-3a2ea9754c13/apply
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - strong [ref=e22]: Applications for this cohort will be considered on a rolling basis for cohorts beginning every 2 months. The next open cohort begins on September 8, 2026.
+        - generic [ref=e24]:
+          - strong [ref=e25]:
+            - emphasis [ref=e26]: Before applying to this role,
+          - emphasis [ref=e27]: please familiarize yourself with our
+          - link "aptitude-based selection process" [ref=e28] [cursor=pointer]:
+            - /url: https://www.thedataschool.com/apply/
+            - emphasis [ref=e29]: aptitude-based selection process
+          - emphasis [ref=e30]: . Applications without an accompanying Tableau Public visualization
+          - strong [ref=e31]:
+            - emphasis [ref=e32]: will not be considered
+          - emphasis [ref=e33]: .
+        - generic [ref=e35]: "The Information Lab has a simple mission: to help people make sense of data. We believe that companies that use data well will have better futures than those that don’t. We have helped clients such as The Vanguard Group, JPMorgan Chase, PwC, JLL, and Paramount Global do just that through specializing in and consulting on the leading products for data visualization and data integration - Tableau and Alteryx - since 2011."
+        - generic [ref=e37]:
+          - text: As a consultant in The Data School program, you will experience on-the-job training that is far more immersive and rewarding than traditional roles. The Data School offers a 28-month contract where we will pay you to learn about data and technology from some of the greatest data experts across the world (including six
+          - link "Tableau Visionaries" [ref=e38] [cursor=pointer]:
+            - /url: https://www.tableau.com/community/community-leaders/visionaries
+          - text: and three
+          - link "Alteryx ACEs" [ref=e39] [cursor=pointer]:
+            - /url: https://community.alteryx.com/t5/ACE-Program/bd-p/ace-program
+          - text: ).
+        - generic [ref=e41]: You’ll undertake this intensive training over four months in our fantastic facility located on Union Square. Then, you’ll showcase your new-found knowledge and skills with some of the biggest and most recognized blue-chip clients in the US in a series of placements following your training.
+        - generic [ref=e43]: But there’s more to our training than just technical skills.
+        - generic [ref=e45]: With support from your coaches and the wider team, you will learn broader skills about storing, managing, and presenting data as well as personal skills to help boost your own confidence in becoming an exceptional consultant. We teach these skills in an inclusive and collaborative environment where everyone is responsible for each other’s development and success.
+        - generic [ref=e47]:
+          - text: Our training and consulting focus on two software programs, Tableau and Alteryx, which you can excel at without coding knowledge. Our consultants come from different walks of life and many had never heard of Tableau before they stumbled across us (you can meet some of them
+          - link "here" [ref=e48] [cursor=pointer]:
+            - /url: http://www.thedataschool.com/team/
+          - text: ). The one thing they do have in common is a passion for problem-solving, especially with data and evidence. If you share the same inquisitive nature and have a drive to uncover the truth with data, then The Data School could be the perfect next chapter in your career.
+        - generic [ref=e50]: Everyone is welcome at The Information Lab and The Data School, no matter what your background is, your educational history, what you look like, or what topics you like to analyze in your own time. Diversity is an asset that helps us discover more varied stories in both our client’s data and the rest of the world’s. It suggests solutions and improvements for intractable problems in new and unexpected places. Will your passion help us solve the next generation of data problems?
+        - generic [ref=e52]:
+          - text: Show us and start your journey with The Data School - we ask you to create a dashboard with a dataset of your choice. For full details on applying, visit
+          - link "www.thedataschool.com/apply" [ref=e53] [cursor=pointer]:
+            - /url: http://www.thedataschool.com/apply
+          - text: or see below for a summary.
+      - generic [ref=e55]:
+        - heading "We would love to hear from you if you are:" [level=3] [ref=e56]
+        - list [ref=e59]:
+          - listitem [ref=e60]: comfortable working with numbers
+          - listitem [ref=e61]: analytical
+          - listitem [ref=e62]: data-driven
+          - listitem [ref=e63]: a people person
+          - listitem [ref=e64]: a problem solver
+          - listitem [ref=e65]: a confident communicator
+      - generic [ref=e67]:
+        - heading "Facts and figures" [level=3] [ref=e68]
+        - list [ref=e71]:
+          - listitem [ref=e72]:
+            - strong [ref=e73]: "Location:"
+            - text: Civic Hall, 124 E 14th St, New York, NY 10003
+          - listitem [ref=e74]:
+            - strong [ref=e75]: "Contract:"
+            - text: 28 month
+          - listitem [ref=e76]:
+            - strong [ref=e77]: "Vacation:"
+            - text: 25 days paid time off per year
+          - listitem [ref=e78]:
+            - strong [ref=e79]: "Other benefits:"
+            - text: Health Insurance, 401k (4% match), Laptop, Mobile Phone
+      - generic [ref=e81]:
+        - heading "Application process (IMPORTANT, PLEASE READ CARFULLY)" [level=3] [ref=e82]
+        - list [ref=e85]:
+          - listitem [ref=e86]: Find a dataset which interests you, the more you are interested in the subject the better the result will be.
+          - listitem [ref=e87]:
+            - text: Download either the
+            - link "Tableau Public app" [ref=e88] [cursor=pointer]:
+              - /url: https://public.tableau.com/en-us/s/download
+            - text: or, if you are in full-time education you can apply for a
+            - link "Tableau Student Licence" [ref=e89] [cursor=pointer]:
+              - /url: https://www.tableau.com/academic/digital-data-skills
+            - text: .
+          - listitem [ref=e90]:
+            - text: Sign up and create a
+            - link "Tableau Public profile" [ref=e91] [cursor=pointer]:
+              - /url: https://public.tableau.com/app/discover
+            - text: and
+            - link "publish" [ref=e92] [cursor=pointer]:
+              - /url: https://public.tableau.com/app/discover
+            - text: your dashboard to it.
+          - listitem [ref=e93]: Complete the application form and send us the URL to your dashboard in the box provided.
+          - listitem [ref=e94]: Try to send in your first draft (when you're happy with it!) well in advance of the deadline for your chosen cohort.
+          - listitem [ref=e95]: We will take a look and you will have the chance to iterate on your dashboard based on our feedback points.
+          - listitem [ref=e96]:
+            - text: "Some datasource resources (use Google also!):"
+            - link "Makeover Monday" [ref=e97] [cursor=pointer]:
+              - /url: https://www.makeovermonday.co.uk/data/
+            - text: ","
+            - link "Kaggle" [ref=e98] [cursor=pointer]:
+              - /url: https://www.kaggle.com/datasets
+            - text: ","
+            - link "Data Commons" [ref=e99] [cursor=pointer]:
+              - /url: https://datacommons.org/
+            - text: ","
+            - link "NYC Open Data" [ref=e100] [cursor=pointer]:
+              - /url: https://opendata.cityofnewyork.us/
+            - text: ", some"
+            - link "other ideas" [ref=e101] [cursor=pointer]:
+              - /url: https://www.freecodecamp.org/news/https-medium-freecodecamp-org-best-free-open-data-sources-anyone-can-use-a65b514b0f2d/
+            - text: .
+      - generic [ref=e103]: $66,300 - $71,300 a year
+      - generic [ref=e104]:
+        - generic [ref=e105]:
+          - text: Successful applicants will be offered a 28-month fixed-term contract within The Information Lab with a starting salary of $66,300 - $71,300 per year, with calendar year increases.
+          - strong [ref=e106]: We can, unfortunately, only accept applicants for this role who are eligible to work in the United States without work authorization or future sponsorship. We use the federal E-Verify program to validate the work authorization of all new hires
+          - strong [ref=e107]: .
+        - strong [ref=e110]: This is an in-person role based in New York City, with the possibility of a hybrid schedule after the 4-month training period.
+        - generic [ref=e112]: We recruit from all degree disciplines and academic backgrounds and welcome applications from career changers. We are proud of our diverse workplace and do not discriminate on gender, ethnicity, race, or sexual orientation.
+      - link "apply for this job" [ref=e114] [cursor=pointer]:
+        - /url: https://jobs.lever.co/theinformationlab/eaa64bb6-30b9-44bf-a490-3a2ea9754c13/apply
+  - generic [ref=e116]:
+    - paragraph [ref=e117]:
+      - link "The Information Lab Home Page" [ref=e118] [cursor=pointer]:
+        - /url: https://www.theinformationlab.co.uk
+    - link "Jobs powered by Lever logo" [ref=e119] [cursor=pointer]:
+      - /url: https://www.lever.co/job-seeker-support/
+      - generic [ref=e120]: Jobs powered by
+      - img "Lever logo" [ref=e121]

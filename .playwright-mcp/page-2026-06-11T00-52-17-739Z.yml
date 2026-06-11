@@ -1,0 +1,484 @@
+- generic [active] [ref=e1]:
+  - img "Banner" [ref=e3]
+  - main [ref=e4]:
+    - generic [ref=e5]:
+      - heading "Current openings at JRM Construction Management, LLC" [level=1] [ref=e6]
+      - generic [ref=e8]:
+        - img [ref=e9]
+        - generic [ref=e11]:
+          - paragraph [ref=e12]: Create a Job Alert
+          - paragraph [ref=e13]: Level-up your career by having opportunities at JRM Construction Management, LLC sent directly to your inbox.
+          - button "Create alert" [ref=e14] [cursor=pointer]
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e18]:
+            - generic [ref=e19]: Search
+            - textbox "Search" [ref=e20]
+          - generic [ref=e22]:
+            - generic [ref=e23]: Department
+            - generic [ref=e24]:
+              - log [ref=e26]
+              - generic [ref=e28]:
+                - generic [ref=e29]:
+                  - generic [ref=e30]: Select...
+                  - combobox "Department" [ref=e32]
+                - button "Toggle flyout" [ref=e34] [cursor=pointer]:
+                  - img [ref=e35]
+          - generic [ref=e38]:
+            - generic [ref=e39]: Office
+            - generic [ref=e40]:
+              - log [ref=e42]
+              - generic [ref=e44]:
+                - generic [ref=e45]:
+                  - generic [ref=e46]: Select...
+                  - combobox "Office" [ref=e48]
+                - button "Toggle flyout" [ref=e50] [cursor=pointer]:
+                  - img [ref=e51]
+        - generic [ref=e53]:
+          - heading "64 jobs" [level=2] [ref=e54]
+          - generic [ref=e55]:
+            - generic [ref=e56]:
+              - paragraph [ref=e58]: BLDGS
+              - heading "BLDGS - Buildings" [level=3] [ref=e59]
+              - table [ref=e61]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e62]:
+                      - paragraph [ref=e63]: Job
+                - rowgroup [ref=e64]:
+                  - row "Assistant Project Manager (Ground Up) Miami, FL" [ref=e65]:
+                    - cell "Assistant Project Manager (Ground Up) Miami, FL" [ref=e66]:
+                      - link "Assistant Project Manager (Ground Up) Miami, FL" [ref=e67] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4677879006
+                        - paragraph [ref=e68]: Assistant Project Manager (Ground Up)
+                        - paragraph [ref=e69]: Miami, FL
+                  - row "Project Manager (Education) West Palm Beach, FL" [ref=e70]:
+                    - cell "Project Manager (Education) West Palm Beach, FL" [ref=e71]:
+                      - link "Project Manager (Education) West Palm Beach, FL" [ref=e72] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4676743006
+                        - paragraph [ref=e73]: Project Manager (Education)
+                        - paragraph [ref=e74]: West Palm Beach, FL
+                  - row "Project Manager (Ground Up) West Palm Beach, FL" [ref=e75]:
+                    - cell "Project Manager (Ground Up) West Palm Beach, FL" [ref=e76]:
+                      - link "Project Manager (Ground Up) West Palm Beach, FL" [ref=e77] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4676525006
+                        - paragraph [ref=e78]: Project Manager (Ground Up)
+                        - paragraph [ref=e79]: West Palm Beach, FL
+                  - row "Project Manager (Ground Up) Miami, FL" [ref=e80]:
+                    - cell "Project Manager (Ground Up) Miami, FL" [ref=e81]:
+                      - link "Project Manager (Ground Up) Miami, FL" [ref=e82] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4682703006
+                        - paragraph [ref=e83]: Project Manager (Ground Up)
+                        - paragraph [ref=e84]: Miami, FL
+                  - row "Senior Project Manager (Education) Lake Worth Beach, FL; West Palm Beach, FL" [ref=e85]:
+                    - cell "Senior Project Manager (Education) Lake Worth Beach, FL; West Palm Beach, FL" [ref=e86]:
+                      - link "Senior Project Manager (Education) Lake Worth Beach, FL; West Palm Beach, FL" [ref=e87] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4682701006
+                        - paragraph [ref=e88]: Senior Project Manager (Education)
+                        - paragraph [ref=e89]: Lake Worth Beach, FL; West Palm Beach, FL
+                  - row "Senior Project Manager (Ground Up) Miami, FL" [ref=e90]:
+                    - cell "Senior Project Manager (Ground Up) Miami, FL" [ref=e91]:
+                      - link "Senior Project Manager (Ground Up) Miami, FL" [ref=e92] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4673883006
+                        - paragraph [ref=e93]: Senior Project Manager (Ground Up)
+                        - paragraph [ref=e94]: Miami, FL
+                  - row "Senior Project Manager (Ground Up) West Palm Beach, FL" [ref=e95]:
+                    - cell "Senior Project Manager (Ground Up) West Palm Beach, FL" [ref=e96]:
+                      - link "Senior Project Manager (Ground Up) West Palm Beach, FL" [ref=e97] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4682702006
+                        - paragraph [ref=e98]: Senior Project Manager (Ground Up)
+                        - paragraph [ref=e99]: West Palm Beach, FL
+            - generic [ref=e100]:
+              - paragraph [ref=e102]: BLDGS
+              - heading "BLDGS - Field Oversight" [level=3] [ref=e103]
+              - table [ref=e105]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e106]:
+                      - paragraph [ref=e107]: Job
+                - rowgroup [ref=e108]:
+                  - row "Superintendent (Education) Lake Worth Beach, FL" [ref=e109]:
+                    - cell "Superintendent (Education) Lake Worth Beach, FL" [ref=e110]:
+                      - link "Superintendent (Education) Lake Worth Beach, FL" [ref=e111] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4682699006
+                        - paragraph [ref=e112]: Superintendent (Education)
+                        - paragraph [ref=e113]: Lake Worth Beach, FL
+                  - row "Superintendent (Ground Up) West Palm Beach, FL" [ref=e114]:
+                    - cell "Superintendent (Ground Up) West Palm Beach, FL" [ref=e115]:
+                      - link "Superintendent (Ground Up) West Palm Beach, FL" [ref=e116] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4673650006
+                        - paragraph [ref=e117]: Superintendent (Ground Up)
+                        - paragraph [ref=e118]: West Palm Beach, FL
+                  - row "Superintendent (Ground Up) Fort Lauderdale, FL" [ref=e119]:
+                    - cell "Superintendent (Ground Up) Fort Lauderdale, FL" [ref=e120]:
+                      - link "Superintendent (Ground Up) Fort Lauderdale, FL" [ref=e121] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4682700006
+                        - paragraph [ref=e122]: Superintendent (Ground Up)
+                        - paragraph [ref=e123]: Fort Lauderdale, FL
+            - generic [ref=e124]:
+              - heading "Corporate Operations" [level=3] [ref=e125]
+              - table [ref=e127]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e128]:
+                      - paragraph [ref=e129]: Job
+                - rowgroup [ref=e130]:
+                  - 'row "DoD SkillBridge Internship: Assistant Superintendent New York, NY" [ref=e131]':
+                    - 'cell "DoD SkillBridge Internship: Assistant Superintendent New York, NY" [ref=e132]':
+                      - 'link "DoD SkillBridge Internship: Assistant Superintendent New York, NY" [ref=e133] [cursor=pointer]':
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4682705006
+                        - paragraph [ref=e134]: "DoD SkillBridge Internship: Assistant Superintendent"
+                        - paragraph [ref=e135]: New York, NY
+                  - row "DoD SkillBridge Internship Interest Form New York, NY" [ref=e136]:
+                    - cell "DoD SkillBridge Internship Interest Form New York, NY" [ref=e137]:
+                      - link "DoD SkillBridge Internship Interest Form New York, NY" [ref=e138] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4660416006
+                        - paragraph [ref=e139]: DoD SkillBridge Internship Interest Form
+                        - paragraph [ref=e140]: New York, NY
+                  - 'row "DoD SkillBridge Internship: Junior Estimator New York, NY" [ref=e141]':
+                    - 'cell "DoD SkillBridge Internship: Junior Estimator New York, NY" [ref=e142]':
+                      - 'link "DoD SkillBridge Internship: Junior Estimator New York, NY" [ref=e143] [cursor=pointer]':
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4682707006
+                        - paragraph [ref=e144]: "DoD SkillBridge Internship: Junior Estimator"
+                        - paragraph [ref=e145]: New York, NY
+                  - 'row "DoD SkillBridge Internship: Project Engineer New York, NY" [ref=e146]':
+                    - 'cell "DoD SkillBridge Internship: Project Engineer New York, NY" [ref=e147]':
+                      - 'link "DoD SkillBridge Internship: Project Engineer New York, NY" [ref=e148] [cursor=pointer]':
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4682708006
+                        - paragraph [ref=e149]: "DoD SkillBridge Internship: Project Engineer"
+                        - paragraph [ref=e150]: New York, NY
+                  - row "Join our Talent Network Boca Raton, FL; Carlstadt, NJ; Costa Mesa, CA; New York, NY" [ref=e151]:
+                    - cell "Join our Talent Network Boca Raton, FL; Carlstadt, NJ; Costa Mesa, CA; New York, NY" [ref=e152]:
+                      - link "Join our Talent Network Boca Raton, FL; Carlstadt, NJ; Costa Mesa, CA; New York, NY" [ref=e153] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4606643006
+                        - paragraph [ref=e154]: Join our Talent Network
+                        - paragraph [ref=e155]: Boca Raton, FL; Carlstadt, NJ; Costa Mesa, CA; New York, NY
+            - generic [ref=e156]:
+              - paragraph [ref=e158]: Field Operations
+              - heading "Field Operations - Field Oversight" [level=3] [ref=e159]
+              - table [ref=e161]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e162]:
+                      - paragraph [ref=e163]: Job
+                - rowgroup [ref=e164]:
+                  - row "Superintendent Boca Raton, FL" [ref=e165]:
+                    - cell "Superintendent Boca Raton, FL" [ref=e166]:
+                      - link "Superintendent Boca Raton, FL" [ref=e167] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4661701006
+                        - paragraph [ref=e168]: Superintendent
+                        - paragraph [ref=e169]: Boca Raton, FL
+                  - row "Superintendent Miami, FL" [ref=e170]:
+                    - cell "Superintendent Miami, FL" [ref=e171]:
+                      - link "Superintendent Miami, FL" [ref=e172] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4665817006
+                        - paragraph [ref=e173]: Superintendent
+                        - paragraph [ref=e174]: Miami, FL
+                  - row "Superintendent Old Westbury, NY" [ref=e175]:
+                    - cell "Superintendent Old Westbury, NY" [ref=e176]:
+                      - link "Superintendent Old Westbury, NY" [ref=e177] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4675004006
+                        - paragraph [ref=e178]: Superintendent
+                        - paragraph [ref=e179]: Old Westbury, NY
+                  - row "Superintendent Carlstadt, NJ" [ref=e180]:
+                    - cell "Superintendent Carlstadt, NJ" [ref=e181]:
+                      - link "Superintendent Carlstadt, NJ" [ref=e182] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4675005006
+                        - paragraph [ref=e183]: Superintendent
+                        - paragraph [ref=e184]: Carlstadt, NJ
+                  - row "Superintendent Carlstadt, NJ" [ref=e185]:
+                    - cell "Superintendent Carlstadt, NJ" [ref=e186]:
+                      - link "Superintendent Carlstadt, NJ" [ref=e187] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4679835006
+                        - paragraph [ref=e188]: Superintendent
+                        - paragraph [ref=e189]: Carlstadt, NJ
+                  - row "Superintendent New York, NY" [ref=e190]:
+                    - cell "Superintendent New York, NY" [ref=e191]:
+                      - link "Superintendent New York, NY" [ref=e192] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4684697006
+                        - paragraph [ref=e193]: Superintendent
+                        - paragraph [ref=e194]: New York, NY
+                  - row "Superintendent Costa Mesa, CA" [ref=e195]:
+                    - cell "Superintendent Costa Mesa, CA" [ref=e196]:
+                      - link "Superintendent Costa Mesa, CA" [ref=e197] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4684789006
+                        - paragraph [ref=e198]: Superintendent
+                        - paragraph [ref=e199]: Costa Mesa, CA
+                  - row "Superintendent Los Angeles, CA" [ref=e200]:
+                    - cell "Superintendent Los Angeles, CA" [ref=e201]:
+                      - link "Superintendent Los Angeles, CA" [ref=e202] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4684811006
+                        - paragraph [ref=e203]: Superintendent
+                        - paragraph [ref=e204]: Los Angeles, CA
+                  - row "Superintendent (Healthcare) New York, NY" [ref=e205]:
+                    - cell "Superintendent (Healthcare) New York, NY" [ref=e206]:
+                      - link "Superintendent (Healthcare) New York, NY" [ref=e207] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4674996006
+                        - paragraph [ref=e208]: Superintendent (Healthcare)
+                        - paragraph [ref=e209]: New York, NY
+                  - row "Superintendent (MEPS) Miami, FL" [ref=e210]:
+                    - cell "Superintendent (MEPS) Miami, FL" [ref=e211]:
+                      - link "Superintendent (MEPS) Miami, FL" [ref=e212] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4676189006
+                        - paragraph [ref=e213]: Superintendent (MEPS)
+                        - paragraph [ref=e214]: Miami, FL
+                  - row "Superintendent (Public) New York, NY" [ref=e215]:
+                    - cell "Superintendent (Public) New York, NY" [ref=e216]:
+                      - link "Superintendent (Public) New York, NY" [ref=e217] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4678976006
+                        - paragraph [ref=e218]: Superintendent (Public)
+                        - paragraph [ref=e219]: New York, NY
+            - generic [ref=e220]:
+              - paragraph [ref=e222]: Field Operations
+              - heading "Field Operations - Interiors" [level=3] [ref=e223]
+              - table [ref=e225]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e226]:
+                      - paragraph [ref=e227]: Job
+                - rowgroup [ref=e228]:
+                  - row "Assistant Project Manager Boca Raton, FL" [ref=e229]:
+                    - cell "Assistant Project Manager Boca Raton, FL" [ref=e230]:
+                      - link "Assistant Project Manager Boca Raton, FL" [ref=e231] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4683764006
+                        - paragraph [ref=e232]: Assistant Project Manager
+                        - paragraph [ref=e233]: Boca Raton, FL
+                  - row "Assistant Superintendent New York, NY" [ref=e234]:
+                    - cell "Assistant Superintendent New York, NY" [ref=e235]:
+                      - link "Assistant Superintendent New York, NY" [ref=e236] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4624893006
+                        - paragraph [ref=e237]: Assistant Superintendent
+                        - paragraph [ref=e238]: New York, NY
+            - generic [ref=e239]:
+              - paragraph [ref=e241]: Field Operations
+              - heading "Field Operations - Project Controls" [level=3] [ref=e242]
+              - table [ref=e244]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e245]:
+                      - paragraph [ref=e246]: Job
+                - rowgroup [ref=e247]:
+                  - row "Change Order Admin New New York, NY" [ref=e248]:
+                    - cell "Change Order Admin New New York, NY" [ref=e249]:
+                      - link "Change Order Admin New New York, NY" [ref=e250] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4685350006
+                        - paragraph [ref=e251]:
+                          - text: Change Order Admin
+                          - generic [ref=e253]: New
+                        - paragraph [ref=e254]: New York, NY
+            - generic [ref=e255]:
+              - paragraph [ref=e257]: Field Operations
+              - heading "Field Operations - Scheduling" [level=3] [ref=e258]
+              - table [ref=e260]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e261]:
+                      - paragraph [ref=e262]: Job
+                - rowgroup [ref=e263]:
+                  - row "Construction Scheduler New York, NY" [ref=e264]:
+                    - cell "Construction Scheduler New York, NY" [ref=e265]:
+                      - link "Construction Scheduler New York, NY" [ref=e266] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4675252006
+                        - paragraph [ref=e267]: Construction Scheduler
+                        - paragraph [ref=e268]: New York, NY
+            - generic [ref=e269]:
+              - paragraph [ref=e271]: Field Operations
+              - heading "Field Operations - VDC" [level=3] [ref=e272]
+              - table [ref=e274]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e275]:
+                      - paragraph [ref=e276]: Job
+                - rowgroup [ref=e277]:
+                  - row "Digital Construction Manager New York, NY" [ref=e278]:
+                    - cell "Digital Construction Manager New York, NY" [ref=e279]:
+                      - link "Digital Construction Manager New York, NY" [ref=e280] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4677021006
+                        - paragraph [ref=e281]: Digital Construction Manager
+                        - paragraph [ref=e282]: New York, NY
+                  - row "VDC Manager New York, NY" [ref=e283]:
+                    - cell "VDC Manager New York, NY" [ref=e284]:
+                      - link "VDC Manager New York, NY" [ref=e285] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4676336006
+                        - paragraph [ref=e286]: VDC Manager
+                        - paragraph [ref=e287]: New York, NY
+            - generic [ref=e288]:
+              - paragraph [ref=e290]: Finance
+              - heading "Finance - Accounting" [level=3] [ref=e291]
+              - table [ref=e293]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e294]:
+                      - paragraph [ref=e295]: Job
+                - rowgroup [ref=e296]:
+                  - row "Project Accountant Boca Raton, FL" [ref=e297]:
+                    - cell "Project Accountant Boca Raton, FL" [ref=e298]:
+                      - link "Project Accountant Boca Raton, FL" [ref=e299] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4671036006
+                        - paragraph [ref=e300]: Project Accountant
+                        - paragraph [ref=e301]: Boca Raton, FL
+                  - row "Senior Accountant New York, NY" [ref=e302]:
+                    - cell "Senior Accountant New York, NY" [ref=e303]:
+                      - link "Senior Accountant New York, NY" [ref=e304] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4673340006
+                        - paragraph [ref=e305]: Senior Accountant
+                        - paragraph [ref=e306]: New York, NY
+            - generic [ref=e307]:
+              - paragraph [ref=e309]: Healthcare
+              - heading "Healthcare - Healthcare" [level=3] [ref=e310]
+              - table [ref=e312]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e313]:
+                      - paragraph [ref=e314]: Job
+                - rowgroup [ref=e315]:
+                  - row "Assistant Project Manager (Healthcare) New York, NY" [ref=e316]:
+                    - cell "Assistant Project Manager (Healthcare) New York, NY" [ref=e317]:
+                      - link "Assistant Project Manager (Healthcare) New York, NY" [ref=e318] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4675007006
+                        - paragraph [ref=e319]: Assistant Project Manager (Healthcare)
+                        - paragraph [ref=e320]: New York, NY
+                  - row "Project Manager (Healthcare) New York, NY" [ref=e321]:
+                    - cell "Project Manager (Healthcare) New York, NY" [ref=e322]:
+                      - link "Project Manager (Healthcare) New York, NY" [ref=e323] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4686033006
+                        - paragraph [ref=e324]: Project Manager (Healthcare)
+                        - paragraph [ref=e325]: New York, NY
+            - generic [ref=e326]:
+              - paragraph [ref=e328]: Informational Technology
+              - heading "Informational Technology - Informational Technology" [level=3] [ref=e329]
+              - table [ref=e331]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e332]:
+                      - paragraph [ref=e333]: Job
+                - rowgroup [ref=e334]:
+                  - row "Digital Transformation Project Manager New York, NY" [ref=e335]:
+                    - cell "Digital Transformation Project Manager New York, NY" [ref=e336]:
+                      - link "Digital Transformation Project Manager New York, NY" [ref=e337] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4682855006
+                        - paragraph [ref=e338]: Digital Transformation Project Manager
+                        - paragraph [ref=e339]: New York, NY
+                  - row "Help Desk Technician New Boca Raton, FL" [ref=e340]:
+                    - cell "Help Desk Technician New Boca Raton, FL" [ref=e341]:
+                      - link "Help Desk Technician New Boca Raton, FL" [ref=e342] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4686806006
+                        - paragraph [ref=e343]:
+                          - text: Help Desk Technician
+                          - generic [ref=e345]: New
+                        - paragraph [ref=e346]: Boca Raton, FL
+                  - row "Project Manager (Enterprise) New York, NY" [ref=e347]:
+                    - cell "Project Manager (Enterprise) New York, NY" [ref=e348]:
+                      - link "Project Manager (Enterprise) New York, NY" [ref=e349] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4680316006
+                        - paragraph [ref=e350]: Project Manager (Enterprise)
+                        - paragraph [ref=e351]: New York, NY
+            - generic [ref=e352]:
+              - paragraph [ref=e354]: Interiors
+              - heading "Interiors - Interiors" [level=3] [ref=e355]
+              - table [ref=e357]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e358]:
+                      - paragraph [ref=e359]: Job
+                - rowgroup [ref=e360]:
+                  - row "Assistant Project Manager New York, NY" [ref=e361]:
+                    - cell "Assistant Project Manager New York, NY" [ref=e362]:
+                      - link "Assistant Project Manager New York, NY" [ref=e363] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4665821006
+                        - paragraph [ref=e364]: Assistant Project Manager
+                        - paragraph [ref=e365]: New York, NY
+                  - row "Assistant Project Manager Costa Mesa, CA" [ref=e366]:
+                    - cell "Assistant Project Manager Costa Mesa, CA" [ref=e367]:
+                      - link "Assistant Project Manager Costa Mesa, CA" [ref=e368] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4684785006
+                        - paragraph [ref=e369]: Assistant Project Manager
+                        - paragraph [ref=e370]: Costa Mesa, CA
+                  - row "Project Manager New York, NY" [ref=e371]:
+                    - cell "Project Manager New York, NY" [ref=e372]:
+                      - link "Project Manager New York, NY" [ref=e373] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4678988006
+                        - paragraph [ref=e374]: Project Manager
+                        - paragraph [ref=e375]: New York, NY
+                  - row "Project Manager Carlstadt, NJ" [ref=e376]:
+                    - cell "Project Manager Carlstadt, NJ" [ref=e377]:
+                      - link "Project Manager Carlstadt, NJ" [ref=e378] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4679833006
+                        - paragraph [ref=e379]: Project Manager
+                        - paragraph [ref=e380]: Carlstadt, NJ
+                  - row "Project Manager Boca Raton, FL" [ref=e381]:
+                    - cell "Project Manager Boca Raton, FL" [ref=e382]:
+                      - link "Project Manager Boca Raton, FL" [ref=e383] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4683507006
+                        - paragraph [ref=e384]: Project Manager
+                        - paragraph [ref=e385]: Boca Raton, FL
+                  - row "Project Manager Costa Mesa, CA; Los Angeles, CA" [ref=e386]:
+                    - cell "Project Manager Costa Mesa, CA; Los Angeles, CA" [ref=e387]:
+                      - link "Project Manager Costa Mesa, CA; Los Angeles, CA" [ref=e388] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4684955006
+                        - paragraph [ref=e389]: Project Manager
+                        - paragraph [ref=e390]: Costa Mesa, CA; Los Angeles, CA
+            - generic [ref=e391]:
+              - paragraph [ref=e393]: Legal-Compliance
+              - heading "Legal-Compliance - Legal" [level=3] [ref=e394]
+              - table [ref=e396]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e397]:
+                      - paragraph [ref=e398]: Job
+                - rowgroup [ref=e399]:
+                  - row "Contracts Manager New York, NY" [ref=e400]:
+                    - cell "Contracts Manager New York, NY" [ref=e401]:
+                      - link "Contracts Manager New York, NY" [ref=e402] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4682374006
+                        - paragraph [ref=e403]: Contracts Manager
+                        - paragraph [ref=e404]: New York, NY
+            - generic [ref=e405]:
+              - paragraph [ref=e407]: Mission Critical
+              - heading "Mission Critical - Mission Critical" [level=3] [ref=e408]
+              - table [ref=e410]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e411]:
+                      - paragraph [ref=e412]: Job
+                - rowgroup [ref=e413]:
+                  - row "Assistant Project Manager (MEPS) New York, NY" [ref=e414]:
+                    - cell "Assistant Project Manager (MEPS) New York, NY" [ref=e415]:
+                      - link "Assistant Project Manager (MEPS) New York, NY" [ref=e416] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4675013006
+                        - paragraph [ref=e417]: Assistant Project Manager (MEPS)
+                        - paragraph [ref=e418]: New York, NY
+                  - row "Assistant Project Manager (Mission Critical) New York, NY" [ref=e419]:
+                    - cell "Assistant Project Manager (Mission Critical) New York, NY" [ref=e420]:
+                      - link "Assistant Project Manager (Mission Critical) New York, NY" [ref=e421] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4675010006
+                        - paragraph [ref=e422]: Assistant Project Manager (Mission Critical)
+                        - paragraph [ref=e423]: New York, NY
+                  - row "Project Manager (Data Centers) New York, NY" [ref=e424]:
+                    - cell "Project Manager (Data Centers) New York, NY" [ref=e425]:
+                      - link "Project Manager (Data Centers) New York, NY" [ref=e426] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4678983006
+                        - paragraph [ref=e427]: Project Manager (Data Centers)
+                        - paragraph [ref=e428]: New York, NY
+                  - row "Project Manager (MEPS) New York, NY" [ref=e429]:
+                    - cell "Project Manager (MEPS) New York, NY" [ref=e430]:
+                      - link "Project Manager (MEPS) New York, NY" [ref=e431] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4678981006
+                        - paragraph [ref=e432]: Project Manager (MEPS)
+                        - paragraph [ref=e433]: New York, NY
+          - navigation "Pagination" [ref=e435]:
+            - button "Previous page" [disabled] [ref=e436]:
+              - img [ref=e437]
+            - list [ref=e439]:
+              - listitem [ref=e440]:
+                - button "Go to page 1": "1"
+              - listitem [ref=e441]:
+                - button "Go to page 2" [ref=e442] [cursor=pointer]: "2"
+            - button "Next page" [ref=e443] [cursor=pointer]:
+              - img [ref=e444]
+  - contentinfo [ref=e446]:
+    - generic [ref=e447]:
+      - paragraph [ref=e448]: Powered by
+      - link "Greenhouse logo" [ref=e449] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e450]

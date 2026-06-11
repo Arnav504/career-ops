@@ -1,0 +1,157 @@
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - link "Skip to main content" [ref=e5] [cursor=pointer]:
+      - /url: ""
+    - banner [ref=e8]:
+      - generic [ref=e10]:
+        - link "careers home" [ref=e13] [cursor=pointer]:
+          - /url: https://www.capitalonecareers.com/
+          - img "careers home" [ref=e14]
+        - generic [ref=e15]:
+          - heading [level=1]
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - button "English" [ref=e20] [cursor=pointer]:
+              - generic [ref=e24]: English
+            - button "Settings" [ref=e208] [cursor=pointer]:
+              - generic [ref=e213]: Settings
+            - button "as7483@columbia.edu" [ref=e216] [cursor=pointer]:
+              - generic [ref=e221]: as7483@columbia.edu
+          - navigation [ref=e32]:
+            - button "Capital One Careers" [ref=e33] [cursor=pointer]
+            - button "Search for Jobs" [ref=e34] [cursor=pointer]
+            - button "Candidate Home" [ref=e222] [cursor=pointer]
+    - main [ref=e90]:
+      - generic [ref=e91]:
+        - generic [ref=e92]:
+          - link "Back to Job Posting" [ref=e94] [cursor=pointer]:
+            - generic [ref=e98]: Back to Job Posting
+          - heading "Sr. Business Analyst, Financial Institution Group" [level=2] [ref=e99]
+        - generic "Application Progress" [ref=e100]:
+          - list [ref=e101]:
+            - listitem [ref=e102]:
+              - generic: completed step 1 of 8
+              - generic [ref=e223]: Autofill with Resume
+            - listitem [ref=e108]:
+              - generic: current step 2 of 8
+              - generic [ref=e224]: My Information
+            - listitem [ref=e114]:
+              - generic: step 3 of 8
+              - generic [ref=e225]: My Experience
+            - listitem [ref=e120]:
+              - generic: step 4 of 8
+              - generic [ref=e226]: Application Questions 1 of 2
+            - listitem [ref=e126]:
+              - generic: step 5 of 8
+              - generic [ref=e227]: Application Questions 2 of 2
+            - listitem [ref=e132]:
+              - generic: step 6 of 8
+              - generic [ref=e228]: Voluntary Disclosures
+            - listitem [ref=e138]:
+              - generic: step 7 of 8
+              - generic [ref=e229]: Self Identify
+            - listitem [ref=e144]:
+              - generic: step 8 of 8
+              - generic [ref=e230]: Review
+        - generic [ref=e156]:
+          - generic [ref=e157]:
+            - heading "My Information" [level=3] [ref=e290]
+            - generic [ref=e232]: "* Indicates a required field"
+            - generic [ref=e300]:
+              - group [ref=e301]:
+                - generic [ref=e303]:
+                  - generic [ref=e305]: How Did You Hear About Us?*
+                  - button "How Did You Hear About Us? Select One Required" [expanded] [ref=e309]: Select One
+              - group [ref=e310]:
+                - generic [ref=e312]:
+                  - generic [ref=e314]: Country*
+                  - button "Country United States of America Required" [ref=e318]: United States of America
+              - group "Name" [ref=e320]:
+                - heading "Name" [level=4] [ref=e321]
+                - generic [ref=e322]:
+                  - generic [ref=e323]:
+                    - generic [ref=e325]: First Name*
+                    - textbox "First Name" [ref=e328]: Arnav
+                  - generic [ref=e329]:
+                    - generic [ref=e331]: Last Name*
+                    - textbox "Last Name" [ref=e334]: Sahai
+              - group "Address" [ref=e336]:
+                - heading "Address" [level=4] [ref=e337]
+                - generic [ref=e338]:
+                  - generic [ref=e339]:
+                    - generic [ref=e341]: Address Line 1*
+                    - textbox "Address Line 1" [ref=e413]: 155 Claremont Avenue
+                  - generic [ref=e345]:
+                    - generic [ref=e347]: City*
+                    - textbox "City" [ref=e350]: New York
+                  - generic [ref=e351]:
+                    - generic [ref=e353]: State*
+                    - button "State New York Required" [ref=e357]: New York
+                  - generic [ref=e358]:
+                    - generic [ref=e360]: Postal Code*
+                    - textbox "Postal Code" [ref=e414]: "10027"
+              - group "Email Address" [ref=e365]:
+                - heading "Email Address" [level=4] [ref=e366]
+                - generic [ref=e369]: as7483@columbia.edu
+              - group "Phone" [ref=e371]:
+                - heading "Phone" [level=4] [ref=e372]
+                - generic [ref=e373]:
+                  - generic [ref=e374]:
+                    - generic [ref=e376]: Phone Device Type*
+                    - button "Phone Device Type Mobile Required" [ref=e424]: Mobile
+                  - generic [ref=e381]:
+                    - generic [ref=e383]: Country Phone Code*
+                    - generic [ref=e388] [cursor=pointer]:
+                      - generic:
+                        - textbox "Country Phone Code" [ref=e389]:
+                          - /placeholder: Search
+                        - generic [ref=e390]: 1 item selected, United States of America (+1)
+                      - listbox "items selected" [ref=e392]:
+                        - option "United States of America (+1), press delete to clear value." [ref=e393]:
+                          - paragraph [ref=e398]: United States of America (+1)
+                  - generic [ref=e402]:
+                    - generic [ref=e404]: Phone Number*
+                    - textbox "Phone Number" [ref=e407]: +1 (646) 316-6402
+                  - generic [ref=e408]:
+                    - generic [ref=e409]: Phone Extension
+                    - textbox "Phone Extension" [ref=e412]
+          - generic [ref=e254]:
+            - button "Back" [ref=e298] [cursor=pointer]
+            - button "Save and Continue" [ref=e299] [cursor=pointer]
+    - generic [ref=e41]:
+      - heading "Follow Us" [level=4] [ref=e42]
+      - list [ref=e43]:
+        - listitem [ref=e44] [cursor=pointer]:
+          - link "Glassdoor" [ref=e45]:
+            - /url: http://www.glassdoor.com/Overview/Working-at-Capital-One-EI_IE3736.11,22.htm
+        - listitem [ref=e50] [cursor=pointer]:
+          - link "X" [ref=e51]:
+            - /url: https://twitter.com/capitalonejobs
+        - listitem [ref=e55] [cursor=pointer]:
+          - link "LinkedIn" [ref=e56]:
+            - /url: https://www.linkedin.com/company/capital-one/careers?trk=top_nav_careers
+        - listitem [ref=e60] [cursor=pointer]:
+          - link "Facebook" [ref=e61]:
+            - /url: https://www.facebook.com/capitalone?fref=ts
+      - generic [ref=e65]:
+        - img [ref=e69]
+        - generic [ref=e89]: © 2026 Workday, Inc. All rights reserved.
+  - listbox [active] [ref=e427]:
+    - option "Select One" [disabled] [selected] [ref=e428]:
+      - generic [ref=e429]: Select One
+    - option "Capital One Event" [ref=e430]:
+      - generic [ref=e431]: Capital One Event
+    - option "College / University Recruiting" [ref=e432]:
+      - generic [ref=e433]: College / University Recruiting
+    - option "Contacted by Recruiter" [ref=e434]:
+      - generic [ref=e435]: Contacted by Recruiter
+    - option "Disability Event" [ref=e436]:
+      - generic [ref=e437]: Disability Event
+    - option "External Agency" [ref=e438]:
+      - generic [ref=e439]: External Agency
+    - option "Internet" [ref=e440]:
+      - generic [ref=e441]: Internet
+    - option "Military Event" [ref=e442]:
+      - generic [ref=e443]: Military Event
+    - option "Walk In" [ref=e444]:
+      - generic [ref=e445]: Walk In

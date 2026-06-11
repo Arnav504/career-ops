@@ -1,0 +1,487 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e3]:
+      - generic [ref=e4]:
+        - navigation [ref=e7]:
+          - list [ref=e8]:
+            - listitem [ref=e9]:
+              - link "Sign in" [ref=e10] [cursor=pointer]:
+                - /url: https://app.wiz.io/login
+            - listitem [ref=e11]
+            - listitem [ref=e12]:
+              - link "Experiencing an incident?" [ref=e13] [cursor=pointer]:
+                - /url: /experiencing-an-incident
+        - generic [ref=e18]:
+          - link "Wiz Wiz Logo" [ref=e20] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e21]: Wiz
+            - img "Wiz Logo" [ref=e22]
+          - navigation "Main" [ref=e25]:
+            - list [ref=e27]:
+              - listitem [ref=e28]:
+                - button "Platform" [ref=e29] [cursor=pointer]:
+                  - text: Platform
+                  - img [ref=e30]
+              - listitem [ref=e32]:
+                - button "Solutions" [ref=e33] [cursor=pointer]:
+                  - text: Solutions
+                  - img [ref=e34]
+              - listitem [ref=e36]:
+                - link "Pricing" [ref=e37] [cursor=pointer]:
+                  - /url: /pricing
+              - listitem [ref=e38]:
+                - button "Resources" [ref=e39] [cursor=pointer]:
+                  - text: Resources
+                  - img [ref=e40]
+              - listitem [ref=e42]:
+                - button "Customers" [ref=e43] [cursor=pointer]:
+                  - text: Customers
+                  - img [ref=e44]
+              - listitem [ref=e46]:
+                - button "Company" [ref=e47] [cursor=pointer]:
+                  - text: Company
+                  - img [ref=e48]
+        - generic [ref=e53]:
+          - link "Careers" [ref=e55] [cursor=pointer]:
+            - /url: /careers
+          - generic [ref=e56]:
+            - generic [ref=e57]:
+              - heading "Senior GTM Data Analyst" [level=1] [ref=e58]
+              - heading "New York City | RevOps" [level=3] [ref=e59]
+              - article [ref=e60]:
+                - generic [ref=e61]:
+                  - generic [ref=e62]:
+                    - paragraph [ref=e63]:
+                      - generic [ref=e64]:
+                        - text: Come join the company that is reinventing cloud security and empowering businesses to thrive in the cloud. As the
+                        - link "fastest-growing startup ever," [ref=e65] [cursor=pointer]:
+                          - /url: https://www.wiz.io/blog/100m-arr-in-18-months-wiz-becomes-the-fastest-growing-software-company-ever
+                      - generic [ref=e66]:
+                        - text: Wiz is on a mission to help organizations secure cloud environments that will accelerate their businesses. Trusted by security teams all over the world, we have a proven
+                        - link "track record of success" [ref=e67] [cursor=pointer]:
+                          - /url: https://www.g2.com/products/wiz-wiz/reviews
+                        - text: and a culture that values world-class talent.
+                    - paragraph [ref=e68]: Our Wizards from over 20 countries work together to protect the infrastructure of our hundreds of customers, including over 50% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re the leading player in a massive and growing market, but it’s still early enough for you to make a significant impact. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our record growth. Come join our team and help us create secure cloud environments that allow the best companies to move faster.
+                  - paragraph [ref=e69]:
+                    - strong [ref=e70]: SUMMARY
+                  - paragraph [ref=e71]: Our Go-To-Market (GTM) Analytics team plays a critical role in enabling data-driven decision-making across Wiz. As Wiz continues to scale as part of Google Cloud, the need for actionable insights, reliable data foundations, and data-driven strategies has never been greater.
+                  - paragraph [ref=e72]: We are seeking a highly motivated, AI-forward individual to join the GTM Analytics team. Reporting to the Senior Manager, GTM Analytics, the Senior GTM Data Analyst will act as a dedicated analytics business partner - owning core models, dashboards, ad hoc analyses, and insights that help drive execution and strategic priorities forward.
+                  - paragraph [ref=e73]: In this role, you’ll work closely with senior and executive stakeholders to surface the data they need to make smarter, faster, and more strategic decisions. The strongest candidates will have strong analytical instincts, curiosity, judgment, and the initiative to learn quickly, experiment with new tools, and create leverage beyond the boundaries of a traditional analytics role.
+                  - paragraph [ref=e74]:
+                    - strong [ref=e75]: "LOCATION:"
+                    - emphasis [ref=e76]: We are focusing on candidates who are NYC based
+                  - paragraph [ref=e77]:
+                    - strong [ref=e78]: WHAT YOU’LL DO
+                  - list [ref=e79]:
+                    - listitem [ref=e80]: Serve as a primary analytics partner to GTM leadership, helping shape business questions, define requirements, and deliver insights that influence strategic and operational decisions.
+                    - listitem [ref=e81]: Build, maintain, and improve dashboards, self-service reporting, and analytical tools that give stakeholders fast, accurate visibility into performance, trends, and opportunities.
+                    - listitem [ref=e82]: Own and improve core data models and pipelines, using tools such as dbt to develop well-structured, reliable, and scalable datasets that power GTM analytics.
+                    - listitem [ref=e83]: Partner with IT, BI, Data, Operations, Finance, and Business teams to strengthen data infrastructure, improve data quality, and align on standardized metrics, definitions, and methodologies.
+                    - listitem [ref=e84]: Conduct advanced analytical work, including exploratory deep dives, statistical analysis, regressions, segmentation, funnel analysis, and other methods that surface actionable recommendations.
+                    - listitem [ref=e85]: Use AI and modern analytical tools to increase the speed, quality, and scope of your work, from analysis and documentation to prototyping, automation, and data exploration.
+                    - listitem [ref=e86]: Represent Analytics in cross-functional initiatives, proactively identifying opportunities to improve workflows, automate repetitive work, and build scalable solutions that create leverage for the broader team.
+                  - paragraph [ref=e87]:
+                    - strong [ref=e88]: WHAT YOU’LL BRING
+                  - list [ref=e89]:
+                    - listitem [ref=e90]: 3–4+ years of experience in analytics, data operations, consulting, business intelligence, revenue operations, or a similar data-focused role.
+                    - listitem [ref=e91]: Strong analytical fundamentals, including advanced SQL skills and experience working with complex datasets, data models, dashboards, and reporting systems.
+                    - listitem [ref=e92]: Clear communication and business judgment, with the ability to translate ambiguous business problems and complex analyses into actionable recommendations for senior stakeholders.
+                    - listitem [ref=e93]: Curiosity and technical adaptability, including interest in learning new tools, experimenting with AI-enabled workflows, and expanding into areas like Python or modern analytical modeling.
+                    - listitem [ref=e94]: Familiarity with VSCode, Github, BigQuery, dbt, Python, Looker, or similar modern data tools is a plus, but the ability to quickly learn and apply new technologies is more important than any specific tool
+                  - paragraph [ref=e95]:
+                    - strong [ref=e96]: WHO THRIVES IN THIS ROLE
+                  - paragraph [ref=e97]: You may thrive in this role if you see analytics as more than reporting. You are energized by understanding how the business works, identifying the highest-leverage problems to solve, and using whatever tools are available (including AI) to move faster, think deeper, and produce better work.
+                  - paragraph [ref=e98]: You are a strong analyst at your core, but you are also curious enough to stretch into adjacent areas such as data engineering, automation, business strategy, workflow design, and tool-building. You are excited by the idea that the best analysts increasingly operate like “one-person teams,” combining analytical rigor, technical fluency, business judgment, and creativity to create outsized impact.
+                  - paragraph [ref=e99]: We are looking for someone who wants to grow with the team, challenge how things are done, and help move GTM Analytics forward technologically and operationally.
+                  - paragraph [ref=e100]:
+                    - strong [ref=e101]:
+                      - emphasis [ref=e102]: If you don’t meet every single qualification but believe you’d be a strong fit for this role, we encourage you to apply. We value potential, curiosity, and a growth mindset just as much as experience.
+                  - generic [ref=e104]:
+                    - generic [ref=e105]:
+                      - paragraph [ref=e106]:
+                        - strong [ref=e109]: Compensation + Benefits
+                      - paragraph [ref=e110]: Compensation for this full-time position includes base salary + bonus + equity + benefits. Our salary ranges are determined by role, level, and location. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.
+                      - paragraph [ref=e111]:
+                        - text: Please note that the compensation details listed in US role postings reflect the base salary only, and do not include bonus, equity, or benefits. Learn more about
+                        - link "benefits at Google" [ref=e112] [cursor=pointer]:
+                          - /url: https://careers.google.com/benefits/
+                        - text: .
+                      - paragraph [ref=e113]: The US base salary range for this full-time position is listed below.
+                    - generic [ref=e114]: US Base Pay Range
+                    - generic [ref=e115]: $125,000—$172,000 USD
+                  - generic [ref=e116]:
+                    - paragraph [ref=e117]:
+                      - emphasis [ref=e118]:
+                        - generic [ref=e119]: Applicants must have the legal right to work in the country where the position is based, without the need for visa sponsorship. This role does not offer visa
+                        - generic [ref=e120]: sponsorship.
+                    - paragraph [ref=e121]: Wiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics.
+                    - paragraph [ref=e122]:
+                      - text: By submitting your application, you acknowledge that Wiz will process your personal data in accordance with
+                      - link "Wiz's Privacy Policy." [ref=e123] [cursor=pointer]:
+                        - /url: https://www.wiz.io/legal/privacy
+              - generic [ref=e125]: "The application deadline is: 06/15/2026"
+              - iframe [ref=e129]:
+                - generic [active] [ref=f87e1]:
+                  - main [ref=f87e2]:
+                    - generic [ref=f87e3]:
+                      - link "Wiz, Inc. Logo" [ref=f87e5] [cursor=pointer]:
+                        - /url: https://www.wiz.io/careers
+                        - img "Wiz, Inc. Logo" [ref=f87e6]
+                      - generic [ref=f87e8]:
+                        - img [ref=f87e9]
+                        - generic [ref=f87e11]:
+                          - paragraph [ref=f87e12]: Create a Job Alert
+                          - paragraph [ref=f87e13]: Interested in building your career at Wiz, Inc.? Get future opportunities sent straight to your email.
+                          - link "Create alert" [ref=f87e14] [cursor=pointer]:
+                            - /url: https://my.greenhouse.io/users/sign_in?job_board=wizinc&source=job_alert_post
+                      - separator [ref=f87e15]
+                      - generic [ref=f87e16]:
+                        - generic [ref=f87e18]:
+                          - heading "Apply for this job" [level=2] [ref=f87e20]
+                          - generic [ref=f87e21]:
+                            - paragraph [ref=f87e23]: "*"
+                            - paragraph [ref=f87e24]: indicates a required field
+                        - generic [ref=f87e25]:
+                          - generic [ref=f87e26]:
+                            - generic [ref=f87e29]:
+                              - generic [ref=f87e30]: First Name*
+                              - textbox "First Name" [ref=f87e31]
+                            - generic [ref=f87e34]:
+                              - generic [ref=f87e35]: Last Name*
+                              - textbox "Last Name" [ref=f87e36]
+                            - generic [ref=f87e39]:
+                              - generic [ref=f87e40]: Email*
+                              - textbox "Email" [ref=f87e41]
+                            - group "Phone" [ref=f87e43]:
+                              - generic [ref=f87e44]: Phone
+                              - generic [ref=f87e47]:
+                                - generic [ref=f87e48]: Country*
+                                - generic [ref=f87e49]:
+                                  - log [ref=f87e51]
+                                  - generic [ref=f87e53]:
+                                    - combobox "Country" [ref=f87e56]
+                                    - button "Toggle flyout" [ref=f87e58] [cursor=pointer]:
+                                      - img [ref=f87e59]
+                                  - textbox
+                              - generic [ref=f87e63]:
+                                - generic [ref=f87e64]: Phone*
+                                - textbox "Phone" [ref=f87e66]
+                            - group "Resume/CV*" [ref=f87e68]:
+                              - generic [ref=f87e69]: Resume/CV*
+                              - generic [ref=f87e71]:
+                                - generic [ref=f87e73]:
+                                  - button "Attach" [ref=f87e74] [cursor=pointer]
+                                  - generic [ref=f87e75]: Attach
+                                  - button "Attach" [ref=f87e76]
+                                - button "Dropbox" [ref=f87e78] [cursor=pointer]
+                                - generic [ref=f87e80]:
+                                  - button "Enter manually" [ref=f87e81] [cursor=pointer]
+                                  - generic [ref=f87e82]: Enter manually
+                                - paragraph [ref=f87e83]: "Accepted file types: pdf, doc, docx, txt, rtf"
+                          - generic [ref=f87e84]:
+                            - separator [ref=f87e85]
+                            - generic [ref=f87e88]:
+                              - generic [ref=f87e89]: LinkedIn Profile*
+                              - textbox "LinkedIn Profile" [ref=f87e90]
+                            - generic [ref=f87e93]:
+                              - generic [ref=f87e94]: Website
+                              - textbox "Website" [ref=f87e95]
+                            - generic [ref=f87e96]:
+                              - generic [ref=f87e98]:
+                                - generic [ref=f87e99]: What is your current company?
+                                - textbox "What is your current company?" [ref=f87e100]
+                              - paragraph [ref=f87e103]:
+                                - emphasis [ref=f87e104]: We may use your Information for analytics purposes, including in aggregated or pseudonymized form (from which your name, contact details and other elements that directly identify you are removed), to improve our recruiting and hiring process.
+                            - generic [ref=f87e107]:
+                              - generic [ref=f87e108]: Are you legally authorized to work in the country in which this role is located?*
+                              - generic [ref=f87e109]:
+                                - log [ref=f87e111]
+                                - generic [ref=f87e113]:
+                                  - generic [ref=f87e114]:
+                                    - generic [ref=f87e115]: Select...
+                                    - combobox "Are you legally authorized to work in the country in which this role is located?" [ref=f87e117]
+                                  - button "Toggle flyout" [ref=f87e119] [cursor=pointer]:
+                                    - img [ref=f87e120]
+                                - textbox
+                            - generic [ref=f87e124]:
+                              - generic [ref=f87e125]: Please select the state where you currently reside*
+                              - generic [ref=f87e126]:
+                                - log [ref=f87e128]
+                                - generic [ref=f87e130]:
+                                  - generic [ref=f87e131]:
+                                    - generic [ref=f87e132]: Select...
+                                    - combobox "Please select the state where you currently reside" [ref=f87e134]
+                                  - button "Toggle flyout" [ref=f87e136] [cursor=pointer]:
+                                    - img [ref=f87e137]
+                                - textbox
+                            - generic [ref=f87e141]:
+                              - generic [ref=f87e142]: Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa)?*
+                              - generic [ref=f87e143]:
+                                - log [ref=f87e145]
+                                - generic [ref=f87e147]:
+                                  - generic [ref=f87e148]:
+                                    - generic [ref=f87e149]: Select...
+                                    - combobox "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa)?" [ref=f87e151]
+                                  - button "Toggle flyout" [ref=f87e153] [cursor=pointer]:
+                                    - img [ref=f87e154]
+                                - textbox
+                            - generic [ref=f87e158]:
+                              - generic [ref=f87e159]: Have you ever been an Employee, Intern, Student Ambassador, Fellow, Student Researcher, Bet/M&A Employee, Temp, Vendor, or Contractor of Alphabet?*
+                              - generic [ref=f87e160]:
+                                - log [ref=f87e162]
+                                - generic [ref=f87e164]:
+                                  - generic [ref=f87e165]:
+                                    - generic [ref=f87e166]: Select...
+                                    - combobox "Have you ever been an Employee, Intern, Student Ambassador, Fellow, Student Researcher, Bet/M&A Employee, Temp, Vendor, or Contractor of Alphabet?" [ref=f87e168]
+                                  - button "Toggle flyout" [ref=f87e170] [cursor=pointer]:
+                                    - img [ref=f87e171]
+                                - textbox
+                            - generic [ref=f87e175]:
+                              - generic [ref=f87e176]: "If \"Yes,\" please provide your previous Google/Alphabet username:"
+                              - textbox "If \"Yes,\" please provide your previous Google/Alphabet username:" [ref=f87e177]
+                            - generic [ref=f87e180]:
+                              - generic [ref=f87e181]: Are you aligned to working out of our HQ office in New York City on a hybrid basis (weekly)? *
+                              - generic [ref=f87e182]:
+                                - log [ref=f87e184]
+                                - generic [ref=f87e186]:
+                                  - generic [ref=f87e187]:
+                                    - generic [ref=f87e188]: Select...
+                                    - combobox "Are you aligned to working out of our HQ office in New York City on a hybrid basis (weekly)?" [ref=f87e190]
+                                  - button "Toggle flyout" [ref=f87e192] [cursor=pointer]:
+                                    - img [ref=f87e193]
+                                - textbox
+                            - generic [ref=f87e197]:
+                              - generic [ref=f87e198]: Do you have B2B SaaS experience? *
+                              - generic [ref=f87e199]:
+                                - log [ref=f87e201]
+                                - generic [ref=f87e203]:
+                                  - generic [ref=f87e204]:
+                                    - generic [ref=f87e205]: Select...
+                                    - combobox "Do you have B2B SaaS experience?" [ref=f87e207]
+                                  - button "Toggle flyout" [ref=f87e209] [cursor=pointer]:
+                                    - img [ref=f87e210]
+                                - textbox
+                            - generic [ref=f87e214]:
+                              - generic [ref=f87e215]: Please briefly describe the stakeholders you have experience supporting:*
+                              - textbox "Please briefly describe the stakeholders you have experience supporting:" [ref=f87e216]
+                          - generic [ref=f87e217]:
+                            - separator [ref=f87e218]
+                            - generic [ref=f87e219]:
+                              - heading "Voluntary Self-Identification" [level=2] [ref=f87e220]
+                              - paragraph [ref=f87e221]: For government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.
+                              - paragraph [ref=f87e222]: As set forth in Wiz, Inc.’s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.
+                            - generic [ref=f87e225]:
+                              - generic [ref=f87e226]: Gender
+                              - generic [ref=f87e227]:
+                                - log [ref=f87e229]
+                                - generic [ref=f87e231]:
+                                  - generic [ref=f87e232]:
+                                    - generic [ref=f87e233]: Select...
+                                    - combobox "Gender" [ref=f87e235]
+                                  - button "Toggle flyout" [ref=f87e237] [cursor=pointer]:
+                                    - img [ref=f87e238]
+                            - generic [ref=f87e240]:
+                              - generic [ref=f87e242]:
+                                - generic [ref=f87e243]: Are you Hispanic/Latino?
+                                - generic [ref=f87e244]:
+                                  - log [ref=f87e246]
+                                  - generic [ref=f87e248]:
+                                    - generic [ref=f87e249]:
+                                      - generic [ref=f87e250]: Select...
+                                      - combobox "Are you Hispanic/Latino?" [ref=f87e252]
+                                    - button "Toggle flyout" [ref=f87e254] [cursor=pointer]:
+                                      - img [ref=f87e255]
+                              - link "Race & Ethnicity Definitions" [ref=f87e257] [cursor=pointer]:
+                                - /url: https://job-boards.cdn.greenhouse.io/docs/2023/RaceEthnicityDefinitions.pdf
+                            - generic [ref=f87e258]:
+                              - paragraph [ref=f87e259]: "If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection. As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories is as follows:"
+                              - paragraph [ref=f87e260]: "A \"disabled veteran\" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability."
+                              - paragraph [ref=f87e261]: A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+                              - paragraph [ref=f87e262]: An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+                              - paragraph [ref=f87e263]: An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+                            - generic [ref=f87e266]:
+                              - generic [ref=f87e267]: Veteran Status
+                              - generic [ref=f87e268]:
+                                - log [ref=f87e270]
+                                - generic [ref=f87e272]:
+                                  - generic [ref=f87e273]:
+                                    - generic [ref=f87e274]: Select...
+                                    - combobox "Veteran Status" [ref=f87e276]
+                                  - button "Toggle flyout" [ref=f87e278] [cursor=pointer]:
+                                    - img [ref=f87e279]
+                            - separator [ref=f87e281]
+                            - generic [ref=f87e282]:
+                              - heading "Voluntary Self-Identification of Disability" [level=2] [ref=f87e283]
+                              - generic [ref=f87e284]:
+                                - generic [ref=f87e285]:
+                                  - generic [ref=f87e286]: Form CC-305
+                                  - generic [ref=f87e287]: Page 1 of 1
+                                - generic [ref=f87e288]:
+                                  - generic [ref=f87e289]: OMB Control Number 1250-0005
+                                  - generic [ref=f87e290]: Expires 04/30/2026
+                              - strong [ref=f87e291]: Why are you being asked to complete this form?
+                              - paragraph [ref=f87e292]: We are a federal contractor or subcontractor. The law requires us to provide equal employment opportunity to qualified people with disabilities. We have a goal of having at least 7% of our workers as people with disabilities. The law says we must measure our progress towards this goal. To do this, we must ask applicants and employees if they have a disability or have ever had one. People can become disabled, so we need to ask this question at least every five years.
+                              - paragraph [ref=f87e293]:
+                                - text: Completing this form is voluntary, and we hope that you will choose to do so. Your answer is confidential. No one who makes hiring decisions will see it. Your decision to complete the form and your answer will not harm you in any way. If you want to learn more about the law or this form, visit the U.S. Department of Labor’s Office of Federal Contract Compliance Programs (OFCCP) website at
+                                - link "www.dol.gov/ofccp" [ref=f87e294] [cursor=pointer]:
+                                  - /url: https://www.dol.gov/ofccp
+                                - text: .
+                              - strong [ref=f87e295]: How do you know if you have a disability?
+                              - paragraph [ref=f87e296]:
+                                - text: A disability is a condition that substantially limits one or more of your “major life activities.” If you have or have ever had such a condition, you are a person with a disability.
+                                - strong [ref=f87e297]: "Disabilities include, but are not limited to:"
+                              - list [ref=f87e298]:
+                                - listitem [ref=f87e299]: Alcohol or other substance use disorder (not currently using drugs illegally)
+                                - listitem [ref=f87e300]: Autoimmune disorder, for example, lupus, fibromyalgia, rheumatoid arthritis, HIV/AIDS
+                                - listitem [ref=f87e301]: Blind or low vision
+                                - listitem [ref=f87e302]: Cancer (past or present)
+                                - listitem [ref=f87e303]: Cardiovascular or heart disease
+                                - listitem [ref=f87e304]: Celiac disease
+                                - listitem [ref=f87e305]: Cerebral palsy
+                                - listitem [ref=f87e306]: Deaf or serious difficulty hearing
+                                - listitem [ref=f87e307]: Diabetes
+                                - listitem [ref=f87e308]: Disfigurement, for example, disfigurement caused by burns, wounds, accidents, or congenital disorders
+                                - listitem [ref=f87e309]: Epilepsy or other seizure disorder
+                                - listitem [ref=f87e310]: Gastrointestinal disorders, for example, Crohn's Disease, irritable bowel syndrome
+                                - listitem [ref=f87e311]: Intellectual or developmental disability
+                                - listitem [ref=f87e312]: Mental health conditions, for example, depression, bipolar disorder, anxiety disorder, schizophrenia, PTSD
+                                - listitem [ref=f87e313]: Missing limbs or partially missing limbs
+                                - listitem [ref=f87e314]: Mobility impairment, benefiting from the use of a wheelchair, scooter, walker, leg brace(s) and/or other supports
+                                - listitem [ref=f87e315]: Nervous system condition, for example, migraine headaches, Parkinson’s disease, multiple sclerosis (MS)
+                                - listitem [ref=f87e316]: Neurodivergence, for example, attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder, dyslexia, dyspraxia, other learning disabilities
+                                - listitem [ref=f87e317]: Partial or complete paralysis (any cause)
+                                - listitem [ref=f87e318]: Pulmonary or respiratory conditions, for example, tuberculosis, asthma, emphysema
+                                - listitem [ref=f87e319]: Short stature (dwarfism)
+                                - listitem [ref=f87e320]: Traumatic brain injury
+                            - generic [ref=f87e323]:
+                              - generic [ref=f87e324]: Disability Status
+                              - generic [ref=f87e325]:
+                                - log [ref=f87e327]
+                                - generic [ref=f87e329]:
+                                  - generic [ref=f87e330]:
+                                    - generic [ref=f87e331]: Select...
+                                    - combobox "Disability Status" [ref=f87e333]
+                                  - button "Toggle flyout" [ref=f87e335] [cursor=pointer]:
+                                    - img [ref=f87e336]
+                            - paragraph [ref=f87e339]: "PUBLIC BURDEN STATEMENT: According to the Paperwork Reduction Act of 1995 no persons are required to respond to a collection of information unless such collection displays a valid OMB control number. This survey should take about 5 minutes to complete."
+                          - button "Submit application" [ref=f87e341] [cursor=pointer]
+                  - iframe [ref=f87e344]:
+                    - generic [ref=f88e6]:
+                      - text: protected by
+                      - strong [ref=f88e7]: reCAPTCHA
+            - button "Apply Now" [ref=e132] [cursor=pointer]
+        - generic "Footer" [ref=e133]:
+          - heading "Footer" [level=2] [ref=e134]
+          - generic [ref=e137]:
+            - link "Wiz Star Logo" [ref=e139] [cursor=pointer]:
+              - /url: /
+              - img "Wiz Star Logo" [ref=e140]
+            - generic [ref=e142]:
+              - generic [ref=e143]:
+                - heading "Platform" [level=3] [ref=e144]
+                - list [ref=e145]:
+                  - listitem [ref=e146]:
+                    - link "Cloud & AI Security" [ref=e147] [cursor=pointer]:
+                      - /url: /platform
+                  - listitem [ref=e148]:
+                    - link "Wiz Code" [ref=e149] [cursor=pointer]:
+                      - /url: /platform/wiz-code
+                  - listitem [ref=e150]:
+                    - link "Wiz Cloud" [ref=e151] [cursor=pointer]:
+                      - /url: /platform/wiz-cloud
+                  - listitem [ref=e152]:
+                    - link "Wiz Defend" [ref=e153] [cursor=pointer]:
+                      - /url: /platform/wiz-defend
+                  - listitem [ref=e154]:
+                    - link "Integrations" [ref=e155] [cursor=pointer]:
+                      - /url: /integrations
+                  - listitem [ref=e156]:
+                    - link "Environments" [ref=e157] [cursor=pointer]:
+                      - /url: /environments
+                  - listitem [ref=e158]:
+                    - link "Documentation" [ref=e159] [cursor=pointer]:
+                      - /url: https://docs.wiz.io
+              - generic [ref=e160]:
+                - heading "Learn" [level=3] [ref=e161]
+                - list [ref=e162]:
+                  - listitem [ref=e163]:
+                    - link "Customer Stories" [ref=e164] [cursor=pointer]:
+                      - /url: /customers
+                  - listitem [ref=e165]:
+                    - link "Cloud Security Courses" [ref=e166] [cursor=pointer]:
+                      - /url: /courses
+                  - listitem [ref=e167]:
+                    - link "Blog" [ref=e168] [cursor=pointer]:
+                      - /url: /blog
+                  - listitem [ref=e169]:
+                    - link "CloudSec Academy" [ref=e170] [cursor=pointer]:
+                      - /url: /academy
+                  - listitem [ref=e171]:
+                    - link "Resources Center" [ref=e172] [cursor=pointer]:
+                      - /url: /resources
+                  - listitem [ref=e173]:
+                    - link "Cloud Threat Landscape" [ref=e174] [cursor=pointer]:
+                      - /url: /cloud-threat-landscape
+                  - listitem [ref=e175]:
+                    - link "Cloud Security Assessment" [ref=e176] [cursor=pointer]:
+                      - /url: /cloud-security-assessment
+                  - listitem [ref=e177]:
+                    - link "Vulnerability Database" [ref=e178] [cursor=pointer]:
+                      - /url: /vulnerability-database
+              - generic [ref=e179]:
+                - heading "Company" [level=3] [ref=e180]
+                - list [ref=e181]:
+                  - listitem [ref=e182]:
+                    - link "About Wiz" [ref=e183] [cursor=pointer]:
+                      - /url: /about
+                  - listitem [ref=e184]:
+                    - link "Join the Team" [ref=e185] [cursor=pointer]:
+                      - /url: /careers
+                  - listitem [ref=e186]:
+                    - link "Newsroom" [ref=e187] [cursor=pointer]:
+                      - /url: /newsroom
+                  - listitem [ref=e188]:
+                    - link "Events" [ref=e189] [cursor=pointer]:
+                      - /url: /events
+                  - listitem [ref=e190]:
+                    - link "Contact Us" [ref=e191] [cursor=pointer]:
+                      - /url: /contact
+                  - listitem [ref=e192]:
+                    - link "Trust Center" [ref=e193] [cursor=pointer]:
+                      - /url: /trust-center
+                  - listitem [ref=e194]:
+                    - link "Wiz Partner Alliance" [ref=e195] [cursor=pointer]:
+                      - /url: /partner-alliance
+            - generic [ref=e198]:
+              - button "English (US)" [ref=e199] [cursor=pointer]:
+                - img [ref=e200]
+                - text: English (US)
+                - img [ref=e203]
+              - generic [ref=e205]:
+                - link "X" [ref=e206] [cursor=pointer]:
+                  - /url: https://x.com/intent/user?screen_name=wiz_io
+                  - generic [ref=e207]: X
+                  - img [ref=e208]
+                - link "LinkedIn" [ref=e210] [cursor=pointer]:
+                  - /url: https://linkedin.com/company/wizsecurity
+                  - generic [ref=e211]: LinkedIn
+                  - img [ref=e212]
+                - link "RSS" [ref=e214] [cursor=pointer]:
+                  - /url: /feed/rss.xml
+                  - generic [ref=e215]: RSS
+                  - img [ref=e216]
+          - generic [ref=e225]:
+            - paragraph [ref=e226]: © 2026 Wiz, Inc.
+            - paragraph [ref=e227]:
+              - link "Status" [ref=e228] [cursor=pointer]:
+                - /url: https://status.wiz.io
+              - link "Privacy Policy" [ref=e229] [cursor=pointer]:
+                - /url: https://cloud.google.com/terms/cloud-acquisitions-privacy-notice?hl=en&e=0
+              - link "Terms of Use" [ref=e230] [cursor=pointer]:
+                - /url: https://legal.wiz.io/legal#terms-of-use
+              - link "Modern Slavery Statement" [ref=e231] [cursor=pointer]:
+                - /url: https://legal.wiz.io/legal#modern-slavery
+              - button "Cookie Settings" [ref=e232] [cursor=pointer]
+    - region "Notifications (F8)":
+      - list
+  - alert [ref=e233]

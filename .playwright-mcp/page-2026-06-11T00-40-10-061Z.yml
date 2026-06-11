@@ -1,0 +1,167 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img [ref=e6]
+    - paragraph [ref=e8]: The job you are looking for is no longer open.
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - img "EvolutionIQ Logo" [ref=e12]
+      - heading "Current openings" [level=1] [ref=e13]
+      - generic [ref=e15]:
+        - img [ref=e16]
+        - generic [ref=e18]:
+          - paragraph [ref=e19]: Create a Job Alert
+          - paragraph [ref=e20]: Level-up your career by having opportunities at EvolutionIQ sent directly to your inbox.
+          - link "Create alert" [ref=e21] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=evolutioniq&source=job_alert_board
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: Search
+            - textbox "Search" [ref=e27]
+          - generic [ref=e29]:
+            - generic [ref=e30]: Department
+            - generic [ref=e31]:
+              - log [ref=e33]
+              - generic [ref=e35]:
+                - generic [ref=e36]:
+                  - generic [ref=e37]: Select...
+                  - combobox "Department" [ref=e39]
+                - button "Toggle flyout" [ref=e41] [cursor=pointer]:
+                  - img [ref=e42]
+          - generic [ref=e45]:
+            - generic [ref=e46]: Office
+            - generic [ref=e47]:
+              - log [ref=e49]
+              - generic [ref=e51]:
+                - generic [ref=e52]:
+                  - generic [ref=e53]: Select...
+                  - combobox "Office" [ref=e55]
+                - button "Toggle flyout" [ref=e57] [cursor=pointer]:
+                  - img [ref=e58]
+        - generic [ref=e60]:
+          - heading "10 jobs" [level=2] [ref=e61]
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - heading "Client Services" [level=3] [ref=e64]
+              - table [ref=e66]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e67]:
+                      - paragraph [ref=e68]: Job
+                - rowgroup [ref=e69]:
+                  - row "Solutions Engineer (AI Enterprise SaaS) New York, NY" [ref=e70]:
+                    - cell "Solutions Engineer (AI Enterprise SaaS) New York, NY" [ref=e71]:
+                      - link "Solutions Engineer (AI Enterprise SaaS) New York, NY" [ref=e72] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/evolutioniq/jobs/5972920004
+                        - paragraph [ref=e73]: Solutions Engineer (AI Enterprise SaaS)
+                        - paragraph [ref=e74]: New York, NY
+                  - row "Technical Engagement Manager / Account Manager (AI / SaaS) New York, NY" [ref=e75]:
+                    - cell "Technical Engagement Manager / Account Manager (AI / SaaS) New York, NY" [ref=e76]:
+                      - link "Technical Engagement Manager / Account Manager (AI / SaaS) New York, NY" [ref=e77] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/evolutioniq/jobs/5430772004
+                        - paragraph [ref=e78]: Technical Engagement Manager / Account Manager (AI / SaaS)
+                        - paragraph [ref=e79]: New York, NY
+            - generic [ref=e80]:
+              - heading "Data Science & Insights" [level=3] [ref=e81]
+              - table [ref=e83]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e84]:
+                      - paragraph [ref=e85]: Job
+                - rowgroup [ref=e86]:
+                  - row "Director, Data Insights New York, NY" [ref=e87]:
+                    - cell "Director, Data Insights New York, NY" [ref=e88]:
+                      - link "Director, Data Insights New York, NY" [ref=e89] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/evolutioniq/jobs/5872584004
+                        - paragraph [ref=e90]: Director, Data Insights
+                        - paragraph [ref=e91]: New York, NY
+            - generic [ref=e92]:
+              - heading "Engineering" [level=3] [ref=e93]
+              - table [ref=e95]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e96]:
+                      - paragraph [ref=e97]: Job
+                - rowgroup [ref=e98]:
+                  - row "Principal Software Engineer (AI Insurance SaaS) New York, NY" [ref=e99]:
+                    - cell "Principal Software Engineer (AI Insurance SaaS) New York, NY" [ref=e100]:
+                      - link "Principal Software Engineer (AI Insurance SaaS) New York, NY" [ref=e101] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/evolutioniq/jobs/5407782004
+                        - paragraph [ref=e102]: Principal Software Engineer (AI Insurance SaaS)
+                        - paragraph [ref=e103]: New York, NY
+            - generic [ref=e104]:
+              - heading "Legal" [level=3] [ref=e105]
+              - table [ref=e107]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e108]:
+                      - paragraph [ref=e109]: Job
+                - rowgroup [ref=e110]:
+                  - row "Assistant General Counsel, EvolutionIQ (CCC Intelligent Solutions) New York, Chicago, or Remote" [ref=e111]:
+                    - cell "Assistant General Counsel, EvolutionIQ (CCC Intelligent Solutions) New York, Chicago, or Remote" [ref=e112]:
+                      - link "Assistant General Counsel, EvolutionIQ (CCC Intelligent Solutions) New York, Chicago, or Remote" [ref=e113] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/evolutioniq/jobs/6002887004
+                        - paragraph [ref=e114]: Assistant General Counsel, EvolutionIQ (CCC Intelligent Solutions)
+                        - paragraph [ref=e115]: New York, Chicago, or Remote
+            - generic [ref=e116]:
+              - heading "Marketing" [level=3] [ref=e117]
+              - table [ref=e119]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e120]:
+                      - paragraph [ref=e121]: Job
+                - rowgroup [ref=e122]:
+                  - row "Senior Content Strategy & Operations Manager New York, NY" [ref=e123]:
+                    - cell "Senior Content Strategy & Operations Manager New York, NY" [ref=e124]:
+                      - link "Senior Content Strategy & Operations Manager New York, NY" [ref=e125] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/evolutioniq/jobs/6000241004
+                        - paragraph [ref=e126]: Senior Content Strategy & Operations Manager
+                        - paragraph [ref=e127]: New York, NY
+            - generic [ref=e128]:
+              - heading "Product" [level=3] [ref=e129]
+              - table [ref=e131]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e132]:
+                      - paragraph [ref=e133]: Job
+                - rowgroup [ref=e134]:
+                  - row "Agentic Solutions Consultant (Insurance SaaS) New New York, NY or Chicago, IL" [ref=e135]:
+                    - cell "Agentic Solutions Consultant (Insurance SaaS) New New York, NY or Chicago, IL" [ref=e136]:
+                      - link "Agentic Solutions Consultant (Insurance SaaS) New New York, NY or Chicago, IL" [ref=e137] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/evolutioniq/jobs/6019116004
+                        - paragraph [ref=e138]:
+                          - text: Agentic Solutions Consultant (Insurance SaaS)
+                          - generic [ref=e140]: New
+                        - paragraph [ref=e141]: New York, NY or Chicago, IL
+                  - row "Director, Product (Auto P&C - Insurance SaaS) New York, NY or Chicago, IL" [ref=e142]:
+                    - cell "Director, Product (Auto P&C - Insurance SaaS) New York, NY or Chicago, IL" [ref=e143]:
+                      - link "Director, Product (Auto P&C - Insurance SaaS) New York, NY or Chicago, IL" [ref=e144] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/evolutioniq/jobs/6009255004
+                        - paragraph [ref=e145]: Director, Product (Auto P&C - Insurance SaaS)
+                        - paragraph [ref=e146]: New York, NY or Chicago, IL
+                  - row "Workers Comp, Lost Time Claims Subject Matter Expert (User Research) - AI SaaS New York, NY or Remote" [ref=e147]:
+                    - cell "Workers Comp, Lost Time Claims Subject Matter Expert (User Research) - AI SaaS New York, NY or Remote" [ref=e148]:
+                      - link "Workers Comp, Lost Time Claims Subject Matter Expert (User Research) - AI SaaS New York, NY or Remote" [ref=e149] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/evolutioniq/jobs/5992141004
+                        - paragraph [ref=e150]: Workers Comp, Lost Time Claims Subject Matter Expert (User Research) - AI SaaS
+                        - paragraph [ref=e151]: New York, NY or Remote
+            - generic [ref=e152]:
+              - heading "Sales / Business Development" [level=3] [ref=e153]
+              - table [ref=e155]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e156]:
+                      - paragraph [ref=e157]: Job
+                - rowgroup [ref=e158]:
+                  - row "Sales Director, Auto Property & Casualty Solutions (AI Insurance SaaS) Remote" [ref=e159]:
+                    - cell "Sales Director, Auto Property & Casualty Solutions (AI Insurance SaaS) Remote" [ref=e160]:
+                      - link "Sales Director, Auto Property & Casualty Solutions (AI Insurance SaaS) Remote" [ref=e161] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/evolutioniq/jobs/5711141004
+                        - paragraph [ref=e162]: Sales Director, Auto Property & Casualty Solutions (AI Insurance SaaS)
+                        - paragraph [ref=e163]: Remote
+  - contentinfo [ref=e164]:
+    - generic [ref=e165]:
+      - paragraph [ref=e166]: Powered by
+      - link "Greenhouse logo" [ref=e167] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e168]

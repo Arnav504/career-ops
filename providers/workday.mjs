@@ -15,6 +15,18 @@ const PAGE_SIZE = 20;
 const MAX_PAGES = 50; // safety cap — at most 1000 postings per site
 
 function resolveEndpoint(entry) {
+  // Explicit portals.yml config (corporate careers_url + workday tenant metadata).
+  if (entry.workday && typeof entry.workday === 'object') {
+    const { tenant, shard, site } = entry.workday;
+    if (tenant && shard && site) {
+      const origin = `https://${tenant}.${shard}.myworkdayjobs.com`;
+      return {
+        api: `${origin}/wday/cxs/${tenant}/${site}/jobs`,
+        jobBase: `${origin}/${site}`,
+      };
+    }
+  }
+
   const url = entry.careers_url || '';
   const m = url.match(/^https:\/\/([\w-]+)\.(wd[\w-]*)\.myworkdayjobs\.com\/(?:[a-z]{2}-[A-Z]{2}\/)?([^/?#]+)/);
   if (!m) return null;

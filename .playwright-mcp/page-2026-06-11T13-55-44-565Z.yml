@@ -1,0 +1,22 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "OpenAI" [ref=e6] [cursor=pointer]:
+        - /url: https://openai.com/
+        - img "OpenAI" [ref=e7]
+    - link "Back to OpenAI’s Job Listings" [ref=e8] [cursor=pointer]:
+      - /url: https://openai.com/careers/search/
+      - img [ref=e9]
+    - listitem
+  - contentinfo [ref=e11]:
+    - link "Learn more about Ashby" [ref=e12] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e13]: Powered by
+      - img "Ashby" [ref=e14]
+    - paragraph [ref=e20]:
+      - link "Privacy Policy" [ref=e21] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e22] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e23] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

@@ -1,0 +1,231 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e8]:
+        - img "sg-crest" [ref=e9]
+        - generic [ref=e16]: A Singapore Government Agency Website
+        - button "How to identify" [ref=e17] [cursor=pointer]:
+          - generic [ref=e18]: How to identify
+          - img [ref=e19]
+      - list [ref=e23]:
+        - listitem [ref=e24]:
+          - link "eServices" [ref=e25] [cursor=pointer]:
+            - /url: "#"
+            - text:  eServices
+        - listitem [ref=e26]:
+          - link "Who We Are" [ref=e27] [cursor=pointer]:
+            - /url: /who-we-are
+        - listitem [ref=e28]:
+          - link "Contact Us" [ref=e29] [cursor=pointer]:
+            - /url: /contact-us
+      - generic [ref=e31]:
+        - generic [ref=e34]:
+          - heading "MAS Site Logo" [level=1] [ref=e36]:
+            - link "MAS Site Logo" [ref=e37] [cursor=pointer]:
+              - /url: /
+          - text: 
+        - generic [ref=e42]:
+          - navigation "Site Navigation - Drop down menu" [ref=e44]:
+            - list [ref=e45]:
+              - text: 
+              - listitem [ref=e46]:
+                - link "Regulation" [ref=e47] [cursor=pointer]:
+                  - /url: /regulation
+                  - generic [ref=e48]: Regulation
+              - listitem [ref=e49]:
+                - link "Development" [ref=e50] [cursor=pointer]:
+                  - /url: /development
+                  - generic [ref=e51]: Development
+              - listitem [ref=e52]:
+                - link "Monetary Policy" [ref=e53] [cursor=pointer]:
+                  - /url: /monetary-policy
+                  - generic [ref=e54]: Monetary Policy
+              - listitem [ref=e55]:
+                - link "Bonds & Bills" [ref=e56] [cursor=pointer]:
+                  - /url: /bonds-and-bills
+                  - generic [ref=e57]: Bonds & Bills
+              - listitem [ref=e58]:
+                - link "Currency" [ref=e59] [cursor=pointer]:
+                  - /url: /currency
+                  - generic [ref=e60]: Currency
+              - listitem [ref=e61]:
+                - link "Publications" [ref=e62] [cursor=pointer]:
+                  - /url: /publications
+                  - generic [ref=e63]: Publications
+              - listitem [ref=e64]:
+                - link "Statistics" [ref=e65] [cursor=pointer]:
+                  - /url: /statistics
+                  - generic [ref=e66]: Statistics
+              - listitem [ref=e67]:
+                - link "News" [ref=e68] [cursor=pointer]:
+                  - /url: /news
+                  - generic [ref=e69]: News
+              - listitem [ref=e70]:
+                - link "Careers" [ref=e71] [cursor=pointer]:
+                  - /url: /careers
+                  - generic [ref=e72]: Careers
+          - button "Search" [ref=e73] [cursor=pointer]:
+            - generic [ref=e74]:
+              - generic: Show search box
+              - text: 
+  - main [ref=e75]:
+    - generic [ref=e77]:
+      - generic [ref=e79]:
+        - navigation "breadcrumbs" [ref=e81]:
+          - list [ref=e82]:
+            - listitem [ref=e83]:
+              - link "Home" [ref=e84] [cursor=pointer]:
+                - /url: /
+              - text: /
+            - listitem [ref=e85]:
+              - link "Careers" [ref=e86] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e89]:
+          - button "Decrease font size " [ref=e90] [cursor=pointer]:
+            - generic: Decrease font size
+            - text: 
+          - button "Increase font size " [ref=e91] [cursor=pointer]:
+            - generic: Increase font size
+            - text: 
+          - button "Print this page " [ref=e92] [cursor=pointer]:
+            - generic: Print this page
+            - text: 
+      - generic [ref=e95]:
+        - heading "Careers" [level=1] [ref=e96]
+        - generic [ref=e97]: Working at MAS will not only challenge your abilities but also give you the personal satisfaction of building one of Asia’s premier financial hubs. Join us and help make a difference to Singapore’s economic and financial development.
+    - generic [ref=e100]:
+      - article [ref=e104]:
+        - figure [ref=e105]
+        - generic [ref=e106]:
+          - heading "Tech@MAS" [level=2] [ref=e107]
+          - generic [ref=e108]: Build tech and data solutions that can shape the future of financial services!
+          - generic:
+            - paragraph
+          - link "Read More" [ref=e111] [cursor=pointer]:
+            - /url: /careers/tech-at-mas
+      - generic [ref=e114]:
+        - heading "For Experienced Hires" [level=2] [ref=e116]
+        - link "Mid-Career Professionals" [ref=e118] [cursor=pointer]:
+          - /url: /careers/working-at-mas
+          - article [ref=e119]:
+            - figure [ref=e120]
+            - generic [ref=e121]:
+              - heading "Mid-Career Professionals" [level=1] [ref=e122]
+              - paragraph [ref=e124]: We offer experienced individuals an opportunity to develop Singapore’s economic and financial landscape. Candidates from all academic disciplines are welcome to apply.
+      - generic [ref=e127]:
+        - heading "For Students & Graduates" [level=2] [ref=e129]
+        - generic [ref=e130]:
+          - link "Internship Programme" [ref=e131] [cursor=pointer]:
+            - /url: /careers/internship
+            - article [ref=e132]:
+              - figure [ref=e133]
+              - generic [ref=e134]:
+                - heading "Internship Programme" [level=1] [ref=e135]
+                - paragraph [ref=e137]: We welcome outstanding undergraduates and postgraduates to our Internship Programme. You will be attached to a department and work with MAS officers on specific projects.
+          - link "Scholarship" [ref=e138] [cursor=pointer]:
+            - /url: /careers/scholarship
+            - article [ref=e139]:
+              - figure [ref=e140]
+              - generic [ref=e141]:
+                - heading "Scholarship" [level=1] [ref=e142]
+                - paragraph [ref=e144]: Learn at the world's best universities, embark on a rewarding career in a dynamic organisation and shape the financial markets of tomorrow - all with one prestigious award.
+          - link "Graduate Officers" [ref=e145] [cursor=pointer]:
+            - /url: /careers/graduate-officers
+            - article [ref=e146]:
+              - figure [ref=e147]
+              - generic [ref=e148]:
+                - heading "Graduate Officers" [level=1] [ref=e149]
+                - paragraph [ref=e151]: Are you a fresh graduate or one with under 1 year of experience? Apply for our Graduate Officer position to gain unrivalled insights into the financial services industry.
+          - link "TEDA Programme" [ref=e152] [cursor=pointer]:
+            - /url: /careers/teda
+            - article [ref=e153]:
+              - figure [ref=e154]
+              - generic [ref=e155]:
+                - heading "TEDA Programme" [level=1] [ref=e156]
+                - paragraph [ref=e158]: Are you keen to build tech and data solutions? Apply for our Tech and Data (TEDA) talent programme now.
+      - generic [ref=e161]:
+        - heading "Why Join Us" [level=2] [ref=e163]
+        - generic [ref=e164]: Be at the forefront of Singapore’s rapidly growing financial industry. Contribute to policies that promote economic growth and financial stability, or initiatives to grow a trusted and innovative financial centre.
+        - generic [ref=e165]:
+          - link "We Shape the Financial Sector and Singapore's Economy" [ref=e166] [cursor=pointer]:
+            - /url: /careers/why-join-us
+            - article [ref=e167]:
+              - figure [ref=e168]
+              - generic [ref=e169]:
+                - heading "We Shape the Financial Sector and Singapore's Economy" [level=1] [ref=e170]
+                - paragraph [ref=e172]: Create and implement policies for the finance industry, which will have a lasting impact on Singapore's economic future.
+          - link "We Invest in Our People's Learning and Development" [ref=e173] [cursor=pointer]:
+            - /url: /careers/why-join-us
+            - article [ref=e174]:
+              - figure [ref=e175]
+              - generic [ref=e176]:
+                - heading "We Invest in Our People's Learning and Development" [level=1] [ref=e177]
+                - paragraph [ref=e179]: Enhance your knowledge and skills through a variety of training courses offered at various stages of your career at MAS.
+          - link "We Co-Create Our Workplace and Organisation" [ref=e180] [cursor=pointer]:
+            - /url: /careers/why-join-us
+            - article [ref=e181]:
+              - figure [ref=e182]
+              - generic [ref=e183]:
+                - heading "We Co-Create our Workplace and Organisation" [level=1] [ref=e184]
+                - paragraph [ref=e186]: Experience MAS culture that believes in the value of teamwork, promoting well-being, and having fun at work.
+      - generic [ref=e189]:
+        - heading "Hear From Our People" [level=2] [ref=e191]
+        - paragraph [ref=e193]: Our officers come from diverse backgrounds and disciplines, but they all share a common drive to learn and excel. You'll join an interdisciplinary team from fields ranging from economics, law and business to engineering, IT, human resources and more.
+        - link "Meet Our People" [ref=e196] [cursor=pointer]:
+          - /url: https://www.mas.gov.sg/careers/our-people
+      - generic [ref=e199]:
+        - heading "What We Do" [level=2] [ref=e201]
+        - generic [ref=e202]: At MAS you will find a broad variety of exciting job challenges. You will be given opportunities to formulate and implement policies for the banking and finance industry will have a long term impact on Singapore’s economic future.
+        - link "Explore Our Business Groups" [ref=e205] [cursor=pointer]:
+          - /url: https://www.mas.gov.sg/who-we-are/Organisation-Structure
+    - button "Back to top" [ref=e206] [cursor=pointer]:
+      - generic [ref=e207]: 
+  - contentinfo [ref=e208]:
+    - generic [ref=e211]:
+      - heading "Monetary Authority of Singapore" [level=2] [ref=e213]:
+        - link "Monetary Authority of Singapore" [ref=e214] [cursor=pointer]:
+          - /url: /
+      - generic [ref=e215]:
+        - link "Subscription Link" [ref=e216] [cursor=pointer]:
+          - /url: /subscription-services
+          - img "Subscription Image" [ref=e218]
+          - generic [ref=e219]:
+            - generic [ref=e220]: Subscribe to Updates
+            - generic [ref=e221]: Get notified whenever news and updates are posted on this website.
+        - generic [ref=e222]:
+          - list [ref=e223]:
+            - listitem [ref=e224]:
+              - link "Contact Us" [ref=e225] [cursor=pointer]:
+                - /url: /contact-us
+          - list [ref=e226]:
+            - listitem [ref=e227]:
+              - link "LinkedIn" [ref=e228] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/mas
+                - img "Go to MAS LinkedIn" [ref=e229]
+            - listitem [ref=e230]:
+              - link "Twitter" [ref=e231] [cursor=pointer]:
+                - /url: https://twitter.com/mas_sg
+                - img "Go to MAS Twitter" [ref=e232]
+            - listitem [ref=e233]:
+              - link "Youtube" [ref=e234] [cursor=pointer]:
+                - /url: https://www.youtube.com/MASsingapore
+                - img "Go to MAS Youtube" [ref=e235]
+      - generic [ref=e236]:
+        - list [ref=e237]:
+          - listitem [ref=e238]:
+            - link "Report Vulnerability " [ref=e239] [cursor=pointer]:
+              - /url: https://www.tech.gov.sg/report_vulnerability
+              - text: Report Vulnerability
+              - generic [ref=e240]: 
+          - listitem [ref=e241]: "|"
+          - listitem [ref=e242]:
+            - link "Privacy Statement" [ref=e243] [cursor=pointer]:
+              - /url: /privacy-statement
+          - listitem [ref=e244]: "|"
+          - listitem [ref=e245]:
+            - link "Terms of Use" [ref=e246] [cursor=pointer]:
+              - /url: /terms-of-use
+          - listitem
+        - generic [ref=e247]:
+          - generic [ref=e248]: © 2026, Government of Singapore.
+          - text: Last updated on 26 Mar 2025

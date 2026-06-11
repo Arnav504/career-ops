@@ -1,0 +1,533 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img [ref=e6]
+    - paragraph [ref=e8]: The job you are looking for is no longer open.
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - link "YipitData (Alternative) Logo" [ref=e12] [cursor=pointer]:
+        - /url: https://www.yipitdata.com/careers
+        - img "YipitData (Alternative) Logo" [ref=e13]
+      - heading "Current openings at YipitData (Alternative)" [level=1] [ref=e14]
+      - generic [ref=e16]:
+        - img [ref=e17]
+        - generic [ref=e19]:
+          - paragraph [ref=e20]: Create a Job Alert
+          - paragraph [ref=e21]: Level-up your career by having opportunities at YipitData (Alternative) sent directly to your inbox.
+          - link "Create alert" [ref=e22] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=yipitdatajobs&source=job_alert_board
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: Search
+            - textbox "Search" [ref=e28]
+          - generic [ref=e30]:
+            - generic [ref=e31]: Department
+            - generic [ref=e32]:
+              - log [ref=e34]
+              - generic [ref=e36]:
+                - generic [ref=e37]:
+                  - generic [ref=e38]: Select...
+                  - combobox "Department" [ref=e40]
+                - button "Toggle flyout" [ref=e42] [cursor=pointer]:
+                  - img [ref=e43]
+          - generic [ref=e46]:
+            - generic [ref=e47]: Office
+            - generic [ref=e48]:
+              - log [ref=e50]
+              - generic [ref=e52]:
+                - generic [ref=e53]:
+                  - generic [ref=e54]: Select...
+                  - combobox "Office" [ref=e56]
+                - button "Toggle flyout" [ref=e58] [cursor=pointer]:
+                  - img [ref=e59]
+        - generic [ref=e61]:
+          - heading "50 jobs" [level=2] [ref=e62]
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - paragraph [ref=e66]: APAC
+              - heading "APAC - Edison Engineering" [level=3] [ref=e67]
+              - table [ref=e69]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e70]:
+                      - paragraph [ref=e71]: Job
+                - rowgroup [ref=e72]:
+                  - row "Data QA Associate India Remote" [ref=e73]:
+                    - cell "Data QA Associate India Remote" [ref=e74]:
+                      - link "Data QA Associate India Remote" [ref=e75] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7026087
+                        - paragraph [ref=e76]: Data QA Associate
+                        - paragraph [ref=e77]: India Remote
+                  - row "Data QA Associate India Remote" [ref=e78]:
+                    - cell "Data QA Associate India Remote" [ref=e79]:
+                      - link "Data QA Associate India Remote" [ref=e80] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7026089
+                        - paragraph [ref=e81]: Data QA Associate
+                        - paragraph [ref=e82]: India Remote
+                  - row "Data QA Associate (Finance) India Remote" [ref=e83]:
+                    - cell "Data QA Associate (Finance) India Remote" [ref=e84]:
+                      - link "Data QA Associate (Finance) India Remote" [ref=e85] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7019829
+                        - paragraph [ref=e86]: Data QA Associate (Finance)
+                        - paragraph [ref=e87]: India Remote
+                  - row "Data QA Specialist India Remote" [ref=e88]:
+                    - cell "Data QA Specialist India Remote" [ref=e89]:
+                      - link "Data QA Specialist India Remote" [ref=e90] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7026086
+                        - paragraph [ref=e91]: Data QA Specialist
+                        - paragraph [ref=e92]: India Remote
+                  - row "SDET Engineer India Remote" [ref=e93]:
+                    - cell "SDET Engineer India Remote" [ref=e94]:
+                      - link "SDET Engineer India Remote" [ref=e95] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7026085
+                        - paragraph [ref=e96]: SDET Engineer
+                        - paragraph [ref=e97]: India Remote
+                  - row "Senior Engineering Manager India Remote" [ref=e98]:
+                    - cell "Senior Engineering Manager India Remote" [ref=e99]:
+                      - link "Senior Engineering Manager India Remote" [ref=e100] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7457411
+                        - paragraph [ref=e101]: Senior Engineering Manager
+                        - paragraph [ref=e102]: India Remote
+                  - row "Senior SDET India Remote" [ref=e103]:
+                    - cell "Senior SDET India Remote" [ref=e104]:
+                      - link "Senior SDET India Remote" [ref=e105] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7457270
+                        - paragraph [ref=e106]: Senior SDET
+                        - paragraph [ref=e107]: India Remote
+                  - row "Senior Software Engineer India Remote" [ref=e108]:
+                    - cell "Senior Software Engineer India Remote" [ref=e109]:
+                      - link "Senior Software Engineer India Remote" [ref=e110] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7061483
+                        - paragraph [ref=e111]: Senior Software Engineer
+                        - paragraph [ref=e112]: India Remote
+                  - row "Senior Software Engineer India Remote" [ref=e113]:
+                    - cell "Senior Software Engineer India Remote" [ref=e114]:
+                      - link "Senior Software Engineer India Remote" [ref=e115] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7061504
+                        - paragraph [ref=e116]: Senior Software Engineer
+                        - paragraph [ref=e117]: India Remote
+                  - row "Senior Software Engineer India Remote" [ref=e118]:
+                    - cell "Senior Software Engineer India Remote" [ref=e119]:
+                      - link "Senior Software Engineer India Remote" [ref=e120] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7061505
+                        - paragraph [ref=e121]: Senior Software Engineer
+                        - paragraph [ref=e122]: India Remote
+                  - row "Senior Software Engineer India Remote" [ref=e123]:
+                    - cell "Senior Software Engineer India Remote" [ref=e124]:
+                      - link "Senior Software Engineer India Remote" [ref=e125] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7061506
+                        - paragraph [ref=e126]: Senior Software Engineer
+                        - paragraph [ref=e127]: India Remote
+                  - row "Senior Software Engineer India Remote" [ref=e128]:
+                    - cell "Senior Software Engineer India Remote" [ref=e129]:
+                      - link "Senior Software Engineer India Remote" [ref=e130] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7061508
+                        - paragraph [ref=e131]: Senior Software Engineer
+                        - paragraph [ref=e132]: India Remote
+            - generic [ref=e133]:
+              - paragraph [ref=e135]: APAC
+              - heading "APAC - Revenue" [level=3] [ref=e136]
+              - table [ref=e138]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e139]:
+                      - paragraph [ref=e140]: Job
+                - rowgroup [ref=e141]:
+                  - row "Sales Development Representative Hong Kong" [ref=e142]:
+                    - cell "Sales Development Representative Hong Kong" [ref=e143]:
+                      - link "Sales Development Representative Hong Kong" [ref=e144] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7860423
+                        - paragraph [ref=e145]: Sales Development Representative
+                        - paragraph [ref=e146]: Hong Kong
+            - generic [ref=e147]:
+              - paragraph [ref=e149]: Corporate
+              - heading "Corporate - Account Executive" [level=3] [ref=e150]
+              - table [ref=e152]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e153]:
+                      - paragraph [ref=e154]: Job
+                - rowgroup [ref=e155]:
+                  - row "Account Executive (Enterprise - Brands/Retail), Corporate US Remote" [ref=e156]:
+                    - cell "Account Executive (Enterprise - Brands/Retail), Corporate US Remote" [ref=e157]:
+                      - link "Account Executive (Enterprise - Brands/Retail), Corporate US Remote" [ref=e158] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/6993300
+                        - paragraph [ref=e159]: Account Executive (Enterprise - Brands/Retail), Corporate
+                        - paragraph [ref=e160]: US Remote
+                  - row "Senior Business Development Executive (Enterprise - Brands/Retail), Corporate US Remote" [ref=e161]:
+                    - cell "Senior Business Development Executive (Enterprise - Brands/Retail), Corporate US Remote" [ref=e162]:
+                      - link "Senior Business Development Executive (Enterprise - Brands/Retail), Corporate US Remote" [ref=e163] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/5660935
+                        - paragraph [ref=e164]: Senior Business Development Executive (Enterprise - Brands/Retail), Corporate
+                        - paragraph [ref=e165]: US Remote
+            - generic [ref=e166]:
+              - paragraph [ref=e168]: Corporate
+              - heading "Corporate - Client Strategy" [level=3] [ref=e169]
+              - table [ref=e171]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e172]:
+                      - paragraph [ref=e173]: Job
+                - rowgroup [ref=e174]:
+                  - row "Client Strategy Manager - Brands and Retail US Remote" [ref=e175]:
+                    - cell "Client Strategy Manager - Brands and Retail US Remote" [ref=e176]:
+                      - link "Client Strategy Manager - Brands and Retail US Remote" [ref=e177] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/6124188
+                        - paragraph [ref=e178]: Client Strategy Manager - Brands and Retail
+                        - paragraph [ref=e179]: US Remote
+            - generic [ref=e180]:
+              - paragraph [ref=e182]: Corporate
+              - heading "Corporate - Solutions" [level=3] [ref=e183]
+              - table [ref=e185]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e186]:
+                      - paragraph [ref=e187]: Job
+                - rowgroup [ref=e188]:
+                  - row "Insights Associate - Retail US" [ref=e189]:
+                    - cell "Insights Associate - Retail US" [ref=e190]:
+                      - link "Insights Associate - Retail US" [ref=e191] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7607357
+                        - paragraph [ref=e192]: Insights Associate - Retail
+                        - paragraph [ref=e193]: US
+            - generic [ref=e194]:
+              - heading "Data Partnerships" [level=3] [ref=e195]
+              - table [ref=e197]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e198]:
+                      - paragraph [ref=e199]: Job
+                - rowgroup [ref=e200]:
+                  - row "Director of Data Sourcing US Remote" [ref=e201]:
+                    - cell "Director of Data Sourcing US Remote" [ref=e202]:
+                      - link "Director of Data Sourcing US Remote" [ref=e203] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7909372
+                        - paragraph [ref=e204]: Director of Data Sourcing
+                        - paragraph [ref=e205]: US Remote
+                  - row "Director of Enterprise Data Partnerships US Remote" [ref=e206]:
+                    - cell "Director of Enterprise Data Partnerships US Remote" [ref=e207]:
+                      - link "Director of Enterprise Data Partnerships US Remote" [ref=e208] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7909367
+                        - paragraph [ref=e209]: Director of Enterprise Data Partnerships
+                        - paragraph [ref=e210]: US Remote
+            - generic [ref=e211]:
+              - paragraph [ref=e213]: Engineering
+              - heading "Engineering - Signals" [level=3] [ref=e214]
+              - table [ref=e216]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e217]:
+                      - paragraph [ref=e218]: Job
+                - rowgroup [ref=e219]:
+                  - row "Data Engineering Manager US Remote" [ref=e220]:
+                    - cell "Data Engineering Manager US Remote" [ref=e221]:
+                      - link "Data Engineering Manager US Remote" [ref=e222] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7446282
+                        - paragraph [ref=e223]: Data Engineering Manager
+                        - paragraph [ref=e224]: US Remote
+            - generic [ref=e225]:
+              - paragraph [ref=e227]: Investor
+              - heading "Investor - Business Development" [level=3] [ref=e228]
+              - table [ref=e230]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e231]:
+                      - paragraph [ref=e232]: Job
+                - rowgroup [ref=e233]:
+                  - row "Business Development Manager US Remote" [ref=e234]:
+                    - cell "Business Development Manager US Remote" [ref=e235]:
+                      - link "Business Development Manager US Remote" [ref=e236] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7611267
+                        - paragraph [ref=e237]: Business Development Manager
+                        - paragraph [ref=e238]: US Remote
+            - generic [ref=e239]:
+              - paragraph [ref=e241]: Investor
+              - heading "Investor - Client Strategy" [level=3] [ref=e242]
+              - table [ref=e244]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e245]:
+                      - paragraph [ref=e246]: Job
+                - rowgroup [ref=e247]:
+                  - row "Account Development Manager US Remote" [ref=e248]:
+                    - cell "Account Development Manager US Remote" [ref=e249]:
+                      - link "Account Development Manager US Remote" [ref=e250] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7336795
+                        - paragraph [ref=e251]: Account Development Manager
+                        - paragraph [ref=e252]: US Remote
+            - generic [ref=e253]:
+              - paragraph [ref=e255]: Investor
+              - heading "Investor - Feeds" [level=3] [ref=e256]
+              - table [ref=e258]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e259]:
+                      - paragraph [ref=e260]: Job
+                - rowgroup [ref=e261]:
+                  - row "Product Manager, Quant Platform US Remote" [ref=e262]:
+                    - cell "Product Manager, Quant Platform US Remote" [ref=e263]:
+                      - link "Product Manager, Quant Platform US Remote" [ref=e264] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7844015
+                        - paragraph [ref=e265]: Product Manager, Quant Platform
+                        - paragraph [ref=e266]: US Remote
+            - generic [ref=e267]:
+              - paragraph [ref=e269]: Investor
+              - heading "Investor - Product" [level=3] [ref=e270]
+              - table [ref=e272]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e273]:
+                      - paragraph [ref=e274]: Job
+                - rowgroup [ref=e275]:
+                  - row "Associate Director, Solutions US Remote" [ref=e276]:
+                    - cell "Associate Director, Solutions US Remote" [ref=e277]:
+                      - link "Associate Director, Solutions US Remote" [ref=e278] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7844120
+                        - paragraph [ref=e279]: Associate Director, Solutions
+                        - paragraph [ref=e280]: US Remote
+                  - row "Data Specialist India Remote" [ref=e281]:
+                    - cell "Data Specialist India Remote" [ref=e282]:
+                      - link "Data Specialist India Remote" [ref=e283] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/6863299
+                        - paragraph [ref=e284]: Data Specialist
+                        - paragraph [ref=e285]: India Remote
+                  - row "Data Specialist India Remote" [ref=e286]:
+                    - cell "Data Specialist India Remote" [ref=e287]:
+                      - link "Data Specialist India Remote" [ref=e288] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7101268
+                        - paragraph [ref=e289]: Data Specialist
+                        - paragraph [ref=e290]: India Remote
+                  - row "Data Specialist India Remote" [ref=e291]:
+                    - cell "Data Specialist India Remote" [ref=e292]:
+                      - link "Data Specialist India Remote" [ref=e293] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7140591
+                        - paragraph [ref=e294]: Data Specialist
+                        - paragraph [ref=e295]: India Remote
+                  - row "Data Specialist India Remote" [ref=e296]:
+                    - cell "Data Specialist India Remote" [ref=e297]:
+                      - link "Data Specialist India Remote" [ref=e298] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7140594
+                        - paragraph [ref=e299]: Data Specialist
+                        - paragraph [ref=e300]: India Remote
+                  - row "Data Specialist India Remote" [ref=e301]:
+                    - cell "Data Specialist India Remote" [ref=e302]:
+                      - link "Data Specialist India Remote" [ref=e303] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7140595
+                        - paragraph [ref=e304]: Data Specialist
+                        - paragraph [ref=e305]: India Remote
+                  - row "Product Associate US Remote" [ref=e306]:
+                    - cell "Product Associate US Remote" [ref=e307]:
+                      - link "Product Associate US Remote" [ref=e308] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7905790
+                        - paragraph [ref=e309]: Product Associate
+                        - paragraph [ref=e310]: US Remote
+                  - row "Product Manager US Remote" [ref=e311]:
+                    - cell "Product Manager US Remote" [ref=e312]:
+                      - link "Product Manager US Remote" [ref=e313] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7905789
+                        - paragraph [ref=e314]: Product Manager
+                        - paragraph [ref=e315]: US Remote
+                  - row "Sector Head of Software US Remote" [ref=e316]:
+                    - cell "Sector Head of Software US Remote" [ref=e317]:
+                      - link "Sector Head of Software US Remote" [ref=e318] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7718388
+                        - paragraph [ref=e319]: Sector Head of Software
+                        - paragraph [ref=e320]: US Remote
+            - generic [ref=e321]:
+              - paragraph [ref=e323]: Investor
+              - heading "Investor - Research" [level=3] [ref=e324]
+              - table [ref=e326]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e327]:
+                      - paragraph [ref=e328]: Job
+                - rowgroup [ref=e329]:
+                  - row "Equity Research Analyst US Remote" [ref=e330]:
+                    - cell "Equity Research Analyst US Remote" [ref=e331]:
+                      - link "Equity Research Analyst US Remote" [ref=e332] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/6397603
+                        - paragraph [ref=e333]: Equity Research Analyst
+                        - paragraph [ref=e334]: US Remote
+                  - row "Investor Research Analyst US Remote" [ref=e335]:
+                    - cell "Investor Research Analyst US Remote" [ref=e336]:
+                      - link "Investor Research Analyst US Remote" [ref=e337] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/6397670
+                        - paragraph [ref=e338]: Investor Research Analyst
+                        - paragraph [ref=e339]: US Remote
+            - generic [ref=e340]:
+              - paragraph [ref=e342]: Investor
+              - heading "Investor - Sales" [level=3] [ref=e343]
+              - table [ref=e345]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e346]:
+                      - paragraph [ref=e347]: Job
+                - rowgroup [ref=e348]:
+                  - row "Account Executive US Remote" [ref=e349]:
+                    - cell "Account Executive US Remote" [ref=e350]:
+                      - link "Account Executive US Remote" [ref=e351] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/4074159
+                        - paragraph [ref=e352]: Account Executive
+                        - paragraph [ref=e353]: US Remote
+                  - row "Business Development Executive US Remote" [ref=e354]:
+                    - cell "Business Development Executive US Remote" [ref=e355]:
+                      - link "Business Development Executive US Remote" [ref=e356] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/4074164
+                        - paragraph [ref=e357]: Business Development Executive
+                        - paragraph [ref=e358]: US Remote
+                  - row "Business Development Manager US Remote" [ref=e359]:
+                    - cell "Business Development Manager US Remote" [ref=e360]:
+                      - link "Business Development Manager US Remote" [ref=e361] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/4074163
+                        - paragraph [ref=e362]: Business Development Manager
+                        - paragraph [ref=e363]: US Remote
+                  - row "Enterprise Account Executive US Remote" [ref=e364]:
+                    - cell "Enterprise Account Executive US Remote" [ref=e365]:
+                      - link "Enterprise Account Executive US Remote" [ref=e366] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/4074161
+                        - paragraph [ref=e367]: Enterprise Account Executive
+                        - paragraph [ref=e368]: US Remote
+                  - row "Enterprise Sales Executive US Remote" [ref=e369]:
+                    - cell "Enterprise Sales Executive US Remote" [ref=e370]:
+                      - link "Enterprise Sales Executive US Remote" [ref=e371] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/4074160
+                        - paragraph [ref=e372]: Enterprise Sales Executive
+                        - paragraph [ref=e373]: US Remote
+            - generic [ref=e374]:
+              - paragraph [ref=e376]: Investor
+              - heading "Investor - Signals - Product" [level=3] [ref=e377]
+              - table [ref=e379]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e380]:
+                      - paragraph [ref=e381]: Job
+                - rowgroup [ref=e382]:
+                  - row "Data Product Analyst, Private Investor US Remote" [ref=e383]:
+                    - cell "Data Product Analyst, Private Investor US Remote" [ref=e384]:
+                      - link "Data Product Analyst, Private Investor US Remote" [ref=e385] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7834768
+                        - paragraph [ref=e386]: Data Product Analyst, Private Investor
+                        - paragraph [ref=e387]: US Remote
+            - generic [ref=e388]:
+              - paragraph [ref=e390]: Investor
+              - heading "Investor - Signals - Revenue" [level=3] [ref=e391]
+              - table [ref=e393]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e394]:
+                      - paragraph [ref=e395]: Job
+                - rowgroup [ref=e396]:
+                  - row "Sales Associate - Investor US Remote" [ref=e397]:
+                    - cell "Sales Associate - Investor US Remote" [ref=e398]:
+                      - link "Sales Associate - Investor US Remote" [ref=e399] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7859190
+                        - paragraph [ref=e400]: Sales Associate - Investor
+                        - paragraph [ref=e401]: US Remote
+            - generic [ref=e402]:
+              - heading "MISC" [level=3] [ref=e403]
+              - table [ref=e405]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e406]:
+                      - paragraph [ref=e407]: Job
+                - rowgroup [ref=e408]:
+                  - row "Data Product Analyst, Corporate New US Remote" [ref=e409]:
+                    - cell "Data Product Analyst, Corporate New US Remote" [ref=e410]:
+                      - link "Data Product Analyst, Corporate New US Remote" [ref=e411] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7998076
+                        - paragraph [ref=e412]:
+                          - text: Data Product Analyst, Corporate
+                          - generic [ref=e414]: New
+                        - paragraph [ref=e415]: US Remote
+            - generic [ref=e416]:
+              - paragraph [ref=e418]: People & Operations
+              - heading "Legal" [level=3] [ref=e419]
+              - table [ref=e421]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e422]:
+                      - paragraph [ref=e423]: Job
+                - rowgroup [ref=e424]:
+                  - row "Commercial Counsel, SpendHound US Remote" [ref=e425]:
+                    - cell "Commercial Counsel, SpendHound US Remote" [ref=e426]:
+                      - link "Commercial Counsel, SpendHound US Remote" [ref=e427] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7963637
+                        - paragraph [ref=e428]: Commercial Counsel, SpendHound
+                        - paragraph [ref=e429]: US Remote
+            - generic [ref=e430]:
+              - paragraph [ref=e432]: People & Operations
+              - heading "People & Workplace Experience" [level=3] [ref=e433]
+              - table [ref=e435]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e436]:
+                      - paragraph [ref=e437]: Job
+                - rowgroup [ref=e438]:
+                  - row "Senior Workplace Experience Associate New York, NY" [ref=e439]:
+                    - cell "Senior Workplace Experience Associate New York, NY" [ref=e440]:
+                      - link "Senior Workplace Experience Associate New York, NY" [ref=e441] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7975554
+                        - paragraph [ref=e442]: Senior Workplace Experience Associate
+                        - paragraph [ref=e443]: New York, NY
+                  - row "Senior Workplace Experience Associate New Austin, TX" [ref=e444]:
+                    - cell "Senior Workplace Experience Associate New Austin, TX" [ref=e445]:
+                      - link "Senior Workplace Experience Associate New Austin, TX" [ref=e446] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7994564
+                        - paragraph [ref=e447]:
+                          - text: Senior Workplace Experience Associate
+                          - generic [ref=e449]: New
+                        - paragraph [ref=e450]: Austin, TX
+            - generic [ref=e451]:
+              - paragraph [ref=e453]: People & Operations
+              - heading "Recruiting" [level=3] [ref=e454]
+              - table [ref=e456]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e457]:
+                      - paragraph [ref=e458]: Job
+                - rowgroup [ref=e459]:
+                  - row "Director / Senior Director of Talent Acquisition US Remote" [ref=e460]:
+                    - cell "Director / Senior Director of Talent Acquisition US Remote" [ref=e461]:
+                      - link "Director / Senior Director of Talent Acquisition US Remote" [ref=e462] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7975532
+                        - paragraph [ref=e463]: Director / Senior Director of Talent Acquisition
+                        - paragraph [ref=e464]: US Remote
+                  - row "Senior Recruiter, Executive US Remote" [ref=e465]:
+                    - cell "Senior Recruiter, Executive US Remote" [ref=e466]:
+                      - link "Senior Recruiter, Executive US Remote" [ref=e467] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7770562
+                        - paragraph [ref=e468]: Senior Recruiter, Executive
+                        - paragraph [ref=e469]: US Remote
+                  - row "Senior Recruiter, GTM US Remote" [ref=e470]:
+                    - cell "Senior Recruiter, GTM US Remote" [ref=e471]:
+                      - link "Senior Recruiter, GTM US Remote" [ref=e472] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7770547
+                        - paragraph [ref=e473]: Senior Recruiter, GTM
+                        - paragraph [ref=e474]: US Remote
+            - generic [ref=e475]:
+              - paragraph [ref=e477]: SaaS
+              - heading "SaaS Revenue" [level=3] [ref=e478]
+              - table [ref=e480]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e481]:
+                      - paragraph [ref=e482]: Job
+                - rowgroup [ref=e483]:
+                  - row "SpendHound Channel Sales Manager US Remote" [ref=e484]:
+                    - cell "SpendHound Channel Sales Manager US Remote" [ref=e485]:
+                      - link "SpendHound Channel Sales Manager US Remote" [ref=e486] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7772841
+                        - paragraph [ref=e487]: SpendHound Channel Sales Manager
+                        - paragraph [ref=e488]: US Remote
+                  - row "SpendHound Partner Manager US Remote" [ref=e489]:
+                    - cell "SpendHound Partner Manager US Remote" [ref=e490]:
+                      - link "SpendHound Partner Manager US Remote" [ref=e491] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/yipitdatajobs/jobs/7772821
+                        - paragraph [ref=e492]: SpendHound Partner Manager
+                        - paragraph [ref=e493]: US Remote
+  - contentinfo [ref=e494]:
+    - generic [ref=e495]:
+      - paragraph [ref=e496]: Powered by
+      - link "Greenhouse logo" [ref=e497] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e498]

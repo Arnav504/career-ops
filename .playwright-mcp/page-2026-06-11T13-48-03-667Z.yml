@@ -1,0 +1,184 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Techtorch" [ref=e6] [cursor=pointer]:
+        - /url: https://www.techtorch.io/
+        - img "Techtorch" [ref=e7]
+    - listitem [ref=e8]:
+      - link "Back to Techtorch’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: /techtorch
+        - img [ref=e10]
+    - listitem
+  - generic [ref=e12]:
+    - heading "Business Analyst, Data, US" [level=1] [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Location" [level=2] [ref=e18]
+          - paragraph [ref=e19]: United States
+        - generic [ref=e20]:
+          - heading "Employment Type" [level=2] [ref=e21]
+          - paragraph [ref=e22]: Full time
+        - generic [ref=e23]:
+          - heading "Department" [level=2] [ref=e24]
+          - paragraph [ref=e25]:
+            - generic [ref=e26]: Delivery US
+      - generic [ref=e27]:
+        - tablist [ref=e28]:
+          - tab "Overview" [selected] [ref=e29] [cursor=pointer]
+          - tab "Application" [ref=e30] [cursor=pointer]
+        - tabpanel "Overview" [ref=e32]:
+          - generic [ref=e33]:
+            - paragraph [ref=e34]:
+              - strong [ref=e35]: Business Analyst, Data, US
+            - paragraph [ref=e36]: TechTorch • United States (Remote)
+            - paragraph [ref=e37]
+            - paragraph [ref=e38]:
+              - strong [ref=e39]: COMPANY OVERVIEW
+            - paragraph [ref=e40]: TechTorch is a leader in delivering innovative Enterprise Technology solutions, leveraging AI-powered accelerators to drive measurable business success for Private Equity-backed companies. Our experts specialize in Commercial Excellence (Lead-to-Cash, Quote-to-Cash), Data & Business Intelligence, and AI-enabled transformations. We are disrupting the system integration space by building high-performing delivery teams that create lasting value for PE portfolio companies.
+            - paragraph [ref=e41]
+            - paragraph [ref=e42]:
+              - strong [ref=e43]: POSITION OVERVIEW
+            - paragraph [ref=e44]: The Business Analyst (Data Practice) bridges the gap between business strategy and data delivery. You will operate at the intersection of client stakeholders and technical data teams, translating business problems into data use cases and ensuring that the right questions are being asked before a single line of code is written. This is not a back-office analyst role — you will be a visible, client-facing contributor who drives discovery, shapes data requirements, and accelerates delivery on enterprise data, BI, and AI initiatives for PE-backed organizations.
+            - paragraph [ref=e45]: "We are looking for professionals with a consulting foundation (e.g., Accenture, Deloitte, PwC, or similar) who bring dual fluency: a strong grasp of business value outcomes and an applied understanding of how data is structured, modeled, and visualized. You do not need to be a data engineer, but you must be able to identify data quality issues, engage confidently with technical teams, and articulate KPI requirements to both C-suite stakeholders and data architects."
+            - paragraph [ref=e46]
+            - paragraph [ref=e47]:
+              - strong [ref=e48]: KEY RESPONSIBILITIES
+            - paragraph [ref=e49]:
+              - strong [ref=e50]: Data Requirements & Business Translation
+            - list [ref=e51]:
+              - listitem [ref=e52]:
+                - paragraph [ref=e53]: Engage with client stakeholders across business functions to identify data needs, KPI definitions, and reporting objectives.
+              - listitem [ref=e54]:
+                - paragraph [ref=e55]: Translate business problems into structured data use cases, defining the questions that analytics and BI deliverables must answer.
+              - listitem [ref=e56]:
+                - paragraph [ref=e57]: Document data requirements, business rules, and logic in formats accessible to both business and technical team members.
+              - listitem [ref=e58]:
+                - paragraph [ref=e59]: Identify upstream data issues (poor data models, aggregation inconsistencies, hierarchy mismatches) that affect downstream reliability.
+            - paragraph [ref=e60]
+            - paragraph [ref=e61]:
+              - strong [ref=e62]: Data Analysis & Insight Delivery
+            - list [ref=e63]:
+              - listitem [ref=e64]:
+                - paragraph [ref=e65]: Perform data profiling and validation to assess data quality and flag issues for data engineering and architecture teams.
+              - listitem [ref=e66]:
+                - paragraph [ref=e67]: Develop dashboards, reports, and data visualizations (Tableau, Power BI) that communicate findings to executive and operational stakeholders.
+              - listitem [ref=e68]:
+                - paragraph [ref=e69]: Analyze trends and patterns across client datasets to surface actionable insights in support of EBITDA improvement and revenue growth goals.
+              - listitem [ref=e70]:
+                - paragraph [ref=e71]: Ensure accuracy and integrity of all analytical outputs through structured QA processes.
+            - paragraph [ref=e72]
+            - paragraph [ref=e73]:
+              - strong [ref=e74]: Stakeholder Collaboration & Communication
+            - list [ref=e75]:
+              - listitem [ref=e76]:
+                - paragraph [ref=e77]: Act as a liaison between client business units, TechTorch delivery managers, and technical data teams.
+              - listitem [ref=e78]:
+                - paragraph [ref=e79]: Facilitate workshops and working sessions to align stakeholders on data definitions, reporting priorities, and success metrics.
+              - listitem [ref=e80]:
+                - paragraph [ref=e81]: Communicate project progress, data risks, and issue resolution clearly and proactively to all stakeholders.
+              - listitem [ref=e82]:
+                - paragraph [ref=e83]: Build trusted relationships with client contacts, positioning yourself as a knowledgeable and credible data partner.
+            - paragraph [ref=e84]
+            - paragraph [ref=e85]:
+              - strong [ref=e86]: Solution Design Support
+            - list [ref=e87]:
+              - listitem [ref=e88]:
+                - paragraph [ref=e89]: Collaborate with data engineers and architects on source-to-target mappings and conceptual data model reviews — you identify the problem, specialists solve it.
+              - listitem [ref=e90]:
+                - paragraph [ref=e91]: Contribute to functional specifications, user stories, and acceptance criteria for BI and data platform builds.
+              - listitem [ref=e92]:
+                - paragraph [ref=e93]: Support UAT and post-deployment validation to confirm solutions meet business requirements.
+            - paragraph [ref=e94]
+            - paragraph [ref=e95]:
+              - strong [ref=e96]: Process & Delivery Improvement
+            - list [ref=e97]:
+              - listitem [ref=e98]:
+                - paragraph [ref=e99]: Continuously evaluate client data processes to identify gaps, redundancies, and improvement opportunities.
+              - listitem [ref=e100]:
+                - paragraph [ref=e101]: Contribute to TechTorch's internal knowledge base, documenting reusable frameworks and lessons learned.
+              - listitem [ref=e102]:
+                - paragraph [ref=e103]: Support delivery managers in tracking milestones, managing scope, and coordinating cross-functional workstreams.
+            - paragraph [ref=e104]
+            - paragraph [ref=e105]:
+              - strong [ref=e106]: QUALIFICATIONS
+            - paragraph [ref=e107]:
+              - strong [ref=e108]: Education
+            - list [ref=e109]:
+              - listitem [ref=e110]:
+                - paragraph [ref=e111]: Bachelor's degree in Business, Information Systems, Computer Science, or a related field. Advanced degree a plus.
+            - paragraph [ref=e112]
+            - paragraph [ref=e113]:
+              - strong [ref=e114]: Experience
+            - list [ref=e115]:
+              - listitem [ref=e116]:
+                - paragraph [ref=e117]: 3–4 years of relevant experience, ideally gained at a management consulting firm (Accenture, Deloitte, PwC, or equivalent) or a professional services organization specializing in data.
+              - listitem [ref=e118]:
+                - paragraph [ref=e119]: Demonstrable experience on business intelligence, data visualization, or AI-adjacent delivery projects.
+              - listitem [ref=e120]:
+                - paragraph [ref=e121]: Exposure to multi-geography or multi-level data complexity (e.g., consolidating data across business units, regions, or enterprise systems).
+              - listitem [ref=e122]:
+                - paragraph [ref=e123]: Experience working on Commercial Excellence, ERP, CRM, or data warehouse implementations is a strong asset.
+            - paragraph [ref=e124]
+            - paragraph [ref=e125]:
+              - strong [ref=e126]: Technical Skills
+            - list [ref=e127]:
+              - listitem [ref=e128]:
+                - paragraph [ref=e129]: "Proficiency in data visualization tools: Tableau and/or Power BI required."
+              - listitem [ref=e130]:
+                - paragraph [ref=e131]: Working knowledge of SQL for data querying and validation.
+              - listitem [ref=e132]:
+                - paragraph [ref=e133]: "Understanding of data modeling concepts: conceptual and physical models, dimensional hierarchies, aggregation logic, and data quality frameworks."
+              - listitem [ref=e134]:
+                - paragraph [ref=e135]: Familiarity with data platforms (e.g., Snowflake, Azure, AWS) and how they fit into a modern data stack.
+              - listitem [ref=e136]:
+                - paragraph [ref=e137]: Proficiency in Excel and PowerPoint for analysis and stakeholder communication.
+              - listitem [ref=e138]:
+                - paragraph [ref=e139]: Familiarity with project management tools such as JIRA, Confluence, or MS Project.
+            - paragraph [ref=e140]
+            - paragraph [ref=e141]:
+              - strong [ref=e142]: Soft Skills & Competencies
+            - list [ref=e143]:
+              - listitem [ref=e144]:
+                - paragraph [ref=e145]: "Dual fluency: equal comfort discussing KPI strategy with a CFO and reviewing a data model with a data engineer."
+              - listitem [ref=e146]:
+                - paragraph [ref=e147]: Strong structured thinking and analytical problem-solving skills.
+              - listitem [ref=e148]:
+                - paragraph [ref=e149]: Excellent written and verbal communication, with the ability to present complex data concepts clearly to non-technical audiences.
+              - listitem [ref=e150]:
+                - paragraph [ref=e151]: Ability to manage competing priorities across multiple workstreams without losing attention to detail.
+              - listitem [ref=e152]:
+                - paragraph [ref=e153]: A collaborative, low-ego approach — you contribute, enable, and elevate the team.
+            - paragraph [ref=e154]
+            - paragraph [ref=e155]:
+              - strong [ref=e156]: Certifications (Nice to Have)
+            - list [ref=e157]:
+              - listitem [ref=e158]:
+                - paragraph [ref=e159]: Certified Business Analysis Professional (CBAP), PMI-PBA, or equivalent.
+              - listitem [ref=e160]:
+                - paragraph [ref=e161]: Microsoft or Tableau certification in data analytics or BI tools.
+            - paragraph [ref=e162]
+            - paragraph [ref=e163]:
+              - strong [ref=e164]: WHY JOIN TECHTORCH
+            - paragraph [ref=e165]: "TechTorch offers a rare combination: the intellectual rigor of consulting, the tangibility of in-house delivery, and the outsized impact of working inside PE-backed companies at critical inflection points. You will work alongside high-caliber teammates, have direct access to senior client stakeholders from day one, and build a portfolio of data projects that drive real, measurable business outcomes."
+            - paragraph [ref=e166]: If you are a consultant ready to trade slide decks for delivery — and want to see your data work actually move the needle — this is the opportunity.
+            - paragraph [ref=e167]
+            - paragraph [ref=e168]: • Competitive base salary + performance bonuses
+            - paragraph [ref=e169]: • Health, dental, and vision insurance
+            - paragraph [ref=e170]: • 401(k) with company matching
+            - paragraph [ref=e171]: • Fully remote with ~quarterly domestic travel
+          - link "Apply for this Job" [ref=e172] [cursor=pointer]:
+            - /url: /techtorch/f8019a7a-eae1-46a4-98a8-7a2d45b157fb/application
+            - button "Apply for this Job" [ref=e173]
+  - contentinfo [ref=e174]:
+    - link "Learn more about Ashby" [ref=e175] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e176]: Powered by
+      - img "Ashby" [ref=e177]
+    - paragraph [ref=e183]:
+      - link "Privacy Policy" [ref=e184] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e185] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e186] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

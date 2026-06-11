@@ -1,0 +1,644 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img [ref=e6]
+    - paragraph [ref=e8]: The job you are looking for is no longer open.
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - img "Schonfeld Logo" [ref=e12]
+      - heading "Current openings at Schonfeld" [level=1] [ref=e13]
+      - generic [ref=e15]:
+        - img [ref=e16]
+        - generic [ref=e18]:
+          - paragraph [ref=e19]: Create a Job Alert
+          - paragraph [ref=e20]: Level-up your career by having opportunities at Schonfeld sent directly to your inbox.
+          - link "Create alert" [ref=e21] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=schonfeld&source=job_alert_board
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: Search
+            - textbox "Search" [ref=e27]
+          - generic [ref=e29]:
+            - generic [ref=e30]: Department
+            - generic [ref=e31]:
+              - log [ref=e33]
+              - generic [ref=e35]:
+                - generic [ref=e36]:
+                  - generic [ref=e37]: Select...
+                  - combobox "Department" [ref=e39]
+                - button "Toggle flyout" [ref=e41] [cursor=pointer]:
+                  - img [ref=e42]
+          - generic [ref=e45]:
+            - generic [ref=e46]: Office
+            - generic [ref=e47]:
+              - log [ref=e49]
+              - generic [ref=e51]:
+                - generic [ref=e52]:
+                  - generic [ref=e53]: Select...
+                  - combobox "Office" [ref=e55]
+                - button "Toggle flyout" [ref=e57] [cursor=pointer]:
+                  - img [ref=e58]
+        - generic [ref=e60]:
+          - heading "60 jobs" [level=2] [ref=e61]
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - paragraph [ref=e65]: Accounting
+              - heading "Business Analytics" [level=3] [ref=e66]
+              - table [ref=e68]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e69]:
+                      - paragraph [ref=e70]: Job
+                - rowgroup [ref=e71]:
+                  - row "Software Engineer - Business Analytics New York, New York, United States" [ref=e72]:
+                    - cell "Software Engineer - Business Analytics New York, New York, United States" [ref=e73]:
+                      - link "Software Engineer - Business Analytics New York, New York, United States" [ref=e74] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7958235
+                        - paragraph [ref=e75]: Software Engineer - Business Analytics
+                        - paragraph [ref=e76]: New York, New York, United States
+            - generic [ref=e77]:
+              - paragraph [ref=e79]: Accounting
+              - heading "P&L Valuations" [level=3] [ref=e80]
+              - table [ref=e82]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e83]:
+                      - paragraph [ref=e84]: Job
+                - rowgroup [ref=e85]:
+                  - row "Product Controller London, England, United Kingdom" [ref=e86]:
+                    - cell "Product Controller London, England, United Kingdom" [ref=e87]:
+                      - link "Product Controller London, England, United Kingdom" [ref=e88] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7857899
+                        - paragraph [ref=e89]: Product Controller
+                        - paragraph [ref=e90]: London, England, United Kingdom
+            - generic [ref=e91]:
+              - heading "Business Development" [level=3] [ref=e92]
+              - table [ref=e94]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e95]:
+                      - paragraph [ref=e96]: Job
+                - rowgroup [ref=e97]:
+                  - row "Strategist - Equity Risk London, England, United Kingdom" [ref=e98]:
+                    - cell "Strategist - Equity Risk London, England, United Kingdom" [ref=e99]:
+                      - link "Strategist - Equity Risk London, England, United Kingdom" [ref=e100] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7541293
+                        - paragraph [ref=e101]: Strategist - Equity Risk
+                        - paragraph [ref=e102]: London, England, United Kingdom
+            - generic [ref=e103]:
+              - paragraph [ref=e105]: Business Development
+              - heading "DMFI COO Office" [level=3] [ref=e106]
+              - table [ref=e108]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e109]:
+                      - paragraph [ref=e110]: Job
+                - rowgroup [ref=e111]:
+                  - row "Director of COO Office New York, New York, United States" [ref=e112]:
+                    - cell "Director of COO Office New York, New York, United States" [ref=e113]:
+                      - link "Director of COO Office New York, New York, United States" [ref=e114] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7401502
+                        - paragraph [ref=e115]: Director of COO Office
+                        - paragraph [ref=e116]: New York, New York, United States
+            - generic [ref=e117]:
+              - paragraph [ref=e119]: Business Development
+              - heading "Emerging Markets & D1 Quant Team" [level=3] [ref=e120]
+              - table [ref=e122]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e123]:
+                      - paragraph [ref=e124]: Job
+                - rowgroup [ref=e125]:
+                  - row "Quantitative Research / Developer - Intern Hong Kong, Hong Kong" [ref=e126]:
+                    - cell "Quantitative Research / Developer - Intern Hong Kong, Hong Kong" [ref=e127]:
+                      - link "Quantitative Research / Developer - Intern Hong Kong, Hong Kong" [ref=e128] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7185553
+                        - paragraph [ref=e129]: Quantitative Research / Developer - Intern
+                        - paragraph [ref=e130]: Hong Kong, Hong Kong
+                  - row "Strategist São Paulo, Brazil" [ref=e131]:
+                    - cell "Strategist São Paulo, Brazil" [ref=e132]:
+                      - link "Strategist São Paulo, Brazil" [ref=e133] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7857728
+                        - paragraph [ref=e134]: Strategist
+                        - paragraph [ref=e135]: São Paulo, Brazil
+            - generic [ref=e136]:
+              - paragraph [ref=e138]: Business Development
+              - heading "Fundamental Equity Business Development" [level=3] [ref=e139]
+              - table [ref=e141]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e142]:
+                      - paragraph [ref=e143]: Job
+                - rowgroup [ref=e144]:
+                  - row "Software Engineer - Fundamental Equities New York, New York, United States" [ref=e145]:
+                    - cell "Software Engineer - Fundamental Equities New York, New York, United States" [ref=e146]:
+                      - link "Software Engineer - Fundamental Equities New York, New York, United States" [ref=e147] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7957507
+                        - paragraph [ref=e148]: Software Engineer - Fundamental Equities
+                        - paragraph [ref=e149]: New York, New York, United States
+            - generic [ref=e150]:
+              - paragraph [ref=e152]: Business Development
+              - heading "Fundamental Equity COO Office" [level=3] [ref=e153]
+              - table [ref=e155]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e156]:
+                      - paragraph [ref=e157]: Job
+                - rowgroup [ref=e158]:
+                  - row "Quantitative Developer - Fundamental Equities London, England, United Kingdom" [ref=e159]:
+                    - cell "Quantitative Developer - Fundamental Equities London, England, United Kingdom" [ref=e160]:
+                      - link "Quantitative Developer - Fundamental Equities London, England, United Kingdom" [ref=e161] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7957690
+                        - paragraph [ref=e162]: Quantitative Developer - Fundamental Equities
+                        - paragraph [ref=e163]: London, England, United Kingdom
+            - generic [ref=e164]:
+              - paragraph [ref=e166]: Business Development
+              - heading "Systematic COO Office" [level=3] [ref=e167]
+              - table [ref=e169]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e170]:
+                      - paragraph [ref=e171]: Job
+                - rowgroup [ref=e172]:
+                  - row "Director of Systematic COO Office New York, New York, United States" [ref=e173]:
+                    - cell "Director of Systematic COO Office New York, New York, United States" [ref=e174]:
+                      - link "Director of Systematic COO Office New York, New York, United States" [ref=e175] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7894050
+                        - paragraph [ref=e176]: Director of Systematic COO Office
+                        - paragraph [ref=e177]: New York, New York, United States
+            - generic [ref=e178]:
+              - paragraph [ref=e180]: Credit Strategies
+              - heading "Credit COO Office" [level=3] [ref=e181]
+              - table [ref=e183]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e184]:
+                      - paragraph [ref=e185]: Job
+                - rowgroup [ref=e186]:
+                  - row "Business Manager, Credit COO Office New York, New York, United States" [ref=e187]:
+                    - cell "Business Manager, Credit COO Office New York, New York, United States" [ref=e188]:
+                      - link "Business Manager, Credit COO Office New York, New York, United States" [ref=e189] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7862909
+                        - paragraph [ref=e190]: Business Manager, Credit COO Office
+                        - paragraph [ref=e191]: New York, New York, United States
+            - generic [ref=e192]:
+              - paragraph [ref=e194]: DMFI Strategies
+              - heading "DMFI Quant Team" [level=3] [ref=e195]
+              - table [ref=e197]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e198]:
+                      - paragraph [ref=e199]: Job
+                - rowgroup [ref=e200]:
+                  - row "Credit Library Engineer, DMFI Quantitative Resources São Paulo, Brazil" [ref=e201]:
+                    - cell "Credit Library Engineer, DMFI Quantitative Resources São Paulo, Brazil" [ref=e202]:
+                      - link "Credit Library Engineer, DMFI Quantitative Resources São Paulo, Brazil" [ref=e203] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7958141
+                        - paragraph [ref=e204]: Credit Library Engineer, DMFI Quantitative Resources
+                        - paragraph [ref=e205]: São Paulo, Brazil
+                  - row "Emerging Markets Rates Quantitative Researcher São Paulo, Brazil" [ref=e206]:
+                    - cell "Emerging Markets Rates Quantitative Researcher São Paulo, Brazil" [ref=e207]:
+                      - link "Emerging Markets Rates Quantitative Researcher São Paulo, Brazil" [ref=e208] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7958090
+                        - paragraph [ref=e209]: Emerging Markets Rates Quantitative Researcher
+                        - paragraph [ref=e210]: São Paulo, Brazil
+                  - row "Risk Quant, DMFI Quantitative Resources São Paulo, Brazil" [ref=e211]:
+                    - cell "Risk Quant, DMFI Quantitative Resources São Paulo, Brazil" [ref=e212]:
+                      - link "Risk Quant, DMFI Quantitative Resources São Paulo, Brazil" [ref=e213] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7958132
+                        - paragraph [ref=e214]: Risk Quant, DMFI Quantitative Resources
+                        - paragraph [ref=e215]: São Paulo, Brazil
+                  - row "Senior FX Vol Quant Researcher, DMFI Quantitative Resources Dubai, United Arab Emirates; Hong Kong, Hong Kong; London, England, United Kingdom; New York, New York, United States; São Paulo, Brazil" [ref=e216]:
+                    - cell "Senior FX Vol Quant Researcher, DMFI Quantitative Resources Dubai, United Arab Emirates; Hong Kong, Hong Kong; London, England, United Kingdom; New York, New York, United States; São Paulo, Brazil" [ref=e217]:
+                      - link "Senior FX Vol Quant Researcher, DMFI Quantitative Resources Dubai, United Arab Emirates; Hong Kong, Hong Kong; London, England, United Kingdom; New York, New York, United States; São Paulo, Brazil" [ref=e218] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7958156
+                        - paragraph [ref=e219]: Senior FX Vol Quant Researcher, DMFI Quantitative Resources
+                        - paragraph [ref=e220]: Dubai, United Arab Emirates; Hong Kong, Hong Kong; London, England, United Kingdom; New York, New York, United States; São Paulo, Brazil
+            - generic [ref=e221]:
+              - heading "Emerging Markets & D1 / Vol Strategies" [level=3] [ref=e222]
+              - table [ref=e224]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e225]:
+                      - paragraph [ref=e226]: Job
+                - rowgroup [ref=e227]:
+                  - row "COO Office - Emerging Markets, Delta One & VOL São Paulo, Brazil" [ref=e228]:
+                    - cell "COO Office - Emerging Markets, Delta One & VOL São Paulo, Brazil" [ref=e229]:
+                      - link "COO Office - Emerging Markets, Delta One & VOL São Paulo, Brazil" [ref=e230] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7842492
+                        - paragraph [ref=e231]: COO Office - Emerging Markets, Delta One & VOL
+                        - paragraph [ref=e232]: São Paulo, Brazil
+            - generic [ref=e233]:
+              - heading "Executive Office" [level=3] [ref=e234]
+              - table [ref=e236]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e237]:
+                      - paragraph [ref=e238]: Job
+                - rowgroup [ref=e239]:
+                  - row "Strategist, CIO Office (Equities) New York, New York, United States" [ref=e240]:
+                    - cell "Strategist, CIO Office (Equities) New York, New York, United States" [ref=e241]:
+                      - link "Strategist, CIO Office (Equities) New York, New York, United States" [ref=e242] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7894052
+                        - paragraph [ref=e243]: Strategist, CIO Office (Equities)
+                        - paragraph [ref=e244]: New York, New York, United States
+                  - row "Strategist, CIO Office (Equities) São Paulo, Brazil" [ref=e245]:
+                    - cell "Strategist, CIO Office (Equities) São Paulo, Brazil" [ref=e246]:
+                      - link "Strategist, CIO Office (Equities) São Paulo, Brazil" [ref=e247] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7894664
+                        - paragraph [ref=e248]: Strategist, CIO Office (Equities)
+                        - paragraph [ref=e249]: São Paulo, Brazil
+                  - row "Strategist, CIO Office (FICC) New York, New York, United States" [ref=e250]:
+                    - cell "Strategist, CIO Office (FICC) New York, New York, United States" [ref=e251]:
+                      - link "Strategist, CIO Office (FICC) New York, New York, United States" [ref=e252] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7894598
+                        - paragraph [ref=e253]: Strategist, CIO Office (FICC)
+                        - paragraph [ref=e254]: New York, New York, United States
+                  - row "Strategist, CIO Office (FICC) São Paulo, Brazil" [ref=e255]:
+                    - cell "Strategist, CIO Office (FICC) São Paulo, Brazil" [ref=e256]:
+                      - link "Strategist, CIO Office (FICC) São Paulo, Brazil" [ref=e257] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7894054
+                        - paragraph [ref=e258]: Strategist, CIO Office (FICC)
+                        - paragraph [ref=e259]: São Paulo, Brazil
+            - generic [ref=e260]:
+              - heading "Human Capital Management" [level=3] [ref=e261]
+              - table [ref=e263]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e264]:
+                      - paragraph [ref=e265]: Job
+                - rowgroup [ref=e266]:
+                  - row "Compensation & Benefits Associate London, England, United Kingdom" [ref=e267]:
+                    - cell "Compensation & Benefits Associate London, England, United Kingdom" [ref=e268]:
+                      - link "Compensation & Benefits Associate London, England, United Kingdom" [ref=e269] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7974562
+                        - paragraph [ref=e270]: Compensation & Benefits Associate
+                        - paragraph [ref=e271]: London, England, United Kingdom
+            - generic [ref=e272]:
+              - paragraph [ref=e274]: Human Capital Management
+              - heading "Rewards" [level=3] [ref=e275]
+              - table [ref=e277]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e278]:
+                      - paragraph [ref=e279]: Job
+                - rowgroup [ref=e280]:
+                  - row "Director, Benefits & Compensation New York, New York, United States" [ref=e281]:
+                    - cell "Director, Benefits & Compensation New York, New York, United States" [ref=e282]:
+                      - link "Director, Benefits & Compensation New York, New York, United States" [ref=e283] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7862487
+                        - paragraph [ref=e284]: Director, Benefits & Compensation
+                        - paragraph [ref=e285]: New York, New York, United States
+            - generic [ref=e286]:
+              - heading "Internship" [level=3] [ref=e287]
+              - table [ref=e289]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e290]:
+                      - paragraph [ref=e291]: Job
+                - rowgroup [ref=e292]:
+                  - row "2026 LATAM Investment Analyst (Internship) São Paulo, Brazil" [ref=e293]:
+                    - cell "2026 LATAM Investment Analyst (Internship) São Paulo, Brazil" [ref=e294]:
+                      - link "2026 LATAM Investment Analyst (Internship) São Paulo, Brazil" [ref=e295] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7761282
+                        - paragraph [ref=e296]: 2026 LATAM Investment Analyst (Internship)
+                        - paragraph [ref=e297]: São Paulo, Brazil
+                  - row "2026 LATAM Operations Analyst (Internship) São Paulo, Brazil" [ref=e298]:
+                    - cell "2026 LATAM Operations Analyst (Internship) São Paulo, Brazil" [ref=e299]:
+                      - link "2026 LATAM Operations Analyst (Internship) São Paulo, Brazil" [ref=e300] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7761284
+                        - paragraph [ref=e301]: 2026 LATAM Operations Analyst (Internship)
+                        - paragraph [ref=e302]: São Paulo, Brazil
+                  - row "2026 MSc/PhD Quantitative Researcher Internship São Paulo, Brazil" [ref=e303]:
+                    - cell "2026 MSc/PhD Quantitative Researcher Internship São Paulo, Brazil" [ref=e304]:
+                      - link "2026 MSc/PhD Quantitative Researcher Internship São Paulo, Brazil" [ref=e305] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7950797
+                        - paragraph [ref=e306]: 2026 MSc/PhD Quantitative Researcher Internship
+                        - paragraph [ref=e307]: São Paulo, Brazil
+                  - row "2027 Summer Internships-Express Your Interest Dubai, United Arab Emirates; Hong Kong, Hong Kong; London, England, United Kingdom; Miami, Florida, United States; New York, New York, United States" [ref=e308]:
+                    - cell "2027 Summer Internships-Express Your Interest Dubai, United Arab Emirates; Hong Kong, Hong Kong; London, England, United Kingdom; Miami, Florida, United States; New York, New York, United States" [ref=e309]:
+                      - link "2027 Summer Internships-Express Your Interest Dubai, United Arab Emirates; Hong Kong, Hong Kong; London, England, United Kingdom; Miami, Florida, United States; New York, New York, United States" [ref=e310] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7635430
+                        - paragraph [ref=e311]: 2027 Summer Internships-Express Your Interest
+                        - paragraph [ref=e312]: Dubai, United Arab Emirates; Hong Kong, Hong Kong; London, England, United Kingdom; Miami, Florida, United States; New York, New York, United States
+            - generic [ref=e313]:
+              - paragraph [ref=e315]: Legal & Compliance
+              - heading "Compliance" [level=3] [ref=e316]
+              - table [ref=e318]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e319]:
+                      - paragraph [ref=e320]: Job
+                - rowgroup [ref=e321]:
+                  - row "Compliance Associate New London, England, United Kingdom" [ref=e322]:
+                    - cell "Compliance Associate New London, England, United Kingdom" [ref=e323]:
+                      - link "Compliance Associate New London, England, United Kingdom" [ref=e324] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7982695
+                        - paragraph [ref=e325]:
+                          - text: Compliance Associate
+                          - generic [ref=e327]: New
+                        - paragraph [ref=e328]: London, England, United Kingdom
+                  - row "Compliance Officer Hong Kong, Hong Kong" [ref=e329]:
+                    - cell "Compliance Officer Hong Kong, Hong Kong" [ref=e330]:
+                      - link "Compliance Officer Hong Kong, Hong Kong" [ref=e331] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7921812
+                        - paragraph [ref=e332]: Compliance Officer
+                        - paragraph [ref=e333]: Hong Kong, Hong Kong
+            - generic [ref=e334]:
+              - paragraph [ref=e336]: Legal & Compliance
+              - heading "Legal" [level=3] [ref=e337]
+              - table [ref=e339]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e340]:
+                      - paragraph [ref=e341]: Job
+                - rowgroup [ref=e342]:
+                  - row "Senior Lawyer (NYC or Miami) Miami, Florida, United States; New York, New York, United States" [ref=e343]:
+                    - cell "Senior Lawyer (NYC or Miami) Miami, Florida, United States; New York, New York, United States" [ref=e344]:
+                      - link "Senior Lawyer (NYC or Miami) Miami, Florida, United States; New York, New York, United States" [ref=e345] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7524960
+                        - paragraph [ref=e346]: Senior Lawyer (NYC or Miami)
+                        - paragraph [ref=e347]: Miami, Florida, United States; New York, New York, United States
+            - generic [ref=e348]:
+              - paragraph [ref=e350]: Operations
+              - heading "Core Operations" [level=3] [ref=e351]
+              - table [ref=e353]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e354]:
+                      - paragraph [ref=e355]: Job
+                - rowgroup [ref=e356]:
+                  - row "Core Operations Analyst Singapore, Central, Singapore" [ref=e357]:
+                    - cell "Core Operations Analyst Singapore, Central, Singapore" [ref=e358]:
+                      - link "Core Operations Analyst Singapore, Central, Singapore" [ref=e359] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7938809
+                        - paragraph [ref=e360]: Core Operations Analyst
+                        - paragraph [ref=e361]: Singapore, Central, Singapore
+            - generic [ref=e362]:
+              - paragraph [ref=e364]: Operations
+              - heading "Equity Middle Office" [level=3] [ref=e365]
+              - table [ref=e367]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e368]:
+                      - paragraph [ref=e369]: Job
+                - rowgroup [ref=e370]:
+                  - row "Equity Middle Office Analyst New York, New York, United States" [ref=e371]:
+                    - cell "Equity Middle Office Analyst New York, New York, United States" [ref=e372]:
+                      - link "Equity Middle Office Analyst New York, New York, United States" [ref=e373] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7851498
+                        - paragraph [ref=e374]: Equity Middle Office Analyst
+                        - paragraph [ref=e375]: New York, New York, United States
+            - generic [ref=e376]:
+              - heading "Portfolio Managers & Analysts" [level=3] [ref=e377]
+              - table [ref=e379]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e380]:
+                      - paragraph [ref=e381]: Job
+                - rowgroup [ref=e382]:
+                  - row "Quantitative Trader Zurich, Switzerland" [ref=e383]:
+                    - cell "Quantitative Trader Zurich, Switzerland" [ref=e384]:
+                      - link "Quantitative Trader Zurich, Switzerland" [ref=e385] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7831759
+                        - paragraph [ref=e386]: Quantitative Trader
+                        - paragraph [ref=e387]: Zurich, Switzerland
+            - generic [ref=e388]:
+              - paragraph [ref=e390]: Portfolio Managers & Analysts
+              - heading "Internal Portfolio Managers & Analysts" [level=3] [ref=e391]
+              - table [ref=e393]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e394]:
+                      - paragraph [ref=e395]: Job
+                - rowgroup [ref=e396]:
+                  - row "Quantitative Developer Hong Kong, Hong Kong" [ref=e397]:
+                    - cell "Quantitative Developer Hong Kong, Hong Kong" [ref=e398]:
+                      - link "Quantitative Developer Hong Kong, Hong Kong" [ref=e399] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/6772399
+                        - paragraph [ref=e400]: Quantitative Developer
+                        - paragraph [ref=e401]: Hong Kong, Hong Kong
+                  - row "Quantitative Researcher Hong Kong, Hong Kong" [ref=e402]:
+                    - cell "Quantitative Researcher Hong Kong, Hong Kong" [ref=e403]:
+                      - link "Quantitative Researcher Hong Kong, Hong Kong" [ref=e404] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7624691
+                        - paragraph [ref=e405]: Quantitative Researcher
+                        - paragraph [ref=e406]: Hong Kong, Hong Kong
+                  - row "Quantitative Researcher - Hong Kong Hong Kong, Hong Kong" [ref=e407]:
+                    - cell "Quantitative Researcher - Hong Kong Hong Kong, Hong Kong" [ref=e408]:
+                      - link "Quantitative Researcher - Hong Kong Hong Kong, Hong Kong" [ref=e409] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/5460823
+                        - paragraph [ref=e410]: Quantitative Researcher - Hong Kong
+                        - paragraph [ref=e411]: Hong Kong, Hong Kong
+                  - row "Quantitative Trading Associate Hong Kong, Hong Kong" [ref=e412]:
+                    - cell "Quantitative Trading Associate Hong Kong, Hong Kong" [ref=e413]:
+                      - link "Quantitative Trading Associate Hong Kong, Hong Kong" [ref=e414] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7517021
+                        - paragraph [ref=e415]: Quantitative Trading Associate
+                        - paragraph [ref=e416]: Hong Kong, Hong Kong
+            - generic [ref=e417]:
+              - paragraph [ref=e419]: Risk
+              - heading "DMFI Risk" [level=3] [ref=e420]
+              - table [ref=e422]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e423]:
+                      - paragraph [ref=e424]: Job
+                - rowgroup [ref=e425]:
+                  - row "Discretionary Macro Fixed Income Risk Associate Singapore, Central, Singapore" [ref=e426]:
+                    - cell "Discretionary Macro Fixed Income Risk Associate Singapore, Central, Singapore" [ref=e427]:
+                      - link "Discretionary Macro Fixed Income Risk Associate Singapore, Central, Singapore" [ref=e428] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7842229
+                        - paragraph [ref=e429]: Discretionary Macro Fixed Income Risk Associate
+                        - paragraph [ref=e430]: Singapore, Central, Singapore
+                  - row "Risk Manager New York, New York, United States" [ref=e431]:
+                    - cell "Risk Manager New York, New York, United States" [ref=e432]:
+                      - link "Risk Manager New York, New York, United States" [ref=e433] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7858886
+                        - paragraph [ref=e434]: Risk Manager
+                        - paragraph [ref=e435]: New York, New York, United States
+                  - row "Risk Manager, Cross Asset Derivatives Dubai, United Arab Emirates; London, England, United Kingdom" [ref=e436]:
+                    - cell "Risk Manager, Cross Asset Derivatives Dubai, United Arab Emirates; London, England, United Kingdom" [ref=e437]:
+                      - link "Risk Manager, Cross Asset Derivatives Dubai, United Arab Emirates; London, England, United Kingdom" [ref=e438] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7549778
+                        - paragraph [ref=e439]: Risk Manager, Cross Asset Derivatives
+                        - paragraph [ref=e440]: Dubai, United Arab Emirates; London, England, United Kingdom
+            - generic [ref=e441]:
+              - paragraph [ref=e443]: Risk
+              - heading "Emerging Markets & D1 / Vol Risk" [level=3] [ref=e444]
+              - table [ref=e446]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e447]:
+                      - paragraph [ref=e448]: Job
+                - rowgroup [ref=e449]:
+                  - row "Risk Manager, Cross Asset Derivatives São Paulo, Brazil" [ref=e450]:
+                    - cell "Risk Manager, Cross Asset Derivatives São Paulo, Brazil" [ref=e451]:
+                      - link "Risk Manager, Cross Asset Derivatives São Paulo, Brazil" [ref=e452] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7848174
+                        - paragraph [ref=e453]: Risk Manager, Cross Asset Derivatives
+                        - paragraph [ref=e454]: São Paulo, Brazil
+            - generic [ref=e455]:
+              - paragraph [ref=e457]: Risk
+              - heading "Enterprise Risk" [level=3] [ref=e458]
+              - table [ref=e460]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e461]:
+                      - paragraph [ref=e462]: Job
+                - rowgroup [ref=e463]:
+                  - row "Enterprise Risk Associate, FX & Rates New York, New York, United States" [ref=e464]:
+                    - cell "Enterprise Risk Associate, FX & Rates New York, New York, United States" [ref=e465]:
+                      - link "Enterprise Risk Associate, FX & Rates New York, New York, United States" [ref=e466] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7535613
+                        - paragraph [ref=e467]: Enterprise Risk Associate, FX & Rates
+                        - paragraph [ref=e468]: New York, New York, United States
+            - generic [ref=e469]:
+              - paragraph [ref=e471]: Risk
+              - heading "Systematic Risk" [level=3] [ref=e472]
+              - table [ref=e474]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e475]:
+                      - paragraph [ref=e476]: Job
+                - rowgroup [ref=e477]:
+                  - row "Systematic Portfolio Strategy and Risk Analyst (NYC or Miami) Miami, Florida, United States; New York, New York, United States" [ref=e478]:
+                    - cell "Systematic Portfolio Strategy and Risk Analyst (NYC or Miami) Miami, Florida, United States; New York, New York, United States" [ref=e479]:
+                      - link "Systematic Portfolio Strategy and Risk Analyst (NYC or Miami) Miami, Florida, United States; New York, New York, United States" [ref=e480] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7402926
+                        - paragraph [ref=e481]: Systematic Portfolio Strategy and Risk Analyst (NYC or Miami)
+                        - paragraph [ref=e482]: Miami, Florida, United States; New York, New York, United States
+            - generic [ref=e483]:
+              - heading "Technology" [level=3] [ref=e484]
+              - table [ref=e486]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e487]:
+                      - paragraph [ref=e488]: Job
+                - rowgroup [ref=e489]:
+                  - row "Senior AI Integration Engineer New New York, New York, United States" [ref=e490]:
+                    - cell "Senior AI Integration Engineer New New York, New York, United States" [ref=e491]:
+                      - link "Senior AI Integration Engineer New New York, New York, United States" [ref=e492] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7984865
+                        - paragraph [ref=e493]:
+                          - text: Senior AI Integration Engineer
+                          - generic [ref=e495]: New
+                        - paragraph [ref=e496]: New York, New York, United States
+                  - row "Senior Platform Support Engineer Singapore, Central, Singapore" [ref=e497]:
+                    - cell "Senior Platform Support Engineer Singapore, Central, Singapore" [ref=e498]:
+                      - link "Senior Platform Support Engineer Singapore, Central, Singapore" [ref=e499] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7846894
+                        - paragraph [ref=e500]: Senior Platform Support Engineer
+                        - paragraph [ref=e501]: Singapore, Central, Singapore
+            - generic [ref=e502]:
+              - paragraph [ref=e504]: Technology / Applied Technology
+              - heading "Applied Solutions" [level=3] [ref=e505]
+              - table [ref=e507]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e508]:
+                      - paragraph [ref=e509]: Job
+                - rowgroup [ref=e510]:
+                  - row "Full Stack Engineer New York, New York, United States" [ref=e511]:
+                    - cell "Full Stack Engineer New York, New York, United States" [ref=e512]:
+                      - link "Full Stack Engineer New York, New York, United States" [ref=e513] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7843972
+                        - paragraph [ref=e514]: Full Stack Engineer
+                        - paragraph [ref=e515]: New York, New York, United States
+                  - row "Senior Software Engineer New York, New York, United States" [ref=e516]:
+                    - cell "Senior Software Engineer New York, New York, United States" [ref=e517]:
+                      - link "Senior Software Engineer New York, New York, United States" [ref=e518] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7843962
+                        - paragraph [ref=e519]: Senior Software Engineer
+                        - paragraph [ref=e520]: New York, New York, United States
+            - generic [ref=e521]:
+              - paragraph [ref=e523]: Technology / Applied Technology
+              - heading "Platform Engineering" [level=3] [ref=e524]
+              - table [ref=e526]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e527]:
+                      - paragraph [ref=e528]: Job
+                - rowgroup [ref=e529]:
+                  - row "Senior Platform Engineer New York, New York, United States" [ref=e530]:
+                    - cell "Senior Platform Engineer New York, New York, United States" [ref=e531]:
+                      - link "Senior Platform Engineer New York, New York, United States" [ref=e532] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7601994
+                        - paragraph [ref=e533]: Senior Platform Engineer
+                        - paragraph [ref=e534]: New York, New York, United States
+            - generic [ref=e535]:
+              - paragraph [ref=e537]: Technology / Back Office Technology
+              - heading "Accounting & Valuation Technology" [level=3] [ref=e538]
+              - table [ref=e540]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e541]:
+                      - paragraph [ref=e542]: Job
+                - rowgroup [ref=e543]:
+                  - row "Software Engineer New York, New York, United States" [ref=e544]:
+                    - cell "Software Engineer New York, New York, United States" [ref=e545]:
+                      - link "Software Engineer New York, New York, United States" [ref=e546] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7381166
+                        - paragraph [ref=e547]: Software Engineer
+                        - paragraph [ref=e548]: New York, New York, United States
+            - generic [ref=e549]:
+              - paragraph [ref=e551]: Technology / Back Office Technology
+              - heading "Global Operations Technology" [level=3] [ref=e552]
+              - table [ref=e554]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e555]:
+                      - paragraph [ref=e556]: Job
+                - rowgroup [ref=e557]:
+                  - row "Senior Software Engineer New York, New York, United States" [ref=e558]:
+                    - cell "Senior Software Engineer New York, New York, United States" [ref=e559]:
+                      - link "Senior Software Engineer New York, New York, United States" [ref=e560] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7538303
+                        - paragraph [ref=e561]: Senior Software Engineer
+                        - paragraph [ref=e562]: New York, New York, United States
+            - generic [ref=e563]:
+              - paragraph [ref=e565]: Technology / Cybersecurity
+              - heading "Cybersecurity Operations" [level=3] [ref=e566]
+              - table [ref=e568]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e569]:
+                      - paragraph [ref=e570]: Job
+                - rowgroup [ref=e571]:
+                  - row "Cybersecurity Analyst New York, New York, United States" [ref=e572]:
+                    - cell "Cybersecurity Analyst New York, New York, United States" [ref=e573]:
+                      - link "Cybersecurity Analyst New York, New York, United States" [ref=e574] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7679592
+                        - paragraph [ref=e575]: Cybersecurity Analyst
+                        - paragraph [ref=e576]: New York, New York, United States
+            - generic [ref=e577]:
+              - paragraph [ref=e579]: Technology / Enterprise Data
+              - heading "Data Engineering" [level=3] [ref=e580]
+              - table [ref=e582]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e583]:
+                      - paragraph [ref=e584]: Job
+                - rowgroup [ref=e585]:
+                  - row "AI Data Engineer New York, New York, United States" [ref=e586]:
+                    - cell "AI Data Engineer New York, New York, United States" [ref=e587]:
+                      - link "AI Data Engineer New York, New York, United States" [ref=e588] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/schonfeld/jobs/7589451
+                        - paragraph [ref=e589]: AI Data Engineer
+                        - paragraph [ref=e590]: New York, New York, United States
+          - navigation "Pagination" [ref=e592]:
+            - button "Previous page" [disabled] [ref=e593]:
+              - img [ref=e594]
+            - list [ref=e596]:
+              - listitem [ref=e597]:
+                - button "Go to page 1": "1"
+              - listitem [ref=e598]:
+                - button "Go to page 2" [ref=e599] [cursor=pointer]: "2"
+            - button "Next page" [ref=e600] [cursor=pointer]:
+              - img [ref=e601]
+  - contentinfo [ref=e603]:
+    - generic [ref=e604]:
+      - paragraph [ref=e605]: Powered by
+      - link "Greenhouse logo" [ref=e606] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e607]

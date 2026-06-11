@@ -1,0 +1,133 @@
+- generic [active] [ref=e1]:
+  - img "Banner" [ref=e3]
+  - generic [ref=e6]:
+    - img [ref=e8]
+    - paragraph [ref=e10]: The job you are looking for is no longer open.
+  - main [ref=e11]:
+    - generic [ref=e12]:
+      - img "BlueCrest Capital Management Logo" [ref=e14]
+      - heading "Current openings at BlueCrest Capital Management" [level=1] [ref=e15]
+      - generic [ref=e17]:
+        - img [ref=e18]
+        - generic [ref=e20]:
+          - paragraph [ref=e21]: Create a Job Alert
+          - paragraph [ref=e22]: Level-up your career by having opportunities at BlueCrest Capital Management sent directly to your inbox.
+          - link "Create alert" [ref=e23] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=bluecrestcapitalmanagement&source=job_alert_board
+      - generic [ref=e24]:
+        - generic [ref=e28]:
+          - generic [ref=e29]: Search
+          - textbox "Search" [ref=e30]
+        - generic [ref=e31]:
+          - heading "8 jobs" [level=2] [ref=e32]
+          - generic [ref=e33]:
+            - generic [ref=e34]:
+              - heading "Emerging Markets" [level=3] [ref=e35]
+              - table [ref=e37]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e38]:
+                      - paragraph [ref=e39]: Job
+                - rowgroup [ref=e40]:
+                  - row "Trading Assistant (Emerging Markets) Singapore, Central Singapore, Singapore" [ref=e41]:
+                    - cell "Trading Assistant (Emerging Markets) Singapore, Central Singapore, Singapore" [ref=e42]:
+                      - link "Trading Assistant (Emerging Markets) Singapore, Central Singapore, Singapore" [ref=e43] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/bluecrestcapitalmanagement/jobs/7544700003
+                        - paragraph [ref=e44]: Trading Assistant (Emerging Markets)
+                        - paragraph [ref=e45]: Singapore, Central Singapore, Singapore
+            - generic [ref=e46]:
+              - heading "Operations" [level=3] [ref=e47]
+              - table [ref=e49]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e50]:
+                      - paragraph [ref=e51]: Job
+                - rowgroup [ref=e52]:
+                  - row "Operations and Product Control Manager - Singapore Singapore, Central Singapore, Singapore" [ref=e53]:
+                    - cell "Operations and Product Control Manager - Singapore Singapore, Central Singapore, Singapore" [ref=e54]:
+                      - link "Operations and Product Control Manager - Singapore Singapore, Central Singapore, Singapore" [ref=e55] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/bluecrestcapitalmanagement/jobs/7680214003
+                        - paragraph [ref=e56]: Operations and Product Control Manager - Singapore
+                        - paragraph [ref=e57]: Singapore, Central Singapore, Singapore
+            - generic [ref=e58]:
+              - heading "Private Wealth" [level=3] [ref=e59]
+              - table [ref=e61]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e62]:
+                      - paragraph [ref=e63]: Job
+                - rowgroup [ref=e64]:
+                  - row "Portfolio Operations Associate Jersey, Jersey" [ref=e65]:
+                    - cell "Portfolio Operations Associate Jersey, Jersey" [ref=e66]:
+                      - link "Portfolio Operations Associate Jersey, Jersey" [ref=e67] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/bluecrestcapitalmanagement/jobs/7683549003
+                        - paragraph [ref=e68]: Portfolio Operations Associate
+                        - paragraph [ref=e69]: Jersey, Jersey
+            - generic [ref=e70]:
+              - heading "Product Control" [level=3] [ref=e71]
+              - table [ref=e73]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e74]:
+                      - paragraph [ref=e75]: Job
+                - rowgroup [ref=e76]:
+                  - row "Product Control and Financial Reporting Specialist (12 month FTC) London, England, United Kingdom" [ref=e77]:
+                    - cell "Product Control and Financial Reporting Specialist (12 month FTC) London, England, United Kingdom" [ref=e78]:
+                      - link "Product Control and Financial Reporting Specialist (12 month FTC) London, England, United Kingdom" [ref=e79] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/bluecrestcapitalmanagement/jobs/7735256003
+                        - paragraph [ref=e80]: Product Control and Financial Reporting Specialist (12 month FTC)
+                        - paragraph [ref=e81]: London, England, United Kingdom
+            - generic [ref=e82]:
+              - heading "Technology - FO RAD" [level=3] [ref=e83]
+              - table [ref=e85]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e86]:
+                      - paragraph [ref=e87]: Job
+                - rowgroup [ref=e88]:
+                  - row "RAD Developer London, England, United Kingdom" [ref=e89]:
+                    - cell "RAD Developer London, England, United Kingdom" [ref=e90]:
+                      - link "RAD Developer London, England, United Kingdom" [ref=e91] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/bluecrestcapitalmanagement/jobs/6626992003
+                        - paragraph [ref=e92]: RAD Developer
+                        - paragraph [ref=e93]: London, England, United Kingdom
+            - generic [ref=e94]:
+              - heading "Technology - QR" [level=3] [ref=e95]
+              - table [ref=e97]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e98]:
+                      - paragraph [ref=e99]: Job
+                - rowgroup [ref=e100]:
+                  - row "Quant Researcher Singapore, Central Singapore, Singapore" [ref=e101]:
+                    - cell "Quant Researcher Singapore, Central Singapore, Singapore" [ref=e102]:
+                      - link "Quant Researcher Singapore, Central Singapore, Singapore" [ref=e103] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/bluecrestcapitalmanagement/jobs/7763385003
+                        - paragraph [ref=e104]: Quant Researcher
+                        - paragraph [ref=e105]: Singapore, Central Singapore, Singapore
+            - generic [ref=e106]:
+              - heading "Technology - Tech Risk" [level=3] [ref=e107]
+              - table [ref=e109]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e110]:
+                      - paragraph [ref=e111]: Job
+                - rowgroup [ref=e112]:
+                  - row "AI Cloud Platform Engineer London, England, United Kingdom" [ref=e113]:
+                    - cell "AI Cloud Platform Engineer London, England, United Kingdom" [ref=e114]:
+                      - link "AI Cloud Platform Engineer London, England, United Kingdom" [ref=e115] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/bluecrestcapitalmanagement/jobs/7731837003
+                        - paragraph [ref=e116]: AI Cloud Platform Engineer
+                        - paragraph [ref=e117]: London, England, United Kingdom
+                  - row "AI Integration Lead London, England, United Kingdom" [ref=e118]:
+                    - cell "AI Integration Lead London, England, United Kingdom" [ref=e119]:
+                      - link "AI Integration Lead London, England, United Kingdom" [ref=e120] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/bluecrestcapitalmanagement/jobs/7731841003
+                        - paragraph [ref=e121]: AI Integration Lead
+                        - paragraph [ref=e122]: London, England, United Kingdom
+  - contentinfo [ref=e123]:
+    - generic [ref=e124]:
+      - paragraph [ref=e125]: Powered by
+      - link "Greenhouse logo" [ref=e126] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e127]

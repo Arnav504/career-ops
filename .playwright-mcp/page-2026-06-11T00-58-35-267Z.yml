@@ -1,0 +1,201 @@
+- generic [ref=e1]:
+  - generic [ref=e7]:
+    - generic:
+      - link "Skip to main content":
+        - /url: "#acc-skip-content"
+    - generic [ref=e8]:
+      - text: 
+      - link "Careers at mintre header logo" [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img [ref=e12]
+      - generic [ref=e13]:
+        - navigation "main navigation" [ref=e14]:
+          - list [ref=e15]:
+            - listitem [ref=e16]:
+              - button "Career Paths" [ref=e17] [cursor=pointer]:
+                - generic [ref=e18]: Career Paths
+            - listitem [ref=e19]:
+              - link "Benefits" [ref=e20] [cursor=pointer]:
+                - /url: https://careers.mitre.org/us/en/benefits
+            - listitem [ref=e21]:
+              - link "Veterans" [ref=e22] [cursor=pointer]:
+                - /url: https://careers.mitre.org/us/en/veterans
+            - listitem [ref=e23]:
+              - link "Events" [ref=e24] [cursor=pointer]:
+                - /url: https://careers.mitre.org/us/en/events
+            - listitem [ref=e25]:
+              - link "Browse Jobs" [ref=e26] [cursor=pointer]:
+                - /url: https://careers.mitre.org/us/en/search-results
+        - text: $
+      - link "0 Saved jobs" [ref=e32] [cursor=pointer]:
+        - /url: https://careers.mitre.org/us/en/jobcart
+        - generic [ref=e33]: "|"
+        - generic [ref=e34]: (0)
+  - main [ref=e35]:
+    - generic [ref=e37]:
+      - generic [ref=e38]:
+        - figure [ref=e43]:
+          - img "Job page banner image of MITRE McLean Office Building" [ref=e45]
+        - generic [ref=e46]:
+          - region [ref=e49]:
+            - generic [ref=e50]:
+              - heading "Lead Cybersecurity Engineer" [level=1] [ref=e52]
+              - generic [ref=e53]:
+                - generic [ref=e55]:
+                  - checkbox "Save Lead Cybersecurity Engineer to job cart" [ref=e56] [cursor=pointer]
+                  - generic [ref=e57] [cursor=pointer]: "| Save Job"
+                - button "Apply Now" [ref=e58] [cursor=pointer]
+          - region [ref=e61]:
+            - list [ref=e64]:
+              - listitem [ref=e65]:
+                - button "Share via email" [ref=e66] [cursor=pointer]:
+                  - generic [ref=e67]: 
+                  - generic [ref=e68]: Share via email
+              - listitem [ref=e69]:
+                - button "Share via Facebook" [ref=e70] [cursor=pointer]:
+                  - generic [ref=e71]: 
+                  - generic [ref=e72]: Share via Facebook
+              - listitem [ref=e73]:
+                - button "Share via LinkedIn" [ref=e74] [cursor=pointer]:
+                  - generic [ref=e75]: "1"
+                  - generic [ref=e76]: Share via LinkedIn
+              - listitem [ref=e77]:
+                - button "Share via twitter" [ref=e78] [cursor=pointer]:
+                  - generic [ref=e79]: 
+                  - generic [ref=e80]: Share via twitter
+      - region "Upload profile" [ref=e88]:
+        - generic [ref=e92]:
+          - heading "Get tailored job recommendations based on your interests." [level=2] [ref=e94]
+          - button "Get started for profile recommendations" [ref=e96] [cursor=pointer]: Get Started
+        - text: 
+  - generic:
+    - generic:
+      - generic:
+        - contentinfo:
+          - generic [ref=e97]:
+            - generic [ref=e99]:
+              - link "Careers at mitre footer logo" [ref=e101] [cursor=pointer]:
+                - /url: ""
+                - img [ref=e103]
+              - generic [ref=e107]:
+                - text: VISIT
+                - link "Visit mitre.org" [ref=e108] [cursor=pointer]:
+                  - /url: ""
+                  - text: MITRE.ORG
+            - generic [ref=e110]:
+              - list [ref=e113]:
+                - listitem [ref=e114]:
+                  - link "Privacy Policy" [ref=e115] [cursor=pointer]:
+                    - /url: https://www.mitre.org/privacy-policy
+                - listitem [ref=e116]:
+                  - link "Manage Cookies" [ref=e117] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=e118]:
+                  - link "Terms of Service" [ref=e119] [cursor=pointer]:
+                    - /url: https://www.mitre.org/terms-of-use
+              - list [ref=e123]:
+                - listitem [ref=e124]:
+                  - link "facebook" [ref=e125] [cursor=pointer]:
+                    - /url: https://www.facebook.com/MITREcorp
+                    - generic [ref=e126]: C
+                - listitem [ref=e127]:
+                  - link "linkedin" [ref=e128] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/mitre/
+                    - generic [ref=e129]: "1"
+                - listitem [ref=e130]:
+                  - link "twitter" [ref=e131] [cursor=pointer]:
+                    - /url: https://twitter.com/MITREcorp
+                    - generic [ref=e132]: 
+                - listitem [ref=e133]:
+                  - link "instagram" [ref=e134] [cursor=pointer]:
+                    - /url: https://www.instagram.com/mitre.corp/
+                    - generic [ref=e135]: "%"
+            - generic [ref=e138]:
+              - paragraph [ref=e141]:
+                - generic [ref=e142]:
+                  - strong [ref=e143]: Commitment to Non-Discrimination
+                  - text: All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by applicable federal, state, local or international law.
+              - paragraph [ref=e146]:
+                - generic [ref=e147]:
+                  - text: MITRE intends to maintain a website that is fully accessible to all individuals. If you are unable to search or apply for jobs and would like to request a reasonable accommodation for any part of MITRE’s employment process, please email
+                  - link "recruitinghelp@mitre.org" [ref=e150] [cursor=pointer]:
+                    - /url: mailto:recruitinghelp@mitre.org
+                  - text: for general support and
+                  - link "collegerecruiting@mitre.org" [ref=e152] [cursor=pointer]:
+                    - /url: mailto:collegerecruiting@mitre.org
+                  - text: for intern positions. This service is for individuals requiring reasonable accommodation requests. Please note that vendor solicitations will not receive a reply.
+            - generic [ref=e156]:
+              - paragraph [ref=e157]: Copyright © 1997-2025, The MITRE Corporation. All rights reserved.
+              - paragraph [ref=e158]: MITRE is a registered trademark of The MITRE Corporation. Material on this site may be copied and distributed with permission only.
+  - complementary "Chatbot" [ref=e163]:
+    - region "Chatbot" [ref=e165]:
+      - button "Open Chatbot" [ref=e166] [cursor=pointer]:
+        - img [ref=e168]
+    - generic:
+      - dialog "Chatbot Window":
+        - generic:
+          - generic:
+            - generic:
+              - heading "MITRE's Career bot" [level=2]
+          - generic:
+            - generic:
+              - generic:
+                - button "Clear Conversation"
+            - generic:
+              - generic:
+                - button "Mute/Unmute Chatbot Sounds"
+                - generic: Enabled Chatbot Sounds
+            - generic:
+              - generic:
+                - button "Close Chatbot Window"
+        - generic:
+          - log "Chatbot Conversation Messages":
+            - generic:
+              - generic: The information you provide to the chatbot will be collected to improve your experience. Please read our privacy policy to see how we are storing and protecting your data
+            - generic:
+              - region "Message":
+                - generic:
+                  - generic: Today 08:58 pm
+                - generic:
+                  - generic: Bot message
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - text: Hi There!
+                                - text: Are you interested in this job?
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "I'm interested":
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic: I'm interested
+                        - button "Similar Jobs":
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic: Similar Jobs
+        - generic:
+          - generic:
+            - generic:
+              - button "More Options"
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: Chatbot User Input box with Send button
+                    - textbox "Chatbot User Input box with Send button" [active]:
+                      - /placeholder: Ask anything
+            - generic:
+              - button "send" [disabled]

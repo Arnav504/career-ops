@@ -1,0 +1,212 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - img "Kalshi Logo" [ref=e5]
+      - generic [ref=e6]:
+        - link "Back to jobs" [ref=e7] [cursor=pointer]:
+          - /url: https://job-boards.greenhouse.io/kalshi
+          - img [ref=e8]
+          - text: Back to jobs
+        - generic [ref=e11]:
+          - generic [ref=e12]:
+            - heading "Operations Risk Analyst" [level=1] [ref=e13]
+            - generic [ref=e14]:
+              - img [ref=e15]
+              - generic [ref=e17]: New York or Remote
+          - button "Apply" [ref=e18] [cursor=pointer]
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - heading "What We're Up To" [level=2] [ref=e21]:
+              - strong [ref=e22]: What We're Up To
+            - paragraph [ref=e23]: "Kalshi has defined a new category: prediction markets. Kalshi allows people to trade on the outcome of any events and turn any question about the future into a financial asset. Kalshi fought for years and legalized prediction markets in the US for the first time in history. Kalshi is currently the fastest growing financial market in America, and has over 1,900 markets across politics, economics, financials, weather, tech, AI, culture and more."
+            - paragraph [ref=e24]: We believe prediction markets have the potential to be the largest financial market because they turn anything into a financial position.
+            - list [ref=e25]:
+              - listitem [ref=e26]: "Our vision: well… build the largest financial market on the planet."
+              - listitem [ref=e27]: "Our mission: bring more truth to the world through the power of markets."
+            - paragraph [ref=e28]:
+              - text: Building a new category is hard… like, really hard. But it’s
+              - link "beautiful and deeply fulfilling" [ref=e29] [cursor=pointer]:
+                - /url: https://x.com/Kalshi/status/1853456453886980215
+              - text: ". Our culture is simple: we hire really talented people, work really hard, and enjoy the climb. We are looking for ambitious and exceptional people to join our (relatively small) team to help us build the next generation of financial markets."
+            - heading "Role Roadmap" [level=2] [ref=e30]:
+              - strong [ref=e31]: Role Roadmap
+            - paragraph [ref=e32]: As an Operations Risk Analyst, you’ll help ensure the stability and integrity of Kalshi’s markets by contributing to post-trade processing and managing operational risk across our exchange. You’ll monitor trading activity around the clock, safeguard customer positions, and serve as the first point of contact for clients and clearing members experiencing operational issues. You’ll play a key role in protecting participants, minimizing risk, and shaping the systems that power Kalshi’s next generation of markets.
+            - heading "What You'll Do" [level=2] [ref=e33]:
+              - strong [ref=e34]: What You'll Do
+            - list [ref=e35]:
+              - listitem [ref=e36]: Oversee daily trade and clearing operations across Kalshi’s current and new markets, ensuring accuracy, timeliness, and compliance
+              - listitem [ref=e37]:
+                - text: Continuously monitor risk exposure, system performance, and operational controls; swiftly escalate and collaborate with engineering and risk teams to
+                - text: address and remediate issues
+              - listitem [ref=e38]: Identify operational risks proactively and contribute to the development and refinement of automated monitoring and exception-handling systems
+              - listitem [ref=e39]: Lead or participate in incident response, root-cause analyses, and post-mortems, ensuring actionable outcomes and continuous operational improvements
+              - listitem [ref=e40]:
+                - text: Partner cross-functionally with other teams to drive continuous improvement in risk management processes, documentation, and governance, enhancing
+                - text: Kalshi’s operational resilience and compliance posture
+              - listitem [ref=e41]: Support new clearing and risk initiatives aligned with Kalshi’s growth strategy and expansion into new markets and trading products
+            - heading "What You Bring" [level=2] [ref=e42]:
+              - strong [ref=e43]: What You Bring
+            - list [ref=e44]:
+              - listitem [ref=e45]: Bachelor’s or Master’s degree in Finance, Economics, or a related field
+              - listitem [ref=e46]: Familiarity with clearing processes and operational risk management best practices
+              - listitem [ref=e47]: 1-2 years of experience in listed derivatives, repo, treasury, or OTC markets, ideally at a clearing house, trading firm, an exchange or a FCM
+              - listitem [ref=e48]: Strong analytical capabilities and technical proficiency, including advanced Excel/Google
+              - listitem [ref=e49]: Sheets skills (pivot tables, VLOOKUPs, macros) and a basic understanding of financial technology systems
+              - listitem [ref=e50]: Excellent written and verbal communication skills; capable of working effectively across technical and non-technical teams
+              - listitem [ref=e51]: Detail-oriented mindset with the ability to balance daily operational rigor and long-term risk strategy
+              - listitem [ref=e52]:
+                - strong [ref=e53]: Bonus
+                - text: ": Experience working with clearing or exchange systems in a regulated environment"
+              - listitem [ref=e54]:
+                - strong [ref=e55]: Bonus
+                - text: ": Interest in financial innovation, derivatives, and the future of event-based trading"
+            - heading "Our Culture" [level=2] [ref=e56]:
+              - strong [ref=e57]: Our Culture
+            - paragraph [ref=e58]: "Meritocracy is at our core, and we value people who take ownership and figure (usually hard) things out. We dream big. We love our craft deeply and are proud of what we put out in the world. We are committed to our vision of building something big… but also useful: a product that brings more truth through the power of markets."
+            - paragraph [ref=e59]: "Kalshians are Kalshi’s most important asset: we pick Kalshians carefully, so we trust them fully on day 1."
+            - heading "NYC Pay Transparency Disclosure:" [level=3] [ref=e60]:
+              - strong [ref=e61]: "NYC Pay Transparency Disclosure:"
+            - paragraph [ref=e62]:
+              - text: "Salary Range: $100,000 to $140,000 annually plus equity and benefits."
+              - text: This salary range is based on the current available market data, and represents the expected salary range for this role. Kalshi has minimal hierarchy and few titles, but has broad ranges of experience represented within roles. Should you have compensation expectations that exceed these bands, we'd love to hear from you and would welcome you to reach out to further discuss.
+          - generic [ref=e63]:
+            - heading "Commitment to Equal Opportunity" [level=2] [ref=e64]
+            - paragraph [ref=e65]: Kalshi is committed to creating a culture of inclusion and belonging, and we are proud to be an equal opportunity employer. We believe it is our collective responsibility to uphold these values and encourage candidates from all backgrounds to join us in our mission. All qualified applicants will be treated with respect and receive equal consideration for employment without regard to race, color, creed, religion, sex, gender identity, sexual orientation, national origin, disability, uniform service, veteran status, age, or any other protected characteristic per federal, state, or local law. If you are passionate about what you do and want to use your talents to support our mission and values, we’d love to hear from you.
+        - generic [ref=e66]:
+          - img [ref=e67]
+          - generic [ref=e69]:
+            - paragraph [ref=e70]: Create a Job Alert
+            - paragraph [ref=e71]: Interested in building your career at Kalshi? Get future opportunities sent straight to your email.
+            - link "Create alert" [ref=e72] [cursor=pointer]:
+              - /url: https://my.greenhouse.io/users/sign_in?job_board=kalshi&source=job_alert_post
+      - separator [ref=e73]
+      - generic [ref=e74]:
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - heading "Apply for this job" [level=2] [ref=e78]
+            - generic [ref=e79]:
+              - paragraph [ref=e81]: "*"
+              - paragraph [ref=e82]: indicates a required field
+          - button "Quick Apply with MyGreenhouse" [ref=e85] [cursor=pointer]
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - generic [ref=e90]:
+              - generic [ref=e91]: First Name*
+              - textbox "First Name" [ref=e92]
+            - generic [ref=e95]:
+              - generic [ref=e96]: Last Name*
+              - textbox "Last Name" [ref=e97]
+            - generic [ref=e100]:
+              - generic [ref=e101]: Email*
+              - textbox "Email" [ref=e102]
+            - group "Phone" [ref=e104]:
+              - generic [ref=e105]: Phone
+              - generic [ref=e108]:
+                - generic [ref=e109]: Country*
+                - generic [ref=e110]:
+                  - log [ref=e112]
+                  - generic [ref=e114]:
+                    - combobox "Country" [ref=e117]
+                    - button "Toggle flyout" [ref=e119] [cursor=pointer]:
+                      - img [ref=e120]
+                  - textbox
+              - generic [ref=e124]:
+                - generic [ref=e125]: Phone*
+                - textbox "Phone" [ref=e127]
+            - group "Resume/CV*" [ref=e129]:
+              - generic [ref=e130]: Resume/CV*
+              - generic [ref=e132]:
+                - generic [ref=e134]:
+                  - button "Attach" [ref=e135] [cursor=pointer]
+                  - generic [ref=e136]: Attach
+                  - button "Attach" [ref=e137]
+                - button "Dropbox" [ref=e139] [cursor=pointer]
+                - button "Google Drive" [ref=e141] [cursor=pointer]
+                - generic [ref=e143]:
+                  - button "Enter manually" [ref=e144] [cursor=pointer]
+                  - generic [ref=e145]: Enter manually
+                - paragraph [ref=e146]: "Accepted file types: pdf, doc, docx, txt, rtf"
+            - group "Cover Letter*" [ref=e148]:
+              - generic [ref=e149]: Cover Letter*
+              - generic [ref=e151]:
+                - generic [ref=e153]:
+                  - button "Attach" [ref=e154] [cursor=pointer]
+                  - generic [ref=e155]: Attach
+                  - button "Attach" [ref=e156]
+                - button "Dropbox" [ref=e158] [cursor=pointer]
+                - button "Google Drive" [ref=e160] [cursor=pointer]
+                - generic [ref=e162]:
+                  - button "Enter manually" [ref=e163] [cursor=pointer]
+                  - generic [ref=e164]: Enter manually
+                - paragraph [ref=e165]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - separator [ref=e168]
+              - paragraph [ref=e170]: Education
+              - generic [ref=e172]:
+                - generic [ref=e173]: School*
+                - generic [ref=e174]:
+                  - log [ref=e176]
+                  - generic [ref=e178]:
+                    - generic [ref=e179]:
+                      - generic [ref=e180]: Select...
+                      - combobox "School" [ref=e182]
+                    - button "Toggle flyout" [ref=e184] [cursor=pointer]:
+                      - img [ref=e185]
+                  - textbox
+              - generic [ref=e188]:
+                - generic [ref=e189]: Degree*
+                - generic [ref=e190]:
+                  - log [ref=e192]
+                  - generic [ref=e194]:
+                    - generic [ref=e195]:
+                      - generic [ref=e196]: Select...
+                      - combobox "Degree" [ref=e198]
+                    - button "Toggle flyout" [ref=e200] [cursor=pointer]:
+                      - img [ref=e201]
+                  - textbox
+              - generic [ref=e204]:
+                - generic [ref=e205]: Discipline*
+                - generic [ref=e206]:
+                  - log [ref=e208]
+                  - generic [ref=e210]:
+                    - generic [ref=e211]:
+                      - generic [ref=e212]: Select...
+                      - combobox "Discipline" [ref=e214]
+                    - button "Toggle flyout" [ref=e216] [cursor=pointer]:
+                      - img [ref=e217]
+                  - textbox
+              - generic [ref=e220]:
+                - generic [ref=e222]:
+                  - generic [ref=e223]: End date month*
+                  - generic [ref=e224]:
+                    - log [ref=e226]
+                    - generic [ref=e228]:
+                      - generic [ref=e229]:
+                        - generic [ref=e230]: Select...
+                        - combobox "End date month" [ref=e232]
+                      - button "Toggle flyout" [ref=e234] [cursor=pointer]:
+                        - img [ref=e235]
+                    - textbox
+                - generic [ref=e238]:
+                  - generic [ref=e239]: End date year*
+                  - spinbutton "End date year" [ref=e240]
+            - button "Add another" [ref=e241] [cursor=pointer]
+          - generic [ref=e242]:
+            - separator [ref=e243]
+            - generic [ref=e246]:
+              - generic [ref=e247]: LinkedIn Profile
+              - textbox "LinkedIn Profile" [ref=e248]
+            - generic [ref=e251]:
+              - generic [ref=e252]: Website
+              - textbox "Website" [ref=e253]
+            - generic [ref=e256]:
+              - generic [ref=e257]: Why Kalshi?*
+              - textbox "Why Kalshi?" [ref=e258]
+          - button "Submit application" [ref=e260] [cursor=pointer]
+  - contentinfo [ref=e261]:
+    - generic [ref=e262]:
+      - paragraph [ref=e263]: Powered by
+      - link "Greenhouse logo" [ref=e264] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e265]

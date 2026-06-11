@@ -1,0 +1,641 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic:
+      - paragraph [ref=e3]:
+        - text: We and our partners use cookies and similar tools (“Cookies”) as necessary to provide digital services and for additional “Optional” purposes, such as for analytics, performance, functionality (such as search functionality), and marketing purposes (including targeted advertising). Please click “Accept Optional Cookies” to consent to Optional Cookies, “Reject Optional Cookies” to disable Optional Cookies. For more information, please review our
+        - link "Cookie Policy" [ref=e4] [cursor=pointer]:
+          - /url: https://morganstanley.tal.net/vx/candidate/cookie_policy
+        - text: .
+      - generic [ref=e5]:
+        - button "Accept Optional Cookies I accept the cookie policy" [ref=e6] [cursor=pointer]:
+          - text: Accept Optional Cookies
+          - generic [ref=e7]: I accept the cookie policy
+        - button "Reject Optional Cookies I would like to opt out of cookies" [ref=e8] [cursor=pointer]:
+          - text: Reject Optional Cookies
+          - generic [ref=e9]: I would like to opt out of cookies
+  - generic:
+    - link "Skip to content" [ref=e10] [cursor=pointer]:
+      - /url: "#main-content"
+    - link "Skip to results list" [ref=e11] [cursor=pointer]:
+      - /url: "#results_list"
+  - generic [ref=e13]:
+    - banner [ref=e14]:
+      - link [ref=e15] [cursor=pointer]:
+        - /url: https://www.morganstanley.com
+        - img [ref=e16]
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - generic [ref=e20]:
+            - link "Login" [ref=e21] [cursor=pointer]:
+              - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/login
+            - link "Register" [ref=e22] [cursor=pointer]:
+              - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/register
+          - navigation [ref=e24]:
+            - generic [ref=e26]:
+              - list [ref=e27]:
+                - listitem [ref=e28]:
+                  - link "Home" [ref=e29] [cursor=pointer]:
+                    - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate
+                - listitem [ref=e30]:
+                  - link "Global Programs" [ref=e31] [cursor=pointer]:
+                    - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/jobboard/vacancy/1/adv/
+                - listitem [ref=e32]:
+                  - link "Campus Events" [ref=e33] [cursor=pointer]:
+                    - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/jobboard/vacancy/2/adv/
+                - listitem [ref=e34]:
+                  - link "Help Center" [ref=e35] [cursor=pointer]:
+                    - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/faq/home
+              - list
+        - main [ref=e36]
+    - generic [ref=e39]:
+      - region "Job search filter" [ref=e41]:
+        - generic [ref=e42]: Filter your results
+        - link "Filter your results" [ref=e43] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=e44]: Selecting filters in this area will automatically update the results below.
+        - generic [ref=e45]:
+          - link "Clear" [ref=e46] [cursor=pointer]:
+            - /url: "?clear=1"
+          - generic [ref=e47]:
+            - group "Region" [ref=e48]:
+              - generic [ref=e49]: Region
+              - list "Region" [ref=e50]:
+                - listitem [ref=e51]:
+                  - checkbox "Europe, Middle East, Africa (23 Results )" [ref=e52] [cursor=pointer]
+                  - generic [ref=e53] [cursor=pointer]:
+                    - text: Europe, Middle East, Africa
+                    - generic [ref=e54]:
+                      - text: (23
+                      - generic [ref=e55]: Results
+                      - text: )
+                - listitem [ref=e56]:
+                  - checkbox "Americas (4 Results )" [ref=e57] [cursor=pointer]
+                  - generic [ref=e58] [cursor=pointer]:
+                    - text: Americas
+                    - generic [ref=e59]:
+                      - text: (4
+                      - generic [ref=e60]: Results
+                      - text: )
+                - listitem [ref=e61]:
+                  - checkbox "Non-Japan Asia (3 Results )" [ref=e62] [cursor=pointer]
+                  - generic [ref=e63] [cursor=pointer]:
+                    - text: Non-Japan Asia
+                    - generic [ref=e64]:
+                      - text: (3
+                      - generic [ref=e65]: Results
+                      - text: )
+            - group "Location" [ref=e66]:
+              - generic [ref=e67]: Location
+              - list "Location" [ref=e68]:
+                - listitem [ref=e69]:
+                  - checkbox "Hungary (7 Results )" [ref=e70] [cursor=pointer]
+                  - generic [ref=e71] [cursor=pointer]:
+                    - text: Hungary
+                    - generic [ref=e72]:
+                      - text: (7
+                      - generic [ref=e73]: Results
+                      - text: )
+                - listitem [ref=e74]:
+                  - checkbox "France (4 Results )" [ref=e75] [cursor=pointer]
+                  - generic [ref=e76] [cursor=pointer]:
+                    - text: France
+                    - generic [ref=e77]:
+                      - text: (4
+                      - generic [ref=e78]: Results
+                      - text: )
+                - listitem [ref=e79]:
+                  - checkbox "United Kingdom (3 Results )" [ref=e80] [cursor=pointer]
+                  - generic [ref=e81] [cursor=pointer]:
+                    - text: United Kingdom
+                    - generic [ref=e82]:
+                      - text: (3
+                      - generic [ref=e83]: Results
+                      - text: )
+                - listitem [ref=e84]:
+                  - checkbox "Australia (2 Results )" [ref=e85] [cursor=pointer]
+                  - generic [ref=e86] [cursor=pointer]:
+                    - text: Australia
+                    - generic [ref=e87]:
+                      - text: (2
+                      - generic [ref=e88]: Results
+                      - text: )
+                - listitem [ref=e89]:
+                  - checkbox "Germany (2 Results )" [ref=e90] [cursor=pointer]
+                  - generic [ref=e91] [cursor=pointer]:
+                    - text: Germany
+                    - generic [ref=e92]:
+                      - text: (2
+                      - generic [ref=e93]: Results
+                      - text: )
+                - listitem [ref=e94]:
+                  - checkbox "Mexico (2 Results )" [ref=e95] [cursor=pointer]
+                  - generic [ref=e96] [cursor=pointer]:
+                    - text: Mexico
+                    - generic [ref=e97]:
+                      - text: (2
+                      - generic [ref=e98]: Results
+                      - text: )
+                - listitem [ref=e99]:
+                  - checkbox "United States of America (1 Results )" [ref=e100] [cursor=pointer]
+                  - generic [ref=e101] [cursor=pointer]:
+                    - text: United States of America
+                    - generic [ref=e102]:
+                      - text: (1
+                      - generic [ref=e103]: Results
+                      - text: )
+                - listitem [ref=e104]:
+                  - checkbox "Israel (1 Results)" [ref=e105] [cursor=pointer]
+                  - generic [ref=e106] [cursor=pointer]: Israel (1 Results)
+                  - alert [ref=e107]: New filter options available
+                - listitem [ref=e108]:
+                  - checkbox "India (1 Results)" [ref=e109] [cursor=pointer]
+                  - generic [ref=e110] [cursor=pointer]: India (1 Results)
+                  - alert [ref=e111]: New filter options available
+                - listitem [ref=e112]:
+                  - checkbox "Brazil (1 Results)" [ref=e113] [cursor=pointer]
+                  - generic [ref=e114] [cursor=pointer]: Brazil (1 Results)
+                  - alert [ref=e115]: New filter options available
+              - generic [ref=e116]:
+                - combobox [ref=e117]
+                - generic [ref=e119]:
+                  - button "Show more for category Location" [ref=e120] [cursor=pointer]:
+                    - generic "Show more" [ref=e121]
+                  - generic [ref=e122]: This button opens a select. When results are available,use up and down arrows to navigate and enter to select
+            - group "City" [ref=e123]:
+              - generic [ref=e124]: City
+              - list "City" [ref=e125]:
+                - listitem [ref=e126]:
+                  - checkbox "Budapest (7 Results )" [ref=e127] [cursor=pointer]
+                  - generic [ref=e128] [cursor=pointer]:
+                    - text: Budapest
+                    - generic [ref=e129]:
+                      - text: (7
+                      - generic [ref=e130]: Results
+                      - text: )
+                - listitem [ref=e131]:
+                  - checkbox "Paris (4 Results )" [ref=e132] [cursor=pointer]
+                  - generic [ref=e133] [cursor=pointer]:
+                    - text: Paris
+                    - generic [ref=e134]:
+                      - text: (4
+                      - generic [ref=e135]: Results
+                      - text: )
+                - listitem [ref=e136]:
+                  - checkbox "London (3 Results )" [ref=e137] [cursor=pointer]
+                  - generic [ref=e138] [cursor=pointer]:
+                    - text: London
+                    - generic [ref=e139]:
+                      - text: (3
+                      - generic [ref=e140]: Results
+                      - text: )
+                - listitem [ref=e141]:
+                  - checkbox "Frankfurt (2 Results )" [ref=e142] [cursor=pointer]
+                  - generic [ref=e143] [cursor=pointer]:
+                    - text: Frankfurt
+                    - generic [ref=e144]:
+                      - text: (2
+                      - generic [ref=e145]: Results
+                      - text: )
+                - listitem [ref=e146]:
+                  - checkbox "Mexico City (2 Results )" [ref=e147] [cursor=pointer]
+                  - generic [ref=e148] [cursor=pointer]:
+                    - text: Mexico City
+                    - generic [ref=e149]:
+                      - text: (2
+                      - generic [ref=e150]: Results
+                      - text: )
+                - listitem [ref=e151]:
+                  - checkbox "New York (1 Results )" [ref=e152] [cursor=pointer]
+                  - generic [ref=e153] [cursor=pointer]:
+                    - text: New York
+                    - generic [ref=e154]:
+                      - text: (1
+                      - generic [ref=e155]: Results
+                      - text: )
+                - listitem [ref=e156]:
+                  - checkbox "Sydney (1 Results )" [ref=e157] [cursor=pointer]
+                  - generic [ref=e158] [cursor=pointer]:
+                    - text: Sydney
+                    - generic [ref=e159]:
+                      - text: (1
+                      - generic [ref=e160]: Results
+                      - text: )
+                - listitem [ref=e161]:
+                  - checkbox "Tel Aviv (1 Results)" [ref=e162] [cursor=pointer]
+                  - generic [ref=e163] [cursor=pointer]: Tel Aviv (1 Results)
+                  - alert [ref=e164]: New filter options available
+                - listitem [ref=e165]:
+                  - checkbox "Mumbai (MSA) (1 Results)" [ref=e166] [cursor=pointer]
+                  - generic [ref=e167] [cursor=pointer]: Mumbai (MSA) (1 Results)
+                  - alert [ref=e168]: New filter options available
+                - listitem [ref=e169]:
+                  - checkbox "Sao Paulo (1 Results)" [ref=e170] [cursor=pointer]
+                  - generic [ref=e171] [cursor=pointer]: Sao Paulo (1 Results)
+                  - alert [ref=e172]: New filter options available
+                - listitem [ref=e173]:
+                  - checkbox "Melbourne (1 Results)" [ref=e174] [cursor=pointer]
+                  - generic [ref=e175] [cursor=pointer]: Melbourne (1 Results)
+                  - alert [ref=e176]: New filter options available
+              - generic [ref=e177]:
+                - combobox [ref=e178]
+                - generic [ref=e180]:
+                  - button "Show more for category City" [ref=e181] [cursor=pointer]:
+                    - generic "Show more" [ref=e182]
+                  - generic [ref=e183]: This button opens a select. When results are available,use up and down arrows to navigate and enter to select
+            - group "Program" [ref=e184]:
+              - generic [ref=e185]: Program
+              - list "Program" [ref=e186]:
+                - listitem [ref=e187]:
+                  - checkbox "Off-Cycle Internship (17 Results )" [ref=e188] [cursor=pointer]
+                  - generic [ref=e189] [cursor=pointer]:
+                    - text: Off-Cycle Internship
+                    - generic [ref=e190]:
+                      - text: (17
+                      - generic [ref=e191]: Results
+                      - text: )
+                - listitem [ref=e192]:
+                  - checkbox "Summer Analyst (2 Results )" [ref=e193] [cursor=pointer]
+                  - generic [ref=e194] [cursor=pointer]:
+                    - text: Summer Analyst
+                    - generic [ref=e195]:
+                      - text: (2
+                      - generic [ref=e196]: Results
+                      - text: )
+                - listitem [ref=e197]:
+                  - checkbox "Full Time Analyst (1 Results )" [ref=e198] [cursor=pointer]
+                  - generic [ref=e199] [cursor=pointer]:
+                    - text: Full Time Analyst
+                    - generic [ref=e200]:
+                      - text: (1
+                      - generic [ref=e201]: Results
+                      - text: )
+                - listitem [ref=e202]:
+                  - checkbox "Industrial Placement (1 Results )" [ref=e203] [cursor=pointer]
+                  - generic [ref=e204] [cursor=pointer]:
+                    - text: Industrial Placement
+                    - generic [ref=e205]:
+                      - text: (1
+                      - generic [ref=e206]: Results
+                      - text: )
+                - listitem [ref=e207]:
+                  - checkbox "Insight Program (1 Results )" [ref=e208] [cursor=pointer]
+                  - generic [ref=e209] [cursor=pointer]:
+                    - text: Insight Program
+                    - generic [ref=e210]:
+                      - text: (1
+                      - generic [ref=e211]: Results
+                      - text: )
+                - listitem [ref=e212]:
+                  - checkbox "High School Intern Program (1 Results )" [ref=e213] [cursor=pointer]
+                  - generic [ref=e214] [cursor=pointer]:
+                    - text: High School Intern Program
+                    - generic [ref=e215]:
+                      - text: (1
+                      - generic [ref=e216]: Results
+                      - text: )
+                - listitem [ref=e217]:
+                  - checkbox "Diversity Event (1 Results )" [ref=e218] [cursor=pointer]
+                  - generic [ref=e219] [cursor=pointer]:
+                    - text: Diversity Event
+                    - generic [ref=e220]:
+                      - text: (1
+                      - generic [ref=e221]: Results
+                      - text: )
+            - group "Business Unit" [ref=e222]:
+              - generic [ref=e223]: Business Unit
+              - list "Business Unit" [ref=e224]:
+                - listitem [ref=e225]:
+                  - checkbox "Investment Banking (9 Results )" [ref=e226] [cursor=pointer]
+                  - generic [ref=e227] [cursor=pointer]:
+                    - text: Investment Banking
+                    - generic [ref=e228]:
+                      - text: (9
+                      - generic [ref=e229]: Results
+                      - text: )
+                - listitem [ref=e230]:
+                  - checkbox "Sales and Trading (5 Results )" [ref=e231] [cursor=pointer]
+                  - generic [ref=e232] [cursor=pointer]:
+                    - text: Sales and Trading
+                    - generic [ref=e233]:
+                      - text: (5
+                      - generic [ref=e234]: Results
+                      - text: )
+                - listitem [ref=e235]:
+                  - checkbox "Investment Management (4 Results )" [ref=e236] [cursor=pointer]
+                  - generic [ref=e237] [cursor=pointer]:
+                    - text: Investment Management
+                    - generic [ref=e238]:
+                      - text: (4
+                      - generic [ref=e239]: Results
+                      - text: )
+                - listitem [ref=e240]:
+                  - checkbox "Finance (3 Results )" [ref=e241] [cursor=pointer]
+                  - generic [ref=e242] [cursor=pointer]:
+                    - text: Finance
+                    - generic [ref=e243]:
+                      - text: (3
+                      - generic [ref=e244]: Results
+                      - text: )
+                - listitem [ref=e245]:
+                  - checkbox "Firm Risk Management (3 Results )" [ref=e246] [cursor=pointer]
+                  - generic [ref=e247] [cursor=pointer]:
+                    - text: Firm Risk Management
+                    - generic [ref=e248]:
+                      - text: (3
+                      - generic [ref=e249]: Results
+                      - text: )
+                - listitem [ref=e250]:
+                  - checkbox "Global Capital Markets (2 Results )" [ref=e251] [cursor=pointer]
+                  - generic [ref=e252] [cursor=pointer]:
+                    - text: Global Capital Markets
+                    - generic [ref=e253]:
+                      - text: (2
+                      - generic [ref=e254]: Results
+                      - text: )
+                - listitem [ref=e255]:
+                  - checkbox "Legal and Compliance (2 Results )" [ref=e256] [cursor=pointer]
+                  - generic [ref=e257] [cursor=pointer]:
+                    - text: Legal and Compliance
+                    - generic [ref=e258]:
+                      - text: (2
+                      - generic [ref=e259]: Results
+                      - text: )
+                - listitem [ref=e260]:
+                  - checkbox "Technology (2 Results)" [ref=e261] [cursor=pointer]
+                  - generic [ref=e262] [cursor=pointer]: Technology (2 Results)
+                  - alert [ref=e263]: New filter options available
+                - listitem [ref=e264]:
+                  - checkbox "Human Resources (1 Results)" [ref=e265] [cursor=pointer]
+                  - generic [ref=e266] [cursor=pointer]: Human Resources (1 Results)
+                  - alert [ref=e267]: New filter options available
+                - listitem [ref=e268]:
+                  - checkbox "Operations (1 Results)" [ref=e269] [cursor=pointer]
+                  - generic [ref=e270] [cursor=pointer]: Operations (1 Results)
+                  - alert [ref=e271]: New filter options available
+                - listitem [ref=e272]:
+                  - checkbox "Risk Management (1 Results)" [ref=e273] [cursor=pointer]
+                  - generic [ref=e274] [cursor=pointer]: Risk Management (1 Results)
+                  - alert [ref=e275]: New filter options available
+                - listitem [ref=e276]:
+                  - checkbox "Wealth Management - Home Office (1 Results)" [ref=e277] [cursor=pointer]
+                  - generic [ref=e278] [cursor=pointer]: Wealth Management - Home Office (1 Results)
+                  - alert [ref=e279]: New filter options available
+                - listitem [ref=e280]:
+                  - checkbox "Firmwide (1 Results)" [ref=e281] [cursor=pointer]
+                  - generic [ref=e282] [cursor=pointer]: Firmwide (1 Results)
+                  - alert [ref=e283]: New filter options available
+                - listitem [ref=e284]:
+                  - checkbox "Administration (1 Results)" [ref=e285] [cursor=pointer]
+                  - generic [ref=e286] [cursor=pointer]: Administration (1 Results)
+                  - alert [ref=e287]: New filter options available
+              - generic [ref=e288]:
+                - combobox [ref=e289]
+                - generic [ref=e291]:
+                  - button "Show more for category Business Unit" [ref=e292] [cursor=pointer]:
+                    - generic "Show more" [ref=e293]
+                  - generic [ref=e294]: This button opens a select. When results are available,use up and down arrows to navigate and enter to select
+      - generic [ref=e296]:
+        - heading "Global Programs" [level=1] [ref=e297]
+        - generic [ref=e298]:
+          - generic [ref=e299]:
+            - paragraph [ref=e300]: We strongly encourage you to be thoughtful about the application process and limit your selections to the locations and programs that truly match your interests. The number of applications you may submit is detailed below.
+            - paragraph [ref=e301]: In each recruitment year,
+            - list [ref=e302]:
+              - listitem [ref=e303]:
+                - strong [ref=e304]: "In America:"
+                - text: Candidates can apply up to 9 different opportunities, 3 Full-time programs, 3 Intern programs and 3 Off Cycle programs.
+              - listitem [ref=e305]:
+                - strong [ref=e306]: "In EMEA:"
+                - text: Candidates can apply up to 6 different opportunities, only 3 Full-time programs and 3 Internship programs.
+              - listitem [ref=e307]:
+                - strong [ref=e308]: "In India:"
+                - text: Candidates can apply up to 5 different opportunities.
+              - listitem [ref=e309]:
+                - strong [ref=e310]: "In Asia (excluding India):"
+                - text: Candidates can apply up to 3 different opportunities.
+            - paragraph [ref=e311]:
+              - link "Learn more about our programs" [ref=e312] [cursor=pointer]:
+                - /url: http://www.morganstanley.com/people-opportunities/students-graduates/
+          - generic [ref=e313]:
+            - generic [ref=e314]: Filter on keywords
+            - textbox "Filter on keywords" [ref=e315]:
+              - /placeholder: Title, Job description
+            - button "Go" [ref=e316] [cursor=pointer]
+          - alert [ref=e318]: 30 results match
+          - region "Job results list" [ref=e319]:
+            - table "results match" [ref=e321]:
+              - rowgroup [ref=e322]:
+                - row "Title City" [ref=e323]:
+                  - columnheader "Title" [ref=e324]
+                  - columnheader "City" [ref=e325]
+              - rowgroup [ref=e326]:
+                - row "2026 Legal Internship Program (Mexico City) Mexico City" [ref=e327]:
+                  - cell "2026 Legal Internship Program (Mexico City)" [ref=e328]:
+                    - link "2026 Legal Internship Program (Mexico City)" [ref=e329] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21248-2026-Legal-Internship-Program-Mexico-City/en-GB
+                  - cell "Mexico City" [ref=e330]
+                - row "2026 Investment Management Off Cycle Internship - European Real Estate Debt (London) London" [ref=e331]:
+                  - cell "2026 Investment Management Off Cycle Internship - European Real Estate Debt (London)" [ref=e332]:
+                    - link "2026 Investment Management Off Cycle Internship - European Real Estate Debt (London)" [ref=e333] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21243-2026-Investment-Management-Off-Cycle-Internship-European-Real-Estate-Debt-London/en-GB
+                  - cell "London" [ref=e334]
+                - row "2027 Investment Banking Full-Time Analyst Programme (Paris) Paris" [ref=e335]:
+                  - cell "2027 Investment Banking Full-Time Analyst Programme (Paris)" [ref=e336]:
+                    - link "2027 Investment Banking Full-Time Analyst Programme (Paris)" [ref=e337] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21242-2027-Investment-Banking-Full-Time-Analyst-Programme-Paris/en-GB
+                  - cell "Paris" [ref=e338]
+                - row "2027 Investment Banking Off-Cycle Internship (Paris) Paris" [ref=e339]:
+                  - cell "2027 Investment Banking Off-Cycle Internship (Paris)" [ref=e340]:
+                    - link "2027 Investment Banking Off-Cycle Internship (Paris)" [ref=e341] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21241-2027-Investment-Banking-Off-Cycle-Internship-Paris/en-GB
+                  - cell "Paris" [ref=e342]
+                - 'row "2026 Women Who Lead: Institutional Securities Networking Lunch (Frankfurt)" [ref=e343]':
+                  - 'cell "2026 Women Who Lead: Institutional Securities Networking Lunch (Frankfurt)" [ref=e344]':
+                    - 'link "2026 Women Who Lead: Institutional Securities Networking Lunch (Frankfurt)" [ref=e345] [cursor=pointer]':
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21238-2026-Women-Who-Lead-Institutional-Securities-Networking-Lunch-Frankfurt/en-GB
+                  - cell [ref=e346]
+                - row "2026 Sales & Trading Office Visit (Frankfurt)" [ref=e347]:
+                  - cell "2026 Sales & Trading Office Visit (Frankfurt)" [ref=e348]:
+                    - link "2026 Sales & Trading Office Visit (Frankfurt)" [ref=e349] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21237-2026-Sales-Trading-Office-Visit-Frankfurt/en-GB
+                  - cell [ref=e350]
+                - row "2026 Investment Management Office Visit (Frankfurt)" [ref=e351]:
+                  - cell "2026 Investment Management Office Visit (Frankfurt)" [ref=e352]:
+                    - link "2026 Investment Management Office Visit (Frankfurt)" [ref=e353] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21236-2026-Investment-Management-Office-Visit-Frankfurt/en-GB
+                  - cell [ref=e354]
+                - row "2026 Investment Management Off-cycle Internship – Channel Marketing (London) London" [ref=e355]:
+                  - cell "2026 Investment Management Off-cycle Internship – Channel Marketing (London)" [ref=e356]:
+                    - link "2026 Investment Management Off-cycle Internship – Channel Marketing (London)" [ref=e357] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21235-2026-Investment-Management-Off-cycle-Internship-Channel-Marketing-London/en-GB
+                  - cell "London" [ref=e358]
+                - row "2026 Investment Banking & Global Capital Markets Office Visit (Frankfurt)" [ref=e359]:
+                  - cell "2026 Investment Banking & Global Capital Markets Office Visit (Frankfurt)" [ref=e360]:
+                    - link "2026 Investment Banking & Global Capital Markets Office Visit (Frankfurt)" [ref=e361] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21229-2026-Investment-Banking-Global-Capital-Markets-Office-Visit-Frankfurt/en-GB
+                  - cell [ref=e362]
+                - 'row "2026 Women Who Lead: Investment Banking Insight Evening (Frankfurt)" [ref=e363]':
+                  - 'cell "2026 Women Who Lead: Investment Banking Insight Evening (Frankfurt)" [ref=e364]':
+                    - 'link "2026 Women Who Lead: Investment Banking Insight Evening (Frankfurt)" [ref=e365] [cursor=pointer]':
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21228-2026-Women-Who-Lead-Investment-Banking-Insight-Evening-Frankfurt/en-GB
+                  - cell [ref=e366]
+                - 'row "2026 Women Who Lead: Insights Into Sales & Trading (Frankfurt)" [ref=e367]':
+                  - 'cell "2026 Women Who Lead: Insights Into Sales & Trading (Frankfurt)" [ref=e368]':
+                    - 'link "2026 Women Who Lead: Insights Into Sales & Trading (Frankfurt)" [ref=e369] [cursor=pointer]':
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21227-2026-Women-Who-Lead-Insights-Into-Sales-Trading-Frankfurt/en-GB
+                  - cell [ref=e370]
+                - row "2026 Investment Banking MBA Early Insights Program New York" [ref=e371]:
+                  - cell "2026 Investment Banking MBA Early Insights Program" [ref=e372]:
+                    - link "2026 Investment Banking MBA Early Insights Program" [ref=e373] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21221-2026-Investment-Banking-MBA-Early-Insights-Program/en-GB
+                  - cell "New York" [ref=e374]
+                - row "2026 Operações, Brasil - Programa de Aprendiz Sao Paulo" [ref=e375]:
+                  - cell "2026 Operações, Brasil - Programa de Aprendiz" [ref=e376]:
+                    - link "2026 Operações, Brasil - Programa de Aprendiz" [ref=e377] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21197-2026-Opera%C3%A7%C3%B5es-Brasil-Programa-de-Aprendiz/en-GB
+                  - cell "Sao Paulo" [ref=e378]
+                - row "2026 Compliance Internship Program (Mexico City) Mexico City" [ref=e379]:
+                  - cell "2026 Compliance Internship Program (Mexico City)" [ref=e380]:
+                    - link "2026 Compliance Internship Program (Mexico City)" [ref=e381] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21077-2026-Compliance-Internship-Program-Mexico-City/en-GB
+                  - cell "Mexico City" [ref=e382]
+                - 'row "2026 Step In, Step Up: Foundations In Finance (London) London" [ref=e383]':
+                  - 'cell "2026 Step In, Step Up: Foundations In Finance (London)" [ref=e384]':
+                    - 'link "2026 Step In, Step Up: Foundations In Finance (London)" [ref=e385] [cursor=pointer]':
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/21031-2026-Step-In-Step-Up-Foundations-In-Finance-London/en-GB
+                  - cell "London" [ref=e386]
+                - row "2026 Financial Control Group Industrial Trainee Program (Mumbai) Mumbai (MSA)" [ref=e387]:
+                  - cell "2026 Financial Control Group Industrial Trainee Program (Mumbai)" [ref=e388]:
+                    - link "2026 Financial Control Group Industrial Trainee Program (Mumbai)" [ref=e389] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/20736-2026-Financial-Control-Group-Industrial-Trainee-Program-Mumbai/en-GB
+                  - cell "Mumbai (MSA)" [ref=e390]
+                - row "2026/2027 Investment Banking Summer Analyst Program (Sydney) Sydney" [ref=e391]:
+                  - cell "2026/2027 Investment Banking Summer Analyst Program (Sydney)" [ref=e392]:
+                    - link "2026/2027 Investment Banking Summer Analyst Program (Sydney)" [ref=e393] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/20660-2026-2027-Investment-Banking-Summer-Analyst-Program-Sydney/en-GB
+                  - cell "Sydney" [ref=e394]
+                - row "2026/2027 Investment Banking Summer Analyst Program (Melbourne) Melbourne" [ref=e395]:
+                  - cell "2026/2027 Investment Banking Summer Analyst Program (Melbourne)" [ref=e396]:
+                    - link "2026/2027 Investment Banking Summer Analyst Program (Melbourne)" [ref=e397] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/20659-2026-2027-Investment-Banking-Summer-Analyst-Program-Melbourne/en-GB
+                  - cell "Melbourne" [ref=e398]
+                - row "2026 Finance Off Cycle Internship - Part Time Working Student (Frankfurt) Frankfurt" [ref=e399]:
+                  - cell "2026 Finance Off Cycle Internship - Part Time Working Student (Frankfurt)" [ref=e400]:
+                    - link "2026 Finance Off Cycle Internship - Part Time Working Student (Frankfurt)" [ref=e401] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/20135-2026-Finance-Off-Cycle-Internship-Part-Time-Working-Student-Frankfurt/en-GB
+                  - cell "Frankfurt" [ref=e402]
+                - row "2026 Risk Management Off-Cycle Internship Program (Paris) Paris" [ref=e403]:
+                  - cell "2026 Risk Management Off-Cycle Internship Program (Paris)" [ref=e404]:
+                    - link "2026 Risk Management Off-Cycle Internship Program (Paris)" [ref=e405] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/19994-2026-Risk-Management-Off-Cycle-Internship-Program-Paris/en-GB
+                  - cell "Paris" [ref=e406]
+                - row "2026 Technology Internship (Budapest) Budapest" [ref=e407]:
+                  - cell "2026 Technology Internship (Budapest)" [ref=e408]:
+                    - link "2026 Technology Internship (Budapest)" [ref=e409] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/19847-2026-Technology-Internship-Budapest/en-GB
+                  - cell "Budapest" [ref=e410]
+                - row "2026 Legal and Compliance Internship Program - Operational Risk (Budapest) Budapest" [ref=e411]:
+                  - cell "2026 Legal and Compliance Internship Program - Operational Risk (Budapest)" [ref=e412]:
+                    - link "2026 Legal and Compliance Internship Program - Operational Risk (Budapest)" [ref=e413] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/19830-2026-Legal-and-Compliance-Internship-Program-Operational-Risk-Budapest/en-GB
+                  - cell "Budapest" [ref=e414]
+                - row "2026 Finance Internship Program (Budapest) Budapest" [ref=e415]:
+                  - cell "2026 Finance Internship Program (Budapest)" [ref=e416]:
+                    - link "2026 Finance Internship Program (Budapest)" [ref=e417] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/19828-2026-Finance-Internship-Program-Budapest/en-GB
+                  - cell "Budapest" [ref=e418]
+                - row "2026 Data Governance / AI Model Validation and Compensation Internship Program (Budapest) Budapest" [ref=e419]:
+                  - cell "2026 Data Governance / AI Model Validation and Compensation Internship Program (Budapest)" [ref=e420]:
+                    - link "2026 Data Governance / AI Model Validation and Compensation Internship Program (Budapest)" [ref=e421] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/19820-2026-Data-Governance-AI-Model-Validation-and-Compensation-Internship-Program-Budapest/en-GB
+                  - cell "Budapest" [ref=e422]
+                - row "2026 Wealth Management Internship Program (Budapest) Budapest" [ref=e423]:
+                  - cell "2026 Wealth Management Internship Program (Budapest)" [ref=e424]:
+                    - link "2026 Wealth Management Internship Program (Budapest)" [ref=e425] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/19818-2026-Wealth-Management-Internship-Program-Budapest/en-GB
+                  - cell "Budapest" [ref=e426]
+                - row "2026 Risk Management Internship Program - Quantitative (Budapest) Budapest" [ref=e427]:
+                  - cell "2026 Risk Management Internship Program - Quantitative (Budapest)" [ref=e428]:
+                    - link "2026 Risk Management Internship Program - Quantitative (Budapest)" [ref=e429] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/19812-2026-Risk-Management-Internship-Program-Quantitative-Budapest/en-GB
+                  - cell "Budapest" [ref=e430]
+                - row "2026 Risk Management Internship Program - Non-Quantitative (Budapest) Budapest" [ref=e431]:
+                  - cell "2026 Risk Management Internship Program - Non-Quantitative (Budapest)" [ref=e432]:
+                    - link "2026 Risk Management Internship Program - Non-Quantitative (Budapest)" [ref=e433] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/19806-2026-Risk-Management-Internship-Program-Non-Quantitative-Budapest/en-GB
+                  - cell "Budapest" [ref=e434]
+                - row "2026 Sales & Trading Off Cycle Internship (Paris) Paris" [ref=e435]:
+                  - cell "2026 Sales & Trading Off Cycle Internship (Paris)" [ref=e436]:
+                    - link "2026 Sales & Trading Off Cycle Internship (Paris)" [ref=e437] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/19794-2026-Sales-Trading-Off-Cycle-Internship-Paris/en-GB
+                  - cell "Paris" [ref=e438]
+                - row "2026 Sales & Trading Off-Cycle Internship (Frankfurt) Frankfurt" [ref=e439]:
+                  - cell "2026 Sales & Trading Off-Cycle Internship (Frankfurt)" [ref=e440]:
+                    - link "2026 Sales & Trading Off-Cycle Internship (Frankfurt)" [ref=e441] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/19783-2026-Sales-Trading-Off-Cycle-Internship-Frankfurt/en-GB
+                  - cell "Frankfurt" [ref=e442]
+                - row "2026 Investment Banking Off-Cycle Internship (Tel Aviv) Tel Aviv" [ref=e443]:
+                  - cell "2026 Investment Banking Off-Cycle Internship (Tel Aviv)" [ref=e444]:
+                    - link "2026 Investment Banking Off-Cycle Internship (Tel Aviv)" [ref=e445] [cursor=pointer]:
+                      - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/so/pm/1/pl/1/opp/19717-2026-Investment-Banking-Off-Cycle-Internship-Tel-Aviv/en-GB
+                  - cell "Tel Aviv" [ref=e446]
+        - button "Program/Event Alerts" [ref=e449] [cursor=pointer]
+        - paragraph [ref=e450]: The link above will allow you to register for job alerts
+    - contentinfo [ref=e452]:
+      - contentinfo [ref=e454]:
+        - generic [ref=e455]:
+          - navigation [ref=e456]:
+            - list [ref=e457]:
+              - listitem [ref=e458]:
+                - link " twitter" [ref=e459] [cursor=pointer]:
+                  - /url: https://twitter.com/morganstanley
+                  - text: 
+                  - generic: twitter
+              - listitem [ref=e460]:
+                - link " linkedin" [ref=e461] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/morgan-stanley
+                  - text: 
+                  - generic: linkedin
+              - listitem [ref=e462]:
+                - link " youtube" [ref=e463] [cursor=pointer]:
+                  - /url: https://www.youtube.com/user/mgstnly
+                  - text: 
+                  - generic: youtube
+          - navigation [ref=e464]:
+            - list [ref=e466]:
+              - listitem [ref=e467]:
+                - link "Disclosures" [ref=e468] [cursor=pointer]:
+                  - /url: http://morganstanley.com/disclosures/
+              - listitem [ref=e469]:
+                - link "Investor Relations" [ref=e470] [cursor=pointer]:
+                  - /url: http://morganstanley.com/about-us-ir/index.html
+              - listitem [ref=e471]:
+                - link "Corporate Governance" [ref=e472] [cursor=pointer]:
+                  - /url: http://morganstanley.com/about-us-governance/index.html
+              - listitem [ref=e473]:
+                - link "Newsroom" [ref=e474] [cursor=pointer]:
+                  - /url: http://morganstanley.com/about-us-newsroom/
+              - listitem [ref=e475]:
+                - link "Careers" [ref=e476] [cursor=pointer]:
+                  - /url: http://morganstanley.com/people/
+          - generic [ref=e477]:
+            - paragraph [ref=e478]: © 2026 Morgan Stanley. All rights reserved.
+            - navigation [ref=e479]:
+              - list [ref=e480]:
+                - listitem [ref=e481]:
+                  - link "Your Privacy Choices Your Privacy Choices" [ref=e482] [cursor=pointer]:
+                    - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/cookie_policy
+                    - text: Your Privacy Choices
+                    - img "Your Privacy Choices" [ref=e483]
+                - listitem [ref=e484]:
+                  - link "Terms of Use" [ref=e485] [cursor=pointer]:
+                    - /url: http://morganstanley.com/terms.html
+                - listitem [ref=e486]:
+                  - link "Contact Us" [ref=e487] [cursor=pointer]:
+                    - /url: http://morganstanley.com/contact-us.html
+                - listitem [ref=e488]:
+                  - link "Global Offices" [ref=e489] [cursor=pointer]:
+                    - /url: http://morganstanley.com/about-us/global-offices/
+                - listitem [ref=e490]:
+                  - link "Equal Employment Opportunity" [ref=e491] [cursor=pointer]:
+                    - /url: http://morganstanley.com/people-opportunities/eeo.html

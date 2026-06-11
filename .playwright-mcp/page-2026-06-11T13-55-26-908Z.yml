@@ -1,0 +1,369 @@
+- generic [active] [ref=e1]:
+  - img "Banner" [ref=e3]
+  - main [ref=e4]:
+    - generic [ref=e5]:
+      - img "Baringa Logo" [ref=e7]
+      - generic [ref=e8]:
+        - link "Back to jobs" [ref=e9] [cursor=pointer]:
+          - /url: https://job-boards.eu.greenhouse.io/baringa
+          - img [ref=e10]
+          - text: Back to jobs
+        - generic [ref=e13]:
+          - generic [ref=e14]:
+            - heading "Cyber Security Analyst - Governance, Risk and Culture (GRC)" [level=1] [ref=e15]
+            - generic [ref=e16]:
+              - img [ref=e17]
+              - generic [ref=e19]: London, United Kingdom; Remote, United Kingdom
+          - button "Apply" [ref=e20] [cursor=pointer]
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - heading "About Baringa" [level=3] [ref=e23]
+            - paragraph [ref=e24]: Baringa is a global consulting firm that partners with leaders to drive change and create value. With deep industry expertise, and enabled by advanced technology, the firm helps clients to deliver with greater confidence and certainty. With over 2,000 people across the UK, Europe, North America, Asia and Australia, the firm combines global insight with local understanding.
+            - paragraph [ref=e25]: The firm works across energy and resources, financial services, government and public sector, consumer products and retail, pharmaceuticals and life sciences, manufacturing, and technology, media and telecoms, with capabilities spanning strategy, transformation and operational excellence – all powered by advanced technology, data, AI and digital innovation.
+            - paragraph [ref=e26]: Clients value Baringa’s collaborative approach and the way its teams integrate seamlessly – all working with a shared understanding of what matters most. The firm is known for its kind, curious experts who listen closely and care deeply about client success as they help clients transform energy markets, modernise financial platforms, expand telecoms and digital networks through advanced data analytics, enable digital services in government, and unlock growth in consumer sectors.
+            - paragraph [ref=e27]:
+              - text: Certified as a
+              - emphasis [ref=e28]: Great Place to Work
+              - text: around the world, Baringa has been recognised by the
+              - emphasis [ref=e29]: Financial Times
+              - text: in 22 categories of its UK Leading Management Consultants rankings, and by
+              - emphasis [ref=e30]: Forbes
+              - text: for four consecutive years as one of the World’s Best Management Consulting Firms.
+          - generic [ref=e31]:
+            - heading "Cyber Security Analyst - Governance, Risk and Culture (GRC)" [level=2] [ref=e32]
+            - paragraph [ref=e33]:
+              - emphasis [ref=e34]:
+                - text: Baringa’s TeCy Group (
+                - strong [ref=e35]: Te
+                - text: chnology &
+                - strong [ref=e36]: Cy
+                - text: "ber) is a global function supporting the firm as it enters new markets. We’re on a mission to develop great technology products and deliver great services. We’ve installed a new operating system for ourselves and rebooted what was a corporate IT department to an in-house technology company - transforming the way we work and opening the way to serve Baringa’s clients directly. We’re working on sustainability, committed to Net Zero in our supply-chain and services. We’re keeping our firm safe: protecting our data and our reputation. We are embarking upon and will be the driving force behind a new 3-Year digital strategy for the firm."
+            - paragraph [ref=e37]:
+              - emphasis [ref=e38]: Yes, we’ve got a big job in the
+              - emphasis [ref=e39]: Baringa Technology & Cyber
+              - emphasis [ref=e40]: group.
+            - paragraph [ref=e41]:
+              - emphasis [ref=e42]: So much to build on, so much to progress. So much to deliver. So much to play for!
+            - paragraph [ref=e43]:
+              - emphasis [ref=e44]:
+                - text: Do you know what though?
+                - strong [ref=e45]: We’re going to do it.
+                - text: All of it and more. We have the support to drive change. We have a diverse group of 90 amazing technology & cyber professionals. We have the belief.
+                - strong [ref=e46]: We are going to do great things.
+            - paragraph [ref=e47]:
+              - emphasis [ref=e48]: Come and join us.
+            - heading "Overview" [level=2] [ref=e49]
+            - paragraph [ref=e50]:
+              - text: We are currently looking for a
+              - strong [ref=e51]: Cyber Security Analyst
+              - text: to join our Governance, Risk and Culture (GRC) capability within the wider Cyber Security Team, where you will play a key role in strengthening the firm’s security posture, ensuring compliance, and embedding a cyber-conscious culture across the organisation. The role contributes to the delivery of governance, risk management and assurance activities, including supplier due diligence, audit responses, and the development and maintenance of security policies, standards and controls.
+            - paragraph [ref=e52]: You will be a key member of a growing team in a dynamic, consulting-led environment, working closely with technical, IT and business stakeholders to identify and manage cyber risks and align security strategy with business priorities. Baringa will support your development across GRC domains, offering exposure to evolving regulatory requirements, cloud technologies and emerging areas such as AI, with a wide range of opportunities to shape our approach and make a meaningful impact.
+            - paragraph [ref=e53]:
+              - emphasis [ref=e54]
+            - heading "What will you be doing?" [level=3] [ref=e55]
+            - list [ref=e56]:
+              - listitem [ref=e57]: Develop a complete understanding of Baringa’s technology and information systems.
+              - listitem [ref=e58]: Lead in the response to RFPs/audits, including supplier security due diligence and third-party audit and assurance activities.
+              - listitem [ref=e59]: Identify and communicate current and emerging security threats and cyber risks.
+              - listitem [ref=e60]: Support a program of awareness-raising and training to deliver compliance and to foster a cyber conscious culture across the company.
+              - listitem [ref=e61]: Assist with the definition, implementation and maintenance of corporate security policies, standards and procedures.
+              - listitem [ref=e62]: Provide ‘hands on’ assistance, particularly in technical control implementation and incident response.
+              - listitem [ref=e63]: Coordinating the needs of in-house IT experts and remote employees, vendors and contractors.
+              - listitem [ref=e64]: Work as part of a team to communicate ideas, suggestions and solutions that achieve the firm’s long-term objectives, especially the GRC Strategy.
+              - listitem [ref=e65]: Align organisational security strategy and infrastructure with overall business and information technology strategy.
+              - listitem [ref=e66]: Manage company compliance with information security, policies, standards, contractual obligations and guidance through business managers and champions providing advice, support and guidance on risk based good practice.
+              - listitem [ref=e67]: Lead on and produce technical security MI in support of governance and vulnerability management engagements.
+              - listitem [ref=e68]: Support client engagement leads on client queries and requests - during the business development process and during ongoing client engagement - regarding Baringa’s information technology security policies and processes.
+            - heading "What are we looking for?" [level=3] [ref=e69]
+            - paragraph [ref=e70]:
+              - emphasis [ref=e71]: "We recruit individuals at all levels based on merit. Some of the key sills we are looking for:"
+            - list [ref=e72]:
+              - listitem [ref=e73]: Experience in full-time operational Cyber Security GRC, or Cyber Security role.
+              - listitem [ref=e74]: Experience of compliance requirements for cloud technologies stacks such as Microsoft and AWS .
+              - listitem [ref=e75]: Experience utilising emerging technologies, such as AI, to design and implement security solutions, monitoring and improving those solutions while working with a Cyber Security team.
+              - listitem [ref=e76]: Thorough understanding of relevant industry security standards and protocols including ISO27001, National Institute of Standards and Technology (NIST), NSCS CAF, SOC, NIS 2 Directive and NCSC Cloud Security Principles.
+              - listitem [ref=e77]: Background of consulting and engineering the design and development of security best practices, implementation of security measures, policies and processes to meet business goals, customer needs and regulatory requirements.
+              - listitem [ref=e78]: Ability to use logic and reasoning to identify the strengths and weaknesses of IT systems, while seeking out vulnerabilities in IT infrastructures.
+              - listitem [ref=e79]: Assist in risk assessment procedures, policy formation, role-based authorisation methodologies, authentication technologies and security attack pathologies.
+              - listitem [ref=e80]: Growth mentality with excellent problem-solving skills, willing to assist in all areas of Cyber and to learn new technologies & processes.
+              - listitem [ref=e81]: A self-motivated individual with a “can do” attitude, who can work on their own initiative as well as part of a team.
+              - listitem [ref=e82]: An excellent communicator who can help develop good Cyber practices with an ability to interact with all levels within the company.
+              - listitem [ref=e83]: Strong leadership, stakeholder management, and project/team-building skills, including the ability to lead teams and drive initiatives in multiple departments.
+            - heading "What a career at Baringa will give you" [level=2] [ref=e84]:
+              - generic [ref=e85]: What a career at Baringa will give you
+            - heading "Putting People First." [level=3] [ref=e86]:
+              - generic [ref=e87]: Putting
+              - generic [ref=e88]: People
+              - generic [ref=e89]: First.
+            - heading "Baringa is a People First company and wellbeing is at the forefront of our culture. We recognise the importance of work-life balance and flexible working and provide our staff amazing benefits. Some of these benefits include:" [level=3] [ref=e90]:
+              - generic [ref=e91]: "Baringa is a People First company and wellbeing is at the forefront of our culture. We recognise the importance of work-life balance and flexible working and provide our staff amazing benefits. Some of these benefits include:"
+            - list [ref=e92]:
+              - listitem [ref=e93]: "Generous Annual Leave Policy: We recognise everyone needs a well-deserved break. We provide our employees with 5 weeks of annual leave, fully available at the start of each year. In addition to this, we have introduced our 5-Year Recharge benefit which allows all employees an additional 2 weeks of paid leave after 5 years continuous service."
+            - list [ref=e94]:
+              - listitem [ref=e95]: "Flexible Working: We know that the ‘ideal’ work-life balance will vary from person to person and change at different stages of our working lives. To accommodate this, we have implemented a hybrid working policy and introduced more flexibility around taking unpaid leave."
+            - list [ref=e96]:
+              - listitem [ref=e97]: "Corporate Responsibility Days: Our world is important to us, so all our employees get 3 every year to help social and environmental causes and increase our impact on the communities that mean the most to us."
+            - list [ref=e98]:
+              - listitem [ref=e99]: "Wellbeing Fund: We want to encourage all employees to take charge and prioritise their own wellbeing. We’ve introduced our annual People Fund to support this by offering every individual a fund to support and manage their wellbeing through an activity of their choice."
+            - list [ref=e100]:
+              - listitem [ref=e101]: "Profit Share Scheme: All employees participate in the Baringa Group Profit Share Scheme so everyone has a stake in the company’s success."
+            - heading "Diversity and Inclusion" [level=3] [ref=e102]
+            - paragraph [ref=e103]: We are proud to be an Equal Opportunity Employer. We believe that creating an environment where everyone feels a sense of belonging is central to our culture and that diversity is paramount to driving creativity, innovation, and value for our clients and for our people.
+            - heading "An award-winning workplace" [level=3] [ref=e104]
+            - paragraph [ref=e105]:
+              - text: You can be a part of our ‘Great Place to Work’ – with our commitment to women and well-being in the workplace for all.
+              - link "Click here" [ref=e106] [cursor=pointer]:
+                - /url: https://www.baringa.com/en/impact/awards/
+              - text: to see some of our recent awards and how we’ve achieved this.
+            - heading "Using business as a force for good." [level=3] [ref=e107]:
+              - generic [ref=e108]: Using business as a force for good.
+            - paragraph [ref=e109]: We maintain high standards of environmental performance and transparency, which can be seen through our commitment to Net Zero with our SBTI-verified Scope 1, 2 and 3 emissions reduction targets and our support of the Better Business Act. We report our progress publicly and ensure that we are also externally assessed and scored through organisations like CDP and EcoVadis - helping us to continually identify where we can improve.
+            - paragraph [ref=e110]: We have a long legacy of supporting the communities in which we work, and offer a variety of ways to contribute, by putting people first and creating impact that lasts. Our Corporate Social Responsibility (CSR) agenda is about giving back to the communities in which we live and work by sharing our skills, talent and time. In essence, we aim to empower and encourage everyone in the firm to contribute to the things we care about, and support registered charities and organisations with a clear social or environmental purpose to increase the positive impact they can have.
+          - generic [ref=e111]:
+            - heading "Join us" [level=3] [ref=e112]
+            - paragraph [ref=e113]: All applications received will be reviewed by a member of our Talent Acquisition team. We never rely solely on automated screening or AI tools to make hiring decisions. Your application will be considered for employment without regard to race, ethnicity, religion, gender, gender identity or expression, sexual orientation, nationality, disability, age, faith or social background. We do not filter applications by university background and encourage those who have taken alternative educational and career paths to apply. We would like to actively encourage applications from those who identify with less represented and minority groups. We operate an inclusive recruitment process, ensuring reasonable adjustments where needed. Please contact a member of our Recruitment Team to discuss further.
+            - paragraph [ref=e114]
+            - heading "Baringa Privacy Notices" [level=3] [ref=e115]
+            - paragraph [ref=e116]:
+              - strong [ref=e118]: For UK & EU
+            - paragraph [ref=e119]:
+              - generic [ref=e120]:
+                - text: Your personal data will be retained by Baringa for up to two years, in accordance with our
+                - link "UK Recruitment Privacy Notice /" [ref=e121] [cursor=pointer]:
+                  - /url: https://www.baringa.com/globalassets/careers/dp-004-ukrpn---uk-recruitment-privacy-notice-pdf.pdf
+                - link "EU Recruitment Privacy Notice" [ref=e122] [cursor=pointer]:
+                  - /url: https://www.baringa.com/globalassets/careers/dp-005-eurpn---eu-recruitment-privacy-notice-pdf.pdf
+                - text: ", to evaluate your application and meet our legal and reporting obligations. In line with the General Data Protection Regulation (GDPR), you have the right to request access to, rectification, or erasure (subject to legal limitations) of your personal data. For more information, please contact us at"
+                - link "privacy@baringa.com" [ref=e123] [cursor=pointer]:
+                  - /url: mailto:privacy@baringa.com
+            - paragraph [ref=e124]:
+              - strong [ref=e126]: For the USA
+            - paragraph [ref=e127]:
+              - generic [ref=e128]:
+                - text: Your personal data may be retained by Baringa for up to two years, as outlined in our
+                - link "Recruitment Privacy Notice (AMER & APAC)" [ref=e129] [cursor=pointer]:
+                  - /url: https://www.baringa.com/globalassets/careers/dp-007-nerpn-amer--apac-recruitment-privacy-notice-word.pdf
+                - text: ", to support the recruitment process and internal reporting requirements. Where applicable, and in accordance with relevant federal and state laws, you may have the right to request access to or correction of your personal information. For further details, please contact"
+                - link "privacy@baringa.com" [ref=e130] [cursor=pointer]:
+                  - /url: mailto:privacy@baringa.com
+            - paragraph [ref=e131]:
+              - strong [ref=e133]: For Australia & Singapore
+            - paragraph [ref=e134]:
+              - generic [ref=e135]:
+                - text: Your personal data will be retained by Baringa for up to two years, in accordance with our
+                - link "Recruitment Privacy Notice (AMER & APAC)" [ref=e136] [cursor=pointer]:
+                  - /url: https://www.baringa.com/globalassets/careers/dp-007-nerpn-amer--apac-recruitment-privacy-notice-word.pdf
+                - text: ", to assess your application and meet applicable reporting and legal obligations. In line with the Australian Privacy Act and Singapore’s Personal Data Protection Act (PDPA), you may have rights to access, correct, or request limited deletion of your personal data. For more information, please contact us at"
+                - link "privacy@baringa.com" [ref=e137] [cursor=pointer]:
+                  - /url: mailto:privacy@baringa.com
+      - separator [ref=e138]
+      - generic [ref=e139]:
+        - generic [ref=e141]:
+          - heading "Apply for this job" [level=2] [ref=e143]
+          - generic [ref=e144]:
+            - paragraph [ref=e146]: "*"
+            - paragraph [ref=e147]: indicates a required field
+        - generic [ref=e148]:
+          - generic [ref=e149]:
+            - generic [ref=e152]:
+              - generic [ref=e153]: First Name*
+              - textbox "First Name" [ref=e154]
+            - generic [ref=e157]:
+              - generic [ref=e158]: Last Name*
+              - textbox "Last Name" [ref=e159]
+            - generic [ref=e162]:
+              - generic [ref=e163]: Preferred First Name*
+              - textbox "Preferred First Name" [ref=e164]
+            - generic [ref=e167]:
+              - generic [ref=e168]: Email*
+              - textbox "Email" [ref=e169]
+            - group "Phone" [ref=e171]:
+              - generic [ref=e172]: Phone
+              - generic [ref=e175]:
+                - generic [ref=e176]: Country*
+                - generic [ref=e177]:
+                  - log [ref=e179]
+                  - generic [ref=e181]:
+                    - combobox "Country" [ref=e184]
+                    - button "Toggle flyout" [ref=e186] [cursor=pointer]:
+                      - img [ref=e187]
+                  - textbox
+              - generic [ref=e191]:
+                - generic [ref=e192]: Phone*
+                - textbox "Phone" [ref=e193]
+            - group "Resume/CV*" [ref=e195]:
+              - generic [ref=e196]: Resume/CV*
+              - generic [ref=e198]:
+                - generic [ref=e200]:
+                  - button "Attach" [ref=e201] [cursor=pointer]
+                  - generic [ref=e202]: Attach
+                  - button "Attach" [ref=e203]
+                - button "Dropbox" [ref=e205] [cursor=pointer]
+                - button "Google Drive" [ref=e207] [cursor=pointer]
+                - generic [ref=e209]:
+                  - button "Enter manually" [ref=e210] [cursor=pointer]
+                  - generic [ref=e211]: Enter manually
+                - paragraph [ref=e212]: "Accepted file types: pdf, doc, docx, txt, rtf"
+            - group "Cover Letter" [ref=e214]:
+              - generic [ref=e215]: Cover Letter
+              - generic [ref=e217]:
+                - generic [ref=e219]:
+                  - button "Attach" [ref=e220] [cursor=pointer]
+                  - generic [ref=e221]: Attach
+                  - button "Attach" [ref=e222]
+                - button "Dropbox" [ref=e224] [cursor=pointer]
+                - button "Google Drive" [ref=e226] [cursor=pointer]
+                - generic [ref=e228]:
+                  - button "Enter manually" [ref=e229] [cursor=pointer]
+                  - generic [ref=e230]: Enter manually
+                - paragraph [ref=e231]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e232]:
+            - separator [ref=e233]
+            - generic [ref=e236]:
+              - generic [ref=e237]: How did you hear about us?
+              - generic [ref=e238]:
+                - log [ref=e240]
+                - generic [ref=e242]:
+                  - generic [ref=e243]:
+                    - generic [ref=e244]: Select...
+                    - combobox "How did you hear about us?" [ref=e246]
+                  - button "Toggle flyout" [ref=e248] [cursor=pointer]:
+                    - img [ref=e249]
+            - generic [ref=e253]:
+              - generic [ref=e254]: What is your desired salary?
+              - textbox "What is your desired salary?" [ref=e255]
+            - generic [ref=e258]:
+              - generic [ref=e259]: What best describes your right to work status?*
+              - generic [ref=e260]:
+                - log [ref=e262]
+                - generic [ref=e264]:
+                  - generic [ref=e265]:
+                    - generic [ref=e266]: Select...
+                    - combobox "What best describes your right to work status?" [ref=e268]
+                  - button "Toggle flyout" [ref=e270] [cursor=pointer]:
+                    - img [ref=e271]
+                - textbox
+            - generic [ref=e273]:
+              - generic [ref=e275]:
+                - generic [ref=e276]: Are you comfortable with traveling to client site/local office?
+                - generic [ref=e277]:
+                  - log [ref=e279]
+                  - generic [ref=e281]:
+                    - generic [ref=e282]:
+                      - generic [ref=e283]: Select...
+                      - combobox "Are you comfortable with traveling to client site/local office?" [ref=e285]
+                    - button "Toggle flyout" [ref=e287] [cursor=pointer]:
+                      - img [ref=e288]
+              - paragraph [ref=e292]: (This could be regional or international.)
+            - generic [ref=e295]:
+              - generic [ref=e296]: Notice period
+              - textbox "Notice period" [ref=e297]
+            - generic [ref=e298]:
+              - generic [ref=e300]:
+                - generic [ref=e301]: As part of our recruitment process, we ask all candidates to disclose any unspent convictions. Do you have any unspent convictions?*
+                - generic [ref=e302]:
+                  - log [ref=e304]
+                  - generic [ref=e306]:
+                    - generic [ref=e307]:
+                      - generic [ref=e308]: Select...
+                      - combobox "As part of our recruitment process, we ask all candidates to disclose any unspent convictions. Do you have any unspent convictions?" [ref=e310]
+                    - button "Toggle flyout" [ref=e312] [cursor=pointer]:
+                      - img [ref=e313]
+                  - textbox
+              - paragraph [ref=e317]: Please note that this information will be kept confidential
+            - generic [ref=e320]:
+              - generic [ref=e321]: Have you ever been employed at Baringa before?*
+              - generic [ref=e322]:
+                - log [ref=e324]
+                - generic [ref=e326]:
+                  - generic [ref=e327]:
+                    - generic [ref=e328]: Select...
+                    - combobox "Have you ever been employed at Baringa before?" [ref=e330]
+                  - button "Toggle flyout" [ref=e332] [cursor=pointer]:
+                    - img [ref=e333]
+                - textbox
+            - generic [ref=e337]:
+              - generic [ref=e338]: Do you require any reasonable adjustments during your recruitment process?
+              - textbox "Do you require any reasonable adjustments during your recruitment process?" [ref=e339]
+          - separator [ref=e340]
+          - generic [ref=e341]:
+            - heading "UK Demographic Set" [level=3] [ref=e342]
+            - paragraph [ref=e345]: Baringa is an equal opportunities employer and operates a policy that positively welcomes applications from suitably qualified and eligible candidates irrespective of background, sex, race, disability, age, sexual orientation, transgender status, religion or belief, marital status, pregnancy and maternity or any other category protected by applicable law. Baringa collects this information anonymously for monitoring purposes only, to assess the effectiveness of our procedures and identify where changes need to be made. You are not obligated to answer all or any of the questions, however in providing this information you will help us to ensure our recruitment is fair and objective for all.
+            - generic [ref=e347]:
+              - generic [ref=e348]: Which Gender do you identify with?
+              - generic [ref=e349]:
+                - log [ref=e351]
+                - generic [ref=e353]:
+                  - generic [ref=e354]:
+                    - generic [ref=e355]: Select...
+                    - combobox "Which Gender do you identify with?" [ref=e357]
+                  - button "Toggle flyout" [ref=e359] [cursor=pointer]:
+                    - img [ref=e360]
+            - generic [ref=e363]:
+              - generic [ref=e364]: What is your sexual orientation?
+              - generic [ref=e365]:
+                - log [ref=e367]
+                - generic [ref=e369]:
+                  - generic [ref=e370]:
+                    - generic [ref=e371]: Select...
+                    - combobox "What is your sexual orientation?" [ref=e373]
+                  - button "Toggle flyout" [ref=e375] [cursor=pointer]:
+                    - img [ref=e376]
+            - generic [ref=e379]:
+              - generic [ref=e380]: Do you consider yourself to have a disability?
+              - generic [ref=e381]:
+                - log [ref=e383]
+                - generic [ref=e385]:
+                  - generic [ref=e386]:
+                    - generic [ref=e387]: Select...
+                    - combobox "Do you consider yourself to have a disability?" [ref=e389]
+                  - button "Toggle flyout" [ref=e391] [cursor=pointer]:
+                    - img [ref=e392]
+            - generic [ref=e395]:
+              - generic [ref=e396]: Do you consider yourself to have a Neurodiversity?
+              - generic [ref=e397]:
+                - log [ref=e399]
+                - generic [ref=e401]:
+                  - generic [ref=e402]:
+                    - generic [ref=e403]: Select...
+                    - combobox "Do you consider yourself to have a Neurodiversity?" [ref=e405]
+                  - button "Toggle flyout" [ref=e407] [cursor=pointer]:
+                    - img [ref=e408]
+            - generic [ref=e411]:
+              - generic [ref=e412]: Which of the following best describes your ethnicity?
+              - generic [ref=e413]:
+                - log [ref=e415]
+                - generic [ref=e417]:
+                  - generic [ref=e418]:
+                    - generic [ref=e419]: Select...
+                    - combobox "Which of the following best describes your ethnicity?" [ref=e421]
+                  - button "Toggle flyout" [ref=e423] [cursor=pointer]:
+                    - img [ref=e424]
+            - generic [ref=e427]:
+              - generic [ref=e428]: What is your religion?
+              - generic [ref=e429]:
+                - log [ref=e431]
+                - generic [ref=e433]:
+                  - generic [ref=e434]:
+                    - generic [ref=e435]: Select...
+                    - combobox "What is your religion?" [ref=e437]
+                  - button "Toggle flyout" [ref=e439] [cursor=pointer]:
+                    - img [ref=e440]
+            - generic [ref=e443]:
+              - generic [ref=e444]: Did you ever receive free school meals in the UK?
+              - generic [ref=e445]:
+                - log [ref=e447]
+                - generic [ref=e449]:
+                  - generic [ref=e450]:
+                    - generic [ref=e451]: Select...
+                    - combobox "Did you ever receive free school meals in the UK?" [ref=e453]
+                  - button "Toggle flyout" [ref=e455] [cursor=pointer]:
+                    - img [ref=e456]
+          - separator [ref=e458]
+          - button "Submit application" [ref=e460] [cursor=pointer]
+  - contentinfo [ref=e461]:
+    - generic [ref=e462]:
+      - paragraph [ref=e463]: Powered by
+      - link "Greenhouse logo" [ref=e464] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e465]

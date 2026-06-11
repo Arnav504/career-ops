@@ -1,0 +1,120 @@
+- generic [active] [ref=e1]:
+  - img "Banner" [ref=e3]
+  - generic [ref=e6]:
+    - img [ref=e8]
+    - paragraph [ref=e10]: The job you are looking for is no longer open.
+  - main [ref=e11]:
+    - generic [ref=e12]:
+      - img "Lithic Logo" [ref=e14]
+      - heading "Current openings at Lithic" [level=1] [ref=e15]
+      - paragraph [ref=e20]: Lithic creates card issuing and payment infrastructure for technology companies that just works. We help some of the world’s fastest-growing digital banks, fintech companies, and software companies process billions in transactions annually.
+      - generic [ref=e21]:
+        - img [ref=e22]
+        - generic [ref=e24]:
+          - paragraph [ref=e25]: Create a Job Alert
+          - paragraph [ref=e26]: Level-up your career by having opportunities at Lithic sent directly to your inbox.
+          - link "Create alert" [ref=e27] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=lithic&source=job_alert_board
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - generic [ref=e31]:
+            - generic [ref=e32]: Search
+            - textbox "Search" [ref=e33]
+          - generic [ref=e35]:
+            - generic [ref=e36]: Department
+            - generic [ref=e37]:
+              - log [ref=e39]
+              - generic [ref=e41]:
+                - generic [ref=e42]:
+                  - generic [ref=e43]: Select...
+                  - combobox "Department" [ref=e45]
+                - button "Toggle flyout" [ref=e47] [cursor=pointer]:
+                  - img [ref=e48]
+        - generic [ref=e50]:
+          - heading "9 jobs" [level=2] [ref=e51]
+          - generic [ref=e52]:
+            - generic [ref=e53]:
+              - heading "Engineering" [level=3] [ref=e54]
+              - table [ref=e56]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e57]:
+                      - paragraph [ref=e58]: Job
+                - rowgroup [ref=e59]:
+                  - row "Engineering Manager, Processing Remote" [ref=e60]:
+                    - cell "Engineering Manager, Processing Remote" [ref=e61]:
+                      - link "Engineering Manager, Processing Remote" [ref=e62] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/lithic/jobs/5977061004
+                        - paragraph [ref=e63]: Engineering Manager, Processing
+                        - paragraph [ref=e64]: Remote
+                  - row "Engineering Manager, Processing Ontario, Canada" [ref=e65]:
+                    - cell "Engineering Manager, Processing Ontario, Canada" [ref=e66]:
+                      - link "Engineering Manager, Processing Ontario, Canada" [ref=e67] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/lithic/jobs/5990144004
+                        - paragraph [ref=e68]: Engineering Manager, Processing
+                        - paragraph [ref=e69]: Ontario, Canada
+                  - row "Senior Software Engineer, Data Platform Remote" [ref=e70]:
+                    - cell "Senior Software Engineer, Data Platform Remote" [ref=e71]:
+                      - link "Senior Software Engineer, Data Platform Remote" [ref=e72] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/lithic/jobs/5833301004
+                        - paragraph [ref=e73]: Senior Software Engineer, Data Platform
+                        - paragraph [ref=e74]: Remote
+                  - row "Senior Software Engineer, Data Platform Remote" [ref=e75]:
+                    - cell "Senior Software Engineer, Data Platform Remote" [ref=e76]:
+                      - link "Senior Software Engineer, Data Platform Remote" [ref=e77] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/lithic/jobs/5977140004
+                        - paragraph [ref=e78]: Senior Software Engineer, Data Platform
+                        - paragraph [ref=e79]: Remote
+                  - row "Software Engineer, Treasury Remote" [ref=e80]:
+                    - cell "Software Engineer, Treasury Remote" [ref=e81]:
+                      - link "Software Engineer, Treasury Remote" [ref=e82] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/lithic/jobs/5737189004
+                        - paragraph [ref=e83]: Software Engineer, Treasury
+                        - paragraph [ref=e84]: Remote
+                  - row "Software Engineer, Treasury Ontario, Canada" [ref=e85]:
+                    - cell "Software Engineer, Treasury Ontario, Canada" [ref=e86]:
+                      - link "Software Engineer, Treasury Ontario, Canada" [ref=e87] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/lithic/jobs/5848267004
+                        - paragraph [ref=e88]: Software Engineer, Treasury
+                        - paragraph [ref=e89]: Ontario, Canada
+            - generic [ref=e90]:
+              - heading "Product" [level=3] [ref=e91]
+              - table [ref=e93]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e94]:
+                      - paragraph [ref=e95]: Job
+                - rowgroup [ref=e96]:
+                  - row "Product Delivery Specialist New York, New York, United States" [ref=e97]:
+                    - cell "Product Delivery Specialist New York, New York, United States" [ref=e98]:
+                      - link "Product Delivery Specialist New York, New York, United States" [ref=e99] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/lithic/jobs/5817152004
+                        - paragraph [ref=e100]: Product Delivery Specialist
+                        - paragraph [ref=e101]: New York, New York, United States
+                  - row "Senior Product Manager - Core Issuing Infrastructure New York, New York, United States" [ref=e102]:
+                    - cell "Senior Product Manager - Core Issuing Infrastructure New York, New York, United States" [ref=e103]:
+                      - link "Senior Product Manager - Core Issuing Infrastructure New York, New York, United States" [ref=e104] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/lithic/jobs/5982843004
+                        - paragraph [ref=e105]: Senior Product Manager - Core Issuing Infrastructure
+                        - paragraph [ref=e106]: New York, New York, United States
+            - generic [ref=e107]:
+              - paragraph [ref=e109]: Product
+              - heading "Technical Services" [level=3] [ref=e110]
+              - table [ref=e112]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e113]:
+                      - paragraph [ref=e114]: Job
+                - rowgroup [ref=e115]:
+                  - row "Technical Support Lead New York, New York, United States" [ref=e116]:
+                    - cell "Technical Support Lead New York, New York, United States" [ref=e117]:
+                      - link "Technical Support Lead New York, New York, United States" [ref=e118] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/lithic/jobs/6007106004
+                        - paragraph [ref=e119]: Technical Support Lead
+                        - paragraph [ref=e120]: New York, New York, United States
+  - contentinfo [ref=e121]:
+    - generic [ref=e122]:
+      - paragraph [ref=e123]: Powered by
+      - link "Greenhouse logo" [ref=e124] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e125]

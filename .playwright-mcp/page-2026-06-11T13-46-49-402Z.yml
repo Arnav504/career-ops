@@ -1,0 +1,504 @@
+- generic [ref=e1]:
+  - dialog "Cookie banner" [active] [ref=e2]:
+    - generic [ref=e3]:
+      - button "Dismiss cookie banner" [ref=e5] [cursor=pointer]:
+        - img [ref=e6]
+      - generic [ref=e9]:
+        - paragraph [ref=e10]:
+          - text: This website stores cookies on your browser. We use cookies for several purposes, such as to collect information about your interactions with the site, enable us to remember preferences that improve and customize the site experience, and to facilitate online advertising. For more information about how and why we use cookies and similar tracking technologies, please visit our
+          - link "Privacy Policy" [ref=e11] [cursor=pointer]:
+            - /url: https://www.dnsfilter.com/privacy-policy#cookies
+          - text: .
+        - paragraph [ref=e12]: Choose 'Reject All' to use only strictly necessary cookies or 'Accept All' to use cookies for all purposes including analytics, advertisement, and functional purposes. Select 'Cookie Settings' for more info and more granular controls.
+        - paragraph [ref=e13]:
+          - strong [ref=e14]: "CALIFORNIA RESIDENTS:"
+          - text: If you would like to exercise your right to opt-out of the “sale” or “sharing” of your personal information through the cookies operating on our website, you may click “Reject All” below or click “Your Privacy Choices” to adjust your settings.
+      - generic [ref=e16]:
+        - button "Your Privacy Choices" [ref=e17] [cursor=pointer]
+        - generic [ref=e18]:
+          - button "Accept All" [ref=e19] [cursor=pointer]
+          - button "Reject All" [ref=e20] [cursor=pointer]
+  - generic [ref=e21]:
+    - banner [ref=e24]:
+      - generic [ref=e26]:
+        - link "DNSFilter" [ref=e30] [cursor=pointer]:
+          - /url: /
+          - img "DNSFilter" [ref=e31]
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - navigation "Navigation Menu" [ref=e35]:
+              - menu [ref=e36]:
+                - menuitem "Help Center" [ref=e37] [cursor=pointer]
+                - menuitem "Login" [ref=e38] [cursor=pointer]
+                - menuitem "Contact us" [ref=e39] [cursor=pointer]
+                - menuitem "1 (877) 331-2412" [ref=e40] [cursor=pointer]
+            - generic [ref=e41]:
+              - button "Search" [ref=e42] [cursor=pointer]:
+                - img "Search" [ref=e43]
+              - generic:
+                - list
+          - generic [ref=e45]:
+            - navigation "Navigation Menu" [ref=e47]:
+              - menu [ref=e48]:
+                - menuitem "Products"
+                - generic [ref=e49] [cursor=pointer]: 
+                - menuitem "Pricing" [ref=e50] [cursor=pointer]
+                - menuitem "Resources"
+                - generic [ref=e51] [cursor=pointer]: 
+                - menuitem "Why DNSFilter"
+                - generic [ref=e52] [cursor=pointer]: 
+                - menuitem "Partners"
+                - generic [ref=e53] [cursor=pointer]: 
+            - generic [ref=e57]:
+              - link "FREE TRIAL" [ref=e58] [cursor=pointer]:
+                - /url: https://explore.dnsfilter.com/free-trial
+              - link "BOOK DEMO" [ref=e59] [cursor=pointer]:
+                - /url: https://www.dnsfilter.com/book-a-live-demo
+      - text:    
+    - main [ref=e60]:
+      - generic [ref=e64]:
+        - generic [ref=e67]:
+          - generic [ref=e75]:
+            - heading "Careers at DNSFilter" [level=1] [ref=e76]:
+              - strong [ref=e77]: Careers at DNSFilter
+            - heading "Secure what you love, love what you do" [level=2] [ref=e78]
+            - paragraph [ref=e79]:
+              - text: DNSFilter's mission is to protect our customers and partners with products they love to use.
+              - text: We can't achieve our mission without an incredible team!
+          - link "See Open Positions" [ref=e87] [cursor=pointer]:
+            - /url: https://www.dnsfilter.com/careers#open-positions
+        - generic [ref=e90]:
+          - heading "Our Core Values" [level=2] [ref=e99]
+          - generic [ref=e109]:
+            - generic [ref=e111]:
+              - img [ref=e115]
+              - generic [ref=e118]:
+                - heading [level=4]
+                - heading "We Embrace Adversity" [level=3] [ref=e119]
+                - generic [ref=e120]: Adversity challenges us, shapes us, and empowers us to become stronger. It makes us more resilient and it is a catalyst for growth.
+              - generic [ref=e121]: We Embrace Adversity
+            - generic [ref=e123]:
+              - img [ref=e127]
+              - generic [ref=e130]:
+                - heading [level=4]
+                - heading "We Are Of Service" [level=3] [ref=e131]
+                - generic [ref=e132]: When we say we're going to do something, we deliver. Our ultimate goal is to help our customers and our teammates be successful. Uncompromising integrity is our standard.
+              - generic [ref=e133]: We Are Of Service
+            - generic [ref=e135]:
+              - img [ref=e139]
+              - generic [ref=e142]:
+                - heading [level=4]
+                - heading "We Strive To Be The Best" [level=3] [ref=e143]
+                - generic [ref=e144]: We have a shared sense of purpose and we're here to change the industry.
+              - generic [ref=e145]: We Strive To Be The Best
+            - generic [ref=e147]:
+              - img [ref=e151]
+              - generic [ref=e154]:
+                - heading [level=4]
+                - heading "We Thrive Anywhere" [level=3] [ref=e155]
+                - generic [ref=e156]: We thrive in any work environment, either remotely, hybrid, or in office. Cultivating camaraderie doesn't happen by accident—we make it a priority.
+              - generic [ref=e157]: We Thrive Anywhere
+            - generic [ref=e159]:
+              - img [ref=e163]
+              - generic [ref=e166]:
+                - heading [level=4]
+                - heading "We Demonstrate Respect" [level=3] [ref=e167]
+                - generic [ref=e168]: Our company thrives off of diverse perspectives and a global team with different backgrounds and experiences - this is one of our greatest strengths.
+              - generic [ref=e169]: We Demonstrate Respect
+          - link "SEE OUR TEAM" [ref=e177] [cursor=pointer]:
+            - /url: https://www.dnsfilter.com/team
+        - generic [ref=e179]:
+          - img "Global Team" [ref=e187]
+          - generic [ref=e191]:
+            - generic [ref=e197]:
+              - heading "Work with a Top-Notch Global Team" [level=2] [ref=e198]
+              - paragraph [ref=e199]:
+                - text: We're a hybrid and global company.
+                - text: We hire the best. That means you’ll work with data scientists in Malta and Turkey, engineers in Brazil, and customer success managers in Australia. What do we all have in common? A desire to build great products, provide fantastic support, and protect our clients’ business from web-based threats.
+            - link "SEE OPEN POSITIONS" [ref=e204] [cursor=pointer]:
+              - /url: https://www.dnsfilter.com/careers#open-positions
+        - generic [ref=e207]:
+          - heading "DNSFilter Benefits" [level=2] [ref=e213]
+          - generic [ref=e221]:
+            - generic [ref=e223]:
+              - img "623ca46bc6062e7045d5a58d_icon-pto" [ref=e227]
+              - generic [ref=e228]:
+                - heading [level=4]
+                - heading "Unlimited PTO" [level=3] [ref=e229]
+                - paragraph [ref=e231]: Take the time you need to recharge.
+              - generic [ref=e232]: Unlimited PTO
+            - generic [ref=e234]:
+              - img "623ca46c49c9f92406cb2b7f_icon-hospital" [ref=e238]
+              - generic [ref=e239]:
+                - heading [level=4]
+                - heading "Full Medical & Dental for U.S. Employees" [level=3] [ref=e240]
+                - generic [ref=e241]: We offer great benefits to attract and retain the best talent.
+              - generic [ref=e242]: Full Medical & Dental for U.S. Employees
+            - generic [ref=e244]:
+              - img "623ca46b273965cf781979d1_icon-money" [ref=e248]
+              - generic [ref=e249]:
+                - heading [level=4]
+                - heading "Fun Bonuses" [level=3] [ref=e250]
+                - paragraph [ref=e252]: From $800 in home office buildout allotment to weekly and monthly internal contests, our leadership team is always looking to reward outstanding performance.
+              - generic [ref=e253]: Fun Bonuses
+            - generic [ref=e255]:
+              - img "623b76d136bd258307dda445_icon-computer" [ref=e259]
+              - generic [ref=e260]:
+                - heading [level=4]
+                - heading "Best in Class Tools" [level=3] [ref=e261]
+                - paragraph [ref=e263]: We use enterprise technology across our entire business. You will have the robust tools you need to do your best work.
+              - generic [ref=e264]: Best in Class Tools
+            - generic [ref=e266]:
+              - img "DNSFilter Benefits - Company Retreats" [ref=e270]
+              - generic [ref=e271]:
+                - heading [level=4]
+                - heading "Company Retreats" [level=3] [ref=e272]
+                - generic [ref=e273]: From sandy shores of Cabo and Cancun, to the vibrant vibes of Cartagena, Colombia—we've covered it all! Where to next? Perhaps our next virtual team Happy Hour will be the launchpad for our next adventure.
+              - generic [ref=e274]: Company Retreats
+          - link "SEE OPEN POSITIONS" [ref=e282] [cursor=pointer]:
+            - /url: https://www.dnsfilter.com/careers#open-positions
+          - generic [ref=e290]:
+            - heading "Using AI in Interviews at DNSFilter" [level=3] [ref=e291]:
+              - strong [ref=e292]: Using AI in Interviews at DNSFilter
+            - paragraph [ref=e293]: "At DNSFilter, we see AI not as a replacement for human ingenuity or even just a simple tool, but as a collaborative teammate. Our interview process is a direct reflection of how we work: partnering with AI to innovate and solve complex challenges. We encourage you to leverage AI to prepare for your interviews, which demonstrates the resourcefulness you'll bring to the team. However, we want to hire you, not your AI assistant. What we value most is your critical thinking, expert judgment, and how you leverage AI. Use AI to augment your skills, but be prepared to explain the 'why' behind your work. Our commitment is to a hiring experience that is fair, modern, and focused on your unique abilities!"
+        - separator [ref=e301]
+        - separator [ref=e321]
+        - generic [ref=e324]:
+          - generic [ref=e329]:
+            - heading "Connect with Us" [level=2] [ref=e330]
+            - paragraph [ref=e331]: Read reviews by our employees, find job postings, and find out what the rest of the DNSFilter team has been up to. Check us out on these sites—we'd love to connect.
+          - generic [ref=e339]:
+            - link "LinkedIn" [ref=e340] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/dnsfilter
+              - img [ref=e344]
+              - generic [ref=e347]: LinkedIn
+            - link "Angel List" [ref=e348] [cursor=pointer]:
+              - /url: https://wellfound.com/company/dnsfilter
+              - img [ref=e352]
+              - generic [ref=e355]: Angel List
+            - link "Indeed" [ref=e356] [cursor=pointer]:
+              - /url: https://www.indeed.com/cmp/Dnsfilter
+              - img [ref=e360]
+              - generic [ref=e363]: Indeed
+            - link "GlassDoor" [ref=e364] [cursor=pointer]:
+              - /url: https://www.glassdoor.com/Reviews/DNSFilter-Reviews-E2146068.htm
+              - img [ref=e368]
+              - generic [ref=e371]: GlassDoor
+        - generic [ref=e374]:
+          - generic [ref=e379]:
+            - heading "People First." [level=2] [ref=e380]: People First.
+            - heading "What our employees love about working at DNSFilter" [level=3] [ref=e381]
+          - region [ref=e388]:
+            - generic:
+              - button "Go to last slide" [ref=e389] [cursor=pointer]:
+                - img [ref=e391]
+              - button "Next slide" [ref=e393] [cursor=pointer]:
+                - img [ref=e395]
+            - generic [ref=e397]:
+              - tabpanel [ref=e398]:
+                - generic [ref=e400]:
+                  - generic [ref=e401]:
+                    - img [ref=e403]
+                    - img [ref=e406]
+                    - img [ref=e409]
+                    - img [ref=e412]
+                    - generic [ref=e414]:
+                      - img [ref=e415]
+                      - img [ref=e417]
+                  - generic [ref=e419]: ’’I really like the culture and startup vibe, but at the same time it's a realistic and goal oriented company with a specific vision."
+                  - generic [ref=e420]:
+                    - img [ref=e423]
+                    - generic [ref=e425]: Savannah - Controller
+              - tabpanel [ref=e426]:
+                - generic [ref=e428]:
+                  - generic [ref=e429]:
+                    - img [ref=e431]
+                    - img [ref=e434]
+                    - img [ref=e437]
+                    - img [ref=e440]
+                    - img [ref=e443]
+                  - generic [ref=e445]: "\"I've grown so much as a professional in my time at DNSFilter. It's been exciting to see how much we've accomplished as an organization in just a few years. I get to work with the best people who are all focused on doing their best work and hitting their goals.\""
+                  - generic [ref=e446]:
+                    - img [ref=e449]
+                    - generic [ref=e451]: Serena - Director of Content Marketing
+              - tabpanel [ref=e452]:
+                - generic [ref=e454]:
+                  - generic [ref=e455]:
+                    - img [ref=e457]
+                    - img [ref=e460]
+                    - img [ref=e463]
+                    - img [ref=e466]
+                    - generic [ref=e468]:
+                      - img [ref=e469]
+                      - img [ref=e471]
+                  - generic [ref=e473]: ’’I love the hands-off approach. I was hired to do a job and am given the freedom to get it done. There are no micromanagers. Everyone is independent and wants to be the best at their craft.’’
+                  - generic [ref=e474]:
+                    - img [ref=e477]
+                    - generic [ref=e479]: Aliese - Chief of Staff
+              - tabpanel [ref=e480]:
+                - generic [ref=e482]:
+                  - generic [ref=e483]:
+                    - img [ref=e485]
+                    - img [ref=e488]
+                    - img [ref=e491]
+                    - img [ref=e494]
+                    - generic [ref=e496]:
+                      - img [ref=e497]
+                      - img [ref=e499]
+                  - generic [ref=e501]: ’’I really like the culture and startup vibe, but at the same time it's a realistic and goal oriented company with a specific vision."
+                  - generic [ref=e502]:
+                    - img [ref=e505]
+                    - generic [ref=e507]: Savannah - Controller
+              - tabpanel "1 of 3" [ref=e508]:
+                - generic [ref=e510]:
+                  - generic [ref=e511]:
+                    - img [ref=e513]
+                    - img [ref=e516]
+                    - img [ref=e519]
+                    - img [ref=e522]
+                    - img [ref=e525]
+                  - generic [ref=e527]: "\"I've grown so much as a professional in my time at DNSFilter. It's been exciting to see how much we've accomplished as an organization in just a few years. I get to work with the best people who are all focused on doing their best work and hitting their goals.\""
+                  - generic [ref=e528]:
+                    - img "Serena Raymond - Director of Content Marketing" [ref=e531]
+                    - generic [ref=e533]: Serena - Director of Content Marketing
+              - tabpanel "2 of 3" [ref=e534]:
+                - generic [ref=e536]:
+                  - generic [ref=e537]:
+                    - img [ref=e539]
+                    - img [ref=e542]
+                    - img [ref=e545]
+                    - img [ref=e548]
+                    - generic [ref=e550]:
+                      - img [ref=e551]
+                      - img [ref=e553]
+                  - generic [ref=e555]: ’’I love the hands-off approach. I was hired to do a job and am given the freedom to get it done. There are no micromanagers. Everyone is independent and wants to be the best at their craft.’’
+                  - generic [ref=e556]:
+                    - img "Aliese - Chief of Staff" [ref=e559]
+                    - generic [ref=e561]: Aliese - Chief of Staff
+              - tabpanel [ref=e562]:
+                - generic [ref=e564]:
+                  - generic [ref=e565]:
+                    - img [ref=e567]
+                    - img [ref=e570]
+                    - img [ref=e573]
+                    - img [ref=e576]
+                    - generic [ref=e578]:
+                      - img [ref=e579]
+                      - img [ref=e581]
+                  - generic [ref=e583]: ’’I really like the culture and startup vibe, but at the same time it's a realistic and goal oriented company with a specific vision."
+                  - generic [ref=e584]:
+                    - img [ref=e587]
+                    - generic [ref=e589]: Savannah - Controller
+              - tabpanel [ref=e590]:
+                - generic [ref=e592]:
+                  - generic [ref=e593]:
+                    - img [ref=e595]
+                    - img [ref=e598]
+                    - img [ref=e601]
+                    - img [ref=e604]
+                    - img [ref=e607]
+                  - generic [ref=e609]: "\"I've grown so much as a professional in my time at DNSFilter. It's been exciting to see how much we've accomplished as an organization in just a few years. I get to work with the best people who are all focused on doing their best work and hitting their goals.\""
+                  - generic [ref=e610]:
+                    - img [ref=e613]
+                    - generic [ref=e615]: Serena - Director of Content Marketing
+              - tabpanel [ref=e616]:
+                - generic [ref=e618]:
+                  - generic [ref=e619]:
+                    - img [ref=e621]
+                    - img [ref=e624]
+                    - img [ref=e627]
+                    - img [ref=e630]
+                    - generic [ref=e632]:
+                      - img [ref=e633]
+                      - img [ref=e635]
+                  - generic [ref=e637]: ’’I love the hands-off approach. I was hired to do a job and am given the freedom to get it done. There are no micromanagers. Everyone is independent and wants to be the best at their craft.’’
+                  - generic [ref=e638]:
+                    - img [ref=e641]
+                    - generic [ref=e643]: Aliese - Chief of Staff
+              - tabpanel [ref=e644]:
+                - generic [ref=e646]:
+                  - generic [ref=e647]:
+                    - img [ref=e649]
+                    - img [ref=e652]
+                    - img [ref=e655]
+                    - img [ref=e658]
+                    - generic [ref=e660]:
+                      - img [ref=e661]
+                      - img [ref=e663]
+                  - generic [ref=e665]: ’’I really like the culture and startup vibe, but at the same time it's a realistic and goal oriented company with a specific vision."
+                  - generic [ref=e666]:
+                    - img [ref=e669]
+                    - generic [ref=e671]: Savannah - Controller
+              - tabpanel [ref=e672]:
+                - generic [ref=e674]:
+                  - generic [ref=e675]:
+                    - img [ref=e677]
+                    - img [ref=e680]
+                    - img [ref=e683]
+                    - img [ref=e686]
+                    - img [ref=e689]
+                  - generic [ref=e691]: "\"I've grown so much as a professional in my time at DNSFilter. It's been exciting to see how much we've accomplished as an organization in just a few years. I get to work with the best people who are all focused on doing their best work and hitting their goals.\""
+                  - generic [ref=e692]:
+                    - img [ref=e695]
+                    - generic [ref=e697]: Serena - Director of Content Marketing
+            - tablist "Select a slide to show":
+              - tab "Go to page 1" [selected] [ref=e698] [cursor=pointer]
+              - tab "Go to page 2" [ref=e699] [cursor=pointer]
+    - generic [ref=e700]:
+      - heading "What's New" [level=5] [ref=e715]
+      - contentinfo [ref=e716]:
+        - generic [ref=e721]:
+          - link "The AI Tools Your DNS Can't See Blog The AI Tools Your DNS Can't See" [ref=e723] [cursor=pointer]:
+            - /url: https://www.dnsfilter.com/blog/the-ai-tools-your-dns-cant-see
+            - generic [ref=e724]:
+              - generic [ref=e725]: The AI Tools Your DNS Can't See
+              - generic [ref=e726]:
+                - img [ref=e731]
+                - generic [ref=e735]:
+                  - generic [ref=e737]: Blog
+                  - heading "The AI Tools Your DNS Can't See" [level=3] [ref=e738]
+          - link "Kate Trojanowski, Virginia McKeon, Wasam Youssef of DNSFilter Spotlighted on the 2026 Women of the Channel List Newsroom Kate Trojanowski, Virginia McKeon, Wasam Youssef of DNSFilter Spotlighted on the 2026 Women of the Channel List" [ref=e740] [cursor=pointer]:
+            - /url: https://www.dnsfilter.com/newsroom/kate-trojanowski-virginia-mckeon-wasam-youssef-of-dnsfilter-spotlighted-on-the-2026-women-of-the-channel-list
+            - generic [ref=e741]:
+              - generic [ref=e742]: Kate Trojanowski, Virginia McKeon, Wasam Youssef of DNSFilter Spotlighted on the 2026 Women of the Channel List
+              - generic [ref=e743]:
+                - img [ref=e748]
+                - generic [ref=e752]:
+                  - generic [ref=e754]: Newsroom
+                  - heading "Kate Trojanowski, Virginia McKeon, Wasam Youssef of DNSFilter Spotlighted on the 2026 Women of the Channel List" [level=3] [ref=e755]
+          - 'link "dnsUNFILTERED: Dr. Chase Cunningham dnsUNFILTERED Podcast Episode 50 with Dr. Chase Cunningham, Dr ZeroTrust Video Podcast dnsUNFILTERED: Dr. Chase Cunningham" [ref=e757] [cursor=pointer]':
+            - /url: https://www.dnsfilter.com/podcast/episode-50
+            - generic [ref=e758]:
+              - generic [ref=e759]: "dnsUNFILTERED: Dr. Chase Cunningham"
+              - generic [ref=e760]:
+                - generic [ref=e761]:
+                  - img "dnsUNFILTERED Podcast Episode 50 with Dr. Chase Cunningham, Dr ZeroTrust"
+                - img [ref=e765]
+                - generic [ref=e769]:
+                  - generic [ref=e771]: Video Podcast
+                  - 'heading "dnsUNFILTERED: Dr. Chase Cunningham" [level=3] [ref=e772]'
+          - iframe [ref=e775]:
+            - generic [ref=f16e6]:
+              - generic [ref=f16e9]:
+                - generic [ref=f16e14]:
+                  - paragraph [ref=f16e15]: 2026 Annual Security Report
+                  - paragraph [ref=f16e16]:
+                    - text: Cyber Risk Evolved.
+                    - text: Are You Ready?
+                - link "READ THE REPORT" [ref=f16e22] [cursor=pointer]:
+                  - /url: https://cta-service-cms2.hubspot.com/web-interactives/public/v1/track/click?encryptedPayload=AVxigLIdt%2FfbLF8LVISWAWaCiyMuwOIrvvgz44H4p%2BKW0%2FUzEWSFuvE8upmbY40MKS%2Faq8QqSxQEJfo4Sh8T%2F4pYZ%2BbV%2FMHkWE13bBfrbP3MDWxL%2BQAdMHTwF1HeNKoukmgdyLpcv0EnSUkRDS6cqS9q2GNqylQHT6iOzpLYkDffFoXLfUIFU9l96RT7s3hTkGe7AqibzypIq3ksL8au2eliMyAPn%2Fd0ny4%3D&portalId=23609470&webInteractiveId=525539172790&webInteractiveContentId=206331306561&containerType=EMBEDDED&campaignId=33ba2b85-af52-4f19-9ebc-1163f8f4a3b6&pageUrl=https%3A%2F%2Fwww.dnsfilter.com%2Fcareers
+              - link "2026 Annual Security Report" [ref=f16e29] [cursor=pointer]:
+                - /url: https://cta-service-cms2.hubspot.com/web-interactives/public/v1/track/click?encryptedPayload=AVxigLJCunC77AqMmH42jmtbYswBG76fShssS3H8gaJ0VrFCCJOnd%2BZeQhIwJnkfFDuOsvP47uKtdUl%2Ff2O%2BMMk2J2sdXsWa%2FqMpj7N%2FpKg6y9jVDOweTedLm1EcKWBLFuZUl7%2FNv2yTtkhr7d%2BHDRY60G0wEIIDt0mfxsO8LHmZ9rDz0GSf%2FfJOzUG5OSG2l84vKbjuxwFerrEh6Smx2cBuqSwI7Asg9Bg%3D&portalId=23609470&webInteractiveId=525539172790&webInteractiveContentId=206331306561&containerType=EMBEDDED&campaignId=33ba2b85-af52-4f19-9ebc-1163f8f4a3b6&pageUrl=https%3A%2F%2Fwww.dnsfilter.com%2Fcareers
+                - img "2026 Annual Security Report" [ref=f16e30]
+        - generic [ref=e777]:
+          - generic [ref=e778]:
+            - generic [ref=e779]:
+              - img "dnsfilter logo dark dns protection" [ref=e782]
+              - generic [ref=e783]:
+                - generic [ref=e785]:
+                  - paragraph [ref=e786]:
+                    - text: 103.247.36.36
+                    - text: 103.247.37.37
+                  - paragraph [ref=e787]
+                  - paragraph [ref=e788]:
+                    - text: 2402:5c40:5c40::3636
+                    - text: 2402:5c40:5c41::3737
+                  - paragraph [ref=e789]
+                  - paragraph [ref=e790]: AS64089
+                - img "630f5cc9b2222f1957cc4c26_21972-312_SOC_NonCPA" [ref=e793]
+            - generic [ref=e794]:
+              - heading "Product" [level=3] [ref=e795]:
+                - generic [ref=e796]: Product
+              - navigation "Navigation Menu" [ref=e798]:
+                - menu [ref=e799]:
+                  - menuitem "Pricing" [ref=e800] [cursor=pointer]
+                  - menuitem "Features" [ref=e801] [cursor=pointer]
+                  - menuitem "Use Case" [ref=e802] [cursor=pointer]
+                  - menuitem "Industries Served" [ref=e803] [cursor=pointer]
+                  - menuitem "Threats" [ref=e804] [cursor=pointer]
+                  - menuitem "Integrations" [ref=e805] [cursor=pointer]
+            - generic [ref=e806]:
+              - heading "Compare" [level=3] [ref=e807]:
+                - generic [ref=e808]: Compare
+              - navigation "Navigation Menu" [ref=e810]:
+                - menu [ref=e811]:
+                  - menuitem "vs. Cisco Umbrella" [ref=e812] [cursor=pointer]
+                  - menuitem "vs. Cloudflare" [ref=e813] [cursor=pointer]
+                  - menuitem "vs. Infoblox" [ref=e814] [cursor=pointer]
+                  - menuitem "vs. Webroot" [ref=e815] [cursor=pointer]
+                  - menuitem "vs. Webtitan" [ref=e816] [cursor=pointer]
+                  - menuitem "vs. DefensX" [ref=e817] [cursor=pointer]
+                  - menuitem "Compare All" [ref=e818] [cursor=pointer]
+            - generic [ref=e819]:
+              - heading "Support" [level=3] [ref=e820]:
+                - generic [ref=e821]: Support
+              - navigation "Navigation Menu" [ref=e823]:
+                - menu [ref=e824]:
+                  - menuitem "Legal Hub" [ref=e825] [cursor=pointer]
+                  - menuitem "API Docs" [ref=e826] [cursor=pointer]
+                  - menuitem "Changelog" [ref=e827] [cursor=pointer]
+                  - menuitem "Login" [ref=e828] [cursor=pointer]
+                  - menuitem "Contact" [ref=e829] [cursor=pointer]
+                  - menuitem "Help Center" [ref=e830] [cursor=pointer]
+            - generic [ref=e831]:
+              - heading "About" [level=3] [ref=e832]:
+                - generic [ref=e833]: About
+              - navigation "Navigation Menu" [ref=e835]:
+                - menu [ref=e836]:
+                  - menuitem "Careers" [ref=e837] [cursor=pointer]
+                  - menuitem "About Us" [ref=e838] [cursor=pointer]
+                  - menuitem "Leadership" [ref=e839] [cursor=pointer]
+                  - menuitem "Awards" [ref=e840] [cursor=pointer]
+                  - menuitem "Events" [ref=e841] [cursor=pointer]
+                  - menuitem "Content Library" [ref=e842] [cursor=pointer]
+          - generic [ref=e843]:
+            - generic [ref=e845]:
+              - link "System Status" [ref=e846] [cursor=pointer]:
+                - /url: https://status.dnsfilter.com/
+                - heading "System Status" [level=3] [ref=e847]:
+                  - generic [ref=e848]: System Status
+              - generic [ref=e849]: All Systems Operational
+            - generic [ref=e854]:
+              - heading "Leave a Review" [level=3] [ref=e855]
+              - link "G2Logo-Black" [ref=e856] [cursor=pointer]:
+                - /url: https://www.g2.com/products/dnsfilter/reviews/start
+                - img "G2Logo-Black" [ref=e857]
+              - link "Gartner Peer Insights_Logo" [ref=e858] [cursor=pointer]:
+                - /url: https://www.gartner.com/reviews/market/security-solutions-others/vendor/dnsfilter/product/dnsfilter
+                - img "Gartner Peer Insights_Logo" [ref=e859]
+            - generic [ref=e862]:
+              - heading "Follow Us" [level=3] [ref=e863]
+              - link "DNSFilter LinkedIn Profile" [ref=e864] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/dnsfilter/
+                - img "DNSFilter LinkedIn Profile" [ref=e865]
+              - link "DNSFilter YouTube Channel" [ref=e866] [cursor=pointer]:
+                - /url: https://www.youtube.com/@Dnsfilter
+                - img "DNSFilter YouTube Channel" [ref=e867]
+              - link "DNSFilter Reddit Page" [ref=e868] [cursor=pointer]:
+                - /url: https://www.reddit.com/user/dnsfilter
+                - img "DNSFilter Reddit Page" [ref=e869]
+              - link "DNSFilter X Profile" [ref=e870] [cursor=pointer]:
+                - /url: https://x.com/dnsfilter
+                - img "DNSFilter X Profile" [ref=e871]
+              - link "DNSFilter Facebook Profile" [ref=e872] [cursor=pointer]:
+                - /url: https://www.facebook.com/DNSFilter/
+                - img "DNSFilter Facebook Profile" [ref=e873]
+              - link "DNSFilter Instagram" [ref=e874] [cursor=pointer]:
+                - /url: https://www.instagram.com/dnsfilter/
+                - img "DNSFilter Instagram" [ref=e875]
+          - paragraph [ref=e880]:
+            - text: © 2026 DNSFilter Inc. All rights reserved. |
+            - generic [ref=e881]:
+              - link "Terms of Service" [ref=e882] [cursor=pointer]:
+                - /url: https://www.dnsfilter.com/terms-of-service
+              - text: "|"
+              - link "Privacy Policy" [ref=e883] [cursor=pointer]:
+                - /url: https://www.dnsfilter.com/privacy-policy
+              - text: "|"
+              - generic [ref=e884] [cursor=pointer]:
+                - text: Your Privacy Choices
+                - img "California Consumer Privacy Act (CCPA) Opt-Out Icon" [ref=e885]
+  - generic [ref=e886]:
+    - note "AI assistant" [ref=e887]
+    - note "After AI assistant" [ref=e888]
+  - text: ...

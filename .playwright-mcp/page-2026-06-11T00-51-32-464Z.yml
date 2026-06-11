@@ -1,0 +1,315 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - paragraph [ref=e3]:
+      - text: This website uses cookies that are necessary to deliver an enjoyable experience and ensure its correct functionality and cannot be turned off. Optional cookies are used to improve the page with analytics, by clicking “Yes, I accept” you consent to this use of cookies.
+      - link "Learn more" [ref=e4] [cursor=pointer]:
+        - /url: https://careers.robinhood.com/applicantprivacypolicy/
+    - generic [ref=e5]:
+      - button "I do not accept" [ref=e6] [cursor=pointer]
+      - button "Yes, I accept" [ref=e7] [cursor=pointer]
+  - main [ref=e8]:
+    - generic [ref=e12]:
+      - link "Sign up" [ref=e14] [cursor=pointer]:
+        - /url: "#page-block-mzzcf1eaais"
+        - text: Open Roles
+      - link "Log in" [ref=e16] [cursor=pointer]:
+        - /url: https://robinhood.com/login/
+        - text: Get the App
+      - link "Careers" [ref=e18] [cursor=pointer]:
+        - /url: "#page-block-mzzcf1eaais"
+      - link "Early Talent" [ref=e20] [cursor=pointer]:
+        - /url: https://robinhood.com/us/en/careers/early-talent/
+      - link "Robinhood" [ref=e23] [cursor=pointer]:
+        - /url: https://robinhood.com/
+        - img "robinhood logo" [ref=e24]
+      - link "Talent Community" [ref=e26] [cursor=pointer]:
+        - /url: "#page-block-perp5eobrki"
+      - link "Blog" [ref=e28] [cursor=pointer]:
+        - /url: https://robinhood.com/us/en/careers/blog/
+    - generic [ref=e32]:
+      - paragraph [ref=e35]: Build the Future of Finance
+      - link "Browse Openings" [ref=e37] [cursor=pointer]:
+        - /url: "#page-block-892x45sqwp3"
+      - generic [ref=e42]: Our mission is to democratize finance for all.
+      - paragraph [ref=e49]: “Technology is rapidly disrupting the financial services industry. In this technological competition, victory will go to the sharpest and most hardcore team.”
+      - heading "Vlad Tenev Co-Founder and CEO" [level=6] [ref=e52]:
+        - generic [ref=e53]: Vlad Tenev
+        - generic [ref=e54]: Co-Founder and CEO
+      - link [ref=e56] [cursor=pointer]:
+        - /url: "#"
+    - generic [ref=e60]:
+      - paragraph [ref=e63]: How we build
+      - heading "We are a collaborative, intensely driven team operating at the highest level of performance. This isn’t a place for the complacent. It’s where ambition makes ideas a reality and careers accelerate at full speed. Here's what you'll find if you join us:" [level=6] [ref=e66]:
+        - generic [ref=e67]: "We are a collaborative, intensely driven team operating at the highest level of performance. This isn’t a place for the complacent. It’s where ambition makes ideas a reality and careers accelerate at full speed. Here's what you'll find if you join us:"
+    - generic [ref=e75]:
+      - paragraph [ref=e77] [cursor=pointer]: Ethics and compliance are at the center of what we do.
+      - paragraph [ref=e79]:
+        - text: We hold ourselves to the highest standards of ethics and regulatory compliance, as we know customer trust is hard earned and easily lost. See our Code of Conduct
+        - link "here" [ref=e80] [cursor=pointer]:
+          - /url: https://investors.robinhood.com/static-files/f5fdb972-e47f-45f3-9c29-cb479fb6aba4
+        - text: .
+      - paragraph [ref=e82] [cursor=pointer]: We operate with an extreme sense of urgency.
+      - paragraph [ref=e84]: The world's not slowing down, and neither are we. Working here is intense, urgent, and fast-moving by design. We run toward hard problems and push through all-out sprints for purposeful work that makes real-world impact in weeks, not years.
+      - paragraph [ref=e86] [cursor=pointer]: We believe in doing more with less.
+      - paragraph [ref=e88]: Our hiring and promotions aren't about who's led the biggest team, but who's led lean teams to big results. We care about execution, not title. Prioritizing delivery over hierarchy helps us operate more like a start-up, even at our scale.
+      - paragraph [ref=e90] [cursor=pointer]: Bureaucracy won't slow you down.
+      - paragraph [ref=e92]: We're builders. We eliminate barriers to direct feedback and are allergic to unnecessary processes. It may sound simple, but time is too valuable to waste - for our teams and especially for our customers.
+      - paragraph [ref=e94] [cursor=pointer]: Expectations are high; excellence is rewarded.
+      - paragraph [ref=e96]: Our talent programs are designed to recognize and motivate high performance. The exceptionally talented people who thrive here are chasing impact, not status. They're here to build, deliver and consistently raise the bar.
+    - paragraph [ref=e107]: Hear from our team
+    - generic [ref=e111]:
+      - paragraph [ref=e118]: “We’re not dragging outdated legacy systems into the future — we’re built on a modern stack, using the best technology.”
+      - paragraph [ref=e121]: “It’s intense, but in the best way. We move fast because we care deeply about what we ship.”
+      - heading "– Tanya D., Crypto" [level=6] [ref=e124]:
+        - generic [ref=e125]: – Tanya D., Crypto
+      - heading "– Tam B., Engineering" [level=6] [ref=e128]:
+        - generic [ref=e129]: – Tam B., Engineering
+      - generic [ref=e135]:
+        - paragraph [ref=e136]: “You’ll never hear ‘that’s not my job’ around here. Everyone’s in it together
+        - paragraph [ref=e137]: —when we win, it’s as a team.”
+      - paragraph [ref=e140]: “Hard questions aren’t a threat here — they’re expected. Everyone’s hands-on and good ideas win over big egos.”
+      - heading "– Oren N., Customer Experience" [level=6] [ref=e143]:
+        - generic [ref=e144]: – Oren N., Customer Experience
+      - heading "– Gina P., Brokerage" [level=6] [ref=e147]:
+        - generic [ref=e148]: – Gina P., Brokerage
+    - paragraph [ref=e155]: What We Value at Robinhood
+    - region "Robinhood values carousel" [ref=e164]:
+      - generic [ref=e165]:
+        - group "1 of 7" [ref=e166]:
+          - 'generic "Flip card: Insane Customer Focus" [ref=e167] [cursor=pointer]':
+            - generic [ref=e168]:
+              - generic [ref=e170]:
+                - img [ref=e171]
+                - heading "Insane Customer Focus" [level=2] [ref=e174]
+              - generic [ref=e175]:
+                - generic [ref=e176]:
+                  - img [ref=e177]
+                  - heading "Insane Customer Focus" [level=2] [ref=e180]
+                - paragraph [ref=e181]: Our customers are why we exist. We listen to them, design for their needs, and aim to make our user experience elegant and intuitive.
+                - paragraph [ref=e182]: We put what's best for customers at the center of decision-making, bringing them the best in technology coupled with real value. When there are customer pain points, we fix them quickly.
+        - group "2 of 7" [ref=e183]:
+          - 'generic "Flip card: High Performance" [ref=e184] [cursor=pointer]':
+            - generic [ref=e185]:
+              - generic [ref=e187]:
+                - img [ref=e188]
+                - heading "High Performance" [level=2] [ref=e191]
+              - generic [ref=e192]:
+                - generic [ref=e193]:
+                  - img [ref=e194]
+                  - heading "High Performance" [level=2] [ref=e197]
+                - paragraph [ref=e198]: We operate with extreme urgency. We push for progress without compromising quality-and when something is broken, we fix it. We're driven by impact and pride ourselves in our ability to be nimble and quickly adjust our strategy when presented with new information. Friction and obstacles don't deter us from pursuing what's truly important.
+        - group "3 of 7" [ref=e199]:
+          - 'generic "Flip card: Safety Always" [ref=e200] [cursor=pointer]':
+            - generic [ref=e201]:
+              - generic [ref=e203]:
+                - img [ref=e204]
+                - heading "Safety Always" [level=2] [ref=e207]
+              - generic [ref=e208]:
+                - generic [ref=e209]:
+                  - img [ref=e210]
+                  - heading "Safety Always" [level=2] [ref=e213]
+                - paragraph [ref=e214]: Trust is hard earned and easily lost. We take responsibility for our customers' finances seriously. We are compliant, approach risks thoughtfully, and never compromise trust for speed.
+        - group "4 of 7" [ref=e215]:
+          - 'generic "Flip card: One Robinhood" [ref=e216] [cursor=pointer]':
+            - generic [ref=e217]:
+              - generic [ref=e219]:
+                - img [ref=e220]
+                - heading "One Robinhood" [level=2] [ref=e223]
+              - generic [ref=e224]:
+                - generic [ref=e225]:
+                  - img [ref=e226]
+                  - heading "One Robinhood" [level=2] [ref=e229]
+                - paragraph [ref=e230]: We're all invested in the same mission. We earn each other's trust through honesty, inclusion, and respect - because finger-pointing never does the trick. We invite contrary perspectives, support each other, and debate with energy and kindness. Once decisions are made, we move in unison with ownership and accountability, powered by the thrill of building something great together.
+        - group "5 of 7" [ref=e231]:
+          - 'generic "Flip card: Participation is Power" [ref=e232] [cursor=pointer]':
+            - generic [ref=e233]:
+              - generic [ref=e235]:
+                - img [ref=e236]
+                - heading "Participation is Power" [level=2] [ref=e239]
+              - generic [ref=e240]:
+                - generic [ref=e241]:
+                  - img [ref=e242]
+                  - heading "Participation is Power" [level=2] [ref=e245]
+                - paragraph [ref=e246]: We level the playing field. We started a movement, breaking barriers so everyone—not just the wealthy—can access the financial system. The elites always find a way to get nicer things, which means our job to "democratize finance for all" may never be complete — which is what makes it so fun.
+        - group "6 of 7" [ref=e247]:
+          - 'generic "Flip card: First-Principles Thinking" [ref=e248] [cursor=pointer]':
+            - generic [ref=e249]:
+              - generic [ref=e251]:
+                - img [ref=e252]
+                - heading "First-Principles Thinking" [level=2] [ref=e255]
+              - generic [ref=e256]:
+                - generic [ref=e257]:
+                  - img [ref=e258]
+                  - heading "First-Principles Thinking" [level=2] [ref=e261]
+                - paragraph [ref=e262]: When we want to lead, we lead. We're innovators and problem solvers. Rather than iterating on the past, we start from first principles, questioning assumptions and finding creative solutions from square one. We use data, empirical truth, and experiments to inform decisions. Our bold bets often make us a first mover, and we do what's right for customers - even if it hasn't been done before.
+        - group "7 of 7" [ref=e263]:
+          - 'generic "Flip card: Lean and Disciplined" [ref=e264] [cursor=pointer]':
+            - generic [ref=e265]:
+              - generic [ref=e267]:
+                - img [ref=e268]
+                - heading "Lean and Disciplined" [level=2] [ref=e271]
+              - generic [ref=e272]:
+                - generic [ref=e273]:
+                  - img [ref=e274]
+                  - heading "Lean and Disciplined" [level=2] [ref=e277]
+                - paragraph [ref=e278]: We do more with less. Constraint drives us to innovate through scalable technology-not excess resources. We set ambitious goals, benchmark performance, and weigh trade offs before changing course. We respect each other's time by reducing toil and bureaucracy. And by keeping costs low and efficiency high, we deliver exceptional value customers can't find anywhere else.
+      - tablist "Slide pagination" [ref=e279]:
+        - 'tab "Go to slide 1: Insane Customer Focus" [ref=e280] [cursor=pointer]':
+          - generic [ref=e281]: "Go to slide 1: Insane Customer Focus"
+        - 'tab "Go to slide 2: High Performance" [ref=e282] [cursor=pointer]':
+          - generic [ref=e283]: "Go to slide 2: High Performance"
+        - 'tab "Go to slide 3: Safety Always" [ref=e284] [cursor=pointer]':
+          - generic [ref=e285]: "Go to slide 3: Safety Always"
+        - 'tab "Go to slide 4: One Robinhood" [ref=e286] [cursor=pointer]':
+          - generic [ref=e287]: "Go to slide 4: One Robinhood"
+        - 'tab "Go to slide 5: Participation is Power" [ref=e288] [cursor=pointer]':
+          - generic [ref=e289]: "Go to slide 5: Participation is Power"
+    - generic [ref=e290]:
+      - generic [ref=e294]:
+        - paragraph [ref=e297]: We Invest in Top Talent
+        - heading "We're making Robinhood the best place to build with AI by investing heavily in top-tier tools and continuous skill-building for every employee, technical or not. Here you are empowered to learn and accelerate your impact using AI." [level=6] [ref=e300]:
+          - generic [ref=e301]: We're making Robinhood the best place to build with AI by investing heavily in top-tier tools and continuous skill-building for every employee, technical or not. Here you are empowered to learn and accelerate your impact using AI.
+      - generic [ref=e309]:
+        - generic [ref=e311] [cursor=pointer]:
+          - paragraph [ref=e312]: Your Growth
+          - paragraph [ref=e313]: Challenging work that becomes a force multiplier on your career
+        - list [ref=e315]:
+          - listitem [ref=e316]: Own high-impact work from the start
+          - listitem [ref=e317]: Tackle tough problems that actually matter
+          - listitem [ref=e318]: Build with top talent and learn from the best
+          - listitem [ref=e319]: Learn fast in a culture that values direct feedback
+        - generic [ref=e321] [cursor=pointer]:
+          - paragraph [ref=e322]: Your Lifestyle
+          - paragraph [ref=e323]: Best-in-class benefits to fuel your work
+        - generic:
+          - list [ref=e325]:
+            - listitem [ref=e326]: Best-in-class medical, dental, vision
+            - listitem [ref=e327]: Lifestyle wallet - a highly flexible benefits spending account
+            - listitem [ref=e328]: 401(k) matching
+            - listitem [ref=e329]: Commuter stipends
+            - listitem [ref=e330]: Life & disability insurance
+            - listitem [ref=e331]: Fertility benefits
+            - listitem [ref=e332]: Parental leave
+            - listitem [ref=e333]: Mental health benefits
+            - listitem [ref=e334]: Tax-advantaged accounts
+            - listitem [ref=e335]: Paid time off to recharge
+          - paragraph [ref=e336]: "*Rewards vary by employment type/location."
+        - generic [ref=e338] [cursor=pointer]:
+          - paragraph [ref=e339]: Your Rewards
+          - paragraph [ref=e340]: Outsized rewards for outsized performance
+        - generic:
+          - list [ref=e342]:
+            - listitem [ref=e343]: Performance-driven compensation; multipliers for exceptional impact
+            - listitem [ref=e344]: Bonus programs tied to business and individual results
+            - listitem [ref=e345]: Ownership through equity + Employee Stock Purchase Program
+            - listitem [ref=e346]: 401(k) Matching
+          - paragraph [ref=e347]: "*Rewards vary by employment type/location."
+        - generic [ref=e349] [cursor=pointer]:
+          - paragraph [ref=e350]: Your Community
+          - paragraph [ref=e351]: Collaborative, inclusive workplace to drive connection and empower performance
+        - list [ref=e353]:
+          - listitem [ref=e354]: Internal communities like Employee Resource Groups and Clubs
+          - listitem [ref=e355]: Culture of direct feedback with tools to support it
+          - listitem [ref=e356]: Environment where all perspectives are valued across levels
+          - listitem [ref=e357]: Community involvement, and volunteer time off
+          - listitem [ref=e358]:
+            - link "Environment, Social, and Governance" [ref=e359] [cursor=pointer]:
+              - /url: https://esg.robinhood.com/
+            - text: practices and reporting
+        - generic [ref=e361] [cursor=pointer]:
+          - paragraph [ref=e362]: Your Office Life
+          - paragraph [ref=e363]: Exceptional office experience to unlock the power of in-person work
+        - list [ref=e365]:
+          - listitem [ref=e366]: Excellent food, snacks, and catered meals
+          - listitem [ref=e367]: Events and offsites
+          - listitem [ref=e368]: Regular connections with leadership, like weekly All Hands
+          - listitem [ref=e369]: Comfortable workspaces that spark innovation
+          - listitem [ref=e370]:
+            - text: "Most roles are office-based with locations in:"
+            - list [ref=e371]:
+              - listitem [ref=e372]: Menlo Park, CA
+              - listitem [ref=e373]: New York, NY
+              - listitem [ref=e374]: Denver, CO
+              - listitem [ref=e375]: Washington, DC
+              - listitem [ref=e376]: Westlake, TX
+              - listitem [ref=e377]: Chicago, IL
+              - listitem [ref=e378]: Lake Mary, FL
+              - listitem [ref=e379]: Clearwater, FL
+              - listitem [ref=e380]: Gainesville, FL
+              - listitem [ref=e381]: Bellevue, WA
+              - listitem [ref=e382]: Vilnius, LT
+              - listitem [ref=e383]: London, UK (Industrious)
+              - listitem [ref=e384]: Singapore (WeWork)
+              - listitem [ref=e385]: Toronto, ON (WeWork)
+              - listitem [ref=e386]: Ljubljana, SL (Bitstamp by Robinhood)
+              - listitem [ref=e387]: Maribor, SL (Bitstamp by Robinhood)
+              - listitem [ref=e388]: Luxembourg (Bitstamp by Robinhood)
+    - generic [ref=e398]:
+      - paragraph [ref=e399]: We don’t chase the future
+      - paragraph [ref=e400]: of finance, we define it.
+      - paragraph [ref=e401]: And we’re just getting started.
+    - paragraph [ref=e410]: Join our team
+    - generic [ref=e421]:
+      - paragraph [ref=e423]: "Filter by:"
+      - generic [ref=e424]:
+        - generic [ref=e426]: All categories
+        - generic [ref=e428]: All locations
+        - generic [ref=e429]:
+          - img [ref=e430]
+          - textbox "Search" [ref=e432]
+    - generic [ref=e440]:
+      - paragraph [ref=e445]: Don’t see the role that you’re looking for?
+      - heading "Stay up to date on the latest happenings at Robinhood and get notified when we post new job opportunities that match your interests." [level=6] [ref=e448]:
+        - generic [ref=e449]: Stay up to date on the latest happenings at Robinhood and get notified when we post new job opportunities that match your interests.
+      - link "Join our Talent Community" [ref=e451] [cursor=pointer]:
+        - /url: https://www.gem.com/form?formID=1ebc409f-d44e-4696-ad94-583122ab6df8
+    - generic [ref=e455]:
+      - heading "Follow us on" [level=6] [ref=e458]:
+        - generic [ref=e459]: Follow us on
+      - link "LinkedIn" [ref=e462] [cursor=pointer]:
+        - /url: https://www.facebook.com/RobinhoodAppEU
+        - img "Facebook logo" [ref=e463]
+      - link "LinkedIn" [ref=e466] [cursor=pointer]:
+        - /url: https://www.linkedin.com/company/robinhood
+        - img "LinkedIn Logo" [ref=e467]
+      - link "X" [ref=e470] [cursor=pointer]:
+        - /url: https://x.com/robinhoodapp_eu
+        - img "X Twitter Logo" [ref=e471]
+      - link "Instagram" [ref=e474] [cursor=pointer]:
+        - /url: https://www.instagram.com/robinhoodapp
+        - img "Instagram Logo" [ref=e475]
+      - heading [level=6] [ref=e480]:
+        - generic [ref=e481]: Robinhood takes pride in being an equal opportunity employer in the regions where we operate.
+        - generic [ref=e483]: Robinhood Markets, Inc. and our global business entities are proud to be equal opportunity employers. We do not discriminate based on race, color, religion, national origin, age, sex, marital status, ancestry, neurotype, disability, veteran status, gender identity, sexual orientation or any other category protected by local law.
+        - generic [ref=e485]:
+          - text: If you need additional assistance throughout the hiring process related to a health condition or there is something our team can do to enable a more accessible experience, please notify our team by completing this
+          - link "Applicant Accommodation Form" [ref=e486] [cursor=pointer]:
+            - /url: https://robinhood.hracuity.net/webform/index/752875e4-42ba-4dff-9951-fd51e315997e
+          - text: .
+        - generic [ref=e488]:
+          - text: Review our commitment to inclusivity and equal access through our
+          - link "Canada General Integrated Accessibility Standards Policy." [ref=e489] [cursor=pointer]:
+            - /url: https://careers.robinhood.com/robinhoodcanadaaccessibilitystandardspolicy
+        - generic [ref=e491]:
+          - text: "Under the U.S. Transparency in Coverage act, Robinhood is required to provide U.S. pricing information to U.S. consumers before they receive care under our insurance plans. To review Robinhood’s U.S. medical insurance pricing structure, please click here:"
+          - link "https://transparency-in-coverage.collectivehealth.com/index.html" [ref=e492] [cursor=pointer]:
+            - /url: https://transparency-in-coverage.collectivehealth.com/index.html
+          - text: .
+        - generic [ref=e494]:
+          - text: To learn more about how we process your personal information and your rights in regards to your personal information as a Robinhood Applicant, please visit our
+          - link "Robinhood Applicant Privacy Policy page" [ref=e495] [cursor=pointer]:
+            - /url: https://careers.robinhood.com/applicantprivacypolicy
+          - text: .
+    - generic [ref=e501]:
+      - heading "About Robinhood" [level=6] [ref=e504]:
+        - generic [ref=e505]: About Robinhood
+      - 'heading "Robinhood Markets, Inc. (NASDAQ: HOOD) is a global leader in financial services offering retail brokerage, crypto, advisory, digital banking services, and private markets access to a new generation of investors. Additional information about Robinhood can be found at https://robinhood.com/us/en/. © 2026 Robinhood. All rights reserved." [level=6] [ref=e508]':
+        - generic [ref=e509]: "Robinhood Markets, Inc. (NASDAQ: HOOD) is a global leader in financial services offering retail brokerage, crypto, advisory, digital banking services, and private markets access to a new generation of investors."
+        - generic [ref=e511]:
+          - text: Additional information about Robinhood can be found at
+          - link "https://robinhood.com/us/en/" [ref=e512] [cursor=pointer]:
+            - /url: https://robinhood.com/
+            - text: www.robinhood.com
+          - text: .
+        - generic [ref=e514]: © 2026 Robinhood. All rights reserved.
+      - img "robinhood text illustration" [ref=e516]

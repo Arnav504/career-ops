@@ -1,0 +1,197 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "OpenAI" [ref=e6] [cursor=pointer]:
+        - /url: https://openai.com/
+        - img "OpenAI" [ref=e7]
+    - link "Back to OpenAI’s Job Listings" [ref=e8] [cursor=pointer]:
+      - /url: https://openai.com/careers/search/
+      - img [ref=e9]
+    - listitem
+  - generic [ref=e11]:
+    - heading "AI Emerging Risks Analyst" [level=1] [ref=e13]
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - heading "Location" [level=2] [ref=e17]
+          - paragraph [ref=e18]: San Francisco
+        - generic [ref=e19]:
+          - heading "Employment Type" [level=2] [ref=e20]
+          - paragraph [ref=e21]: Full time
+        - generic [ref=e22]:
+          - heading "Location Type" [level=2] [ref=e23]
+          - paragraph [ref=e24]: Hybrid
+        - generic [ref=e25]:
+          - heading "Department" [level=2] [ref=e26]
+          - paragraph [ref=e27]: Intelligence & Investigations
+        - generic [ref=e28]:
+          - heading "Compensation" [level=2] [ref=e29]
+          - list [ref=e30]:
+            - listitem [ref=e31]:
+              - generic [ref=e32]: $198K – $320K • Offers Equity
+          - generic [ref=e33]:
+            - paragraph [ref=e34]: The base pay offered may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and experience. If the role is non-exempt, overtime pay will be provided consistent with applicable laws. In addition to the salary range listed above, total compensation also includes generous equity, performance-related bonus(es) for eligible employees, and the following benefits.
+            - list [ref=e35]:
+              - listitem [ref=e36]:
+                - paragraph [ref=e37]: Medical, dental, and vision insurance for you and your family, with employer contributions to Health Savings Accounts
+              - listitem [ref=e38]:
+                - paragraph [ref=e39]: Pre-tax accounts for Health FSA, Dependent Care FSA, and commuter expenses (parking and transit)
+              - listitem [ref=e40]:
+                - paragraph [ref=e41]: 401(k) retirement plan with employer match
+              - listitem [ref=e42]:
+                - paragraph [ref=e43]: Paid parental leave (up to 24 weeks for birth parents and 20 weeks for non-birthing parents), plus paid medical and caregiver leave (up to 8 weeks)
+              - listitem [ref=e44]:
+                - paragraph [ref=e45]: "Paid time off: flexible PTO for exempt employees and up to 15 days annually for non-exempt employees"
+              - listitem [ref=e46]:
+                - paragraph [ref=e47]: 13+ paid company holidays, and multiple paid coordinated company office closures throughout the year for focus and recharge, plus paid sick or safe time (1 hour per 30 hours worked, or more, as required by applicable state or local law)
+              - listitem [ref=e48]:
+                - paragraph [ref=e49]: Mental health and wellness support
+              - listitem [ref=e50]:
+                - paragraph [ref=e51]: Employer-paid basic life and disability coverage
+              - listitem [ref=e52]:
+                - paragraph [ref=e53]: Annual learning and development stipend to fuel your professional growth
+              - listitem [ref=e54]:
+                - paragraph [ref=e55]: Daily meals in our offices, and meal delivery credits as eligible
+              - listitem [ref=e56]:
+                - paragraph [ref=e57]: Relocation support for eligible employees
+              - listitem [ref=e58]:
+                - paragraph [ref=e59]: Additional taxable fringe benefits, such as charitable donation matching and wellness stipends, may also be provided.
+            - paragraph [ref=e60]: More details about our benefits are available to candidates during the hiring process.
+            - paragraph [ref=e61]: This role is at-will and OpenAI reserves the right to modify base pay and other compensation components at any time based on individual performance, team or company results, or market conditions.
+      - generic [ref=e62]:
+        - tablist [ref=e63]:
+          - tab "Overview" [selected] [ref=e64] [cursor=pointer]
+          - tab "Application" [ref=e65] [cursor=pointer]
+        - tabpanel "Overview" [ref=e67]:
+          - generic [ref=e68]:
+            - heading "About the team" [level=3] [ref=e69]:
+              - strong [ref=e70]: About the team
+            - paragraph [ref=e71]: The Intelligence and Investigations team seeks to rapidly identify and mitigate abuse and strategic risks to ensure a safe online ecosystem in close collaboration with our internal and external partners. Our efforts contribute to OpenAI's overarching goal of developing AI that benefits humanity.
+            - paragraph [ref=e72]: The Strategic Intelligence & Analysis (SIA) team provides safety intelligence for OpenAI’s products by monitoring, analyzing, and forecasting real-world abuse, geopolitical risks, and strategic threats. Our work informs safety mitigations, product decisions, and partnerships, ensuring OpenAI’s tools are deployed securely and responsibly across critical sectors.
+            - paragraph [ref=e73]
+            - heading "About the role" [level=3] [ref=e74]:
+              - strong [ref=e75]: About the role
+            - paragraph [ref=e76]: We are looking for an AI emerging risks analyst to help us understand potential harms and misuse of AI at the frontier in a time of rapid, sustained change. From known threat actors misusing new technologies to new threats enabled by new technologies, we seek to scan available signals and use strategic foresight methodologies to enable proactive detection and mitigation of frontier AI risks.
+            - paragraph [ref=e77]: In this role, you will help to provide strategic-level perspective on a range of evolving risk areas, helping to produce actionable understanding of frontier AI risks relevant to OpenAI’s platforms, surfaces, and broader business interests. Utilizing mixed quantitative and qualitative methodologies, you will spot early warning signs, pull threads on potentially concerning behavior, and turn weak signals into clear, prioritized risk calls. You will focus on upstream ecosystem scanning, competitive benchmarking, and external narrative/risk sense-making. Your work will help to inform cross-functional partners in the protection and safety stacks to guide mitigations that keep users, brands, and communities safe while allowing productive, creative uses of these tools to thrive.
+            - paragraph [ref=e78]
+            - heading "In this role, you will" [level=3] [ref=e79]:
+              - strong [ref=e80]: In this role, you will
+            - list [ref=e81]:
+              - listitem [ref=e82]:
+                - paragraph [ref=e83]: Map and prioritize emerging risks at the frontier of AI
+                - list [ref=e84]:
+                  - listitem [ref=e85]:
+                    - paragraph [ref=e86]: Build and continuously refine a clear picture of emerging signals and trends that could affect the AI ecosystem through upstream and external scanning.
+                  - listitem [ref=e87]:
+                    - paragraph [ref=e88]: Design and maintain harm taxonomies that provide foresight and warning about how AI harms and misuse may manifest over the next 0-24 months and beyond.
+                  - listitem [ref=e89]:
+                    - paragraph [ref=e90]: Contribute to an evergreen frontier risk register and prioritization framework that surfaces the top issues by severity, prevalence, exposure, and trajectory.
+              - listitem [ref=e91]:
+                - paragraph [ref=e92]: Detect and deep dive into emerging abuse patterns
+                - list [ref=e93]:
+                  - listitem [ref=e94]:
+                    - paragraph [ref=e95]: Create comprehensive approaches to horizon scanning, competitive benchmarking, and external narrative/risk sense-making.
+                  - listitem [ref=e96]:
+                    - paragraph [ref=e97]: Stay current on abuse trends ranging from state actor misuse to criminal activity, drawing from the work of internal organizational and cross-functional partners.
+                  - listitem [ref=e98]:
+                    - paragraph [ref=e99]: Connect individual incidents into system-level stories about actors, incentives, product design weaknesses, and cross-product spillover–whenever possible spotting these incidents or even hypothesizing them before they hit our surfaces.
+              - listitem [ref=e100]:
+                - paragraph [ref=e101]: Turn analysis into actionable risk intelligence
+                - list [ref=e102]:
+                  - listitem [ref=e103]:
+                    - paragraph [ref=e104]: Translate findings into clear, ranked risk lists and concrete proposals for mitigations that product, safety, and policy teams can execute on.
+                  - listitem [ref=e105]:
+                    - paragraph [ref=e106]: Work with Global Affairs and Communications teams to share findings in ways that reinforce OpenAI’s role as a leader in the online safety ecosystem.
+                  - listitem [ref=e107]:
+                    - paragraph [ref=e108]: "Track whether mitigation work is landing: follow key indicators, pressure-test assumptions, and push for course corrections when the data demands it."
+              - listitem [ref=e109]:
+                - paragraph [ref=e110]: Build early warning and measurement capabilities
+                - list [ref=e111]:
+                  - listitem [ref=e112]:
+                    - paragraph [ref=e113]: Help define the core metrics and signals that indicate whether fast-evolving AI environments are safe (e.g., key harm prevalence, severity distributions, escalation rates, brand safety issues).
+                  - listitem [ref=e114]:
+                    - paragraph [ref=e115]: Work with data science and visualization colleagues to shape monitoring views and dashboards that highlight leading indicators and unusual changes from signals spotted off platform to determine whether these are manifesting in user behavior or abuse patterns.
+                  - listitem [ref=e116]:
+                    - paragraph [ref=e117]: Pioneer new uses of our own technologies to scale detection and transform workflows.
+              - listitem [ref=e118]:
+                - paragraph [ref=e119]: Provide strategic analysis and future-looking perspectives
+                - list [ref=e120]:
+                  - listitem [ref=e121]:
+                    - paragraph [ref=e122]: Produce concise but comprehensive strategic intelligence estimates that provide full context about a given interest area that includes confidence levels based on observed data to inform judgments and recommendations.
+                  - listitem [ref=e123]:
+                    - paragraph [ref=e124]: Run scenario analyses that explore how AI harms might evolve over the next 6–24 months (e.g., how scams may fundamentally evolve alongside the proliferation of agentic AI; how state actors may seek to misuse new scientific capabilities of frontier models).
+                  - listitem [ref=e125]:
+                    - paragraph [ref=e126]: Help design and run tabletop exercises for internal and partner audiences that distill manifest and latent risks at the frontier of AI and identify mitigations.
+                  - listitem [ref=e127]:
+                    - paragraph [ref=e128]: Benchmark OpenAI’s risk profile and mitigations against external incidents and other platforms, highlighting gaps, strengths, and opportunities.
+              - listitem [ref=e129]:
+                - paragraph [ref=e130]: Shape safety readiness for new products
+                - list [ref=e131]:
+                  - listitem [ref=e132]:
+                    - paragraph [ref=e133]: Contribute to product readiness and launch reviews by laying out expected abuse modes based on broad, upstream understanding.
+                  - listitem [ref=e134]:
+                    - paragraph [ref=e135]: Turn risk insights into practical guidance for internal teams (product, marketing, partnerships, comms) and, where appropriate, external partners using OpenAI technologies in social and brand contexts.
+                  - listitem [ref=e136]:
+                    - paragraph [ref=e137]: Develop reusable frameworks, playbooks, FAQs, and briefing materials that make it easier for the broader organization to understand AI risks and respond consistently.
+            - paragraph [ref=e138]
+            - heading "You might thrive in this role if you" [level=3] [ref=e139]:
+              - strong [ref=e140]: You might thrive in this role if you
+            - list [ref=e141]:
+              - listitem [ref=e142]:
+                - paragraph [ref=e143]: Significant experience (typically 5+ years) in trust and safety, integrity, security, policy analysis, or intelligence work focused on a range of emerging risks situated in strategic context and translated into actionable intelligence.
+              - listitem [ref=e144]:
+                - paragraph [ref=e145]: Demonstrated ability to analyze complex online harms (e.g., harassment, coordinated abuse, scams, influence operations, brand safety issues) and convert all-source analysis into concrete, prioritized recommendations.
+              - listitem [ref=e146]:
+                - paragraph [ref=e147]: "Strong analytical skills and comfort working with both qualitative and quantitative inputs, including: (1) Casework, incident reports, OSINT, product context, and policy frameworks. (2) Basic metrics and trends in partnership with data science (e.g., harm prevalence, severity profiles, exposure, escalation rates)."
+              - listitem [ref=e148]:
+                - paragraph [ref=e149]: Strong adversarial and product intuition, able to foresee how actors might adapt AI tools for misuse and evaluate how product mechanics, incentives, and UX decisions influence risk.
+              - listitem [ref=e150]:
+                - paragraph [ref=e151]: Experience designing and using risk frameworks and taxonomies (e.g., harm classification schemes, severity/likelihood matrices, prioritization models) to structure ambiguous spaces and support decision-making.
+              - listitem [ref=e152]:
+                - paragraph [ref=e153]: Understanding of the application of foresight methodologies including horizon scanning, scenario planning, tabletop exercises, or simulations.
+              - listitem [ref=e154]:
+                - paragraph [ref=e155]: Proven ability to work cross-functionally with product, engineering, data science, operations, legal, and policy teams, including pushing for clarity on tradeoffs and following through on mitigation work.
+              - listitem [ref=e156]:
+                - paragraph [ref=e157]: Excellent written and verbal communication skills, including experience producing concise, executive-ready briefs and explaining sensitive, complex issues in grounded, concrete terms.
+              - listitem [ref=e158]:
+                - paragraph [ref=e159]: "Comfort operating in fast-changing, ambiguous environments: you can identify weak signals, form hypotheses, test them quickly, and adjust as the product and threat landscape evolves."
+            - paragraph [ref=e160]
+            - paragraph [ref=e161]:
+              - strong [ref=e162]: About OpenAI
+            - paragraph [ref=e163]: OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
+            - paragraph [ref=e164]: We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
+            - paragraph [ref=e165]:
+              - text: For additional information, please see
+              - link "OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement" [ref=e166] [cursor=pointer]:
+                - /url: https://cdn.openai.com/policies/eeo-policy-statement.pdf
+              - text: .
+            - paragraph [ref=e167]: "Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations."
+            - paragraph [ref=e168]:
+              - text: To notify OpenAI that you believe this job posting is non-compliant, please submit a report through
+              - link "this form" [ref=e169] [cursor=pointer]:
+                - /url: https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA
+              - text: . No response will be provided to inquiries unrelated to job posting compliance.
+            - paragraph [ref=e170]:
+              - text: We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this
+              - link "link" [ref=e171] [cursor=pointer]:
+                - /url: https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241
+              - text: .
+            - paragraph [ref=e172]:
+              - link "OpenAI Global Applicant Privacy Policy" [ref=e173] [cursor=pointer]:
+                - /url: https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf
+            - paragraph [ref=e174]: At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.
+          - link "Apply for this Job" [ref=e175] [cursor=pointer]:
+            - /url: /openai/6d5d982f-d00b-49b8-b023-c596f0096d76/application
+            - button "Apply for this Job" [ref=e176]
+  - contentinfo [ref=e177]:
+    - link "Learn more about Ashby" [ref=e178] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e179]: Powered by
+      - img "Ashby" [ref=e180]
+    - paragraph [ref=e186]:
+      - link "Privacy Policy" [ref=e187] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e188] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e189] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

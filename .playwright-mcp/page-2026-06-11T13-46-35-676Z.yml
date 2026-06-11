@@ -1,0 +1,143 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img [ref=e6]
+    - paragraph [ref=e8]: The job you are looking for is no longer open.
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - link "Focal Systems Logo" [ref=e12] [cursor=pointer]:
+        - /url: https://focal.systems
+        - img "Focal Systems Logo" [ref=e13]
+      - heading "Current Openings at Focal Systems" [level=1] [ref=e14]
+      - generic [ref=e18]:
+        - paragraph [ref=e19]:
+          - link "Focal Systems" [ref=e20] [cursor=pointer]:
+            - /url: https://focal.systems/
+          - text: is the industry leader in retail AI solutions. We are a San Francisco-based startup that has expanded globally since our founding. We are a deep learning company relentlessly focused on delighting our customers. Our mission is to automate and optimize brick and mortar retail using computer vision. Our technology has been deployed at scale with some of the top retailers in the world. We are looking for team members who drive results, continuously learn and challenge the status quo, and collaborate globally across our team, partners, and customers.
+        - paragraph [ref=e21]
+        - paragraph [ref=e22]:
+          - strong [ref=e23]: Why Focal Systems?
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - text: Mission-Driven
+            - text: We are a mission-driven team committed to results, innovation and collaboration in our daily work to serve our customers.
+          - listitem [ref=e26]:
+            - text: World-Class Team
+            - text: We are a global team of hard-working, fun-loving experts in our fields. We hail from top retailers, best-in-class software companies, and premier research institutions around the world. We pride ourselves on recruiting exceptional individuals to help us redefine the state-of-the-art.
+          - listitem [ref=e27]:
+            - text: Learning, Growth, and Total Rewards
+            - text: We want Focal to be an accelerant for your career and growth. You will pursue stretch assignments, operate with autonomy to help reach our long-term goals, and learn from industry leaders. We ensure each team member has a professional growth plan, and offer learning allowances to enable it. We focus on providing competitive benefits in each geography from great insurance to flexible time off and an annual winter shutdown. Each full-time team member receives an equity grant, as we view our employees as co-owners, and want to share our long-term success.
+          - listitem [ref=e28]:
+            - text: Outstanding Partners
+            - text: We work with some of the largest retailers in the world and have a world-class roster of investors, advisors and partners to support & advise us in our endeavors.
+        - paragraph [ref=e29]
+        - paragraph [ref=e30]:
+          - strong [ref=e31]: Our Benefits
+        - paragraph [ref=e32]: "We provide a competitive total rewards package including:"
+        - list [ref=e33]:
+          - listitem [ref=e34]: Market-benchmarked and transparent salaries in each geography where we operate
+          - listitem [ref=e35]: Medical, dental and vision insurance in the USA, and supplemental medical coverage in Canada.
+          - listitem [ref=e36]: Flexible time off, with a minimum of three weeks per year
+          - listitem [ref=e37]: Paid companywide shutdown the last week of the year to rest and recharge together
+          - listitem [ref=e38]: Learning and development stipends
+          - listitem [ref=e39]: Offsites for team collaboration and strategic planning
+          - listitem [ref=e40]: Weekly lunches for team members based at our San Francisco headquarters
+        - paragraph [ref=e41]
+      - generic [ref=e42]:
+        - img [ref=e43]
+        - generic [ref=e45]:
+          - paragraph [ref=e46]: Create a Job Alert
+          - paragraph [ref=e47]: Level-up your career by having opportunities at Focal Systems sent directly to your inbox.
+          - link "Create alert" [ref=e48] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=focalsystems&source=job_alert_board
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - generic [ref=e52]:
+            - generic [ref=e53]: Search
+            - textbox "Search" [ref=e54]
+          - generic [ref=e56]:
+            - generic [ref=e57]: Department
+            - generic [ref=e58]:
+              - log [ref=e60]
+              - generic [ref=e62]:
+                - generic [ref=e63]:
+                  - generic [ref=e64]: Select...
+                  - combobox "Department" [ref=e66]
+                - button "Toggle flyout" [ref=e68] [cursor=pointer]:
+                  - img [ref=e69]
+          - generic [ref=e72]:
+            - generic [ref=e73]: Office
+            - generic [ref=e74]:
+              - log [ref=e76]
+              - generic [ref=e78]:
+                - generic [ref=e79]:
+                  - generic [ref=e80]: Select...
+                  - combobox "Office" [ref=e82]
+                - button "Toggle flyout" [ref=e84] [cursor=pointer]:
+                  - img [ref=e85]
+        - generic [ref=e87]:
+          - heading "5 jobs" [level=2] [ref=e88]
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - heading "Customer Support and Analytics" [level=3] [ref=e91]
+              - table [ref=e93]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e94]:
+                      - paragraph [ref=e95]: Job
+                - rowgroup [ref=e96]:
+                  - row "Data Scientist - UK New Remote, United Kingdom" [ref=e97]:
+                    - cell "Data Scientist - UK New Remote, United Kingdom" [ref=e98]:
+                      - link "Data Scientist - UK New Remote, United Kingdom" [ref=e99] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/focalsystems/jobs/6016008004
+                        - paragraph [ref=e100]:
+                          - text: Data Scientist - UK
+                          - generic [ref=e102]: New
+                        - paragraph [ref=e103]: Remote, United Kingdom
+            - generic [ref=e104]:
+              - heading "Engineering" [level=3] [ref=e105]
+              - table [ref=e107]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e108]:
+                      - paragraph [ref=e109]: Job
+                - rowgroup [ref=e110]:
+                  - row "Senior Customer Integration Engineer New Poland" [ref=e111]:
+                    - cell "Senior Customer Integration Engineer New Poland" [ref=e112]:
+                      - link "Senior Customer Integration Engineer New Poland" [ref=e113] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/focalsystems/jobs/6016013004
+                        - paragraph [ref=e114]:
+                          - text: Senior Customer Integration Engineer
+                          - generic [ref=e116]: New
+                        - paragraph [ref=e117]: Poland
+                  - row "Senior Product Backend Engineer - Poland Poland" [ref=e118]:
+                    - cell "Senior Product Backend Engineer - Poland Poland" [ref=e119]:
+                      - link "Senior Product Backend Engineer - Poland Poland" [ref=e120] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/focalsystems/jobs/5674285004
+                        - paragraph [ref=e121]: Senior Product Backend Engineer - Poland
+                        - paragraph [ref=e122]: Poland
+                  - row "Senior QA Engineer - Poland Poland, Remote" [ref=e123]:
+                    - cell "Senior QA Engineer - Poland Poland, Remote" [ref=e124]:
+                      - link "Senior QA Engineer - Poland Poland, Remote" [ref=e125] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/focalsystems/jobs/5981507004
+                        - paragraph [ref=e126]: Senior QA Engineer - Poland
+                        - paragraph [ref=e127]: Poland, Remote
+            - generic [ref=e128]:
+              - heading "Product" [level=3] [ref=e129]
+              - table [ref=e131]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e132]:
+                      - paragraph [ref=e133]: Job
+                - rowgroup [ref=e134]:
+                  - row "Product Manager - Portugal Remote, Portugal" [ref=e135]:
+                    - cell "Product Manager - Portugal Remote, Portugal" [ref=e136]:
+                      - link "Product Manager - Portugal Remote, Portugal" [ref=e137] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/focalsystems/jobs/6012182004
+                        - paragraph [ref=e138]: Product Manager - Portugal
+                        - paragraph [ref=e139]: Remote, Portugal
+  - contentinfo [ref=e140]:
+    - generic [ref=e141]:
+      - paragraph [ref=e142]: Powered by
+      - link "Greenhouse logo" [ref=e143] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e144]

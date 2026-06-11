@@ -1,0 +1,215 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e8]:
+        - img "sg-crest" [ref=e9]
+        - generic [ref=e16]: A Singapore Government Agency Website
+        - button "How to identify" [ref=e17] [cursor=pointer]:
+          - generic [ref=e18]: How to identify
+          - img [ref=e19]
+      - list [ref=e23]:
+        - listitem [ref=e24]:
+          - link "eServices" [ref=e25] [cursor=pointer]:
+            - /url: "#"
+            - text:  eServices
+        - listitem [ref=e26]:
+          - link "Who We Are" [ref=e27] [cursor=pointer]:
+            - /url: /who-we-are
+        - listitem [ref=e28]:
+          - link "Contact Us" [ref=e29] [cursor=pointer]:
+            - /url: /contact-us
+      - generic [ref=e31]:
+        - generic [ref=e34]:
+          - heading "MAS Site Logo" [level=1] [ref=e36]:
+            - link "MAS Site Logo" [ref=e37] [cursor=pointer]:
+              - /url: /
+          - text: 
+        - generic [ref=e42]:
+          - navigation "Site Navigation - Drop down menu" [ref=e44]:
+            - list [ref=e45]:
+              - text: 
+              - listitem [ref=e46]:
+                - link "Regulation" [ref=e47] [cursor=pointer]:
+                  - /url: /regulation
+                  - generic [ref=e48]: Regulation
+              - listitem [ref=e49]:
+                - link "Development" [ref=e50] [cursor=pointer]:
+                  - /url: /development
+                  - generic [ref=e51]: Development
+              - listitem [ref=e52]:
+                - link "Monetary Policy" [ref=e53] [cursor=pointer]:
+                  - /url: /monetary-policy
+                  - generic [ref=e54]: Monetary Policy
+              - listitem [ref=e55]:
+                - link "Bonds & Bills" [ref=e56] [cursor=pointer]:
+                  - /url: /bonds-and-bills
+                  - generic [ref=e57]: Bonds & Bills
+              - listitem [ref=e58]:
+                - link "Currency" [ref=e59] [cursor=pointer]:
+                  - /url: /currency
+                  - generic [ref=e60]: Currency
+              - listitem [ref=e61]:
+                - link "Publications" [ref=e62] [cursor=pointer]:
+                  - /url: /publications
+                  - generic [ref=e63]: Publications
+              - listitem [ref=e64]:
+                - link "Statistics" [ref=e65] [cursor=pointer]:
+                  - /url: /statistics
+                  - generic [ref=e66]: Statistics
+              - listitem [ref=e67]:
+                - link "News" [ref=e68] [cursor=pointer]:
+                  - /url: /news
+                  - generic [ref=e69]: News
+              - listitem [ref=e70]:
+                - link "Careers" [ref=e71] [cursor=pointer]:
+                  - /url: /careers
+                  - generic [ref=e72]: Careers
+          - button "Search" [ref=e73] [cursor=pointer]:
+            - generic [ref=e74]:
+              - generic: Show search box
+              - text: 
+      - text: 
+  - main [ref=e75]:
+    - generic [ref=e77]:
+      - generic [ref=e79]:
+        - navigation "breadcrumbs" [ref=e81]:
+          - list [ref=e82]:
+            - listitem [ref=e83]:
+              - link "Home" [ref=e84] [cursor=pointer]:
+                - /url: /
+              - text: /
+            - listitem [ref=e85]:
+              - link "Careers" [ref=e86] [cursor=pointer]:
+                - /url: /careers
+              - text: /
+            - listitem [ref=e87]:
+              - link "Mid-Career Professionals" [ref=e88] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e90]:
+          - button "Decrease font size " [ref=e91] [cursor=pointer]:
+            - generic: Decrease font size
+            - text: 
+          - button "Increase font size " [ref=e92] [cursor=pointer]:
+            - generic: Increase font size
+            - text: 
+          - button "Print this page " [ref=e93] [cursor=pointer]:
+            - generic: Print this page
+            - text: 
+      - generic [ref=e96]:
+        - heading "Mid-Career Professionals" [level=1] [ref=e97]
+        - generic [ref=e99]:
+          - text: We offer experienced individuals opportunities to develop Singapore's economic and financial landscape. Candidates from all academic disciplines are welcome to apply.
+          - link "View Job Openings" [ref=e101] [cursor=pointer]:
+            - /url: https://www.careers.hrp.gov.sg/sap/bc/ui5_ui5/sap/ZGERCFA004/index.html?search-keyword=Monetary
+    - generic [ref=e104]:
+      - generic [ref=e107]:
+        - heading "Why Join Us" [level=2] [ref=e109]
+        - generic [ref=e110]: Be at the forefront of Singapore’s rapidly growing financial industry. Contribute to policies that promote economic growth and financial stability, or initiatives to grow a trusted and innovative financial centre.
+        - generic [ref=e111]:
+          - link "1" [ref=e112] [cursor=pointer]:
+            - /url: /careers/why-join-us?#_we-shape-the-financial-sector-and-singapores
+            - article [ref=e113]:
+              - figure [ref=e114]
+              - generic [ref=e115]:
+                - heading "We Shape the Financial Sector and Singapore's Economy" [level=1] [ref=e116]
+                - paragraph [ref=e118]: Create and implement policies for the finance industry, which will have a lasting impact on Singapore's economic future.
+          - link "2" [ref=e119] [cursor=pointer]:
+            - /url: /careers/why-join-us?#_we-invest-in-our-peoples-learning-and-develop
+            - article [ref=e120]:
+              - figure [ref=e121]
+              - generic [ref=e122]:
+                - heading "We Invest in Our People's Learning and Development" [level=1] [ref=e123]
+                - paragraph [ref=e125]: Enhance your knowledge and skills through a variety of training courses offered at various stages of your career at MAS.
+          - link "3" [ref=e126] [cursor=pointer]:
+            - /url: /careers/why-join-us?#_our-culture
+            - article [ref=e127]:
+              - figure [ref=e128]
+              - generic [ref=e129]:
+                - heading "We Co-Create Our Workplace and Organisation" [level=1] [ref=e130]
+                - generic [ref=e131]:
+                  - paragraph
+                  - paragraph [ref=e132]: Experience MAS culture that believes in the value of teamwork, promoting well-being, and having fun at work.
+                  - paragraph
+                  - paragraph
+                  - paragraph
+      - generic [ref=e135]:
+        - heading "Application Process" [level=2] [ref=e137]
+        - list [ref=e139]:
+          - listitem [ref=e140]:
+            - heading "Application" [level=1] [ref=e141]
+            - paragraph [ref=e142]:
+              - text: Browse our
+              - link "job openings " [ref=e143] [cursor=pointer]:
+                - /url: https://www.careers.hrp.gov.sg/sap/bc/ui5_ui5/sap/ZGERCFA004/index.html?search-keyword=Monetary
+                - text: job openings
+                - generic [ref=e144]: 
+              - text: and submit your application online for the role that you are interested in. Shortlisted candidates can expect to be notified within a month.
+          - listitem [ref=e145]:
+            - heading "Interviews" [level=1] [ref=e146]
+            - paragraph [ref=e147]: Share with us your career aspirations, strengths, skills, accomplishments and interests. This is also your chance to ask the interviewers about their experiences at MAS.
+          - listitem [ref=e148]:
+            - heading "Offer" [level=1] [ref=e149]
+            - paragraph [ref=e150]: If you are successful in the interview rounds, we would like to invite you to join the MAS family.
+          - listitem [ref=e151]:
+            - heading "Onboarding" [level=1] [ref=e152]
+            - paragraph [ref=e153]: Look forward to a comprehensive line-up of learning initiatives and induction programme to support and equip you to do your best and be successful in MAS.
+      - article [ref=e157]:
+        - figure [ref=e158]
+        - generic [ref=e159]:
+          - heading "Join Tech @ MAS" [level=2] [ref=e160]
+          - generic [ref=e161]: Build tech and data solutions that can shape the future of financial services!
+          - generic:
+            - paragraph
+          - link "Read More" [ref=e164] [cursor=pointer]:
+            - /url: /careers/tech-at-mas
+    - button "Back to top" [ref=e165] [cursor=pointer]:
+      - generic [ref=e166]: 
+  - contentinfo [ref=e167]:
+    - generic [ref=e170]:
+      - heading "Monetary Authority of Singapore" [level=2] [ref=e172]:
+        - link "Monetary Authority of Singapore" [ref=e173] [cursor=pointer]:
+          - /url: /
+      - generic [ref=e174]:
+        - link "Subscription Link" [ref=e175] [cursor=pointer]:
+          - /url: /subscription-services
+          - img "Subscription Image" [ref=e177]
+          - generic [ref=e178]:
+            - generic [ref=e179]: Subscribe to Updates
+            - generic [ref=e180]: Get notified whenever news and updates are posted on this website.
+        - generic [ref=e181]:
+          - list [ref=e182]:
+            - listitem [ref=e183]:
+              - link "Contact Us" [ref=e184] [cursor=pointer]:
+                - /url: /contact-us
+          - list [ref=e185]:
+            - listitem [ref=e186]:
+              - link "LinkedIn" [ref=e187] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/mas
+                - img "Go to MAS LinkedIn" [ref=e188]
+            - listitem [ref=e189]:
+              - link "Twitter" [ref=e190] [cursor=pointer]:
+                - /url: https://twitter.com/mas_sg
+                - img "Go to MAS Twitter" [ref=e191]
+            - listitem [ref=e192]:
+              - link "Youtube" [ref=e193] [cursor=pointer]:
+                - /url: https://www.youtube.com/MASsingapore
+                - img "Go to MAS Youtube" [ref=e194]
+      - generic [ref=e195]:
+        - list [ref=e196]:
+          - listitem [ref=e197]:
+            - link "Report Vulnerability " [ref=e198] [cursor=pointer]:
+              - /url: https://www.tech.gov.sg/report_vulnerability
+              - text: Report Vulnerability
+              - generic [ref=e199]: 
+          - listitem [ref=e200]: "|"
+          - listitem [ref=e201]:
+            - link "Privacy Statement" [ref=e202] [cursor=pointer]:
+              - /url: /privacy-statement
+          - listitem [ref=e203]: "|"
+          - listitem [ref=e204]:
+            - link "Terms of Use" [ref=e205] [cursor=pointer]:
+              - /url: /terms-of-use
+          - listitem
+        - generic [ref=e206]:
+          - generic [ref=e207]: © 2026, Government of Singapore.
+          - text: Last updated on 16 Dec 2022

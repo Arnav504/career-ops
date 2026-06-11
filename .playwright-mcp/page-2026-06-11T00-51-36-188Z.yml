@@ -1,0 +1,134 @@
+- generic [active] [ref=e1]:
+  - img "Banner" [ref=e3]
+  - generic [ref=e6]:
+    - img [ref=e8]
+    - paragraph [ref=e10]: The job you are looking for is no longer open.
+  - main [ref=e11]:
+    - generic [ref=e12]:
+      - link "Alma Logo" [ref=e14] [cursor=pointer]:
+        - /url: https://helloalma.com
+        - img "Alma Logo" [ref=e15]
+      - heading "Current openings at Alma" [level=1] [ref=e16]
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - paragraph [ref=e24]:
+            - generic [ref=e25]: Alma is on a mission to simplify access to high-quality, affordable mental health care. We do this by making it easy and financially rewarding for therapists to accept insurance and offer in-network care. When a provider joins Alma, they gain access to a suite of tools that not only help them better run their business, but also grow it sustainably and develop as a provider. Alma is available in all 50 states, with over 20,000 therapists in our growing network. Anyone looking for a therapist can browse Alma’s free directory. Alma has raised $220.5M in funding from Insight Partners, Optum Ventures, Tusk Venture Partners, Primary Venture Partners, First Round Capital, Sound Ventures, BoxGroup, Cigna Ventures, and Rainfall Ventures. Alma was also named one of Inc’s Best Workplaces in 2022, 2023, and 2024.
+          - link "Website" [ref=e26] [cursor=pointer]:
+            - /url: https://helloalma.com/
+        - link "Values & Careers at Alma" [ref=e28] [cursor=pointer]:
+          - /url: https://helloalma.com/careers/
+        - link "Candidate Interview Guide" [ref=e30] [cursor=pointer]:
+          - /url: https://drive.google.com/file/d/1-BIGrWstawQLTr8aFmmbjMXBA4YaYsVK/view?usp=sharing
+      - generic [ref=e31]:
+        - img [ref=e32]
+        - generic [ref=e34]:
+          - paragraph [ref=e35]: Create a Job Alert
+          - paragraph [ref=e36]: Level-up your career by having opportunities at Alma sent directly to your inbox.
+          - link "Create alert" [ref=e37] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=alma&source=job_alert_board
+      - generic [ref=e38]:
+        - generic [ref=e41]:
+          - generic [ref=e42]: Search
+          - textbox "Search" [ref=e43]
+        - generic [ref=e44]:
+          - heading "8 jobs" [level=2] [ref=e45]
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - heading "General and Administration" [level=3] [ref=e48]
+              - table [ref=e50]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e51]:
+                      - paragraph [ref=e52]: Job
+                - rowgroup [ref=e53]:
+                  - row "Chief of Staff Remote" [ref=e54]:
+                    - cell "Chief of Staff Remote" [ref=e55]:
+                      - link "Chief of Staff Remote" [ref=e56] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alma/jobs/8541066002
+                        - paragraph [ref=e57]: Chief of Staff
+                        - paragraph [ref=e58]: Remote
+            - generic [ref=e59]:
+              - paragraph [ref=e61]: General and Administration
+              - heading "Business Intelligence" [level=3] [ref=e62]
+              - table [ref=e64]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e65]:
+                      - paragraph [ref=e66]: Job
+                - rowgroup [ref=e67]:
+                  - row "Analyst II, Core Ops Remote, Contiguous US" [ref=e68]:
+                    - cell "Analyst II, Core Ops Remote, Contiguous US" [ref=e69]:
+                      - link "Analyst II, Core Ops Remote, Contiguous US" [ref=e70] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alma/jobs/8180477002
+                        - paragraph [ref=e71]: Analyst II, Core Ops
+                        - paragraph [ref=e72]: Remote, Contiguous US
+                  - row "Analyst II, Marketing Remote, Contiguous US" [ref=e73]:
+                    - cell "Analyst II, Marketing Remote, Contiguous US" [ref=e74]:
+                      - link "Analyst II, Marketing Remote, Contiguous US" [ref=e75] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alma/jobs/8514953002
+                        - paragraph [ref=e76]: Analyst II, Marketing
+                        - paragraph [ref=e77]: Remote, Contiguous US
+                  - row "Senior Analyst I, Marketing New Remote, Contiguous US" [ref=e78]:
+                    - cell "Senior Analyst I, Marketing New Remote, Contiguous US" [ref=e79]:
+                      - link "Senior Analyst I, Marketing New Remote, Contiguous US" [ref=e80] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alma/jobs/8584329002
+                        - paragraph [ref=e81]:
+                          - text: Senior Analyst I, Marketing
+                          - generic [ref=e83]: New
+                        - paragraph [ref=e84]: Remote, Contiguous US
+            - generic [ref=e85]:
+              - paragraph [ref=e87]: Operations
+              - heading "Customer Experience" [level=3] [ref=e88]
+              - table [ref=e90]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e91]:
+                      - paragraph [ref=e92]: Job
+                - rowgroup [ref=e93]:
+                  - row "Director, Customer Experience Remote, Contiguous US" [ref=e94]:
+                    - cell "Director, Customer Experience Remote, Contiguous US" [ref=e95]:
+                      - link "Director, Customer Experience Remote, Contiguous US" [ref=e96] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alma/jobs/8489934002
+                        - paragraph [ref=e97]: Director, Customer Experience
+                        - paragraph [ref=e98]: Remote, Contiguous US
+            - generic [ref=e99]:
+              - heading "Payer" [level=3] [ref=e100]
+              - table [ref=e102]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e103]:
+                      - paragraph [ref=e104]: Job
+                - rowgroup [ref=e105]:
+                  - row "Enterprise Client Executive - Health Plans Remote, Contiguous US" [ref=e106]:
+                    - cell "Enterprise Client Executive - Health Plans Remote, Contiguous US" [ref=e107]:
+                      - link "Enterprise Client Executive - Health Plans Remote, Contiguous US" [ref=e108] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alma/jobs/8546715002
+                        - paragraph [ref=e109]: Enterprise Client Executive - Health Plans
+                        - paragraph [ref=e110]: Remote, Contiguous US
+            - generic [ref=e111]:
+              - paragraph [ref=e113]: Product
+              - heading "Data Science" [level=3] [ref=e114]
+              - table [ref=e116]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e117]:
+                      - paragraph [ref=e118]: Job
+                - rowgroup [ref=e119]:
+                  - row "Senior Data Scientist Remote, Contiguous US" [ref=e120]:
+                    - cell "Senior Data Scientist Remote, Contiguous US" [ref=e121]:
+                      - link "Senior Data Scientist Remote, Contiguous US" [ref=e122] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alma/jobs/8445475002
+                        - paragraph [ref=e123]: Senior Data Scientist
+                        - paragraph [ref=e124]: Remote, Contiguous US
+                  - row "Senior Data Scientist II Remote, Contiguous US" [ref=e125]:
+                    - cell "Senior Data Scientist II Remote, Contiguous US" [ref=e126]:
+                      - link "Senior Data Scientist II Remote, Contiguous US" [ref=e127] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/alma/jobs/8472334002
+                        - paragraph [ref=e128]: Senior Data Scientist II
+                        - paragraph [ref=e129]: Remote, Contiguous US
+  - contentinfo [ref=e130]:
+    - generic [ref=e131]:
+      - paragraph [ref=e132]: Powered by
+      - link "Greenhouse logo" [ref=e133] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e134]

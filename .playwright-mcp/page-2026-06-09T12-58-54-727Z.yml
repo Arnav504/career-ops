@@ -1,0 +1,401 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - img "Peregrine Technologies Logo" [ref=e5]
+      - heading "Current openings at Peregrine Technologies" [level=1] [ref=e6]
+      - generic [ref=e10]:
+        - paragraph [ref=e11]: Backed by leading Silicon Valley investors, Peregrine helps the world’s most complex organizations solve their hardest problems with unprecedented speed and accuracy. Our AI-enabled platform turns siloed and disconnected data into operational intelligence—instantly surfacing mission-critical information to empower better, faster decisions that improve outcomes at every touchpoint.
+        - paragraph [ref=e12]
+        - paragraph [ref=e13]: Today, Peregrine supports hundreds of customers across 23 states and two countries, serving more than 90 million people—and we’re amplifying our impact as we expand into more industries.We’re a team of entrepreneurs—undaunted by the hard problems and united by a passion to make a difference where it matters most. We collaborate relentlessly, move with urgency, and act with purpose.
+        - paragraph [ref=e14]
+        - paragraph [ref=e15]: If you’re driven by mission and energized by the opportunity to build something new, join us in defining Peregrine’s future.
+      - generic [ref=e16]:
+        - img [ref=e17]
+        - generic [ref=e19]:
+          - paragraph [ref=e20]: Create a Job Alert
+          - paragraph [ref=e21]: Level-up your career by having opportunities at Peregrine Technologies sent directly to your inbox.
+          - button "Create alert" [ref=e22] [cursor=pointer]
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: Search
+            - textbox "Search" [ref=e28]
+          - generic [ref=e30]:
+            - generic [ref=e31]: Department
+            - generic [ref=e32]:
+              - log [ref=e34]
+              - generic [ref=e36]:
+                - generic [ref=e37]:
+                  - generic [ref=e38]: Select...
+                  - combobox "Department" [ref=e40]
+                - button "Toggle flyout" [ref=e42] [cursor=pointer]:
+                  - img [ref=e43]
+          - generic [ref=e46]:
+            - generic [ref=e47]: Office
+            - generic [ref=e48]:
+              - log [ref=e50]
+              - generic [ref=e52]:
+                - generic [ref=e53]:
+                  - generic [ref=e54]: Select...
+                  - combobox "Office" [ref=e56]
+                - button "Toggle flyout" [ref=e58] [cursor=pointer]:
+                  - img [ref=e59]
+        - generic [ref=e61]:
+          - heading "49 jobs" [level=2] [ref=e62]
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - heading "Business Development" [level=3] [ref=e65]
+              - table [ref=e67]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e68]:
+                      - paragraph [ref=e69]: Job
+                - rowgroup [ref=e70]:
+                  - row "Commercial Development San Francisco, CA" [ref=e71]:
+                    - cell "Commercial Development San Francisco, CA" [ref=e72]:
+                      - link "Commercial Development San Francisco, CA" [ref=e73] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4672732005
+                        - paragraph [ref=e74]: Commercial Development
+                        - paragraph [ref=e75]: San Francisco, CA
+                  - row "Federal Capture & Proposal Strategist Washington, D.C." [ref=e76]:
+                    - cell "Federal Capture & Proposal Strategist Washington, D.C." [ref=e77]:
+                      - link "Federal Capture & Proposal Strategist Washington, D.C." [ref=e78] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4670190005
+                        - paragraph [ref=e79]: Federal Capture & Proposal Strategist
+                        - paragraph [ref=e80]: Washington, D.C.
+                  - row "Solutions Enablement, Curriculum Developer San Francisco, CA" [ref=e81]:
+                    - cell "Solutions Enablement, Curriculum Developer San Francisco, CA" [ref=e82]:
+                      - link "Solutions Enablement, Curriculum Developer San Francisco, CA" [ref=e83] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4651756005
+                        - paragraph [ref=e84]: Solutions Enablement, Curriculum Developer
+                        - paragraph [ref=e85]: San Francisco, CA
+                  - row "Solutions Enablement, Curriculum Developer New York, NY" [ref=e86]:
+                    - cell "Solutions Enablement, Curriculum Developer New York, NY" [ref=e87]:
+                      - link "Solutions Enablement, Curriculum Developer New York, NY" [ref=e88] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4685063005
+                        - paragraph [ref=e89]: Solutions Enablement, Curriculum Developer
+                        - paragraph [ref=e90]: New York, NY
+                  - row "Solutions Enablement, Curriculum Developer Washington, D.C." [ref=e91]:
+                    - cell "Solutions Enablement, Curriculum Developer Washington, D.C." [ref=e92]:
+                      - link "Solutions Enablement, Curriculum Developer Washington, D.C." [ref=e93] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4685064005
+                        - paragraph [ref=e94]: Solutions Enablement, Curriculum Developer
+                        - paragraph [ref=e95]: Washington, D.C.
+                  - row "Solutions Engineer, Federal Deployments Washington, D.C." [ref=e96]:
+                    - cell "Solutions Engineer, Federal Deployments Washington, D.C." [ref=e97]:
+                      - link "Solutions Engineer, Federal Deployments Washington, D.C." [ref=e98] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4671376005
+                        - paragraph [ref=e99]: Solutions Engineer, Federal Deployments
+                        - paragraph [ref=e100]: Washington, D.C.
+            - generic [ref=e101]:
+              - heading "Customer Advocacy & Training" [level=3] [ref=e102]
+              - table [ref=e104]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e105]:
+                      - paragraph [ref=e106]: Job
+                - rowgroup [ref=e107]:
+                  - row "Major Client Advocate, Bay Area San Francisco, CA" [ref=e108]:
+                    - cell "Major Client Advocate, Bay Area San Francisco, CA" [ref=e109]:
+                      - link "Major Client Advocate, Bay Area San Francisco, CA" [ref=e110] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4697016005
+                        - paragraph [ref=e111]: Major Client Advocate, Bay Area
+                        - paragraph [ref=e112]: San Francisco, CA
+                  - row "Major Client Advocate, Florida Tampa, FL" [ref=e113]:
+                    - cell "Major Client Advocate, Florida Tampa, FL" [ref=e114]:
+                      - link "Major Client Advocate, Florida Tampa, FL" [ref=e115] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4633572005
+                        - paragraph [ref=e116]: Major Client Advocate, Florida
+                        - paragraph [ref=e117]: Tampa, FL
+            - generic [ref=e118]:
+              - heading "Deployment Strategy" [level=3] [ref=e119]
+              - table [ref=e121]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e122]:
+                      - paragraph [ref=e123]: Job
+                - rowgroup [ref=e124]:
+                  - row "Deployment Strategist San Francisco, CA" [ref=e125]:
+                    - cell "Deployment Strategist San Francisco, CA" [ref=e126]:
+                      - link "Deployment Strategist San Francisco, CA" [ref=e127] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4003570005
+                        - paragraph [ref=e128]: Deployment Strategist
+                        - paragraph [ref=e129]: San Francisco, CA
+                  - row "Deployment Strategist New York, NY" [ref=e130]:
+                    - cell "Deployment Strategist New York, NY" [ref=e131]:
+                      - link "Deployment Strategist New York, NY" [ref=e132] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4575843005
+                        - paragraph [ref=e133]: Deployment Strategist
+                        - paragraph [ref=e134]: New York, NY
+                  - row "Deployment Strategist Washington, D.C." [ref=e135]:
+                    - cell "Deployment Strategist Washington, D.C." [ref=e136]:
+                      - link "Deployment Strategist Washington, D.C." [ref=e137] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4576226005
+                        - paragraph [ref=e138]: Deployment Strategist
+                        - paragraph [ref=e139]: Washington, D.C.
+                  - row "Deployment Strategist, Federal Washington, D.C." [ref=e140]:
+                    - cell "Deployment Strategist, Federal Washington, D.C." [ref=e141]:
+                      - link "Deployment Strategist, Federal Washington, D.C." [ref=e142] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4696215005
+                        - paragraph [ref=e143]: Deployment Strategist, Federal
+                        - paragraph [ref=e144]: Washington, D.C.
+                  - row "Deployment Strategist, UK London, UK" [ref=e145]:
+                    - cell "Deployment Strategist, UK London, UK" [ref=e146]:
+                      - link "Deployment Strategist, UK London, UK" [ref=e147] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4601776005
+                        - paragraph [ref=e148]: Deployment Strategist, UK
+                        - paragraph [ref=e149]: London, UK
+                  - row "Northeast Regional Lead, Customer Delivery New York, NY" [ref=e150]:
+                    - cell "Northeast Regional Lead, Customer Delivery New York, NY" [ref=e151]:
+                      - link "Northeast Regional Lead, Customer Delivery New York, NY" [ref=e152] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4676592005
+                        - paragraph [ref=e153]: Northeast Regional Lead, Customer Delivery
+                        - paragraph [ref=e154]: New York, NY
+                  - row "Southeast Regional Lead, Customer Delivery Washington, D.C." [ref=e155]:
+                    - cell "Southeast Regional Lead, Customer Delivery Washington, D.C." [ref=e156]:
+                      - link "Southeast Regional Lead, Customer Delivery Washington, D.C." [ref=e157] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4676596005
+                        - paragraph [ref=e158]: Southeast Regional Lead, Customer Delivery
+                        - paragraph [ref=e159]: Washington, D.C.
+            - generic [ref=e160]:
+              - heading "Design" [level=3] [ref=e161]
+              - table [ref=e163]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e164]:
+                      - paragraph [ref=e165]: Job
+                - rowgroup [ref=e166]:
+                  - row "Senior Design Engineer San Francisco, CA" [ref=e167]:
+                    - cell "Senior Design Engineer San Francisco, CA" [ref=e168]:
+                      - link "Senior Design Engineer San Francisco, CA" [ref=e169] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4476633005
+                        - paragraph [ref=e170]: Senior Design Engineer
+                        - paragraph [ref=e171]: San Francisco, CA
+                  - row "Senior Product Designer San Francisco, CA" [ref=e172]:
+                    - cell "Senior Product Designer San Francisco, CA" [ref=e173]:
+                      - link "Senior Product Designer San Francisco, CA" [ref=e174] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4004499005
+                        - paragraph [ref=e175]: Senior Product Designer
+                        - paragraph [ref=e176]: San Francisco, CA
+            - generic [ref=e177]:
+              - heading "Engineering" [level=3] [ref=e178]
+              - table [ref=e180]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e181]:
+                      - paragraph [ref=e182]: Job
+                - rowgroup [ref=e183]:
+                  - row "Applied AI Engineering Lead San Francisco, CA" [ref=e184]:
+                    - cell "Applied AI Engineering Lead San Francisco, CA" [ref=e185]:
+                      - link "Applied AI Engineering Lead San Francisco, CA" [ref=e186] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4657282005
+                        - paragraph [ref=e187]: Applied AI Engineering Lead
+                        - paragraph [ref=e188]: San Francisco, CA
+                  - row "Engineering Leader, Platform San Francisco, CA" [ref=e189]:
+                    - cell "Engineering Leader, Platform San Francisco, CA" [ref=e190]:
+                      - link "Engineering Leader, Platform San Francisco, CA" [ref=e191] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4674145005
+                        - paragraph [ref=e192]: Engineering Leader, Platform
+                        - paragraph [ref=e193]: San Francisco, CA
+                  - row "Engineering Leader, Platform New York, NY" [ref=e194]:
+                    - cell "Engineering Leader, Platform New York, NY" [ref=e195]:
+                      - link "Engineering Leader, Platform New York, NY" [ref=e196] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4674146005
+                        - paragraph [ref=e197]: Engineering Leader, Platform
+                        - paragraph [ref=e198]: New York, NY
+                  - row "IT Support Analyst San Francisco, CA" [ref=e199]:
+                    - cell "IT Support Analyst San Francisco, CA" [ref=e200]:
+                      - link "IT Support Analyst San Francisco, CA" [ref=e201] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4619279005
+                        - paragraph [ref=e202]: IT Support Analyst
+                        - paragraph [ref=e203]: San Francisco, CA
+                  - row "Network Engineer San Francisco, CA" [ref=e204]:
+                    - cell "Network Engineer San Francisco, CA" [ref=e205]:
+                      - link "Network Engineer San Francisco, CA" [ref=e206] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4550676005
+                        - paragraph [ref=e207]: Network Engineer
+                        - paragraph [ref=e208]: San Francisco, CA
+                  - row "Senior Network Engineer San Francisco, CA" [ref=e209]:
+                    - cell "Senior Network Engineer San Francisco, CA" [ref=e210]:
+                      - link "Senior Network Engineer San Francisco, CA" [ref=e211] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4387645005
+                        - paragraph [ref=e212]: Senior Network Engineer
+                        - paragraph [ref=e213]: San Francisco, CA
+                  - row "Senior Software Engineer Washington, D.C." [ref=e214]:
+                    - cell "Senior Software Engineer Washington, D.C." [ref=e215]:
+                      - link "Senior Software Engineer Washington, D.C." [ref=e216] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4580133005
+                        - paragraph [ref=e217]: Senior Software Engineer
+                        - paragraph [ref=e218]: Washington, D.C.
+                  - row "Senior Software Engineer San Francisco, CA" [ref=e219]:
+                    - cell "Senior Software Engineer San Francisco, CA" [ref=e220]:
+                      - link "Senior Software Engineer San Francisco, CA" [ref=e221] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4580135005
+                        - paragraph [ref=e222]: Senior Software Engineer
+                        - paragraph [ref=e223]: San Francisco, CA
+                  - row "Senior Software Engineer New York, NY" [ref=e224]:
+                    - cell "Senior Software Engineer New York, NY" [ref=e225]:
+                      - link "Senior Software Engineer New York, NY" [ref=e226] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4580136005
+                        - paragraph [ref=e227]: Senior Software Engineer
+                        - paragraph [ref=e228]: New York, NY
+                  - row "Senior Software Engineer, Networking San Francisco, CA" [ref=e229]:
+                    - cell "Senior Software Engineer, Networking San Francisco, CA" [ref=e230]:
+                      - link "Senior Software Engineer, Networking San Francisco, CA" [ref=e231] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4687946005
+                        - paragraph [ref=e232]: Senior Software Engineer, Networking
+                        - paragraph [ref=e233]: San Francisco, CA
+                  - row "Senior Software Engineer, Networking New York, NY" [ref=e234]:
+                    - cell "Senior Software Engineer, Networking New York, NY" [ref=e235]:
+                      - link "Senior Software Engineer, Networking New York, NY" [ref=e236] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4687947005
+                        - paragraph [ref=e237]: Senior Software Engineer, Networking
+                        - paragraph [ref=e238]: New York, NY
+                  - row "Senior Technical Program Manager San Francisco, CA" [ref=e239]:
+                    - cell "Senior Technical Program Manager San Francisco, CA" [ref=e240]:
+                      - link "Senior Technical Program Manager San Francisco, CA" [ref=e241] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4689319005
+                        - paragraph [ref=e242]: Senior Technical Program Manager
+                        - paragraph [ref=e243]: San Francisco, CA
+                  - row "Staff Software Engineer Washington, D.C." [ref=e244]:
+                    - cell "Staff Software Engineer Washington, D.C." [ref=e245]:
+                      - link "Staff Software Engineer Washington, D.C." [ref=e246] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4580241005
+                        - paragraph [ref=e247]: Staff Software Engineer
+                        - paragraph [ref=e248]: Washington, D.C.
+                  - row "Staff Software Engineer San Francisco, CA" [ref=e249]:
+                    - cell "Staff Software Engineer San Francisco, CA" [ref=e250]:
+                      - link "Staff Software Engineer San Francisco, CA" [ref=e251] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4580243005
+                        - paragraph [ref=e252]: Staff Software Engineer
+                        - paragraph [ref=e253]: San Francisco, CA
+                  - row "Staff Software Engineer New York, NY" [ref=e254]:
+                    - cell "Staff Software Engineer New York, NY" [ref=e255]:
+                      - link "Staff Software Engineer New York, NY" [ref=e256] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4580242005
+                        - paragraph [ref=e257]: Staff Software Engineer
+                        - paragraph [ref=e258]: New York, NY
+                  - row "Staff Software Engineer, AI New York, NY" [ref=e259]:
+                    - cell "Staff Software Engineer, AI New York, NY" [ref=e260]:
+                      - link "Staff Software Engineer, AI New York, NY" [ref=e261] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4656230005
+                        - paragraph [ref=e262]: Staff Software Engineer, AI
+                        - paragraph [ref=e263]: New York, NY
+                  - row "Staff Software Engineer, AI San Francisco, CA" [ref=e264]:
+                    - cell "Staff Software Engineer, AI San Francisco, CA" [ref=e265]:
+                      - link "Staff Software Engineer, AI San Francisco, CA" [ref=e266] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4656229005
+                        - paragraph [ref=e267]: Staff Software Engineer, AI
+                        - paragraph [ref=e268]: San Francisco, CA
+                  - row "Staff Software Engineer, Data Governance San Francisco, CA" [ref=e269]:
+                    - cell "Staff Software Engineer, Data Governance San Francisco, CA" [ref=e270]:
+                      - link "Staff Software Engineer, Data Governance San Francisco, CA" [ref=e271] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4671694005
+                        - paragraph [ref=e272]: Staff Software Engineer, Data Governance
+                        - paragraph [ref=e273]: San Francisco, CA
+                  - row "Staff Software Engineer, Data Governance New York, NY" [ref=e274]:
+                    - cell "Staff Software Engineer, Data Governance New York, NY" [ref=e275]:
+                      - link "Staff Software Engineer, Data Governance New York, NY" [ref=e276] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4671695005
+                        - paragraph [ref=e277]: Staff Software Engineer, Data Governance
+                        - paragraph [ref=e278]: New York, NY
+                  - row "Staff Software Engineer, Data Infrastructure San Francisco, CA" [ref=e279]:
+                    - cell "Staff Software Engineer, Data Infrastructure San Francisco, CA" [ref=e280]:
+                      - link "Staff Software Engineer, Data Infrastructure San Francisco, CA" [ref=e281] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4672684005
+                        - paragraph [ref=e282]: Staff Software Engineer, Data Infrastructure
+                        - paragraph [ref=e283]: San Francisco, CA
+                  - row "Staff Software Engineer, Data Infrastructure New York, NY" [ref=e284]:
+                    - cell "Staff Software Engineer, Data Infrastructure New York, NY" [ref=e285]:
+                      - link "Staff Software Engineer, Data Infrastructure New York, NY" [ref=e286] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4672685005
+                        - paragraph [ref=e287]: Staff Software Engineer, Data Infrastructure
+                        - paragraph [ref=e288]: New York, NY
+                  - row "Staff Software Engineer, Data Infrastructure Washington, D.C." [ref=e289]:
+                    - cell "Staff Software Engineer, Data Infrastructure Washington, D.C." [ref=e290]:
+                      - link "Staff Software Engineer, Data Infrastructure Washington, D.C." [ref=e291] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4672686005
+                        - paragraph [ref=e292]: Staff Software Engineer, Data Infrastructure
+                        - paragraph [ref=e293]: Washington, D.C.
+                  - row "Staff Software Engineer, Product Security San Francisco, CA" [ref=e294]:
+                    - cell "Staff Software Engineer, Product Security San Francisco, CA" [ref=e295]:
+                      - link "Staff Software Engineer, Product Security San Francisco, CA" [ref=e296] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4633882005
+                        - paragraph [ref=e297]: Staff Software Engineer, Product Security
+                        - paragraph [ref=e298]: San Francisco, CA
+                  - row "Staff Software Engineer, Product Security New York, NY" [ref=e299]:
+                    - cell "Staff Software Engineer, Product Security New York, NY" [ref=e300]:
+                      - link "Staff Software Engineer, Product Security New York, NY" [ref=e301] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4633883005
+                        - paragraph [ref=e302]: Staff Software Engineer, Product Security
+                        - paragraph [ref=e303]: New York, NY
+            - generic [ref=e304]:
+              - heading "Marketing" [level=3] [ref=e305]
+              - table [ref=e307]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e308]:
+                      - paragraph [ref=e309]: Job
+                - rowgroup [ref=e310]:
+                  - row "Content Marketer, Growth San Francisco, CA" [ref=e311]:
+                    - cell "Content Marketer, Growth San Francisco, CA" [ref=e312]:
+                      - link "Content Marketer, Growth San Francisco, CA" [ref=e313] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4687609005
+                        - paragraph [ref=e314]: Content Marketer, Growth
+                        - paragraph [ref=e315]: San Francisco, CA
+                  - row "Creative Director San Francisco, California, United States" [ref=e316]:
+                    - cell "Creative Director San Francisco, California, United States" [ref=e317]:
+                      - link "Creative Director San Francisco, California, United States" [ref=e318] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4701653005
+                        - paragraph [ref=e319]: Creative Director
+                        - paragraph [ref=e320]: San Francisco, California, United States
+                  - row "Creative Director New York, New York, United States" [ref=e321]:
+                    - cell "Creative Director New York, New York, United States" [ref=e322]:
+                      - link "Creative Director New York, New York, United States" [ref=e323] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4701655005
+                        - paragraph [ref=e324]: Creative Director
+                        - paragraph [ref=e325]: New York, New York, United States
+                  - row "Technical Product Marketing Manager San Francisco, CA" [ref=e326]:
+                    - cell "Technical Product Marketing Manager San Francisco, CA" [ref=e327]:
+                      - link "Technical Product Marketing Manager San Francisco, CA" [ref=e328] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4694832005
+                        - paragraph [ref=e329]: Technical Product Marketing Manager
+                        - paragraph [ref=e330]: San Francisco, CA
+            - generic [ref=e331]:
+              - heading "Operations" [level=3] [ref=e332]
+              - table [ref=e334]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e335]:
+                      - paragraph [ref=e336]: Job
+                - rowgroup [ref=e337]:
+                  - row "Senior Director, Total Rewards San Francisco, CA" [ref=e338]:
+                    - cell "Senior Director, Total Rewards San Francisco, CA" [ref=e339]:
+                      - link "Senior Director, Total Rewards San Francisco, CA" [ref=e340] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4671594005
+                        - paragraph [ref=e341]: Senior Director, Total Rewards
+                        - paragraph [ref=e342]: San Francisco, CA
+                  - row "VP, Government Affairs San Francisco, CA" [ref=e343]:
+                    - cell "VP, Government Affairs San Francisco, CA" [ref=e344]:
+                      - link "VP, Government Affairs San Francisco, CA" [ref=e345] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4668689005
+                        - paragraph [ref=e346]: VP, Government Affairs
+                        - paragraph [ref=e347]: San Francisco, CA
+                  - row "VP, Government Affairs New York, NY" [ref=e348]:
+                    - cell "VP, Government Affairs New York, NY" [ref=e349]:
+                      - link "VP, Government Affairs New York, NY" [ref=e350] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4668690005
+                        - paragraph [ref=e351]: VP, Government Affairs
+                        - paragraph [ref=e352]: New York, NY
+                  - row "VP, Government Affairs Washington, D.C." [ref=e353]:
+                    - cell "VP, Government Affairs Washington, D.C." [ref=e354]:
+                      - link "VP, Government Affairs Washington, D.C." [ref=e355] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4668691005
+                        - paragraph [ref=e356]: VP, Government Affairs
+                        - paragraph [ref=e357]: Washington, D.C.
+  - contentinfo [ref=e358]:
+    - generic [ref=e359]:
+      - paragraph [ref=e360]: Powered by
+      - link "Greenhouse logo" [ref=e361] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e362]

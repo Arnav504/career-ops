@@ -1,0 +1,23 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Scaler":
+        - /url: https://scalerglobal.com/
+        - img "Scaler"
+    - listitem [ref=e6]:
+      - link "Back to Scaler’s Job Listings" [ref=e7] [cursor=pointer]:
+        - /url: /scaler
+        - img [ref=e8]
+    - listitem
+  - contentinfo [ref=e10]:
+    - link "Learn more about Ashby" [ref=e11] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e12]: Powered by
+      - img "Ashby" [ref=e13]
+    - paragraph [ref=e19]:
+      - link "Privacy Policy" [ref=e20] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e21] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e22] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

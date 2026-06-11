@@ -1,0 +1,95 @@
+- generic [active] [ref=e1]:
+  - dialog "cookieconsent" [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: 🍪
+      - button "Dismiss" [ref=e7] [cursor=pointer]
+      - heading "Privacy Notice" [level=4] [ref=e8]
+      - paragraph [ref=e9]: This website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.
+  - link "ION Group logo" [ref=e12] [cursor=pointer]:
+    - /url: http://iongroup.com
+    - img "ION Group logo" [ref=e13]
+  - generic [ref=e15]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - heading "Rotational Analyst, 2026 Leadership Development Program, London" [level=2] [ref=e19]
+        - generic [ref=e20]:
+          - generic [ref=e21]: London
+          - generic [ref=e22]: ION Markets – Leadership Development Program /
+          - generic [ref=e23]: Full-time /
+          - generic [ref=e24]: On-site
+      - link "apply for this job" [ref=e26] [cursor=pointer]:
+        - /url: https://jobs.lever.co/ion/d1ea10e9-c568-427a-ac83-98f8b2706880/apply
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - generic [ref=e29]: Our Company
+        - generic [ref=e31]: ION is the world’s most progressive FinTech company providing pioneering software and consultancy services to customers around the globe. We serve large financial institutions, trading firms, central banks, and corporations. We are committed to automating processes that positively impact our customers’ work and provide insights to enable more informed decision making. We provide software and data to our customers to simplify complex processes and digitize their businesses. Our products and services help the world's leading organizations do more, in a better and simpler way than ever before.
+        - generic [ref=e33]: ION software underpins the global fixed income, foreign exchange, and derivatives markets, powers the world’s central banks, and manages cash and risk for thousands of companies worldwide. ION data and analytics are the golden source for M&A, equity, and leverage finance bankers worldwide. With a dynamic team of 13,000+ employees, in 50+ global offices, and 5,000+ customers worldwide, ION provides an unparalleled career experience for those who share our passion for growth and technology evolution.
+        - generic [ref=e35]: "ION Group consists of the following divisions:"
+        - generic [ref=e37]: "• ION Analytics: Provider of investment banking M&A, equity and debt data, analytics, and content"
+        - generic [ref=e38]: "• ION Commodities: Provider of energy and commodities trading and risk management solutions"
+        - generic [ref=e39]: "• ION Markets: Provider of workflow solutions that automate the complete trade lifecycle and deliver actionable insights in real-time"
+        - generic [ref=e40]: "• ION Treasury: Provider of unique treasury and risk management solutions that help clients manage liquidity of any scale while mitigating operational, financial, and reputational risk"
+        - generic [ref=e43]: Our Programme
+        - generic [ref=e45]: Our Leadership Development Program (LDP) is a foundational global initiative focused on developing talent for ION’s growing operations around the world. The program provides an opportunity for outstanding college graduates to start a career in a dynamic and fast paced global FinTech firm.
+        - generic [ref=e47]: Analysts will spend the first 18 months of their career in 3 unique, 6-month rotations covering a broad range of ION's core capabilities. At the end of their 3 rotations analysts will transition to a deeper dive in one area of ION.
+        - generic [ref=e49]: "Sample rotations/deep dives include:"
+        - generic [ref=e51]: • Product Strategy
+        - generic [ref=e52]: • Product Management
+        - generic [ref=e53]: • Business Intelligence and Data Analytics
+        - generic [ref=e54]: • Product Implementation Services
+        - generic [ref=e55]: • Consulting and Delivery Services
+        - generic [ref=e56]: • Sales and Account Management
+        - generic [ref=e57]: • Corporate Development
+        - generic [ref=e58]: • Project Management
+        - generic [ref=e60]: Leadership Development Program Analysts will explore various roles across multiple ION divisions. LDP is available in New York, Chicago, Houston, Toronto, Hong Kong, Singapore, Tokyo, and London.
+        - generic [ref=e62]: Analysts will spend their first rotation filling a business need in their home office. However, analysts may have the opportunity to spend their second or third rotations in another location.
+        - generic [ref=e65]: What you'll do
+        - generic [ref=e67]: As an LDP, you will be working at the forefront of the FinTech industry in teams with fellow analysts and experienced subject matter experts. After going through our thorough induction program, you will quickly be expected to take ownership of challenging projects that make a real difference to our company and our customers. You will gain exposure and extensive skills related to the different areas of ION's capabilities. Throughout the program you will also be encouraged to pursue interests and skills outside of your rotation to further yourself and the organization.
+        - generic [ref=e69]: Highlighted Analyst Projects
+        - generic [ref=e71]: • Conducted a strategic assessment of sales and trading workflows for a global investment bank's fixed income division to help standardize processes, automate manual touchpoints, and improve overall sales efficiency
+        - generic [ref=e72]: • Managed marketing and user experience for new ION product, including brand strategy and social media content design
+        - generic [ref=e73]: • Analyzed usage data and conducted user interviews across ION Analytics products to improve the sharing features in next-gen products
+        - generic [ref=e74]: • Supported project management by producing activity reports and participating in customer status calls for a large project for one of the world’s leading beverage companies
+        - generic [ref=e76]: General Responsibilities
+        - generic [ref=e78]: • Communicate effectively
+        - generic [ref=e79]: • Prepare internal and client-facing presentations and analyses
+        - generic [ref=e80]: • Take ownership of projects and manage deadlines
+        - generic [ref=e81]: • Exercise attention to detail in all aspects of performance
+        - generic [ref=e82]: • Multi-task and think critically under pressure
+        - generic [ref=e83]: • Demonstrate creativity and innovation
+        - generic [ref=e84]: • Think strategically
+        - generic [ref=e85]: • Automate to simplify complex processes internally and for our customers
+        - generic [ref=e87]: Basic Qualifications
+        - generic [ref=e89]: • 2026 graduation
+        - generic [ref=e90]: • 2:1 or above
+        - generic [ref=e91]: • STEM, Business, or Economics degrees preferred, and/or demonstrable interest in finance and/or technology, ideally including work experience
+        - generic [ref=e92]: • Demonstrated leadership potential both in and out of the classroom
+        - generic [ref=e93]: • Passion for learning, self-improvement, and a questioning and challenging mindset
+        - generic [ref=e94]: • Motivated self-starter who is proactive, enthusiastic, and passionate about what they do
+        - generic [ref=e95]: • Strong problem-solving capabilities and the desire to understand the “why” behind each problem
+        - generic [ref=e97]: How you'll grow
+        - generic [ref=e99]: Upon completion of the Leadership Development Program, you will have a well-formed view of the FinTech industry. Through the rotational opportunities supported by continuous feedback, coaching, and mentoring, you will develop critical skills and professional capabilities fundamental to your career.
+        - generic [ref=e101]: At ION we encourage our analysts to step outside their comfort zones. The LDP gives analysts the opportunity to identify their passions and cultivate their skills. Our goal is for you to complete the program equipped with sufficient knowledge and the potential to become future leaders.
+        - generic [ref=e103]: Transitioning into your deep dive role, you will further explore your passions within ION.
+        - generic [ref=e105]: Find your passion, build your skills, hone your execution excellence, and make a difference.
+      - generic [ref=e106]:
+        - generic [ref=e107]: Application process & deadline
+        - generic [ref=e109]: Applications for 2026 open 17 November 2025.
+        - generic [ref=e111]: Applicants that submit successful online applications will be required to complete online verbal and numerical reasoning assessments within 4 days of receiving the test link.
+        - generic [ref=e113]: Successful applicants will subsequently be invited to a video interview.
+        - generic [ref=e115]: The final part of the process is an assessment day at our London office, consisting of interviews, a case study and a group exercise.
+        - generic [ref=e117]: We review applications on a rolling basis and encourage you to apply as soon as you are ready because initial video interviews can occur prior to the application period closing.
+        - generic [ref=e119]: We aim to notify you of your application status approximately one month after we receive your application.
+        - generic [ref=e121]: Application deadline is 25 January 2026.
+        - generic [ref=e123]: Final assessment day will be in February 2026, date to be confirmed.
+      - generic [ref=e126]: We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.
+      - link "apply for this job" [ref=e128] [cursor=pointer]:
+        - /url: https://jobs.lever.co/ion/d1ea10e9-c568-427a-ac83-98f8b2706880/apply
+  - generic [ref=e130]:
+    - paragraph [ref=e131]:
+      - link "ION Group Home Page" [ref=e132] [cursor=pointer]:
+        - /url: http://iongroup.com
+    - link "Jobs powered by Lever logo" [ref=e133] [cursor=pointer]:
+      - /url: https://www.lever.co/job-seeker-support/
+      - generic [ref=e134]: Jobs powered by
+      - img "Lever logo" [ref=e135]

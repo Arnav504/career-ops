@@ -1,0 +1,163 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Cohere" [ref=e6] [cursor=pointer]:
+        - /url: https://cohere.com/
+        - img "Cohere" [ref=e7]
+    - listitem [ref=e8]:
+      - link "Back to Cohere’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: /cohere
+        - img [ref=e10]
+    - listitem
+  - generic [ref=e12]:
+    - heading "Senior GRC Specialist" [level=1] [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Location" [level=2] [ref=e18]
+          - paragraph [ref=e19]: Toronto; Montreal; New York; San Francisco
+        - generic [ref=e20]:
+          - heading "Employment Type" [level=2] [ref=e21]
+          - paragraph [ref=e22]: Full time
+        - generic [ref=e23]:
+          - heading "Location Type" [level=2] [ref=e24]
+          - paragraph [ref=e25]: Remote
+        - generic [ref=e26]:
+          - heading "Department" [level=2] [ref=e27]
+          - paragraph [ref=e28]:
+            - generic [ref=e29]: Product ›
+            - generic [ref=e30]: Security
+      - generic [ref=e31]:
+        - tablist [ref=e32]:
+          - tab "Overview" [selected] [ref=e33] [cursor=pointer]
+          - tab "Application" [ref=e34] [cursor=pointer]
+        - tabpanel "Overview" [ref=e36]:
+          - generic [ref=e37]:
+            - paragraph [ref=e38]:
+              - strong [ref=e39]: Who are we?
+            - paragraph [ref=e40]: Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.
+            - paragraph [ref=e41]: We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that.
+            - paragraph [ref=e42]: We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft.
+            - paragraph [ref=e43]
+            - paragraph [ref=e44]: We are a global technology company co-headquartered in Toronto and San Francisco, with key offices in London, New York City, Montreal, Seoul, Germany and Paris. Join us!
+            - paragraph [ref=e45]
+            - heading "Why this role?" [level=2] [ref=e46]:
+              - strong [ref=e47]: Why this role?
+            - paragraph [ref=e48]: The Governance, Risk, and Compliance (GRC) team at Cohere operates as a centralized function within the Security organization, leading efforts across governance, risk management, and compliance. This team is instrumental in reinforcing customer trust, ensuring adherence to regulatory requirements, and advancing robust internal governance and control practices across Cohere.
+            - paragraph [ref=e49]: This role offers the opportunity to help build and shape Cohere’s compliance and governance foundation. As expectations around security, privacy, public sector readiness, and responsible AI continue to evolve, this individual will play a key role in translating complex requirements into scalable programs, practical controls, and durable governance processes. It is a high-impact role for someone eager to work at the intersection of security, compliance, technology, and AI governance, and to help enable responsible growth in a fast-moving environment.
+            - paragraph [ref=e50]: This is not a purely policy-focused GRC role. We’re looking for someone who can pair compliance expertise with practical technical problem-solving, including automation, lightweight tool building, and process improvement.
+            - paragraph [ref=e51]
+            - heading "What you’ll do" [level=2] [ref=e52]:
+              - strong [ref=e53]: What you’ll do
+            - list [ref=e54]:
+              - listitem [ref=e55]:
+                - paragraph [ref=e56]: Build, implement, and scale compliance programs, controls, and processes across frameworks and regulatory requirements including SOC 2, ISO 27001, HIPAA, ISO 42001, Product Compliance, and FedRAMP/DoD (+others)
+              - listitem [ref=e57]:
+                - paragraph [ref=e58]: Support and mature compliance efforts related AI governance including work aligned to ISO 42001 and the EU AI Act
+              - listitem [ref=e59]:
+                - paragraph [ref=e60]: Drive compliance readiness for FedRAMP, DoD, and related public sector requirements, while supporting broader enterprise and customer-facing compliance obligations
+              - listitem [ref=e61]:
+                - paragraph [ref=e62]: Partner with Security, Engineering, Modeling, Product, Legal, and other cross-functional teams to translate requirements into practical, scalable controls
+              - listitem [ref=e63]:
+                - paragraph [ref=e64]: Improve compliance operations through automation, tooling, and scalable workflows
+              - listitem [ref=e65]:
+                - paragraph [ref=e66]: Help build scripts or lightweight tools for evidence collection, reporting, control tracking, and audit readiness
+              - listitem [ref=e67]:
+                - paragraph [ref=e68]: Manage cross-functional projects, timelines, remediation efforts, and audit preparation
+              - listitem [ref=e69]:
+                - paragraph [ref=e70]: Support audits, assessments, and customer or regulatory compliance requests.
+                - paragraph [ref=e71]
+            - heading "What we’re looking for" [level=2] [ref=e72]:
+              - strong [ref=e73]: What we’re looking for
+            - paragraph [ref=e74]: "You’ll ideally have 7+ years of progressive experience in the following:"
+            - list [ref=e75]:
+              - listitem [ref=e76]:
+                - paragraph [ref=e77]: Building and scaling compliance programs across multiple frameworks and regulatory requirements, including SOC 2, ISO 27001, HIPAA, with extensive experience in FedRAMP, DoD, and public sector or highly regulated environments
+              - listitem [ref=e78]:
+                - paragraph [ref=e79]: AI governance and frameworks such as ISO 42001
+              - listitem [ref=e80]:
+                - paragraph [ref=e81]: Strong project management and cross-functional execution skills
+              - listitem [ref=e82]:
+                - paragraph [ref=e83]: Technical fluency and comfort working with Engineering and Security teams
+              - listitem [ref=e84]:
+                - paragraph [ref=e85]: Automation, workflow tooling, or process design; some hands-on experience with Python or similar scripting for lightweight automation is a plus
+              - listitem [ref=e86]:
+                - paragraph [ref=e87]: Strong written communication, organization, and attention to detail.
+                - paragraph [ref=e88]
+            - heading "Nice to have" [level=2] [ref=e89]:
+              - strong [ref=e90]: Nice to have
+            - list [ref=e91]:
+              - listitem [ref=e92]:
+                - paragraph [ref=e93]: Experience designing and implementing mature risk management frameworks, including FAIR, quantitative risk methodologies, and other structured enterprise risk models
+              - listitem [ref=e94]:
+                - paragraph [ref=e95]: Consulting experience in regulated environments, including multi-jurisdictional compliance programs and regulatory requirements across the U.S. and international markets
+              - listitem [ref=e96]:
+                - paragraph [ref=e97]: Experience with additional frameworks such as NIST CSF, NIST RMF, NIST AI RMF, CMMC, or similar standards
+              - listitem [ref=e98]:
+                - paragraph [ref=e99]: Experience working in cloud-native, SaaS, or highly technical product environments
+              - listitem [ref=e100]:
+                - paragraph [ref=e101]: Experience preparing reports, metrics, and presentations for senior leadership, including communicating compliance posture, program progress, and risk insights to executive stakeholders.
+            - paragraph [ref=e102]: If some of the above doesn’t line up perfectly with your experience, we still encourage you to apply!
+            - heading "Full-Time Employees at Cohere enjoy these Perks:" [level=2] [ref=e103]:
+              - strong [ref=e104]: "Full-Time Employees at Cohere enjoy these Perks:"
+            - list [ref=e105]:
+              - listitem [ref=e106]:
+                - paragraph [ref=e107]: An open and inclusive culture and work environment
+              - listitem [ref=e108]:
+                - paragraph [ref=e109]: Work closely with a team on the cutting edge of AI research
+              - listitem [ref=e110]:
+                - paragraph [ref=e111]: A weekly lunch stipend of $75/£75 or equivalent in your local currency for lunch.
+              - listitem [ref=e112]:
+                - paragraph [ref=e113]: Full health and dental benefits, including a separate budget for mental health.
+              - listitem [ref=e114]:
+                - paragraph [ref=e115]: RRSP matching, 401K, Pension Scheme.
+              - listitem [ref=e116]:
+                - paragraph [ref=e117]: 100% Parental Leave top-up for up to 6 months, for either parent.
+              - listitem [ref=e118]:
+                - paragraph [ref=e119]: "Annual enrichment benefits:"
+                - list [ref=e120]:
+                  - listitem [ref=e121]:
+                    - paragraph [ref=e122]: Arts & culture, fitness/wellness, quality time, and a workspace improvement credit.
+                - list [ref=e123]:
+                  - listitem [ref=e124]:
+                    - paragraph [ref=e125]: Education & learning stipend for conferences, courses, and coaching.
+            - list [ref=e126]:
+              - listitem [ref=e127]:
+                - paragraph [ref=e128]: 6 weeks of paid vacation (30 working days!)
+              - listitem [ref=e129]:
+                - paragraph [ref=e130]: Budget for traveling to other offices if you are remote, plus an annual company offsite.
+            - heading "How and Where We Work:" [level=2] [ref=e131]:
+              - strong [ref=e132]: "How and Where We Work:"
+            - list [ref=e133]:
+              - listitem [ref=e134]:
+                - paragraph [ref=e135]: Cohere is remote-friendly. We have offices in Toronto, San Francisco, New York City, London, Paris, Montreal, and more coming soon.
+              - listitem [ref=e136]:
+                - paragraph [ref=e137]: "For those in the office: a daily lunch program, plenty of snacks, and regular community and social events."
+              - listitem [ref=e138]:
+                - paragraph [ref=e139]: "For those not near an office: a co-working benefit so you can work alongside others in your city."
+              - listitem [ref=e140]:
+                - paragraph [ref=e141]: Everyone receives a $500 home office stipend to set up your workspace properly.
+                - paragraph [ref=e142]
+            - paragraph [ref=e143]: If any of the above doesn’t line up exactly with your experience, we still encourage you to apply.
+            - paragraph [ref=e144]:
+              - text: We strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, please submit an
+              - link "Accommodations Request Form" [ref=e145] [cursor=pointer]:
+                - /url: https://docs.google.com/forms/d/12a6IrLdF3kI2nonKSr4tiFuz18rLQbaeYV-JM9L4o9Q/edit
+              - text: ", and we will work together to meet your needs."
+            - paragraph [ref=e146]
+            - paragraph [ref=e147]: We may use AI-enabled tools to screen and assess applicants against the criteria for this position. This helps our recruiters identify potentially qualified candidates, but it doesn't limit the applications our recruiters may review or consider.
+          - link "Apply for this Job" [ref=e148] [cursor=pointer]:
+            - /url: /cohere/3a964b79-ddd3-4c50-8a76-c39e978289b1/application
+            - button "Apply for this Job" [ref=e149]
+  - contentinfo [ref=e150]:
+    - link "Learn more about Ashby" [ref=e151] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e152]: Powered by
+      - img "Ashby" [ref=e153]
+    - paragraph [ref=e159]:
+      - link "Privacy Policy" [ref=e160] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e161] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e162] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

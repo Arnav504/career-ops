@@ -1,0 +1,450 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - img "Point72 Logo" [ref=e5]
+      - generic [ref=e6]:
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - heading "Business Analyst, Equities Technology" [level=1] [ref=e10]
+            - generic [ref=e11]:
+              - img [ref=e12]
+              - generic [ref=e14]: New York, NY
+          - button "Apply" [ref=e15] [cursor=pointer]
+        - generic [ref=e17]:
+          - paragraph [ref=e18]:
+            - strong [ref=e19]: A CAreer with point72’s TECHNOLOGY TEAM
+          - paragraph [ref=e20]: As Point72 reimagines the future of investing, our Technology team is constantly evolving our firm’s IT infrastructure and engineering capabilities, positioning us at the forefront of a rapidly evolving technology landscape. We’re a team of experts who experiment and work to discover new ways to harness open-source solutions, modern cloud architectures, and sophisticated Artificial Intelligence (AI) solutions, while embracing enterprise agile methodologies. Our commitment to building and innovating in the AI space provides the framework intended to drive smarter decision making and enhance how we build and operate our platforms and applications.
+          - paragraph [ref=e21]: As a member of Point72’s Technology team, we encourage and support your professional development from day one—helping you advance your technical skills, contribute innovative ideas, and satisfy your own intellectual curiosity—all while delivering real business impact for our multi-billion-dollar global business.
+          - paragraph [ref=e22]:
+            - strong [ref=e23]: What you’ll do
+          - list [ref=e24]:
+            - listitem [ref=e25]: Support Equities Technology leadership in day-to-day organizational operations, including financial management, headcount tracking, operating priorities, and coordination across Technology teams.
+            - listitem [ref=e26]: Manage or assist with budget tracking and analysis, including headcount, vendor spend, and key initiatives, in partnership with Finance and HR.
+            - listitem [ref=e27]: Develop a strong understanding of Equities Technology processes, systems, and dependencies, to support planning, identify risks, and flag potential issues.
+            - listitem [ref=e28]: Document and improve operating processes, procedures, and system dependencies, and identify and implement best practices.
+            - listitem [ref=e29]: Support preparation for leadership meetings, town halls, and stakeholder updates, ensuring communication is clear, accurate, and well-organized.
+            - listitem [ref=e30]: Partner with Technology and delivery teams to help drive organizational initiatives, set priorities, track progress, and support successful execution.
+            - listitem [ref=e31]: Bring structure and clarity to execution and communication, supporting consistent framework for reporting, planning, and cross-team coordination.
+          - paragraph [ref=e32]:
+            - strong [ref=e33]
+          - paragraph [ref=e34]:
+            - strong [ref=e35]: What’s REQUIRED
+          - list [ref=e36]:
+            - listitem [ref=e37]: Bachelor’s degree in computer science, business, economics, or a related field.
+            - listitem [ref=e38]: 3-8 years of experience in a technology business analyst, operations, COO support, or consulting role
+            - listitem [ref=e39]: Strong skills in Excel, PowerPoint, and AI tools
+            - listitem [ref=e40]: Self-starter with the ability to identify roadblocks and develop solutions
+            - listitem [ref=e41]: Familiarity with buy-side business environments or demonstrated ability to learn
+            - listitem [ref=e42]: Superior written and verbal communication skills
+            - listitem [ref=e43]: Exceptional organizational skills and attention to detail
+            - listitem [ref=e44]: Ability to manage multiple priorities and deadlines in a fast-paced environment
+            - listitem [ref=e45]: Commitment to the highest ethical standards
+          - paragraph [ref=e46]
+          - paragraph [ref=e47]:
+            - strong [ref=e48]: We take care of our people
+          - paragraph [ref=e49]: "We invest in our people, their careers, their health, and their well-being. When you work here, we provide:"
+          - list [ref=e50]:
+            - listitem [ref=e51]: Fully-paid health care benefits
+            - listitem [ref=e52]: Generous parental and family leave policies
+            - listitem [ref=e53]: Volunteer opportunities
+            - listitem [ref=e54]: Support for employee-led affinity groups representing women, people of color and the LGBT+ community
+            - listitem [ref=e55]: Mental and physical wellness programs
+            - listitem [ref=e56]: Tuition assistance
+            - listitem [ref=e57]: A 401(k) savings program with an employer match and more
+          - paragraph [ref=e58]:
+            - strong [ref=e59]
+          - paragraph [ref=e60]:
+            - strong [ref=e61]: About point72
+          - paragraph [ref=e62]:
+            - text: Point72 is a leading global alternative investment firm led by Steven A. Cohen. Building on more than 30 years of investing experience, Point72 seeks to deliver superior returns for its investors through fundamental and systematic investing strategies across asset classes and geographies. We aim to attract and retain the industry’s brightest talent by cultivating an investor-led culture and committing to our people’s long-term growth. For more information, visit
+            - link "https://point72.com/" [ref=e63] [cursor=pointer]:
+              - /url: https://point72.com/
+            - text: .
+          - paragraph [ref=e64]: The annual base salary range for this role is $145,000-$200,000 (USD) , which does not include discretionary bonus compensation or our comprehensive benefits package. Actual compensation offered to the successful candidate may vary from posted hiring range based upon geographic location, work experience, education, and/or skill level, among other things.
+      - separator [ref=e65]
+      - generic [ref=e66]:
+        - generic [ref=e68]:
+          - heading "Apply for this job" [level=2] [ref=e70]
+          - generic [ref=e71]:
+            - paragraph [ref=e73]: "*"
+            - paragraph [ref=e74]: indicates a required field
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e79]:
+              - generic [ref=e80]: First Name*
+              - textbox "First Name" [ref=e81]
+            - generic [ref=e84]:
+              - generic [ref=e85]: Last Name*
+              - textbox "Last Name" [ref=e86]
+            - generic [ref=e89]:
+              - generic [ref=e90]: Email*
+              - textbox "Email" [ref=e91]
+            - group "Phone" [ref=e93]:
+              - generic [ref=e94]: Phone
+              - generic [ref=e97]:
+                - generic [ref=e98]: Country*
+                - generic [ref=e99]:
+                  - log [ref=e101]
+                  - generic [ref=e103]:
+                    - combobox "Country" [ref=e106]
+                    - button "Toggle flyout" [ref=e108] [cursor=pointer]:
+                      - img [ref=e109]
+                  - textbox
+              - generic [ref=e113]:
+                - generic [ref=e114]: Phone*
+                - textbox "Phone" [ref=e116]
+            - group "Resume/CV*" [ref=e118]:
+              - generic [ref=e119]: Resume/CV*
+              - generic [ref=e121]:
+                - generic [ref=e123]:
+                  - button "Attach" [ref=e124] [cursor=pointer]
+                  - generic [ref=e125]: Attach
+                  - button "Attach" [ref=e126]
+                - generic [ref=e128]:
+                  - button "Enter manually" [ref=e129] [cursor=pointer]
+                  - generic [ref=e130]: Enter manually
+                - paragraph [ref=e131]: "Accepted file types: pdf, doc, docx, txt, rtf"
+            - group "Cover Letter" [ref=e133]:
+              - generic [ref=e134]: Cover Letter
+              - generic [ref=e136]:
+                - generic [ref=e138]:
+                  - button "Attach" [ref=e139] [cursor=pointer]
+                  - generic [ref=e140]: Attach
+                  - button "Attach" [ref=e141]
+                - generic [ref=e143]:
+                  - button "Enter manually" [ref=e144] [cursor=pointer]
+                  - generic [ref=e145]: Enter manually
+                - paragraph [ref=e146]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e147]:
+            - generic [ref=e148]:
+              - separator [ref=e149]
+              - paragraph [ref=e151]: Education
+              - generic [ref=e153]:
+                - generic [ref=e154]: School
+                - generic [ref=e155]:
+                  - log [ref=e157]
+                  - generic [ref=e159]:
+                    - generic [ref=e160]:
+                      - generic [ref=e161]: Select...
+                      - combobox "School" [ref=e163]
+                    - button "Toggle flyout" [ref=e165] [cursor=pointer]:
+                      - img [ref=e166]
+              - generic [ref=e169]:
+                - generic [ref=e170]: Degree
+                - generic [ref=e171]:
+                  - log [ref=e173]
+                  - generic [ref=e175]:
+                    - generic [ref=e176]:
+                      - generic [ref=e177]: Select...
+                      - combobox "Degree" [ref=e179]
+                    - button "Toggle flyout" [ref=e181] [cursor=pointer]:
+                      - img [ref=e182]
+              - generic [ref=e185]:
+                - generic [ref=e186]: Discipline
+                - generic [ref=e187]:
+                  - log [ref=e189]
+                  - generic [ref=e191]:
+                    - generic [ref=e192]:
+                      - generic [ref=e193]: Select...
+                      - combobox "Discipline" [ref=e195]
+                    - button "Toggle flyout" [ref=e197] [cursor=pointer]:
+                      - img [ref=e198]
+            - button "Add another" [ref=e200] [cursor=pointer]
+          - generic [ref=e201]:
+            - separator [ref=e202]
+            - generic [ref=e205]:
+              - generic [ref=e206]: LinkedIn Profile
+              - textbox "LinkedIn Profile" [ref=e207]
+            - generic [ref=e210]:
+              - generic [ref=e211]: Website
+              - textbox "Website" [ref=e212]
+            - generic [ref=e215]:
+              - generic [ref=e216]: Current Company
+              - textbox "Current Company" [ref=e217]
+            - generic [ref=e220]:
+              - generic [ref=e221]: Years of Work Experience*
+              - textbox "Years of Work Experience" [ref=e222]
+            - generic [ref=e225]:
+              - generic [ref=e226]: Current Title
+              - textbox "Current Title" [ref=e227]
+            - generic [ref=e230]:
+              - generic [ref=e231]: What is your preferred work location?*
+              - generic [ref=e232]:
+                - log [ref=e234]
+                - generic [ref=e236]:
+                  - generic [ref=e237]:
+                    - generic [ref=e238]: Select...
+                    - combobox "What is your preferred work location?" [ref=e240]
+                  - button "Toggle flyout" [ref=e242] [cursor=pointer]:
+                    - img [ref=e243]
+                - textbox
+            - generic [ref=e247]:
+              - generic [ref=e248]: How did you learn about this position*
+              - generic [ref=e249]:
+                - log [ref=e251]
+                - generic [ref=e253]:
+                  - generic [ref=e254]:
+                    - generic [ref=e255]: Select...
+                    - combobox "How did you learn about this position" [ref=e257]
+                  - button "Toggle flyout" [ref=e259] [cursor=pointer]:
+                    - img [ref=e260]
+                - textbox
+            - generic [ref=e264]:
+              - generic [ref=e265]: Have you previously applied to work at Point72?*
+              - generic [ref=e266]:
+                - log [ref=e268]
+                - generic [ref=e270]:
+                  - generic [ref=e271]:
+                    - generic [ref=e272]: Select...
+                    - combobox "Have you previously applied to work at Point72?" [ref=e274]
+                  - button "Toggle flyout" [ref=e276] [cursor=pointer]:
+                    - img [ref=e277]
+                - textbox
+            - generic [ref=e281]:
+              - generic [ref=e282]: Are you legally authorized to work in the United States?*
+              - generic [ref=e283]:
+                - log [ref=e285]
+                - generic [ref=e287]:
+                  - generic [ref=e288]:
+                    - generic [ref=e289]: Select...
+                    - combobox "Are you legally authorized to work in the United States?" [ref=e291]
+                  - button "Toggle flyout" [ref=e293] [cursor=pointer]:
+                    - img [ref=e294]
+                - textbox
+            - generic [ref=e298]:
+              - generic [ref=e299]: Will you now or in the future require sponsorship for employment visa status (e.g. H1B visa status)?*
+              - generic [ref=e300]:
+                - log [ref=e302]
+                - generic [ref=e304]:
+                  - generic [ref=e305]:
+                    - generic [ref=e306]: Select...
+                    - combobox "Will you now or in the future require sponsorship for employment visa status (e.g. H1B visa status)?" [ref=e308]
+                  - button "Toggle flyout" [ref=e310] [cursor=pointer]:
+                    - img [ref=e311]
+                - textbox
+            - generic [ref=e315]:
+              - generic [ref=e316]: Have you served in the military?*
+              - generic [ref=e317]:
+                - log [ref=e319]
+                - generic [ref=e321]:
+                  - generic [ref=e322]:
+                    - generic [ref=e323]: Select...
+                    - combobox "Have you served in the military?" [ref=e325]
+                  - button "Toggle flyout" [ref=e327] [cursor=pointer]:
+                    - img [ref=e328]
+                - textbox
+            - generic [ref=e332]:
+              - generic [ref=e333]: In which language(s) are you fluent (written) other than English?*
+              - generic [ref=e334]:
+                - log [ref=e336]
+                - generic [ref=e338]:
+                  - generic [ref=e339]:
+                    - generic [ref=e340]: Select...
+                    - combobox "In which language(s) are you fluent (written) other than English?" [ref=e342]
+                  - button "Toggle flyout" [ref=e344] [cursor=pointer]:
+                    - img [ref=e345]
+                - textbox
+            - group "Certifications" [ref=e348]:
+              - generic [ref=e349]: Certifications
+              - generic [ref=e350]:
+                - checkbox "ASA" [ref=e352]
+                - generic [ref=e353]: ASA
+              - generic [ref=e354]:
+                - checkbox "FSA" [ref=e356]
+                - generic [ref=e357]: FSA
+              - generic [ref=e358]:
+                - checkbox "CA" [ref=e360]
+                - generic [ref=e361]: CA
+              - generic [ref=e362]:
+                - checkbox "CAIA" [ref=e364]
+                - generic [ref=e365]: CAIA
+              - generic [ref=e366]:
+                - checkbox "CFA" [ref=e368]
+                - generic [ref=e369]: CFA
+              - generic [ref=e370]:
+                - checkbox "CIA" [ref=e372]
+                - generic [ref=e373]: CIA
+              - generic [ref=e374]:
+                - checkbox "CPA" [ref=e376]
+                - generic [ref=e377]: CPA
+              - generic [ref=e378]:
+                - checkbox "Esq." [ref=e380]
+                - generic [ref=e381]: Esq.
+              - generic [ref=e382]:
+                - checkbox "Other" [ref=e384]
+                - generic [ref=e385]: Other
+            - generic [ref=e386]:
+              - generic [ref=e388]:
+                - generic [ref=e389]: Privacy *
+                - generic [ref=e390]:
+                  - log [ref=e392]
+                  - generic [ref=e394]:
+                    - generic [ref=e395]:
+                      - generic [ref=e396]: Select...
+                      - combobox "Privacy" [ref=e398]
+                    - button "Toggle flyout" [ref=e400] [cursor=pointer]:
+                      - img [ref=e401]
+                  - textbox
+              - generic [ref=e404]:
+                - paragraph [ref=e405]:
+                  - text: By selecting “Yes” below, you consent to Point72 collecting contact information from your candidate application in accordance with our Privacy Policy. As stated in the Privacy Policy, Point72 may use and share this contact information to deliver advertisements or direct messages either directly or indirectly through third party services, including social media. Please review our Privacy Policy
+                  - link "here" [ref=e406] [cursor=pointer]:
+                    - /url: https://point72.com/global-privacy-policy/
+                  - text: for additional information.
+                - paragraph [ref=e407]: "I accept:"
+            - generic [ref=e410]:
+              - generic [ref=e411]: In which language(s) are you fluent (spoken) other than English?*
+              - generic [ref=e412]:
+                - log [ref=e414]
+                - generic [ref=e416]:
+                  - generic [ref=e417]:
+                    - generic [ref=e418]: Select...
+                    - combobox "In which language(s) are you fluent (spoken) other than English?" [ref=e420]
+                  - button "Toggle flyout" [ref=e422] [cursor=pointer]:
+                    - img [ref=e423]
+                - textbox
+          - separator [ref=e425]
+          - generic [ref=e426]:
+            - heading "Diversity" [level=3] [ref=e427]
+            - paragraph [ref=e430]: Point72 invites you to provide the following information to assist it in tracking the effectiveness of its diversity initiatives in connection with its recruitment outreach. The provision of this information is voluntary and failure to provide it will not subject you to any adverse treatment. Where provided, the information will be kept confidential and will not form part of your application. No information will be published or used in any way which allows any individual to be identified.
+            - generic [ref=e432]:
+              - generic [ref=e433]: I identify as
+              - generic [ref=e434]:
+                - log [ref=e436]
+                - generic [ref=e438]:
+                  - generic [ref=e439]:
+                    - generic [ref=e440]: Select...
+                    - combobox "I identify as" [ref=e442]
+                  - button "Toggle flyout" [ref=e444] [cursor=pointer]:
+                    - img [ref=e445]
+            - generic [ref=e448]:
+              - generic [ref=e449]: Are you Hispanic/Latinx?
+              - generic [ref=e450]:
+                - log [ref=e452]
+                - generic [ref=e454]:
+                  - generic [ref=e455]:
+                    - generic [ref=e456]: Select...
+                    - combobox "Are you Hispanic/Latinx?" [ref=e458]
+                  - button "Toggle flyout" [ref=e460] [cursor=pointer]:
+                    - img [ref=e461]
+            - generic [ref=e464]:
+              - generic [ref=e465]: Ethnicity/Race
+              - generic [ref=e466]:
+                - log [ref=e468]
+                - generic [ref=e470]:
+                  - generic [ref=e471]:
+                    - generic [ref=e472]: Select...
+                    - combobox "Ethnicity/Race" [ref=e474]
+                  - button "Toggle flyout" [ref=e476] [cursor=pointer]:
+                    - img [ref=e477]
+          - generic [ref=e479]:
+            - separator [ref=e480]
+            - generic [ref=e481]:
+              - heading "Voluntary Self-Identification" [level=2] [ref=e482]
+              - paragraph [ref=e483]: For government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.
+              - paragraph [ref=e484]: As set forth in Point72 ’s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.
+            - generic [ref=e487]:
+              - generic [ref=e488]: Gender
+              - generic [ref=e489]:
+                - log [ref=e491]
+                - generic [ref=e493]:
+                  - generic [ref=e494]:
+                    - generic [ref=e495]: Select...
+                    - combobox "Gender" [ref=e497]
+                  - button "Toggle flyout" [ref=e499] [cursor=pointer]:
+                    - img [ref=e500]
+            - generic [ref=e502]:
+              - generic [ref=e504]:
+                - generic [ref=e505]: Are you Hispanic/Latino?
+                - generic [ref=e506]:
+                  - log [ref=e508]
+                  - generic [ref=e510]:
+                    - generic [ref=e511]:
+                      - generic [ref=e512]: Select...
+                      - combobox "Are you Hispanic/Latino?" [ref=e514]
+                    - button "Toggle flyout" [ref=e516] [cursor=pointer]:
+                      - img [ref=e517]
+              - link "Race & Ethnicity Definitions" [ref=e519] [cursor=pointer]:
+                - /url: https://job-boards.cdn.greenhouse.io/docs/2023/RaceEthnicityDefinitions.pdf
+            - generic [ref=e520]:
+              - paragraph [ref=e521]: "If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection. As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories is as follows:"
+              - paragraph [ref=e522]: "A \"disabled veteran\" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability."
+              - paragraph [ref=e523]: A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+              - paragraph [ref=e524]: An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+              - paragraph [ref=e525]: An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+            - generic [ref=e528]:
+              - generic [ref=e529]: Veteran Status
+              - generic [ref=e530]:
+                - log [ref=e532]
+                - generic [ref=e534]:
+                  - generic [ref=e535]:
+                    - generic [ref=e536]: Select...
+                    - combobox "Veteran Status" [ref=e538]
+                  - button "Toggle flyout" [ref=e540] [cursor=pointer]:
+                    - img [ref=e541]
+            - separator [ref=e543]
+            - generic [ref=e544]:
+              - heading "Voluntary Self-Identification of Disability" [level=2] [ref=e545]
+              - generic [ref=e546]:
+                - generic [ref=e547]:
+                  - generic [ref=e548]: Form CC-305
+                  - generic [ref=e549]: Page 1 of 1
+                - generic [ref=e550]:
+                  - generic [ref=e551]: OMB Control Number 1250-0005
+                  - generic [ref=e552]: Expires 04/30/2026
+              - strong [ref=e553]: Why are you being asked to complete this form?
+              - paragraph [ref=e554]: We are a federal contractor or subcontractor. The law requires us to provide equal employment opportunity to qualified people with disabilities. We have a goal of having at least 7% of our workers as people with disabilities. The law says we must measure our progress towards this goal. To do this, we must ask applicants and employees if they have a disability or have ever had one. People can become disabled, so we need to ask this question at least every five years.
+              - paragraph [ref=e555]:
+                - text: Completing this form is voluntary, and we hope that you will choose to do so. Your answer is confidential. No one who makes hiring decisions will see it. Your decision to complete the form and your answer will not harm you in any way. If you want to learn more about the law or this form, visit the U.S. Department of Labor’s Office of Federal Contract Compliance Programs (OFCCP) website at
+                - link "www.dol.gov/ofccp" [ref=e556] [cursor=pointer]:
+                  - /url: https://www.dol.gov/ofccp
+                - text: .
+              - strong [ref=e557]: How do you know if you have a disability?
+              - paragraph [ref=e558]:
+                - text: A disability is a condition that substantially limits one or more of your “major life activities.” If you have or have ever had such a condition, you are a person with a disability.
+                - strong [ref=e559]: "Disabilities include, but are not limited to:"
+              - list [ref=e560]:
+                - listitem [ref=e561]: Alcohol or other substance use disorder (not currently using drugs illegally)
+                - listitem [ref=e562]: Autoimmune disorder, for example, lupus, fibromyalgia, rheumatoid arthritis, HIV/AIDS
+                - listitem [ref=e563]: Blind or low vision
+                - listitem [ref=e564]: Cancer (past or present)
+                - listitem [ref=e565]: Cardiovascular or heart disease
+                - listitem [ref=e566]: Celiac disease
+                - listitem [ref=e567]: Cerebral palsy
+                - listitem [ref=e568]: Deaf or serious difficulty hearing
+                - listitem [ref=e569]: Diabetes
+                - listitem [ref=e570]: Disfigurement, for example, disfigurement caused by burns, wounds, accidents, or congenital disorders
+                - listitem [ref=e571]: Epilepsy or other seizure disorder
+                - listitem [ref=e572]: Gastrointestinal disorders, for example, Crohn's Disease, irritable bowel syndrome
+                - listitem [ref=e573]: Intellectual or developmental disability
+                - listitem [ref=e574]: Mental health conditions, for example, depression, bipolar disorder, anxiety disorder, schizophrenia, PTSD
+                - listitem [ref=e575]: Missing limbs or partially missing limbs
+                - listitem [ref=e576]: Mobility impairment, benefiting from the use of a wheelchair, scooter, walker, leg brace(s) and/or other supports
+                - listitem [ref=e577]: Nervous system condition, for example, migraine headaches, Parkinson’s disease, multiple sclerosis (MS)
+                - listitem [ref=e578]: Neurodivergence, for example, attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder, dyslexia, dyspraxia, other learning disabilities
+                - listitem [ref=e579]: Partial or complete paralysis (any cause)
+                - listitem [ref=e580]: Pulmonary or respiratory conditions, for example, tuberculosis, asthma, emphysema
+                - listitem [ref=e581]: Short stature (dwarfism)
+                - listitem [ref=e582]: Traumatic brain injury
+            - generic [ref=e585]:
+              - generic [ref=e586]: Disability Status
+              - generic [ref=e587]:
+                - log [ref=e589]
+                - generic [ref=e591]:
+                  - generic [ref=e592]:
+                    - generic [ref=e593]: Select...
+                    - combobox "Disability Status" [ref=e595]
+                  - button "Toggle flyout" [ref=e597] [cursor=pointer]:
+                    - img [ref=e598]
+            - paragraph [ref=e601]: "PUBLIC BURDEN STATEMENT: According to the Paperwork Reduction Act of 1995 no persons are required to respond to a collection of information unless such collection displays a valid OMB control number. This survey should take about 5 minutes to complete."
+          - button "Submit application" [ref=e603] [cursor=pointer]
+  - contentinfo [ref=e604]:
+    - generic [ref=e605]:
+      - paragraph [ref=e606]: Powered by
+      - link "Greenhouse logo" [ref=e607] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e608]
+  - iframe [ref=e622]:
+    - generic [ref=f81e6]:
+      - text: protected by
+      - strong [ref=f81e7]: reCAPTCHA

@@ -1,0 +1,121 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic:
+      - paragraph [ref=e3]:
+        - text: We and our partners use cookies and similar tools (“Cookies”) as necessary to provide digital services and for additional “Optional” purposes, such as for analytics, performance, functionality (such as search functionality), and marketing purposes (including targeted advertising). Please click “Accept Optional Cookies” to consent to Optional Cookies, “Reject Optional Cookies” to disable Optional Cookies. For more information, please review our
+        - link "Cookie Policy" [ref=e4] [cursor=pointer]:
+          - /url: https://morganstanley.tal.net/vx/candidate/cookie_policy
+        - text: .
+      - generic [ref=e5]:
+        - button "Accept Optional Cookies I accept the cookie policy" [ref=e6] [cursor=pointer]:
+          - text: Accept Optional Cookies
+          - generic [ref=e7]: I accept the cookie policy
+        - button "Reject Optional Cookies I would like to opt out of cookies" [ref=e8] [cursor=pointer]:
+          - text: Reject Optional Cookies
+          - generic [ref=e9]: I would like to opt out of cookies
+  - link "Skip to content" [ref=e10] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e12]:
+    - banner [ref=e13]:
+      - link [ref=e14] [cursor=pointer]:
+        - /url: https://www.morganstanley.com
+        - img [ref=e15]
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e19]:
+            - link "Login" [ref=e20] [cursor=pointer]:
+              - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/login
+            - link "Register" [ref=e21] [cursor=pointer]:
+              - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/register
+          - navigation [ref=e23]:
+            - generic [ref=e25]:
+              - list [ref=e26]:
+                - listitem [ref=e27]:
+                  - link "Home" [ref=e28] [cursor=pointer]:
+                    - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate
+                - listitem [ref=e29]:
+                  - link "Global Programs" [ref=e30] [cursor=pointer]:
+                    - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/jobboard/vacancy/1/adv/
+                - listitem [ref=e31]:
+                  - link "Campus Events" [ref=e32] [cursor=pointer]:
+                    - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/jobboard/vacancy/2/adv/
+                - listitem [ref=e33]:
+                  - link "Help Center" [ref=e34] [cursor=pointer]:
+                    - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/faq/home
+              - list
+        - main [ref=e35]
+    - generic [ref=e40]:
+      - heading "Morgan Stanley Campus Application Center" [level=1] [ref=e41]
+      - generic [ref=e42]:
+        - paragraph [ref=e43]: Thank you for your interest in Morgan Stanley. We look forward to receiving your application.
+        - paragraph [ref=e44]: Use the links in the navigation bar to search for and apply to Morgan Stanley programs and events.
+        - paragraph [ref=e45]: "Once you’ve registered and logged in to the site, you’ll see:"
+        - paragraph [ref=e46]:
+          - text: • Status of your application
+          - text: • Event alerts
+          - text: • New and previous communications
+        - paragraph [ref=e47]:
+          - text: Visit the “
+          - link "Help Center" [ref=e48] [cursor=pointer]:
+            - /url: https://morganstanley.tal.net/vx/candidate/faq/home
+          - text: ” if you have questions about applying or encounter technical difficulties navigating the site.
+        - paragraph [ref=e49]: Thank you for your interest in Morgan Stanley,
+      - generic [ref=e50]: Campus Recruiting
+    - contentinfo [ref=e52]:
+      - contentinfo [ref=e54]:
+        - generic [ref=e55]:
+          - navigation [ref=e56]:
+            - list [ref=e57]:
+              - listitem [ref=e58]:
+                - link " twitter" [ref=e59] [cursor=pointer]:
+                  - /url: https://twitter.com/morganstanley
+                  - text: 
+                  - generic: twitter
+              - listitem [ref=e60]:
+                - link " linkedin" [ref=e61] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/morgan-stanley
+                  - text: 
+                  - generic: linkedin
+              - listitem [ref=e62]:
+                - link " youtube" [ref=e63] [cursor=pointer]:
+                  - /url: https://www.youtube.com/user/mgstnly
+                  - text: 
+                  - generic: youtube
+          - navigation [ref=e64]:
+            - list [ref=e66]:
+              - listitem [ref=e67]:
+                - link "Disclosures" [ref=e68] [cursor=pointer]:
+                  - /url: http://morganstanley.com/disclosures/
+              - listitem [ref=e69]:
+                - link "Investor Relations" [ref=e70] [cursor=pointer]:
+                  - /url: http://morganstanley.com/about-us-ir/index.html
+              - listitem [ref=e71]:
+                - link "Corporate Governance" [ref=e72] [cursor=pointer]:
+                  - /url: http://morganstanley.com/about-us-governance/index.html
+              - listitem [ref=e73]:
+                - link "Newsroom" [ref=e74] [cursor=pointer]:
+                  - /url: http://morganstanley.com/about-us-newsroom/
+              - listitem [ref=e75]:
+                - link "Careers" [ref=e76] [cursor=pointer]:
+                  - /url: http://morganstanley.com/people/
+          - generic [ref=e77]:
+            - paragraph [ref=e78]: © 2026 Morgan Stanley. All rights reserved.
+            - navigation [ref=e79]:
+              - list [ref=e80]:
+                - listitem [ref=e81]:
+                  - link "Your Privacy Choices Your Privacy Choices" [ref=e82] [cursor=pointer]:
+                    - /url: https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-455fae0b8b3f/candidate/cookie_policy
+                    - text: Your Privacy Choices
+                    - img "Your Privacy Choices" [ref=e83]
+                - listitem [ref=e84]:
+                  - link "Terms of Use" [ref=e85] [cursor=pointer]:
+                    - /url: http://morganstanley.com/terms.html
+                - listitem [ref=e86]:
+                  - link "Contact Us" [ref=e87] [cursor=pointer]:
+                    - /url: http://morganstanley.com/contact-us.html
+                - listitem [ref=e88]:
+                  - link "Global Offices" [ref=e89] [cursor=pointer]:
+                    - /url: http://morganstanley.com/about-us/global-offices/
+                - listitem [ref=e90]:
+                  - link "Equal Employment Opportunity" [ref=e91] [cursor=pointer]:
+                    - /url: http://morganstanley.com/people-opportunities/eeo.html

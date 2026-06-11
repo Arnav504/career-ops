@@ -1,0 +1,133 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "ARQ" [ref=e6] [cursor=pointer]:
+        - /url: https://arqfinance.com
+        - img "ARQ" [ref=e7]
+    - link "Back to ARQ’s Job Listings" [ref=e8] [cursor=pointer]:
+      - /url: https://arqfinance.com/careers
+      - img [ref=e9]
+    - listitem
+  - generic [ref=e11]:
+    - heading "Data Analyst - London" [level=1] [ref=e13]
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - heading "Location" [level=2] [ref=e17]
+          - paragraph [ref=e18]: London
+        - generic [ref=e19]:
+          - heading "Employment Type" [level=2] [ref=e20]
+          - paragraph [ref=e21]: Full time
+        - generic [ref=e22]:
+          - heading "Location Type" [level=2] [ref=e23]
+          - paragraph [ref=e24]: Hybrid
+        - generic [ref=e25]:
+          - heading "Department" [level=2] [ref=e26]
+          - paragraph [ref=e27]: Engineering
+      - generic [ref=e28]:
+        - tablist [ref=e29]:
+          - tab "Overview" [selected] [ref=e30] [cursor=pointer]
+          - tab "Application" [ref=e31] [cursor=pointer]
+        - tabpanel "Overview" [ref=e33]:
+          - generic [ref=e34]:
+            - heading "What we're looking for" [level=1] [ref=e35]
+            - paragraph [ref=e36]:
+              - text: Are you curious about how things work and motivated by uncovering insights hidden in data?
+              - text: As a
+              - strong [ref=e37]: Data Analyst at ARQ
+              - text: ", you’ll help us understand our business, customers, and operations through rigorous analysis and thoughtful storytelling. You’ll explore data, detect patterns, and build the foundations for decisions that shape the future of our products and company."
+            - paragraph [ref=e38]: This is a role for someone who wants to grow - learning how data drives product, financial, and strategic decisions in a fast-paced fintech environment.
+            - heading "What you'll be doing" [level=1] [ref=e40]
+            - list [ref=e41]:
+              - listitem [ref=e42]:
+                - paragraph [ref=e43]:
+                  - strong [ref=e44]: Explore and Analyze Data
+                  - text: ": Investigate user behavior, performance trends, and key metrics to uncover what’s driving changes."
+              - listitem [ref=e45]:
+                - paragraph [ref=e46]:
+                  - strong [ref=e47]: Identify Anomalies and Opportunities
+                  - text: ": Spot unusual patterns or spikes and help the team understand their root causes."
+              - listitem [ref=e48]:
+                - paragraph [ref=e49]:
+                  - strong [ref=e50]: Reporting & Automation
+                  - text: ": Build and maintain dashboards and automated reports that make data accessible and reliable."
+              - listitem [ref=e51]:
+                - paragraph [ref=e52]:
+                  - strong [ref=e53]: Decision Support
+                  - text: ": Translate analytical findings into clear recommendations for product and operational improvements."
+              - listitem [ref=e54]:
+                - paragraph [ref=e55]:
+                  - strong [ref=e56]: Metric Design
+                  - text: ": Help define and refine the KPIs that matter most for our business and customer experience."
+              - listitem [ref=e57]:
+                - paragraph [ref=e58]:
+                  - strong [ref=e59]: Documentation
+                  - text: ": Keep analyses, methodologies, and assumptions well-documented and reproducible."
+              - listitem [ref=e60]:
+                - paragraph [ref=e61]:
+                  - strong [ref=e62]: Modeling & Experimentation
+                  - text: ": Contribute to basic modeling tasks and structured experiments under guidance from senior analysts or data scientists."
+              - listitem [ref=e63]:
+                - paragraph [ref=e64]:
+                  - strong [ref=e65]: Continuous Learning
+                  - text: ": Expand your analytical toolkit and develop product sense through real-world problem solving and mentorship."
+            - heading "What you'll need" [level=1] [ref=e67]
+            - list [ref=e68]:
+              - listitem [ref=e69]:
+                - paragraph [ref=e70]:
+                  - strong [ref=e71]: 2-4 years of experience in analytics, data, or operations (internships count)
+              - listitem [ref=e72]:
+                - paragraph [ref=e73]:
+                  - strong [ref=e74]: Strong SQL skills for querying and exploring datasets
+              - listitem [ref=e75]:
+                - paragraph [ref=e76]: Comfortable reading code and writing basic Python scripts for data manipulation, automation, and analysis
+              - listitem [ref=e77]:
+                - paragraph [ref=e78]: Experience contributing to a shared analytics codebase or modern data stack (e.g., Snowflake/BigQuery + dbt + Git workflow)
+              - listitem [ref=e79]:
+                - paragraph [ref=e80]: Analytical curiosity and a structured approach to problem solving
+              - listitem [ref=e81]:
+                - paragraph [ref=e82]: Good communication skills - able to explain insights clearly and visually
+              - listitem [ref=e83]:
+                - paragraph [ref=e84]: Initiative to automate repetitive tasks and improve reporting workflows
+              - listitem [ref=e85]:
+                - paragraph [ref=e86]: Interest in fintech, data-driven decision-making, and machine learning concepts
+              - listitem [ref=e87]:
+                - paragraph [ref=e88]: Ambitious, high-potential mindset with evidence of strong achievement, fast progression, or outstanding academic/professional performance
+            - paragraph [ref=e89]:
+              - strong [ref=e90]: Nice to have
+            - list [ref=e91]:
+              - listitem [ref=e92]:
+                - paragraph [ref=e93]: STEM degree preferred (e.g., Mathematics, Computer Science, Engineering, Physics, Economics, or related fields)
+              - listitem [ref=e94]:
+                - paragraph [ref=e95]: Experience with BI or visualization tools (Metabase, Looker, etc.)
+              - listitem [ref=e96]:
+                - paragraph [ref=e97]: Familiarity with dbt for building and maintaining data models, writing tests, and managing transformations
+              - listitem [ref=e98]:
+                - paragraph [ref=e99]: Exposure to fraud, financial, or product analytics (any domain welcome)
+              - listitem [ref=e100]:
+                - paragraph [ref=e101]: Spanish/Portuguese proficiency for internal and external communications.
+            - heading "Benefits" [level=1] [ref=e103]
+            - list [ref=e104]:
+              - listitem [ref=e105]:
+                - paragraph [ref=e106]: Competitive salary
+              - listitem [ref=e107]:
+                - paragraph [ref=e108]: Own the development process that will face on the customer's impact
+              - listitem [ref=e109]:
+                - paragraph [ref=e110]: Latest technology to work with
+              - listitem [ref=e111]:
+                - paragraph [ref=e112]: Strong team that will help you improve your skills.
+          - link "Apply for this Job" [ref=e113] [cursor=pointer]:
+            - /url: /ARQ/0e1b37cb-7344-42c2-b655-5dacc55e1560/application
+            - button "Apply for this Job" [ref=e114]
+  - contentinfo [ref=e115]:
+    - link "Learn more about Ashby" [ref=e116] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e117]: Powered by
+      - img "Ashby" [ref=e118]
+    - paragraph [ref=e124]:
+      - link "Privacy Policy" [ref=e125] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e126] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e127] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

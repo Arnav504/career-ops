@@ -1,0 +1,196 @@
+- generic [ref=e4]:
+  - img "Block logo" [ref=e7]
+  - generic [ref=e10]:
+    - navigation "Main navigation" [ref=e11]:
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - link "visit home page" [ref=e17] [cursor=pointer]:
+            - /url: /
+            - img [ref=e19]
+          - list [ref=e30]:
+            - listitem [ref=e31]:
+              - button "News" [ref=e32] [cursor=pointer]:
+                - generic [ref=e33]: News
+                - img [ref=e35]
+            - listitem [ref=e37]:
+              - button "Impact" [ref=e38] [cursor=pointer]:
+                - generic [ref=e39]: Impact
+                - img [ref=e41]
+            - listitem [ref=e43]:
+              - link "AI" [ref=e44] [cursor=pointer]:
+                - /url: /ai
+                - generic [ref=e45]: AI
+            - listitem [ref=e46]:
+              - link "Open Source" [ref=e47] [cursor=pointer]:
+                - /url: https://opensource.block.xyz/
+                - generic [ref=e48]: Open Source
+            - listitem [ref=e49]:
+              - link "Bitcoin" [ref=e50] [cursor=pointer]:
+                - /url: /bitcoin
+                - generic [ref=e51]: Bitcoin
+            - listitem [ref=e52]:
+              - button "Careers" [ref=e53] [cursor=pointer]:
+                - generic [ref=e54]: Careers
+                - img [ref=e56]
+            - listitem [ref=e58]:
+              - link "Builder Fellowship" [ref=e59] [cursor=pointer]:
+                - /url: /builder-fellowship
+                - generic [ref=e60]: Builder Fellowship
+            - listitem [ref=e61]:
+              - link "Investors" [ref=e62] [cursor=pointer]:
+                - /url: https://investors.block.xyz/
+                - generic [ref=e63]: Investors
+        - button "Open search modal" [ref=e65] [cursor=pointer]:
+          - img [ref=e67]
+    - generic [ref=e69]:
+      - generic [ref=e70]:
+        - generic [ref=e73]:
+          - heading "Work at Block" [level=1] [ref=e75]:
+            - generic [ref=e76]: Work at Block
+          - button "0 open jobs" [ref=e77] [cursor=pointer]:
+            - generic [ref=e78]:
+              - generic [ref=e79]: 0 open jobs
+              - img [ref=e81]
+        - generic [ref=e85]:
+          - img "Block ecosystem logo lockup showing the logos of Block, Square, Cash App, Afterpay, TIDAL, Bitkey, and Proto." [ref=e88]
+          - generic [ref=e91]:
+            - heading "Block builds simple, powerful tools that make progress towards an economy that’s truly open to all." [level=3] [ref=e93]
+            - paragraph [ref=e94]:
+              - generic [ref=e95]:
+                - text: Each of our brands unlocks different aspects of the economy for more people.
+                - strong [ref=e96]: Square
+                - text: makes commerce and financial services accessible to sellers.
+                - strong [ref=e97]: Cash App
+                - text: is the easy way to spend, send, and store money.
+                - strong [ref=e98]: Afterpay
+                - text: is transforming the way customers manage their spending over time.
+                - strong [ref=e99]: TIDAL
+                - text: is a music platform that empowers artists to thrive as entrepreneurs.
+                - strong [ref=e100]: Bitkey
+                - text: is a simple self-custody wallet built for bitcoin.
+                - strong [ref=e101]: Proto
+                - text: is a suite of bitcoin mining products and services. Together, we’re helping build a financial system that is open to everyone. Join us.
+        - generic [ref=e106]:
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - generic [ref=e110]:
+                - img [ref=e112]
+                - searchbox "Search roles" [ref=e114]
+              - button "0 options for Team selected" [ref=e116] [cursor=pointer]:
+                - generic [ref=e119]: Team
+                - img [ref=e122]
+              - button "0 options for Location selected" [ref=e125] [cursor=pointer]:
+                - generic [ref=e128]: Location
+                - generic [ref=e129]:
+                  - img [ref=e131]
+                  - switch "Remote" [ref=e133]:
+                    - generic [ref=e135]: Remote
+              - button "0 options for Type selected" [ref=e139] [cursor=pointer]:
+                - generic [ref=e142]: Type
+                - img [ref=e145]
+            - paragraph [ref=e147]: 0 jobs
+          - generic [ref=e150]:
+            - generic [ref=e152]:
+              - checkbox "block" [ref=e153] [cursor=pointer]:
+                - img "block" [ref=e156]
+                - img [ref=e158]
+              - checkbox "square" [ref=e160] [cursor=pointer]:
+                - img "square" [ref=e163]
+                - img [ref=e165]
+              - checkbox "cashapp" [ref=e167] [cursor=pointer]:
+                - img "cashapp" [ref=e170]
+                - img [ref=e172]
+              - checkbox "spiral" [disabled] [ref=e174]:
+                - img "spiral" [ref=e177]
+                - img [ref=e179]
+              - checkbox "afterpay" [ref=e181] [cursor=pointer]:
+                - img "afterpay" [ref=e184]
+                - img [ref=e186]
+              - checkbox "tidal" [ref=e188] [cursor=pointer]:
+                - img "tidal" [ref=e191]
+                - img [ref=e193]
+              - checkbox "proto" [ref=e195] [cursor=pointer]:
+                - img "proto" [ref=e198]
+                - img [ref=e200]
+            - button "Reset filters" [disabled] [ref=e203]:
+              - generic [ref=e204]: Reset filters
+        - generic [ref=e207]:
+          - heading "No results" [level=2] [ref=e209]:
+            - generic [ref=e210]: No results
+          - button "Reset filters" [ref=e211] [cursor=pointer]:
+            - generic [ref=e212]: Reset filters
+      - contentinfo [ref=e214]:
+        - generic [ref=e217]:
+          - link "visit home page" [ref=e221] [cursor=pointer]:
+            - /url: /
+            - img [ref=e223]
+          - generic [ref=e236]:
+            - generic [ref=e238]: Company
+            - generic [ref=e240]:
+              - link "News" [ref=e241] [cursor=pointer]:
+                - /url: /news
+                - generic [ref=e242]: News
+              - link "Impact" [ref=e243] [cursor=pointer]:
+                - /url: https://block.xyz/impact
+                - generic [ref=e244]: Impact
+              - link "AI" [ref=e245] [cursor=pointer]:
+                - /url: /ai
+                - generic [ref=e246]: AI
+              - link "Open Source" [ref=e247] [cursor=pointer]:
+                - /url: https://opensource.block.xyz/
+                - generic [ref=e248]: Open Source
+              - link "Bitcoin" [ref=e249] [cursor=pointer]:
+                - /url: https://block.xyz/bitcoin
+                - generic [ref=e250]: Bitcoin
+              - link "Careers" [ref=e251] [cursor=pointer]:
+                - /url: /careers/jobs
+                - generic [ref=e252]: Careers
+              - link "BUILDER FELLOWSHIP" [ref=e253] [cursor=pointer]:
+                - /url: /builder-fellowship
+                - generic [ref=e254]: BUILDER FELLOWSHIP
+              - link "Investors" [ref=e255] [cursor=pointer]:
+                - /url: https://investors.block.xyz/overview/default.aspx
+                - generic [ref=e256]: Investors
+              - link "Media Kit" [ref=e257] [cursor=pointer]:
+                - /url: https://block.xyz/mediakit
+                - generic [ref=e258]: Media Kit
+              - link "Legal" [ref=e259] [cursor=pointer]:
+                - /url: https://block.xyz/legal
+                - generic [ref=e260]: Legal
+              - link "Privacy" [ref=e261] [cursor=pointer]:
+                - /url: https://block.xyz/legal/privacy-notice
+                - generic [ref=e262]: Privacy
+          - generic [ref=e265]:
+            - generic [ref=e267]: Brands
+            - generic [ref=e269]:
+              - link "Square" [ref=e270] [cursor=pointer]:
+                - /url: https://squareup.com
+                - generic [ref=e271]: Square
+              - link "Cash App" [ref=e272] [cursor=pointer]:
+                - /url: https://cash.app
+                - generic [ref=e273]: Cash App
+              - link "Afterpay" [ref=e274] [cursor=pointer]:
+                - /url: https://afterpay.com
+                - generic [ref=e275]: Afterpay
+              - link "TIDAL" [ref=e276] [cursor=pointer]:
+                - /url: https://tidal.com
+                - generic [ref=e277]: TIDAL
+              - link "Bitkey" [ref=e278] [cursor=pointer]:
+                - /url: https://bitkey.world
+                - generic [ref=e279]: Bitkey
+              - link "Proto" [ref=e280] [cursor=pointer]:
+                - /url: https://proto.xyz
+                - generic [ref=e281]: Proto
+          - generic [ref=e284]:
+            - generic [ref=e286]: Social
+            - generic [ref=e288]:
+              - link "LinkedIn" [ref=e289] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/joinblock
+                - generic [ref=e290]: LinkedIn
+              - link "Instagram" [ref=e291] [cursor=pointer]:
+                - /url: https://www.instagram.com/block.xyz
+                - generic [ref=e292]: Instagram
+              - link "X" [ref=e293] [cursor=pointer]:
+                - /url: https://x.com/blocks
+                - generic [ref=e294]: X
+          - generic [ref=e296]: © 2026 Block, Inc. BLOCK and the Block Logo are trademarks of Block, Inc.

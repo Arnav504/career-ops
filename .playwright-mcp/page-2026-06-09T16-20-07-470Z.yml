@@ -1,0 +1,487 @@
+- generic [ref=e4]:
+  - link "Skip to main content" [ref=e5] [cursor=pointer]:
+    - /url: ""
+  - banner [ref=e8]:
+    - generic [ref=e10]:
+      - link "careers home" [ref=e13] [cursor=pointer]:
+        - /url: https://www.capitalonecareers.com/
+        - img "careers home" [ref=e14]
+      - generic [ref=e15]:
+        - heading [level=1]
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - button "English" [ref=e20] [cursor=pointer]:
+            - generic [ref=e24]: English
+          - button "Settings" [ref=e208] [cursor=pointer]:
+            - generic [ref=e213]: Settings
+          - button "as7483@columbia.edu" [ref=e216] [cursor=pointer]:
+            - generic [ref=e221]: as7483@columbia.edu
+        - navigation [ref=e32]:
+          - button "Capital One Careers" [ref=e33] [cursor=pointer]
+          - button "Search for Jobs" [ref=e34] [cursor=pointer]
+          - button "Candidate Home" [ref=e222] [cursor=pointer]
+  - main [ref=e90]:
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - link "Back to Job Posting" [ref=e94] [cursor=pointer]:
+          - generic [ref=e98]: Back to Job Posting
+        - heading "Sr. Business Analyst, Financial Institution Group" [level=2] [ref=e99]
+      - generic "Application Progress" [ref=e100]:
+        - list [ref=e101]:
+          - listitem [ref=e102]:
+            - generic: completed step 1 of 8
+            - generic [ref=e223]: Autofill with Resume
+          - listitem [ref=e108]:
+            - generic: completed step 2 of 8
+            - generic [ref=e224]: My Information
+          - listitem [ref=e114]:
+            - generic: current step 3 of 8
+            - generic [ref=e225]: My Experience
+          - listitem [ref=e120]:
+            - generic: step 4 of 8
+            - generic [ref=e226]: Application Questions 1 of 2
+          - listitem [ref=e126]:
+            - generic: step 5 of 8
+            - generic [ref=e227]: Application Questions 2 of 2
+          - listitem [ref=e132]:
+            - generic: step 6 of 8
+            - generic [ref=e228]: Voluntary Disclosures
+          - listitem [ref=e138]:
+            - generic: step 7 of 8
+            - generic [ref=e229]: Self Identify
+          - listitem [ref=e144]:
+            - generic: step 8 of 8
+            - generic [ref=e230]: Review
+      - generic [ref=e156]:
+        - generic [ref=e157]:
+          - heading "My Experience" [level=3] [ref=e476]
+          - generic [ref=e232]: "* Indicates a required field"
+          - generic [ref=e477]:
+            - group "Work Experience" [ref=e478]:
+              - heading "Work Experience" [level=4] [ref=e479]
+              - group "Work Experience 1" [ref=e480]:
+                - generic [ref=e481]:
+                  - heading "Work Experience 1" [level=5] [ref=e482]
+                  - button "Delete" [ref=e483] [cursor=pointer]: Delete
+                - generic [ref=e489]:
+                  - generic [ref=e490]:
+                    - generic [ref=e492]: Job Title*
+                    - textbox "Job Title" [ref=e495]: Development Impact Measurement Intern
+                  - generic [ref=e496]:
+                    - generic [ref=e498]: Company*
+                    - textbox "Company" [ref=e501]: International Finance Corporation
+                  - generic [ref=e502]:
+                    - generic [ref=e503]: Location
+                    - textbox "Location" [ref=e506]: New York NY
+                  - generic [ref=e507]:
+                    - generic [ref=e508]: I currently work here
+                    - checkbox "I currently work here" [ref=e513] [cursor=pointer]
+                  - generic [ref=e514]:
+                    - group "From" [ref=e516]:
+                      - generic [ref=e519]: From*
+                      - generic [ref=e521]:
+                        - generic [ref=e522]: current value is 10/2025
+                        - group [ref=e523]:
+                          - generic [ref=e524] [cursor=pointer]:
+                            - generic [ref=e525]:
+                              - generic [ref=e526]: "10"
+                              - spinbutton "Month" [ref=e527]: "10"
+                            - generic [ref=e528]: /
+                            - generic [ref=e529]:
+                              - generic [ref=e530]: "2025"
+                              - spinbutton "Year" [ref=e531]: "2025"
+                          - button "Calendar" [ref=e532] [cursor=pointer]
+                    - group "To" [ref=e538]:
+                      - generic [ref=e541]: To*
+                      - generic [ref=e543]:
+                        - generic [ref=e544]: current value is 12/2025
+                        - group [ref=e545]:
+                          - generic [ref=e546] [cursor=pointer]:
+                            - generic [ref=e547]:
+                              - generic [ref=e548]: "12"
+                              - spinbutton "Month" [ref=e549]: "12"
+                            - generic [ref=e550]: /
+                            - generic [ref=e551]:
+                              - generic [ref=e552]: "2025"
+                              - spinbutton "Year" [ref=e553]: "2025"
+                          - button "Calendar" [ref=e554] [cursor=pointer]
+                  - generic [ref=e559]:
+                    - generic [ref=e560]: Role Description
+                    - textbox "Role Description" [ref=e563]: Conducted quantitative analysis and econometric modeling, producing structured research deliverables for senior economists that informed development investment decisions across 15+ projects Built and maintained sector-specific databases using ETL workflows, data cleaning, deduplication, and validation to support AIMM framework impact assessment - applying rigorous statistical analysis and data integrity standards Standardised project classifications and documented data procedures to ensure reproducibility and audit transparency across international development analytics workflows
+              - group "Work Experience 2" [ref=e564]:
+                - generic [ref=e565]:
+                  - heading "Work Experience 2" [level=5] [ref=e566]
+                  - button "Delete" [ref=e567] [cursor=pointer]: Delete
+                - generic [ref=e573]:
+                  - generic [ref=e574]:
+                    - generic [ref=e576]: Job Title*
+                    - textbox "Job Title" [ref=e579]: Research Consultant
+                  - generic [ref=e580]:
+                    - generic [ref=e582]: Company*
+                    - textbox "Company" [ref=e585]: Sinclair Capital
+                  - generic [ref=e586]:
+                    - generic [ref=e587]: Location
+                    - textbox "Location" [ref=e590]: New York NY
+                  - generic [ref=e591]:
+                    - generic [ref=e592]: I currently work here
+                    - checkbox "I currently work here" [ref=e597] [cursor=pointer]
+                  - generic [ref=e598]:
+                    - group "From" [ref=e600]:
+                      - generic [ref=e603]: From*
+                      - generic [ref=e605]:
+                        - generic [ref=e606]: current value is 9/2025
+                        - group [ref=e607]:
+                          - generic [ref=e608] [cursor=pointer]:
+                            - generic [ref=e609]:
+                              - generic [ref=e610]: "09"
+                              - spinbutton "Month" [ref=e611]: "9"
+                            - generic [ref=e612]: /
+                            - generic [ref=e613]:
+                              - generic [ref=e614]: "2025"
+                              - spinbutton "Year" [ref=e615]: "2025"
+                          - button "Calendar" [ref=e616] [cursor=pointer]
+                    - group "To" [ref=e622]:
+                      - generic [ref=e625]: To*
+                      - generic [ref=e627]:
+                        - generic [ref=e628]: current value is 12/2025
+                        - group [ref=e629]:
+                          - generic [ref=e630] [cursor=pointer]:
+                            - generic [ref=e631]:
+                              - generic [ref=e632]: "12"
+                              - spinbutton "Month" [ref=e633]: "12"
+                            - generic [ref=e634]: /
+                            - generic [ref=e635]:
+                              - generic [ref=e636]: "2025"
+                              - spinbutton "Year" [ref=e637]: "2025"
+                          - button "Calendar" [ref=e638] [cursor=pointer]
+                  - generic [ref=e643]:
+                    - generic [ref=e644]: Role Description
+                    - textbox "Role Description" [ref=e647]: Built a portfolio-level financial risk model quantifying the impact of climate-driven extreme weather on insurance cost transitions for a theoretical S&P 500 portfolio using scenario planning and credit risk analysis Fund for the City of New York - Community Board 9
+              - group "Work Experience 3" [ref=e648]:
+                - generic [ref=e649]:
+                  - heading "Work Experience 3" [level=5] [ref=e650]
+                  - button "Delete" [ref=e651] [cursor=pointer]: Delete
+                - generic [ref=e657]:
+                  - generic [ref=e658]:
+                    - generic [ref=e660]: Job Title*
+                    - textbox "Job Title" [ref=e1347]: Application Development Associate
+                  - generic [ref=e664]:
+                    - generic [ref=e666]: Company*
+                    - textbox "Company" [ref=e669]: Accenture
+                  - generic [ref=e670]:
+                    - generic [ref=e671]: Location
+                    - textbox "Location" [ref=e1348]: Bengaluru, India
+                  - generic [ref=e675]:
+                    - generic [ref=e676]: I currently work here
+                    - checkbox "I currently work here" [ref=e681] [cursor=pointer]
+                  - generic [ref=e682]:
+                    - group "From" [ref=e684]:
+                      - generic [ref=e687]: From*
+                      - generic [ref=e689]:
+                        - generic [ref=e690]: current value is 10/2019
+                        - group [ref=e691]:
+                          - generic [ref=e692] [cursor=pointer]:
+                            - generic [ref=e693]:
+                              - generic [ref=e694]: "10"
+                              - spinbutton "Month" [ref=e695]: "10"
+                            - generic [ref=e696]: /
+                            - generic [ref=e697]:
+                              - generic [ref=e698]: "2019"
+                              - spinbutton "Year" [ref=e699]: "2019"
+                          - button "Calendar" [ref=e700] [cursor=pointer]
+                    - group "To" [ref=e706]:
+                      - generic [ref=e709]: To*
+                      - generic [ref=e711]:
+                        - generic [ref=e712]: current value is 5/2021
+                        - group [ref=e713]:
+                          - generic [ref=e714] [cursor=pointer]:
+                            - generic [ref=e715]:
+                              - generic [ref=e716]: "05"
+                              - spinbutton "Month" [ref=e717]: "5"
+                            - generic [ref=e718]: /
+                            - generic [ref=e719]:
+                              - generic [ref=e720]: "2021"
+                              - spinbutton "Year" [ref=e721]: "2021"
+                          - button "Calendar" [ref=e722] [cursor=pointer]
+                  - generic [ref=e727]:
+                    - generic [ref=e728]: Role Description
+                    - textbox "Role Description" [ref=e731]
+              - group "Work Experience 4" [ref=e732]:
+                - generic [ref=e733]:
+                  - heading "Work Experience 4" [level=5] [ref=e734]
+                  - button "Delete" [ref=e735] [cursor=pointer]: Delete
+                - generic [ref=e741]:
+                  - generic [ref=e742]:
+                    - generic [ref=e744]: Job Title*
+                    - textbox "Job Title" [ref=e1349]: Data Analyst Intern
+                  - generic [ref=e748]:
+                    - generic [ref=e750]: Company*
+                    - textbox "Company" [ref=e1350]: The Smart Cube
+                  - generic [ref=e754]:
+                    - generic [ref=e755]: Location
+                    - textbox "Location" [ref=e1351]: Noida, India
+                  - generic [ref=e759]:
+                    - generic [ref=e760]: I currently work here
+                    - checkbox "I currently work here" [ref=e765] [cursor=pointer]
+                  - generic [ref=e766]:
+                    - group "From" [ref=e768]:
+                      - generic [ref=e771]: From*
+                      - generic [ref=e773]:
+                        - generic [ref=e774]: current value is 3/2019
+                        - group [ref=e775]:
+                          - generic [ref=e776] [cursor=pointer]:
+                            - generic [ref=e777]:
+                              - generic [ref=e778]: "03"
+                              - spinbutton "Month" [ref=e779]: "3"
+                            - generic [ref=e780]: /
+                            - generic [ref=e781]:
+                              - generic [ref=e782]: "2019"
+                              - spinbutton "Year" [ref=e783]: "2019"
+                          - button "Calendar" [ref=e784] [cursor=pointer]
+                    - group "To" [ref=e790]:
+                      - generic [ref=e793]: To*
+                      - generic [ref=e795]:
+                        - generic [ref=e796]: current value is 5/2019
+                        - group [ref=e797]:
+                          - generic [ref=e798] [cursor=pointer]:
+                            - generic [ref=e799]:
+                              - generic [ref=e800]: "05"
+                              - spinbutton "Month" [ref=e801]: "5"
+                            - generic [ref=e802]: /
+                            - generic [ref=e803]:
+                              - generic [ref=e804]: "2019"
+                              - spinbutton "Year" [ref=e805]: "2019"
+                          - button "Calendar" [ref=e806] [cursor=pointer]
+                  - generic [ref=e811]:
+                    - generic [ref=e812]: Role Description
+                    - textbox "Role Description" [ref=e815]: Improved data accuracy by 70% through redesigned scraping, standardised extraction logic, and QA workflows; implemented a universal XPath schema reducing redundant characters by 63%. Delivered business intelligence reporting via Power BI, translating data findings into actionable client insights.
+              - button "Add Another" [ref=e903] [cursor=pointer]
+            - group "Education" [ref=e905]:
+              - heading "Education" [level=4] [ref=e906]
+              - generic [ref=e908]:
+                - paragraph [ref=e909]:
+                  - generic [ref=e910]: Type any four letters to narrow down the dropdown list for your most recent school or university. Once selected, press Enter to populate the field. Although the application allows you to "add another" university, please ensure you add only your most recent college/university attended.
+                - paragraph [ref=e911]
+                - paragraph [ref=e912]:
+                  - generic [ref=e913]: If you cannot find your school or university in the dropdown list, type and select "Other" in the search box and press Enter to populate the field.
+              - group "Education 1" [ref=e914]:
+                - generic [ref=e915]:
+                  - heading "Education 1" [level=5] [ref=e916]
+                  - button "Delete" [ref=e917] [cursor=pointer]: Delete
+                - generic [ref=e923]:
+                  - generic [ref=e924]:
+                    - generic [ref=e926]: School or University*
+                    - generic [ref=e1352] [cursor=pointer]:
+                      - textbox "School or University" [ref=e932]:
+                        - /placeholder: Search
+                      - generic [ref=e933]: 0 items selected
+                  - generic [ref=e945]:
+                    - generic [ref=e947]: Degree*
+                    - button "Degree Masters Required" [ref=e1383]: Masters
+                  - generic [ref=e952]:
+                    - generic [ref=e954]:
+                      - generic [ref=e955]: Field of Study
+                      - generic [ref=e961] [cursor=pointer]:
+                        - textbox "Field of Study" [ref=e962]:
+                          - /placeholder: Search
+                        - generic [ref=e963]: 0 items selected
+                    - button "The field will alphabetically return the first 100 results and can also return specified matches." [ref=e967] [cursor=pointer]
+                  - generic [ref=e971]:
+                    - generic [ref=e972]: Overall Result (GPA)
+                    - textbox "Overall Result (GPA)" [ref=e975]: "3.34"
+                  - generic [ref=e976]:
+                    - group "From" [ref=e978]:
+                      - generic [ref=e980]: From
+                      - generic [ref=e982]:
+                        - generic [ref=e983]: current value is 2024
+                        - group [ref=e984]:
+                          - generic [ref=e986] [cursor=pointer]:
+                            - generic [ref=e987]: "2024"
+                            - spinbutton "Year" [ref=e988]: "2024"
+                    - group "To (Actual or Expected)" [ref=e990]:
+                      - generic [ref=e992]: To (Actual or Expected)
+                      - generic [ref=e994]:
+                        - generic [ref=e995]: current value is 2026
+                        - group [ref=e996]:
+                          - generic [ref=e998] [cursor=pointer]:
+                            - generic [ref=e999]: "2026"
+                            - spinbutton "Year" [ref=e1000]: "2026"
+              - group "Education 2" [ref=e1001]:
+                - generic [ref=e1002]:
+                  - heading "Education 2" [level=5] [ref=e1003]
+                  - button "Delete" [ref=e1004] [cursor=pointer]: Delete
+                - generic [ref=e1010]:
+                  - generic [ref=e1011]:
+                    - generic [ref=e1013]: School or University*
+                    - generic [ref=e1018] [cursor=pointer]:
+                      - generic:
+                        - textbox "School or University" [ref=e1019]:
+                          - /placeholder: Search
+                        - generic [ref=e1020]: 1 item selected, Columbia Southern University
+                      - listbox "items selected" [ref=e1022]:
+                        - option "Columbia Southern University, press delete to clear value." [ref=e1023]:
+                          - paragraph [ref=e1028]: Columbia Southern University
+                  - generic [ref=e1032]:
+                    - generic [ref=e1034]: Degree*
+                    - button "Degree Bachelors Required" [ref=e1344]: Bachelors
+                  - generic [ref=e1039]:
+                    - generic [ref=e1041]:
+                      - generic [ref=e1042]: Field of Study
+                      - generic [ref=e1048] [cursor=pointer]:
+                        - textbox "Field of Study" [ref=e1049]:
+                          - /placeholder: Search
+                        - generic [ref=e1050]: 0 items selected
+                    - button "The field will alphabetically return the first 100 results and can also return specified matches." [ref=e1054] [cursor=pointer]
+                  - generic [ref=e1058]:
+                    - generic [ref=e1059]: Overall Result (GPA)
+                    - textbox "Overall Result (GPA)" [ref=e1062]: "8.83"
+                  - generic [ref=e1063]:
+                    - group "From" [ref=e1065]:
+                      - generic [ref=e1067]: From
+                      - generic [ref=e1069]:
+                        - generic [ref=e1070]: current value is 2015
+                        - group [ref=e1071]:
+                          - generic [ref=e1073] [cursor=pointer]:
+                            - generic [ref=e1074]: "2015"
+                            - spinbutton "Year" [ref=e1075]: "2015"
+                    - group "To (Actual or Expected)" [ref=e1077]:
+                      - generic [ref=e1079]: To (Actual or Expected)
+                      - generic [ref=e1081]:
+                        - generic [ref=e1082]: current value is 2019
+                        - group [ref=e1083]:
+                          - generic [ref=e1085] [cursor=pointer]:
+                            - generic [ref=e1086]: "2019"
+                            - spinbutton "Year" [ref=e1087]: "2019"
+              - button "Add Another" [ref=e1091] [cursor=pointer]
+            - group "Languages" [ref=e1093]:
+              - heading "Languages" [level=4] [ref=e1094]
+              - group "Languages 1" [ref=e1095]:
+                - generic [ref=e1096]:
+                  - heading "Languages 1" [level=5] [ref=e1097]
+                  - button "Delete" [ref=e1098] [cursor=pointer]: Delete
+                - generic [ref=e1104]:
+                  - generic [ref=e1105]:
+                    - generic [ref=e1107]: Language*
+                    - button "Language English Required" [ref=e1111]: English
+                  - generic [ref=e1112]:
+                    - generic [ref=e1113]: I am fluent in this language.
+                    - checkbox "I am fluent in this language." [checked] [ref=e1118] [cursor=pointer]
+                  - generic [ref=e1119]:
+                    - generic [ref=e1121]: Overall Assessment (Reading, Speaking, Writing)*
+                    - button "Overall Assessment (Reading, Speaking, Writing) Fluent Required" [ref=e1399]: Fluent
+                  - generic [ref=e1126]:
+                    - generic [ref=e1128]: Reading*
+                    - button "Reading Fluent Required" [ref=e1415]: Fluent
+                  - generic [ref=e1133]:
+                    - generic [ref=e1135]: Speaking*
+                    - button "Speaking Fluent Required" [active] [ref=e1431]: Fluent
+                  - generic [ref=e1140]:
+                    - generic [ref=e1142]: Writing*
+                    - button "Writing Select One Required" [ref=e1146]: Select One
+              - group "Languages 2" [ref=e1147]:
+                - generic [ref=e1148]:
+                  - heading "Languages 2" [level=5] [ref=e1149]
+                  - button "Delete" [ref=e1150] [cursor=pointer]: Delete
+                - generic [ref=e1156]:
+                  - generic [ref=e1157]:
+                    - generic [ref=e1159]: Language*
+                    - button "Language Hindi Required" [ref=e1345]: Hindi
+                  - generic [ref=e1164]:
+                    - generic [ref=e1165]: I am fluent in this language.
+                    - checkbox "I am fluent in this language." [ref=e1170] [cursor=pointer]
+                  - generic [ref=e1171]:
+                    - generic [ref=e1173]: Overall Assessment (Reading, Speaking, Writing)*
+                    - button "Overall Assessment (Reading, Speaking, Writing) Select One Required" [ref=e1177]: Select One
+                  - generic [ref=e1178]:
+                    - generic [ref=e1180]: Reading*
+                    - button "Reading Select One Required" [ref=e1184]: Select One
+                  - generic [ref=e1185]:
+                    - generic [ref=e1187]: Speaking*
+                    - button "Speaking Select One Required" [ref=e1191]: Select One
+                  - generic [ref=e1192]:
+                    - generic [ref=e1194]: Writing*
+                    - button "Writing Select One Required" [ref=e1198]: Select One
+              - group "Languages 3" [ref=e1199]:
+                - generic [ref=e1200]:
+                  - heading "Languages 3" [level=5] [ref=e1201]
+                  - button "Delete" [ref=e1202] [cursor=pointer]: Delete
+                - generic [ref=e1208]:
+                  - generic [ref=e1209]:
+                    - generic [ref=e1211]: Language*
+                    - button "Language Urdu Required" [ref=e1346]: Urdu
+                  - generic [ref=e1216]:
+                    - generic [ref=e1217]: I am fluent in this language.
+                    - checkbox "I am fluent in this language." [ref=e1222] [cursor=pointer]
+                  - generic [ref=e1223]:
+                    - generic [ref=e1225]: Overall Assessment (Reading, Speaking, Writing)*
+                    - button "Overall Assessment (Reading, Speaking, Writing) Select One Required" [ref=e1229]: Select One
+                  - generic [ref=e1230]:
+                    - generic [ref=e1232]: Reading*
+                    - button "Reading Select One Required" [ref=e1236]: Select One
+                  - generic [ref=e1237]:
+                    - generic [ref=e1239]: Speaking*
+                    - button "Speaking Select One Required" [ref=e1243]: Select One
+                  - generic [ref=e1244]:
+                    - generic [ref=e1246]: Writing*
+                    - button "Writing Select One Required" [ref=e1250]: Select One
+              - button "Add Another" [ref=e1254] [cursor=pointer]
+            - group "Skills" [ref=e1256]:
+              - heading "Skills" [level=4] [ref=e1257]
+              - generic [ref=e1259]:
+                - generic [ref=e1260]: Type to Add Skills
+                - generic [ref=e1266] [cursor=pointer]:
+                  - textbox "Type to Add Skills" [ref=e1267]:
+                    - /placeholder: Search
+                  - generic [ref=e1268]: 0 items selected
+            - group "Resume/CV" [ref=e1273]:
+              - heading "Resume/CV" [level=4] [ref=e1274]
+              - paragraph [ref=e1276]:
+                - generic [ref=e1277]:
+                  - generic [ref=e1279]: Upload a file (5MB max)*
+                  - generic "Upload a file (5MB max)" [ref=e1282]:
+                    - generic [ref=e1284] [cursor=pointer]:
+                      - generic [ref=e1290]: Drop files here
+                      - generic [ref=e1291]:
+                        - generic [ref=e1292]: or
+                        - button "Select files" [ref=e1293]:
+                          - generic [ref=e1294]: Select files
+                    - generic [ref=e1296]:
+                      - generic [ref=e1307]:
+                        - generic [ref=e1309]: cv-arnav-sahai-capitalone-2026-06-09.pdf
+                        - generic [ref=e1310]: 120.85 KB
+                        - generic [ref=e1311]: Successfully Uploaded!
+                      - button "Delete cv-arnav-sahai-capitalone-2026-06-09.pdf" [ref=e1316] [cursor=pointer]
+            - group "Websites" [ref=e1323]:
+              - heading "Websites" [level=4] [ref=e1324]
+              - generic [ref=e1325]: Add any relevant websites.
+              - button "Add" [ref=e1329] [cursor=pointer]
+            - group "Social Network URLs" [ref=e1331]:
+              - heading "Social Network URLs" [level=4] [ref=e1332]
+              - generic [ref=e1333]:
+                - generic [ref=e1334]:
+                  - generic [ref=e1335]: "Linkedin URL:"
+                  - textbox "Linkedin URL:" [ref=e1338]
+                - generic [ref=e1339]:
+                  - generic [ref=e1340]: "Twitter:"
+                  - textbox "Twitter:" [ref=e1343]
+        - generic [ref=e254]:
+          - button "Back" [ref=e298] [cursor=pointer]
+          - button "Save and Continue" [ref=e299] [cursor=pointer]
+  - generic [ref=e41]:
+    - heading "Follow Us" [level=4] [ref=e42]
+    - list [ref=e43]:
+      - listitem [ref=e44] [cursor=pointer]:
+        - link "Glassdoor" [ref=e45]:
+          - /url: http://www.glassdoor.com/Overview/Working-at-Capital-One-EI_IE3736.11,22.htm
+      - listitem [ref=e50] [cursor=pointer]:
+        - link "X" [ref=e51]:
+          - /url: https://twitter.com/capitalonejobs
+      - listitem [ref=e55] [cursor=pointer]:
+        - link "LinkedIn" [ref=e56]:
+          - /url: https://www.linkedin.com/company/capital-one/careers?trk=top_nav_careers
+      - listitem [ref=e60] [cursor=pointer]:
+        - link "Facebook" [ref=e61]:
+          - /url: https://www.facebook.com/capitalone?fref=ts
+    - generic [ref=e65]:
+      - img [ref=e69]
+      - generic [ref=e89]: © 2026 Workday, Inc. All rights reserved.

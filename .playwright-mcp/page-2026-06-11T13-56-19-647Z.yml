@@ -1,0 +1,226 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Joko" [ref=e6] [cursor=pointer]:
+        - /url: https://jobs.ashbyhq.com/joko
+        - img "Joko" [ref=e7]
+    - listitem [ref=e8]:
+      - link "Back to Joko’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: /joko
+        - img [ref=e10]
+    - listitem
+  - generic [ref=e12]:
+    - heading "Data Analyst" [level=1] [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Location" [level=2] [ref=e18]
+          - paragraph [ref=e19]: Paris; Barcelona
+        - generic [ref=e20]:
+          - heading "Employment Type" [level=2] [ref=e21]
+          - paragraph [ref=e22]: Full time
+        - generic [ref=e23]:
+          - heading "Location Type" [level=2] [ref=e24]
+          - paragraph [ref=e25]: Remote
+        - generic [ref=e26]:
+          - heading "Department" [level=2] [ref=e27]
+          - paragraph [ref=e28]:
+            - generic [ref=e29]: Data & Operations ›
+            - generic [ref=e30]: Data
+        - generic [ref=e31]:
+          - heading "Compensation" [level=2] [ref=e32]
+          - list [ref=e33]:
+            - listitem [ref=e34]:
+              - generic [ref=e35]: €48K – €84K • Offers Equity
+          - generic [ref=e36]:
+            - paragraph [ref=e37]:
+              - emphasis [ref=e38]:
+                - strong [ref=e39]: About the salary range
+                - text: The range displayed corresponds to the level range targeted by this role, based on our internal compensation methodology and, when applicable, on our internal salary grid. Final compensation is determined at the end of the process, once we have assessed the candidate's profile against our leveling framework. It may therefore sit at, above, or below the published range, depending on the candidate's calibration.
+            - paragraph [ref=e40]:
+              - emphasis [ref=e41]: In line with the EU Pay Transparency Directive, we do not ask candidates about their salary history at any stage of the process.
+      - generic [ref=e42]:
+        - tablist [ref=e43]:
+          - tab "Overview" [selected] [ref=e44] [cursor=pointer]
+          - tab "Application" [ref=e45] [cursor=pointer]
+        - tabpanel "Overview" [ref=e47]:
+          - generic [ref=e48]:
+            - paragraph [ref=e49]:
+              - text: At Joko, we help consumers shop smarter
+              - strong [ref=e50]: .
+              - text: Our mission is to revolutionize shopping, empowering people to find what they need, make informed decisions, and save money.
+            - paragraph [ref=e51]: Founded in Paris, Joko is a tech company and certified B Corp with over 105 talents across Paris, Barcelona, and New York (and beyond). More than 6 million users already save money every day at 10,000+ merchants with Joko.
+            - paragraph [ref=e52]: From cashback and automatic coupons to price alerts and carbon tracking, we keep expanding our products to make shopping smarter. We’re now building an AI-powered shopping assistant to help users find the best products by price, quality, and environmental impact.
+            - paragraph [ref=e53]:
+              - text: Having reached profitability in our core market, we’re now scaling globally, with a strong focus on the US.
+              - strong [ref=e54]: It’s still day 1, come build the future of shopping with us!
+            - paragraph [ref=e55]
+            - paragraph [ref=e56]
+            - paragraph [ref=e57]:
+              - emphasis [ref=e58]: This position is remote-friendly.
+            - paragraph [ref=e59]
+            - heading "🧚🏻 Our Data team" [level=3] [ref=e60]:
+              - text: 🧚🏻
+              - strong [ref=e61]: Our Data team
+            - paragraph [ref=e62]: The Data team at Joko is turning mountains of data into actionable insights for all the teams! The Data team is part of our Operations department led by our COO, and our mission is to empower the company to make informed decisions.
+            - paragraph [ref=e63]: "More specifically, the team's responsibilities are:"
+            - list [ref=e64]:
+              - listitem [ref=e65]:
+                - paragraph [ref=e66]:
+                  - strong [ref=e67]: "State-of-the-art analytics & data science:"
+                  - text: We want to be at the forefront of analytics and data science by building top-notch analyses and tools. Our goal is to allow teams to leverage powerful insights from advanced reporting and predictive models.
+              - listitem [ref=e68]:
+                - paragraph [ref=e69]:
+                  - strong [ref=e70]: "AI-driven autonomy for stakeholders:"
+                  - text: We are doubling down on the combination of AI and data to unlock a new level of autonomy for our stakeholders, seamlessly bridging data insights with the AI tools we use, built on secure and trustworthy foundations.
+              - listitem [ref=e71]:
+                - paragraph [ref=e72]:
+                  - strong [ref=e73]: "Spread the data culture:"
+                  - text: At Joko, we have a strong engineering and tech culture across all teams. We work hand-in-hand with our stakeholders, providing support and training on data tools, and building close relationships to ensure our solutions align perfectly with their operational needs and evolve with them over time.
+            - paragraph [ref=e74]
+            - heading "🎯 What you will do" [level=3] [ref=e75]
+            - paragraph [ref=e76]: As a Data Analyst, you will have a cross-functional role and collaborate closely with teams to understand our data and develop insights.
+            - list [ref=e77]:
+              - listitem [ref=e78]:
+                - paragraph [ref=e79]:
+                  - strong [ref=e80]: "Advanced analytics & data science:"
+                  - text: You will explore and analyze data to uncover trends, patterns, and potential issues that will support decision-making processes across all teams. You will also contribute to data science initiatives by building predictive models and applying statistics to generate deeper insights and drive measurable business impact.
+              - listitem [ref=e81]:
+                - paragraph [ref=e82]:
+                  - strong [ref=e83]: "Reporting and Data Visualization:"
+                  - text: "You will design and create dashboards and data visualizations that empower stakeholders to explore data autonomously. Leveraging AI tools to move faster, your focus will be on what matters most: defining the right metrics, surfacing meaningful insights, and ensuring data is understood and acted upon across the company."
+              - listitem [ref=e84]:
+                - paragraph [ref=e85]:
+                  - strong [ref=e86]: "AI and data integration:"
+                  - text: You will actively contribute to bridging our data with the AI tools we use, ensuring insights are integrated and maintained over time.
+              - listitem [ref=e87]:
+                - paragraph [ref=e88]:
+                  - strong [ref=e89]: "Stakeholder collaboration:"
+                  - text: You will work hand-in-hand with stakeholders to understand their needs, collect their feedback, and evangelize data usage to help them make smarter choices and become more autonomous over time.
+              - listitem [ref=e90]:
+                - paragraph [ref=e91]:
+                  - strong [ref=e92]: "Continuous Learning and Improvement:"
+                  - text: As "never stop learning" is one of our values, you will grow along the way and keep up with the latest analytical methods, AI developments, and tools in our data stack.
+            - paragraph [ref=e93]
+            - heading "👀 Who we're looking for" [level=3] [ref=e94]
+            - list [ref=e95]:
+              - listitem [ref=e96]:
+                - paragraph [ref=e97]:
+                  - strong [ref=e98]: "Experience:"
+                  - text: You have 2+ years of professional experience in data analysis (relevant internships can count). We hire across different seniority levels, so we encourage you to apply even if you are more experienced.
+              - listitem [ref=e99]:
+                - paragraph [ref=e100]:
+                  - strong [ref=e101]: "Interest in AI:"
+                  - text: You are genuinely curious about AI and its applications, and eager to leverage it in your day-to-day work to move faster and create more impact.
+              - listitem [ref=e102]:
+                - paragraph [ref=e103]:
+                  - strong [ref=e104]: "Mindset:"
+                  - text: You have an entrepreneurial mindset, you like challenges, you welcome feedback and you are willing to get better every day to reach excellence.
+              - listitem [ref=e105]:
+                - paragraph [ref=e106]:
+                  - strong [ref=e107]: "Problem-solving & Analytical skills:"
+                  - text: You love solving complex problems and analyzing data.
+              - listitem [ref=e108]:
+                - paragraph [ref=e109]:
+                  - strong [ref=e110]: "Coding knowledge:"
+                  - text: Mastering SQL and Python is not mandatory, as you can still learn when joining, but it's a plus.
+              - listitem [ref=e111]:
+                - paragraph [ref=e112]:
+                  - strong [ref=e113]: "Business acumen:"
+                  - text: You can understand the needs of your business stakeholders and get the big picture of how the business is running.
+              - listitem [ref=e114]:
+                - paragraph [ref=e115]:
+                  - strong [ref=e116]: "Communication:"
+                  - text: You know how to present your conclusions clearly and concisely (written and oral).
+              - listitem [ref=e117]:
+                - paragraph [ref=e118]:
+                  - strong [ref=e119]: "Education:"
+                  - text: You have graduated from a top-tier business or engineering school.
+              - listitem [ref=e120]:
+                - paragraph [ref=e121]:
+                  - strong [ref=e122]: "Languages:"
+                  - text: You are fluent in English, both written and spoken.
+            - paragraph [ref=e123]
+            - heading "💎 Our perks" [level=2] [ref=e124]:
+              - strong [ref=e125]: 💎 Our perks
+            - paragraph [ref=e126]:
+              - emphasis [ref=e127]: (Some of the benefits listed below are available to full-time positions only)
+            - paragraph [ref=e128]: "At Joko, we believe that flexibility and trust are essential. Our work environment reflects this through:"
+            - list [ref=e129]:
+              - listitem [ref=e130]:
+                - paragraph [ref=e131]:
+                  - strong [ref=e132]: Flexible remote
+                  - text: ": If you live in Paris, you can choose to work from our office or from home with no constraints. If you live elsewhere, we can provide access to a coworking space and a coworking budget."
+              - listitem [ref=e133]:
+                - paragraph [ref=e134]:
+                  - strong [ref=e135]: Work from anywhere
+                  - text: ": Want to spend a month in Italy while working? You can work from most countries in the world for up to 3 months per year."
+            - paragraph [ref=e136]: "On top of that, we offer plenty of perks:"
+            - list [ref=e137]:
+              - listitem [ref=e138]:
+                - paragraph [ref=e139]: 💸 Top-market compensation
+              - listitem [ref=e140]:
+                - paragraph [ref=e141]: 📈 Equity for everyone with the chance to own a piece of what you build
+              - listitem [ref=e142]:
+                - paragraph [ref=e143]: 🤖 Half-day each week dedicated to leveling up with AI by exploring new tools, iterating hard, and sharpening your skills
+              - listitem [ref=e144]:
+                - paragraph [ref=e145]: 🌴 Yearly offsite in amazing locations and budget for team-building events & monthly in-person gatherings
+              - listitem [ref=e146]:
+                - paragraph [ref=e147]: 💪 Contribution to your ClassPass subscription
+              - listitem [ref=e148]:
+                - paragraph [ref=e149]: 🍼 8-week leave paid 100% for the second parent
+              - listitem [ref=e150]:
+                - paragraph [ref=e151]:
+                  - text: …and much more, check the full list
+                  - link "here" [ref=e152] [cursor=pointer]:
+                    - /url: https://notion.so/joko/20f4ead2bfc54137b9d805bd9abbb758?pvs=4&v=e2baac50c1844149a219895e0d1c2912
+                    - strong [ref=e153]: here
+                  - text: "!"
+            - paragraph [ref=e154]
+            - heading "🤝 Our hiring process" [level=2] [ref=e155]:
+              - strong [ref=e156]: 🤝 Our hiring process
+            - list [ref=e157]:
+              - listitem [ref=e158]:
+                - paragraph [ref=e159]:
+                  - strong [ref=e160]: "Intro call:"
+                  - text: Quick screening with the Hiring Manager or the Talent team.
+              - listitem [ref=e161]:
+                - paragraph [ref=e162]:
+                  - strong [ref=e163]: "Step 1 – Team interview (45 min):"
+                  - text: Conversation with two Joko team members (could include the Hiring Manager, people from the team you’d join, or colleagues from other teams).
+              - listitem [ref=e164]:
+                - paragraph [ref=e165]:
+                  - strong [ref=e166]: Step 2 – Role-specific assessments
+                - list [ref=e167]:
+                  - listitem [ref=e168]:
+                    - paragraph [ref=e169]:
+                      - strong [ref=e170]: For non-engineering roles
+                      - text: ": A take-home case study followed by a 45-min interview. We assess both your output and how you think in real time. The exercise will be relevant to your role (e.g. analysis, strategy, or process design)."
+                  - listitem [ref=e171]:
+                    - paragraph [ref=e172]:
+                      - strong [ref=e173]: For engineering roles
+                      - text: ": A 90-min live technical interview on CoderPad covering code understanding, review, system design, and product thinking (with AI serving as a collaboration tool)."
+              - listitem [ref=e174]:
+                - paragraph [ref=e175]:
+                  - strong [ref=e176]: "Step 3 – Leadership interview (45 min):"
+                  - text: Conversation with a SteerCo member and a Founder.
+              - listitem [ref=e177]:
+                - paragraph [ref=e178]:
+                  - strong [ref=e179]: "References:"
+                  - text: Up to 3 calls with former colleagues or managers.
+            - paragraph [ref=e180]: ☕ You may also be invited for coffee with team members to get a feel for our culture.
+          - link "Apply for this Job" [ref=e181] [cursor=pointer]:
+            - /url: /joko/44f24632-f6b8-4220-9d9b-e78c4aca01d1/application
+            - button "Apply for this Job" [ref=e182]
+  - contentinfo [ref=e183]:
+    - link "Learn more about Ashby" [ref=e184] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e185]: Powered by
+      - img "Ashby" [ref=e186]
+    - paragraph [ref=e192]:
+      - link "Privacy Policy" [ref=e193] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e194] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e195] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

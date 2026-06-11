@@ -1,0 +1,200 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Socure" [ref=e6] [cursor=pointer]:
+        - /url: https://www.socure.com/
+        - img "Socure" [ref=e7]
+    - listitem [ref=e8]:
+      - link "Back to Socure’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: /socure
+        - img [ref=e10]
+    - listitem
+  - generic [ref=e12]:
+    - heading "GRC Analyst – Public Sector" [level=1] [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Location" [level=2] [ref=e18]
+          - paragraph [ref=e19]: Hybrid - Washington DC; Hybrid - New York, NY
+        - generic [ref=e20]:
+          - heading "Employment Type" [level=2] [ref=e21]
+          - paragraph [ref=e22]: Full time
+        - generic [ref=e23]:
+          - heading "Location Type" [level=2] [ref=e24]
+          - paragraph [ref=e25]: Hybrid
+        - generic [ref=e26]:
+          - heading "Department" [level=2] [ref=e27]
+          - paragraph [ref=e28]: Commercial
+        - generic [ref=e29]:
+          - heading "Compensation" [level=2] [ref=e30]
+          - list [ref=e31]:
+            - listitem [ref=e32]:
+              - generic [ref=e33]: This represents the expected salary range for this job. Final offers may vary from the amount listed based on factors including geography, candidate experience and expertise, and other job related factors. Socure's compensation and rewards package for full-time roles includes a market competitive salary, equity, comprehensive benefits, and, for applicable roles, commissions plans or an annual discretionary performance bonus. $120K – $150K • Offers Equity • Offers Bonus
+          - generic [ref=e34]:
+            - paragraph [ref=e35]:
+              - emphasis [ref=e36]: This is a base salary range for this job based on the job requirements.
+            - paragraph [ref=e37]:
+              - emphasis [ref=e38]:
+                - text: Base pay is only one component of Socure's compensation and our
+                - strong [ref=e39]
+                - text: total rewards package includes
+                - strong [ref=e40]: equity, benefits,
+                - text: and an
+                - strong [ref=e41]: annual bonus
+                - text: or a
+                - strong [ref=e42]: commission plan.
+      - generic [ref=e43]:
+        - tablist [ref=e44]:
+          - tab "Overview" [selected] [ref=e45] [cursor=pointer]
+          - tab "Application" [ref=e46] [cursor=pointer]
+        - tabpanel "Overview" [ref=e48]:
+          - generic [ref=e49]:
+            - heading "Why Socure?" [level=2] [ref=e50]:
+              - strong [ref=e51]: Why Socure?
+            - paragraph [ref=e52]: Socure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day.
+            - paragraph [ref=e53]: We hire people who want that level of responsibility. People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision. If you want predictability or narrow scope, this won’t be your place. If you want to help build the future of identity with a team that holds a high bar for itself — keep reading.
+            - iframe [ref=e56]:
+              - iframe [ref=f31e3]:
+                
+            - heading "About the role" [level=1] [ref=e57]:
+              - strong [ref=e58]: About the role
+            - paragraph [ref=e59]: Socure is seeking an Analyst, GRC – Public Sector to execute and enhance the company’s governance, risk, and compliance operations for its public sector business. Reporting to the Director of GRC – Public Sector, this role drives measurable improvements in compliance efficiency and audit readiness by managing vulnerability remediation, continuous monitoring, access oversight, and evidence preparation that allow Socure to meet the rigorous standards of FedRAMP, GovRAMP, and related frameworks.
+            - paragraph [ref=e60]: The Analyst collaborates across Security, Engineering, IT, DevOps, Product, Legal, and other teams to operationalize regulatory requirements, automate workflows, and offers the opportunity to shape the GRC strategy for Socure’s fast-growing public sector business. This role is expected to challenge traditional GRC approaches and build automation-first, system-driven solutions that reduce manual effort and enable continuous compliance. The role also translates internal compliance systems into scalable, customer-facing outputs including RFP responses, audit artifacts, and public sector communications.
+            - paragraph [ref=e61]
+            - heading "What you'll do" [level=1] [ref=e62]:
+              - strong [ref=e63]: What you'll do
+            - heading "Compliance & Certification Management" [level=3] [ref=e64]:
+              - strong [ref=e65]: Compliance & Certification Management
+            - list [ref=e66]:
+              - listitem [ref=e67]:
+                - paragraph [ref=e68]: Day-to-day coordination and execution of externalThird Party Assessment Organization (3PAO) assessments and responding to auditor requests for evidence and documentation.
+              - listitem [ref=e69]:
+                - paragraph [ref=e70]: Maintain and update FedRAMP and GovRAMP controls and documentation in alignment with organizational and regulatory requirements, including controls aligned with NIST SP 800-53 rev 5 and other related frameworks.
+              - listitem [ref=e71]:
+                - paragraph [ref=e72]: Prepare certification and authorization packages and maintain related documentation such as the System Security Plan (SSP) and associated appendices.
+              - listitem [ref=e73]:
+                - paragraph [ref=e74]: Replace manual evidence collection with system-generated, API-driven, or continuously validated evidence where possible.
+            - heading "Continuous Monitoring & Vulnerability Management" [level=3] [ref=e75]:
+              - strong [ref=e76]: Continuous Monitoring & Vulnerability Management
+            - list [ref=e77]:
+              - listitem [ref=e78]:
+                - paragraph [ref=e79]: Design and evolve an automation-first continuous monitoring program leveraging system integrations, telemetry, and real-time data pipelines
+              - listitem [ref=e80]:
+                - paragraph [ref=e81]: Lead the day-to-day FedRAMP continuous monitoring process including vulnerability management lifecycle, from identification through remediation and verification, coordinating with Security, Engineering, and DevOps teams to address issues identified with tools such as Wiz, Burp Suite, AWS native services, and other platforms and resolve issues within FedRAMP and GovRAMP timelines.
+              - listitem [ref=e82]:
+                - paragraph [ref=e83]: Coordinate recurring continuous monitoring compliance activities such as access reviews, incident response exercises, and contingency plan testing.
+            - heading "Access Management & Training" [level=3] [ref=e84]:
+              - strong [ref=e85]: Access Management & Training
+            - list [ref=e86]:
+              - listitem [ref=e87]:
+                - paragraph [ref=e88]: Design scalable and automated access validation mechanisms integrated with identity and infrastructure systems
+              - listitem [ref=e89]:
+                - paragraph [ref=e90]: Design, implement and deliver FedRAMP training programs to promote compliance awareness
+              - listitem [ref=e91]:
+                - paragraph [ref=e92]: Create and manage automated workflows to improve efficiency.
+            - heading "Audit & Assessment Readiness" [level=3] [ref=e93]:
+              - strong [ref=e94]: Audit & Assessment Readiness
+            - list [ref=e95]:
+              - listitem [ref=e96]:
+                - paragraph [ref=e97]: Transform compliance evidence from static repositories into dynamic, system-driven evidence models supporting real-time audit readiness
+              - listitem [ref=e98]:
+                - paragraph [ref=e99]: Conduct internal reviews of logged events and control activities, escalating issues or gaps to the Director of GRC and provide status updates and reports highlighting trends, risks, and remediation progress.
+            - heading "Process Improvement & Collaboration" [level=3] [ref=e100]:
+              - strong [ref=e101]: Process Improvement & Collaboration
+            - list [ref=e102]:
+              - listitem [ref=e103]:
+                - paragraph [ref=e104]: Collaborate with the Director of GRC to design automation-first and AI-enabled workflows that reduce manual effort and enable scalable compliance operations
+              - listitem [ref=e105]:
+                - paragraph [ref=e106]: Support the development, rollout, and maintenance of machine-readable compliance documentation (e.g., OSCAL or comparable structured formats) to facilitate interoperability
+              - listitem [ref=e107]:
+                - paragraph [ref=e108]: Partner with automation and engineering teams to integrate structured compliance data into Socure’s broader risk management and monitoring ecosystem including vulnerability remediation, access requests, and compliance reporting.
+              - listitem [ref=e109]:
+                - paragraph [ref=e110]: Monitor regulatory and industry trends for potential impacts to compliance strategy.
+            - heading "Public Sector Sales & Customer Engagement" [level=3] [ref=e111]:
+              - strong [ref=e112]: Public Sector Sales & Customer Engagement
+            - list [ref=e113]:
+              - listitem [ref=e114]:
+                - paragraph [ref=e115]: Serve as a security subject matter expert for public sector sales activities, translating compliance controls and system capabilities into clear, accurate, and compelling customer-facing narratives.
+              - listitem [ref=e116]:
+                - paragraph [ref=e117]: Support development of external communications such as press releases and customer-facing materials related to security certifications and authorizations.
+              - listitem [ref=e118]:
+                - paragraph [ref=e119]: Build and maintain scalable response frameworks (e.g., answer libraries, structured content, or AI-assisted tools) to provide consistency, accuracy, and speed across RFP and RFx responses
+            - heading "Monitor Evolving Requirements" [level=3] [ref=e120]:
+              - strong [ref=e121]: Monitor Evolving Requirements
+            - list [ref=e122]:
+              - listitem [ref=e123]:
+                - paragraph [ref=e124]: Monitor new and evolving requirements and perform gap analyses including
+                - list [ref=e125]:
+                  - listitem [ref=e126]:
+                    - paragraph [ref=e127]: Updates to applicable NIST Special Publications and other government standards
+                  - listitem [ref=e128]:
+                    - paragraph [ref=e129]: Contract security requirements from new customers
+                  - listitem [ref=e130]:
+                    - paragraph [ref=e131]: Updates to the FedRAMP Program requirements and processes as the program evolves
+              - listitem [ref=e132]:
+                - paragraph [ref=e133]: Provide input to standards bodies on evolving standards when applicable
+            - heading "What you bring" [level=1] [ref=e134]:
+              - strong [ref=e135]: What you bring
+            - list [ref=e136]:
+              - listitem [ref=e137]:
+                - paragraph [ref=e138]: 5+ years of cybersecurity or identity management experience, including 1+ year in the public sector.
+              - listitem [ref=e139]:
+                - paragraph [ref=e140]: Direct experience with FedRAMP, GovRAMP, and NIST frameworks (800-53, 800-63, 800-171).
+              - listitem [ref=e141]:
+                - paragraph [ref=e142]: Proven ability to manage continuous monitoring, vulnerability remediation, and compliance reporting.
+              - listitem [ref=e143]:
+                - paragraph [ref=e144]: Experience using AI tools (e.g., ChatGPT, Glean, Gemini) and machine-readable formats (e.g., OSCAL) to automate and streamline compliance processes.
+              - listitem [ref=e145]:
+                - paragraph [ref=e146]: Strong communication, organization, and collaboration skills with the ability to manage multiple priorities.
+              - listitem [ref=e147]:
+                - paragraph [ref=e148]: Ability to adapt to changing requirements
+              - listitem [ref=e149]:
+                - paragraph [ref=e150]: Experience supporting or leading responses to security questionnaires, RFPs, or public sector RFx processes
+              - listitem [ref=e151]:
+                - paragraph [ref=e152]: Must be a U.S. Person (U.S. Citizens or U.S. Permanent Residents) residing in the United States and be able to obtain a U.S. OPM NACI clearance.
+            - heading "Preferred Qualifications" [level=3] [ref=e153]:
+              - strong [ref=e154]: Preferred Qualifications
+            - list [ref=e155]:
+              - listitem [ref=e156]:
+                - paragraph [ref=e157]: Experience in regulated industries (e.g., financial services, healthcare) and knowledge of privacy and compliance frameworks such as GDPR, CCPA, and key NIST standards.
+              - listitem [ref=e158]:
+                - paragraph [ref=e159]: Professional certifications preferred (CISSP, CISM, CISA, IAPP).
+              - listitem [ref=e160]:
+                - paragraph [ref=e161]: Proven success leading certification and compliance initiatives (FedRAMP, GovRAMP, NIST 800-63/171)
+              - listitem [ref=e162]:
+                - paragraph [ref=e163]: Skilled in continuous monitoring, vulnerability management, policy updates, and audit coordination across cross-functional teams.
+              - listitem [ref=e164]:
+                - paragraph [ref=e165]: Strong understanding of evolving cybersecurity standards and digital identity regulations, with the ability to translate them into practical risk and compliance improvements.
+            - paragraph [ref=e166]:
+              - emphasis [ref=e167]:
+                - text: Socure is an equal opportunity employer that values diversity in all its forms within our company. We do not discriminate based on race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.
+                - text: If you need an accommodation during any stage of the application or hiring process—including interview or onboarding support—please reach out to your Socure recruiting partner directly.
+            - paragraph [ref=e168]:
+              - strong [ref=e169]: Follow Us!
+            - paragraph [ref=e170]:
+              - link "YouTube" [ref=e171] [cursor=pointer]:
+                - /url: https://www.youtube.com/c/Socure
+              - text: "|"
+              - link "LinkedIn" [ref=e172] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/socure/
+              - text: "|"
+              - link "X (Twitter)" [ref=e173] [cursor=pointer]:
+                - /url: https://x.com/socureme
+              - text: "|"
+              - link "Facebook" [ref=e174] [cursor=pointer]:
+                - /url: https://www.facebook.com/socure/
+          - link "Apply for this Job" [ref=e175] [cursor=pointer]:
+            - /url: /socure/b9dc8d7e-9f0e-40e7-876e-82eedcaa6017/application
+            - button "Apply for this Job" [ref=e176]
+  - contentinfo [ref=e177]:
+    - link "Learn more about Ashby" [ref=e178] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e179]: Powered by
+      - img "Ashby" [ref=e180]
+    - paragraph [ref=e186]:
+      - link "Privacy Policy" [ref=e187] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e188] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e189] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

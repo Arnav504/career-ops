@@ -1,0 +1,486 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#content"
+  - banner [ref=e3]:
+    - navigation "Menu" [ref=e9]:
+      - list [ref=e10]:
+        - listitem [ref=e11]:
+          - link "Talent Community" [ref=e12] [cursor=pointer]:
+            - /url: https://www.gem.com/form?formID=b17a531d-e73e-4f3c-a1da-2052dc7d936d
+        - listitem [ref=e13]:
+          - link "Internships" [ref=e14] [cursor=pointer]:
+            - /url: https://app.ripplematch.com/v2/public/company/fanduel
+        - listitem [ref=e15]:
+          - link "FanDuel.com" [ref=e16] [cursor=pointer]:
+            - /url: https://FanDuel.com
+        - listitem [ref=e17]:
+          - link "Benefits" [ref=e18] [cursor=pointer]:
+            - /url: https://fanduelbenefits.com/
+    - generic [ref=e20]:
+      - link "FanDuel" [ref=e24] [cursor=pointer]:
+        - /url: /
+        - img "FanDuel" [ref=e25]
+      - navigation [ref=e29]:
+        - text: 
+        - list [ref=e31]:
+          - listitem [ref=e32]
+          - listitem [ref=e33]
+          - listitem [ref=e34]
+          - listitem [ref=e35]
+          - listitem [ref=e36]
+      - generic [ref=e40]:
+        - link "navsearch-button" [ref=e41] [cursor=pointer]:
+          - /url: "#ekit_modal-popup-8ecf373"
+          - generic [ref=e42]: 
+        - text: 
+    - text:   
+  - generic [ref=e62]:
+    - generic [ref=e63]:
+      - textbox "Enter keywords..." [ref=e65]
+      - generic [ref=e69] [cursor=pointer]: All Teams
+      - generic [ref=e73] [cursor=pointer]: All Locations
+      - button "Clear" [ref=e75] [cursor=pointer]
+    - generic [ref=e76]:
+      - generic [ref=e77]:
+        - heading "Acquisition Strategy and Planning Manager" [level=2] [ref=e78]:
+          - link "Acquisition Strategy and Planning Manager" [ref=e79] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/acquisition-strategy-and-planning-manager/
+        - generic [ref=e80]:
+          - paragraph [ref=e81]:
+            - strong [ref=e82]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e83]: We’re looking for an Acquisition Strategy and Planning Manager that will support the day-to-day Casino Acquisition business function through best-in-class reporting, data analysis, and performance tracking. This is an energizing, highly visible role with the opportunity to make a material im...
+        - generic [ref=e84]:
+          - paragraph [ref=e85]:
+            - strong [ref=e86]: "Location:"
+            - text: New York City
+          - paragraph [ref=e87]:
+            - strong [ref=e88]: "Department:"
+            - text: Marketing
+        - link "View Details" [ref=e89] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/acquisition-strategy-and-planning-manager/
+      - generic [ref=e90]:
+        - heading "Acquisitions Operations Coordinator" [level=2] [ref=e91]:
+          - link "Acquisitions Operations Coordinator" [ref=e92] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/acquisitions-operations-coordinator/
+        - generic [ref=e93]:
+          - paragraph [ref=e94]:
+            - strong [ref=e95]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e96]: We are currently looking for an Acquisition Strategy Coordinator to support the strategic growth and operational excellence of our customer acquisition initiatives. This is an exciting opportunity to drive impact across alternative acquisition channels, promotional operations, and customer e...
+        - generic [ref=e97]:
+          - paragraph [ref=e98]:
+            - strong [ref=e99]: "Location:"
+            - text: New York City
+          - paragraph [ref=e100]:
+            - strong [ref=e101]: "Department:"
+            - text: Commercial
+        - link "View Details" [ref=e102] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/acquisitions-operations-coordinator/
+      - generic [ref=e103]:
+        - heading "Algorithmic Trading Senior Manager" [level=2] [ref=e104]:
+          - link "Algorithmic Trading Senior Manager" [ref=e105] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/algorithmic-trading-senior-manager/
+        - generic [ref=e106]:
+          - paragraph [ref=e107]:
+            - strong [ref=e108]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e109]: FanDuel is seeking an Algorithmic Trading Manager to assist in the build of our algorithmic trading team that will leverage our world-class sports pricing algorithms . Reporting to the Market Making Senior Director of Quants & Algorithmic Trading, this leader will be instrumental in building...
+        - generic [ref=e110]:
+          - paragraph [ref=e111]:
+            - strong [ref=e112]: "Location:"
+            - text: Jersey City
+          - paragraph [ref=e113]:
+            - strong [ref=e114]: "Department:"
+            - text: Risk & Trading
+        - link "View Details" [ref=e115] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/algorithmic-trading-senior-manager/
+      - generic [ref=e116]:
+        - heading "AML Strategy and Governance Manager" [level=2] [ref=e117]:
+          - link "AML Strategy and Governance Manager" [ref=e118] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/strategy-and-governance-manager/
+        - generic [ref=e119]:
+          - paragraph [ref=e120]:
+            - strong [ref=e121]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e122]: FanDuel Group is looking to add a Manager, Strategy & Governance with experience in anti-money laundering and/or sanctions compliance or related operations to its Financial Crimes Compliance (FCC) Team. The Financial Crimes Manager will be responsible for the governance and program strategy ...
+        - generic [ref=e123]:
+          - paragraph [ref=e124]:
+            - strong [ref=e125]: "Location:"
+            - text: Toronto, Ontario, Canada
+          - paragraph [ref=e126]:
+            - strong [ref=e127]: "Department:"
+            - text: Legal
+        - link "View Details" [ref=e128] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/strategy-and-governance-manager/
+      - generic [ref=e129]:
+        - heading "ASO Marketing Associate" [level=2] [ref=e130]:
+          - link "ASO Marketing Associate" [ref=e131] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/aso-marketing-associate/
+        - generic [ref=e132]:
+          - paragraph [ref=e133]:
+            - strong [ref=e134]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e135]: FanDuel is looking for an ASO Associate to support mobile sports marketing operations through meticulous organization, cross-functional coordination, and performance optimization. Key responsibilities include managing A/B testing processes and documentation, maintaining a strategic content c...
+        - generic [ref=e136]:
+          - paragraph [ref=e137]:
+            - strong [ref=e138]: "Location:"
+            - text: New York City
+          - paragraph [ref=e139]:
+            - strong [ref=e140]: "Department:"
+            - text: Marketing
+        - link "View Details" [ref=e141] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/aso-marketing-associate/
+      - generic [ref=e142]:
+        - heading "Brand Senior Manager" [level=2] [ref=e143]:
+          - link "Brand Senior Manager" [ref=e144] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/brand-senior-manager/
+        - generic [ref=e145]:
+          - paragraph [ref=e146]:
+            - strong [ref=e147]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e148]: We are currently looking for a talented Sr. Brand Manager for PokerStars Exclusively on FanDuel. In this role, you will help develop and execute integrated marketing campaigns that grow brand affinity, drive differentiation, and increase top-of-mind awareness across various media channels an...
+        - generic [ref=e149]:
+          - paragraph [ref=e150]:
+            - strong [ref=e151]: "Location:"
+            - text: New York City
+          - paragraph [ref=e152]:
+            - strong [ref=e153]: "Department:"
+            - text: Marketing
+        - link "View Details" [ref=e154] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/brand-senior-manager/
+      - generic [ref=e155]:
+        - heading "Brand Strategy Manager" [level=2] [ref=e156]:
+          - link "Brand Strategy Manager" [ref=e157] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/brand-strategy-manager/
+        - generic [ref=e158]:
+          - paragraph [ref=e159]:
+            - strong [ref=e160]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e161]: The role of the Sportsbook Brand manager will play a pivotal role in helping to execute our brand across all available touch points. Responsible for delivering creative briefs across integrated campaigns to bring to life messages that will be compelling to our target audience. This role will...
+        - generic [ref=e162]:
+          - paragraph [ref=e163]:
+            - strong [ref=e164]: "Location:"
+            - text: Toronto
+          - paragraph [ref=e165]:
+            - strong [ref=e166]: "Department:"
+            - text: Marketing
+        - link "View Details" [ref=e167] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/brand-strategy-manager/
+      - generic [ref=e168]:
+        - heading "Commercial Analyst – Casino" [level=2] [ref=e169]:
+          - link "Commercial Analyst – Casino" [ref=e170] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/commercial-analyst-casino/
+        - generic [ref=e171]:
+          - paragraph [ref=e172]:
+            - strong [ref=e173]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e174]: We are looking for an Analyst to join our team. You will derive insights for FanDuel Casino teams in order to drive actionable insights about the business. You will work alongside a group of other analysts through various individual and team assignments to continually evolve the various tool...
+        - generic [ref=e175]:
+          - paragraph [ref=e176]:
+            - strong [ref=e177]: "Location:"
+            - text: Los Angeles, California, United States
+          - paragraph [ref=e178]:
+            - strong [ref=e179]: "Department:"
+            - text: Commercial
+        - link "View Details" [ref=e180] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/commercial-analyst-casino/
+      - generic [ref=e181]:
+        - heading "Commercial Analyst – Casino" [level=2] [ref=e182]:
+          - link "Commercial Analyst – Casino" [ref=e183] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/commercial-analyst-casino-2/
+        - generic [ref=e184]:
+          - paragraph [ref=e185]:
+            - strong [ref=e186]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e187]: We are looking for an Analyst to join our team. You will derive insights for FanDuel Casino teams in order to drive actionable insights about the business. You will work alongside a group of other analysts through various individual and team assignments to continually evolve the various tool...
+        - generic [ref=e188]:
+          - paragraph [ref=e189]:
+            - strong [ref=e190]: "Location:"
+            - text: New York City
+          - paragraph [ref=e191]:
+            - strong [ref=e192]: "Department:"
+            - text: Commercial
+        - link "View Details" [ref=e193] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/commercial-analyst-casino-2/
+      - generic [ref=e194]:
+        - heading "Commercial Data Analyst, Poker" [level=2] [ref=e195]:
+          - link "Commercial Data Analyst, Poker" [ref=e196] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/commercial-data-analyst/
+        - generic [ref=e197]:
+          - paragraph [ref=e198]:
+            - strong [ref=e199]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e200]: We are looking for a Commercial Analyst to join our Poker Analytics team. You will be the single source of truth on business health, key commercial KPIs and overall performance trends. In addition to monitoring the numbers and performing ad hoc investigations, the successful candidate will a...
+        - generic [ref=e201]:
+          - paragraph [ref=e202]:
+            - strong [ref=e203]: "Location:"
+            - text: New York City
+          - paragraph [ref=e204]:
+            - strong [ref=e205]: "Department:"
+            - text: Commercial
+        - link "View Details" [ref=e206] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/commercial-data-analyst/
+      - generic [ref=e207]:
+        - heading "Commercial Senior Analyst, Sportsbook" [level=2] [ref=e208]:
+          - link "Commercial Senior Analyst, Sportsbook" [ref=e209] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/commercial-senior-analyst-sportsbook/
+        - generic [ref=e210]:
+          - paragraph [ref=e211]:
+            - strong [ref=e212]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e213]: About the team. The Sportsbook Strategy & Performance Insights team serves as the single source of truth for the online sportsbook business performance at FanDuel. Our mission is to elevate the analytical rigor of the sportsbook, delivering insights that inform strategy, optimize investments...
+        - generic [ref=e214]:
+          - paragraph [ref=e215]:
+            - strong [ref=e216]: "Location:"
+            - text: New York City
+          - paragraph [ref=e217]:
+            - strong [ref=e218]: "Department:"
+            - text: Commercial
+        - link "View Details" [ref=e219] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/commercial-senior-analyst-sportsbook/
+      - generic [ref=e220]:
+        - heading "Commercial Senior Analyst, Sportsbook" [level=2] [ref=e221]:
+          - link "Commercial Senior Analyst, Sportsbook" [ref=e222] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/commercial-senior-analyst-sportsbook-2/
+        - generic [ref=e223]:
+          - paragraph [ref=e224]:
+            - strong [ref=e225]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e226]: The Sportsbook Senior Analyst will play a critical role in driving VIP and broader Commercial strategy through data-driven insight, performance monitoring, and data driven business recommendations. This role operates at the intersection of analytics and commercial decision-making. Owning key...
+        - generic [ref=e227]:
+          - paragraph [ref=e228]:
+            - strong [ref=e229]: "Location:"
+            - text: New York City
+          - paragraph [ref=e230]:
+            - strong [ref=e231]: "Department:"
+            - text: Commercial
+        - link "View Details" [ref=e232] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/commercial-senior-analyst-sportsbook-2/
+      - generic [ref=e233]:
+        - heading "Commercial Senior Analyst, Transformation" [level=2] [ref=e234]:
+          - link "Commercial Senior Analyst, Transformation" [ref=e235] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/commercial-senior-analyst-transformation/
+        - generic [ref=e236]:
+          - paragraph [ref=e237]:
+            - strong [ref=e238]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e239]: FanDuel is looking for a Transformation Senior Analyst to help shape and deliver long-term customer strategy and innovation across key lifecycle moments and product experiences. You will play a key role on the Generosity Transformation team, driving high-impact initiatives that evolve how we...
+        - generic [ref=e240]:
+          - paragraph [ref=e241]:
+            - strong [ref=e242]: "Location:"
+            - text: New York City
+          - paragraph [ref=e243]:
+            - strong [ref=e244]: "Department:"
+            - text: Commercial
+        - link "View Details" [ref=e245] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/commercial-senior-analyst-transformation/
+      - generic [ref=e246]:
+        - heading "Consumer Insights Manager" [level=2] [ref=e247]:
+          - link "Consumer Insights Manager" [ref=e248] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/consumer-insights-manager/
+        - generic [ref=e249]:
+          - paragraph [ref=e250]:
+            - strong [ref=e251]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e252]: FanDuel is seeking a Consumer Insights Manager to support the Sportsbook business unit, with a primary focus on partnering with the Go-To-Market (GTM) and VIP teams.
+          - paragraph [ref=e253]: This role will execute high-impact research initiatives that inform launch strategy, promotional effectiveness, customer demand...
+        - generic [ref=e254]:
+          - paragraph [ref=e255]:
+            - strong [ref=e256]: "Location:"
+            - text: New York City
+          - paragraph [ref=e257]:
+            - strong [ref=e258]: "Department:"
+            - text: Marketing
+        - link "View Details" [ref=e259] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/consumer-insights-manager/
+      - generic [ref=e260]:
+        - heading "CRM Operations Associate" [level=2] [ref=e261]:
+          - link "CRM Operations Associate" [ref=e262] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/crm-operations-associate/
+        - generic [ref=e263]:
+          - paragraph [ref=e264]:
+            - strong [ref=e265]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e266]: FanDuel is looking for a CRM Operations Associate to help execute our CRM communication strategy and marketing initiatives. You will play a key role supporting FanDuel's customer engagement programs with increased ownership and strategic responsibility. You will gain deep exposure and work c...
+        - generic [ref=e267]:
+          - paragraph [ref=e268]:
+            - strong [ref=e269]: "Location:"
+            - text: New York City
+          - paragraph [ref=e270]:
+            - strong [ref=e271]: "Department:"
+            - text: Marketing
+        - link "View Details" [ref=e272] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/crm-operations-associate/
+      - generic [ref=e273]:
+        - heading "CRM Operations Associate" [level=2] [ref=e274]:
+          - link "CRM Operations Associate" [ref=e275] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/crm-operations-associate-2/
+        - generic [ref=e276]:
+          - paragraph [ref=e277]:
+            - strong [ref=e278]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e279]: FanDuel is looking for a CRM Operations Associate to help execute our CRM communication strategy and marketing initiatives. You will play a key role supporting FanDuel's customer engagement programs with increased ownership and strategic responsibility. You will gain deep exposure and work c...
+        - generic [ref=e280]:
+          - paragraph [ref=e281]:
+            - strong [ref=e282]: "Location:"
+            - text: Los Angeles
+          - paragraph [ref=e283]:
+            - strong [ref=e284]: "Department:"
+            - text: Marketing
+        - link "View Details" [ref=e285] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/crm-operations-associate-2/
+      - generic [ref=e286]:
+        - heading "Customer Marketing Associate – Lifecycle" [level=2] [ref=e287]:
+          - link "Customer Marketing Associate – Lifecycle" [ref=e288] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/customer-marketing-associate-lifecycle/
+        - generic [ref=e289]:
+          - paragraph [ref=e290]:
+            - strong [ref=e291]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e292]: FanDuel is looking for a Customer Growth Associate to elevate our customer engagement and marketing initiatives. You will play a key role on the Customer Growth team, providing operational excellence and strategic input. This role will collaborate with multiple departments within FanDuel in...
+        - generic [ref=e293]:
+          - paragraph [ref=e294]:
+            - strong [ref=e295]: "Location:"
+            - text: New York City
+          - paragraph [ref=e296]:
+            - strong [ref=e297]: "Department:"
+            - text: Marketing
+        - link "View Details" [ref=e298] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/customer-marketing-associate-lifecycle/
+      - generic [ref=e299]:
+        - heading "Customer Marketing Manager" [level=2] [ref=e300]:
+          - link "Customer Marketing Manager" [ref=e301] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/customer-marketing-manager/
+        - generic [ref=e302]:
+          - paragraph [ref=e303]:
+            - strong [ref=e304]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e305]: FanDuel is seeking a Customer Marketing Manager to lead lifecycle strategies for FanDuel Predicts, driving engagement and long-term customer value across every stage of the user journey from onboarding and activation to retention and re-engagement. This role is responsible for developing and...
+        - generic [ref=e306]:
+          - paragraph [ref=e307]:
+            - strong [ref=e308]: "Location:"
+            - text: Los Angeles, California, United States; New York City
+          - paragraph [ref=e309]:
+            - strong [ref=e310]: "Department:"
+            - text: Marketing
+        - link "View Details" [ref=e311] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/customer-marketing-manager/
+      - generic [ref=e312]:
+        - heading "Customer Marketing Senior Associate" [level=2] [ref=e313]:
+          - link "Customer Marketing Senior Associate" [ref=e314] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/customer-marketing-senior-associate/
+        - generic [ref=e315]:
+          - paragraph [ref=e316]:
+            - strong [ref=e317]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e318]: We’re looking for a Customer Marketing Senior Associate, Promotional Strategy to play a critical role in shaping and scaling FanDuel Predicts’ promotional ecosystem. This role will lead the execution and continuous evolution of our All Customer Promotions strategy, while also contributing to...
+        - generic [ref=e319]:
+          - paragraph [ref=e320]:
+            - strong [ref=e321]: "Location:"
+            - text: New York City
+          - paragraph [ref=e322]:
+            - strong [ref=e323]: "Department:"
+            - text: Marketing
+        - link "View Details" [ref=e324] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/customer-marketing-senior-associate/
+      - generic [ref=e325]:
+        - heading "Data Engineer" [level=2] [ref=e326]:
+          - link "Data Engineer" [ref=e327] [cursor=pointer]:
+            - /url: https://www.fanduel.careers/jobs/fanduel/data-engineer/
+        - generic [ref=e328]:
+          - paragraph [ref=e329]:
+            - strong [ref=e330]: THE POSITION
+            - text: Our roster has an opening with your name on it
+          - paragraph [ref=e331]: We are looking for a Data Engineer to join our growing data platform team and take end-to-end ownership of designing, building, and scaling the foundational data infrastructure that powers analytics, machine learning, and business decision-making across the company. In this role, you will in...
+        - generic [ref=e332]:
+          - paragraph [ref=e333]:
+            - strong [ref=e334]: "Location:"
+            - text: New York City
+          - paragraph [ref=e335]:
+            - strong [ref=e336]: "Department:"
+            - text: Data Engineering
+        - link "View Details" [ref=e337] [cursor=pointer]:
+          - /url: https://www.fanduel.careers/jobs/fanduel/data-engineer/
+    - list [ref=e339]:
+      - listitem [ref=e340]:
+        - link "1" [ref=e341] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e342]:
+        - link "2" [ref=e343] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e344]:
+        - link "3" [ref=e345] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e346]: ...
+      - listitem [ref=e347]:
+        - link "6" [ref=e348] [cursor=pointer]:
+          - /url: "#"
+  - contentinfo [ref=e349]:
+    - generic [ref=e355]:
+      - generic [ref=e356]:
+        - heading "FanDuel Careers" [level=2] [ref=e359]
+        - list [ref=e362]:
+          - listitem [ref=e363]:
+            - link "Applicant Privacy Notice" [ref=e364] [cursor=pointer]:
+              - /url: /applicant-privacy-notice/
+              - generic [ref=e365]: Applicant Privacy Notice
+          - listitem [ref=e366]:
+            - link "Cookie Policy" [ref=e367] [cursor=pointer]:
+              - /url: /cookie-policy
+              - generic [ref=e368]: Cookie Policy
+          - listitem [ref=e369]:
+            - link "Website Accessibility" [ref=e370] [cursor=pointer]:
+              - /url: /website-accessibility
+              - generic [ref=e371]: Website Accessibility
+      - generic [ref=e372]:
+        - heading "General" [level=2] [ref=e375]
+        - list [ref=e378]:
+          - listitem [ref=e379]:
+            - link "Governance" [ref=e380] [cursor=pointer]:
+              - /url: https://www.fanduel.com/legal
+              - generic [ref=e381]: Governance
+          - listitem [ref=e382]:
+            - link "Trust & Safety" [ref=e383] [cursor=pointer]:
+              - /url: https://www.fanduel.com/trust
+              - generic [ref=e384]: Trust & Safety
+          - listitem [ref=e385]:
+            - link "Security" [ref=e386] [cursor=pointer]:
+              - /url: https://www.fanduel.com/security
+              - generic [ref=e387]: Security
+      - list [ref=e395]:
+        - listitem [ref=e396]:
+          - link "Privacy Policy" [ref=e397] [cursor=pointer]:
+            - /url: https://www.fanduel.com/privacy
+            - generic [ref=e398]: Privacy Policy
+        - listitem [ref=e399]:
+          - link "Terms of Use" [ref=e400] [cursor=pointer]:
+            - /url: https://www.fanduel.com/terms
+            - generic [ref=e401]: Terms of Use
+        - listitem [ref=e402]:
+          - link "California Privacy Rights" [ref=e403] [cursor=pointer]:
+            - /url: https://www.fanduel.com/privacy#privacy_section_9
+            - generic [ref=e404]: California Privacy Rights
+      - list [ref=e412]:
+        - listitem [ref=e413]:
+          - link "Modern Slavery Statement" [ref=e414] [cursor=pointer]:
+            - /url: https://www.flutter.com/operating-responsibly/modern-slavery-statement
+            - generic [ref=e415]: Modern Slavery Statement
+        - listitem [ref=e416]:
+          - link "Press & Media" [ref=e417] [cursor=pointer]:
+            - /url: https://press.fanduel.com/
+            - generic [ref=e418]: Press & Media
+  - generic [ref=e419]: desktop
+  - dialog "Compliance by Hu-manity.co" [ref=e420]:
+    - generic [ref=e421]:
+      - generic [ref=e422]:
+        - text: FanDuel Careers and your data At FanDuel Careers we use cookies on our websites to improve the experience for our visitors. For more information on what we do with your personal data please check our
+        - link "Privacy Policy" [ref=e423] [cursor=pointer]:
+          - /url: https://www.fanduel.com/privacy
+        - text: . Please Accept our recommended settings or Manage them individually.
+      - button "Accept" [ref=e425] [cursor=pointer]
+      - button "No" [ref=e426] [cursor=pointer]
+  - iframe [ref=e429]:
+    - generic [ref=f42e6]:
+      - text: protected by
+      - strong [ref=f42e7]: reCAPTCHA

@@ -1,0 +1,4 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]
+  - button "Help us improve popup" [ref=e3] [cursor=pointer]:
+    - img [ref=e6]

@@ -1,0 +1,364 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - link "Robinhood Logo" [ref=e5] [cursor=pointer]:
+        - /url: https://careers.robinhood.com/
+        - img "Robinhood Logo" [ref=e6]
+      - generic [ref=e7]:
+        - link "Back to jobs" [ref=e8] [cursor=pointer]:
+          - /url: https://careers.robinhood.com/
+          - img [ref=e9]
+          - text: Back to jobs
+        - generic [ref=e12]:
+          - generic [ref=e13]:
+            - heading "Brokerage Risk, Senior Technical Analyst" [level=1] [ref=e14]
+            - generic [ref=e15]:
+              - img [ref=e16]
+              - generic [ref=e18]: Chicago, IL; Denver, CO; Lake Mary, FL; New York, NY
+          - button "Apply" [ref=e19] [cursor=pointer]
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - heading "Join us in building the future of finance." [level=2] [ref=e22]
+            - paragraph [ref=e23]:
+              - text: Our mission is to democratize finance for all.
+              - link "An estimated $124 trillion of assets" [ref=e24] [cursor=pointer]:
+                - /url: https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048
+              - text: will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.
+          - generic [ref=e25]:
+            - heading "About the team + role" [level=2] [ref=e26]:
+              - strong [ref=e27]: About the team + role
+            - paragraph [ref=e28]: We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.
+            - paragraph [ref=e29]: Brokerage Risk, Strategy & Execution empowers Robinhood to boldly innovate with confidence to democratize finance for all. The team translates risk strategy into execution by embedding supervision, risk intelligence, and governance directly into products, operational workflows, and real-time decision-making.
+            - paragraph [ref=e30]: As Senior Technical Risk Analyst, you will be responsible for executing the various components of the brokerage risk management programs including technical risk assessments, issues management, governance, and automation support on control and process improvements.
+            - paragraph [ref=e31]: You will partner closely with Product, Engineering, Operations, Compliance, Security, and Enterprise Risk to ensure risks are identified early, monitored continuously, and addressed pragmatically.
+            - paragraph [ref=e32]:
+              - strong [ref=e33]: This role is based in our Chicago, IL, Denver, CO, Lake Mary, FL, or New York, NY office(s), with in-person attendance expected at least 3 days per week.
+            - paragraph [ref=e34]: At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.
+            - paragraph [ref=e35]
+            - heading "What you’ll do" [level=2] [ref=e36]:
+              - strong [ref=e37]: What you’ll do
+            - list [ref=e38]:
+              - listitem [ref=e39]:
+                - strong [ref=e40]: "Technical Risk Assessment (TRA):"
+                - text: Own the end-to-end orchestration of technical risk assessments, including scheduling, facilitating discussions with senior engineers, tracking blockers, managing engineering follow-up, and ensuring launch sign-off. Must be comfortable operating and managing AI agent-assisted workflows.
+              - listitem [ref=e41]:
+                - strong [ref=e42]: "Issue Management & Risk Governance Coordination:"
+                - text: Serve as the single coordinator for the Issue Management Program (triage, escalation, reporting, and periodic governance meetings).
+              - listitem [ref=e43]:
+                - strong [ref=e44]: "Program Governance:"
+                - text: Maintain GRC system administration for Issue Management. Synthesize complex risk data into clear, actionable, leadership-ready materials for governance purposes.
+              - listitem [ref=e45]:
+                - strong [ref=e46]: "Stakeholder Influence:"
+                - text: Drive accountability for issue owners across a matrixed organization. Build high cross-functional credibility to work comfortably with Engineering Managers (EMs) and leads.
+              - listitem [ref=e47]:
+                - strong [ref=e48]: "Automation Contribution:"
+                - text: Support the team's automation goals to streamline processes and implement real-time controls in embedded workflows.
+            - heading "What you bring" [level=2] [ref=e49]:
+              - strong [ref=e50]: What you bring
+            - list [ref=e51]:
+              - listitem [ref=e52]:
+                - strong [ref=e53]: 5-10 years
+                - text: of experience in risk management, broker-dealer, RIA, clearing firm, fintech or related fields.
+              - listitem [ref=e54]: Technical fluency including minimum SQL proficiency.
+              - listitem [ref=e55]: Experience with Python scripting.
+              - listitem [ref=e56]: Ability to develop dashboards (e.g., in Superset or Jira) and familiarity with data pipeline concepts.
+              - listitem [ref=e57]: Familiarity with Software Development Lifecycle (SDLC) and progressive deployment concepts.
+              - listitem [ref=e58]: Experience with AI-assisted risk tooling, prompt engineering, or agentic workflows.
+              - listitem [ref=e59]: Experience operating and managing GRC tooling (e.g., LogicGate, Coda) and comfort with AI tools/prompt-based automation.
+              - listitem [ref=e60]: Regulatory awareness relevant to brokerage operations (e.g., FINRA, SEC, CFTC).
+            - heading "What we offer" [level=2] [ref=e61]:
+              - strong [ref=e62]: What we offer
+            - list [ref=e63]:
+              - listitem [ref=e64]: Challenging, high-impact work to grow your career.
+              - listitem [ref=e65]: Performance-driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching.
+              - listitem [ref=e66]: Best-in-class benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents.
+              - listitem [ref=e67]: Lifestyle wallet — a highly flexible benefits spending account for wellness, learning, and more.
+              - listitem [ref=e68]: Employer-paid life & disability insurance, fertility benefits, and mental health benefits.
+              - listitem [ref=e69]: Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!
+              - listitem [ref=e70]: Exceptional office experience with catered meals, events, and comfortable workspaces.
+          - generic [ref=e71]:
+            - generic [ref=e72]:
+              - generic [ref=e75]:
+                - paragraph [ref=e76]:
+                  - strong [ref=e77]: In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.
+                - paragraph [ref=e78]: Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.
+                - paragraph [ref=e79]: "Base Pay Range:"
+              - paragraph [ref=e80]: Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)
+              - paragraph [ref=e81]: $128,000 - $150,000 USD
+            - generic [ref=e82]:
+              - paragraph [ref=e83]: Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)
+              - paragraph [ref=e84]: $112,000 - $132,000 USD
+            - generic [ref=e85]:
+              - paragraph [ref=e86]: Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)
+              - paragraph [ref=e87]: $99,000 - $117,000 USD
+          - generic [ref=e88]:
+            - paragraph [ref=e89]:
+              - text: Click
+              - link "here" [ref=e90] [cursor=pointer]:
+                - /url: https://careers.robinhood.com/benefits
+              - text: to learn more about our Total Rewards, which vary by region and entity.
+            - paragraph [ref=e91]: If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.
+            - paragraph [ref=e92]:
+              - text: Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the
+              - link "Privacy Policy" [ref=e93] [cursor=pointer]:
+                - /url: https://careers.robinhood.com/applicantprivacypolicy
+              - text: for your country of application.
+        - generic [ref=e94]:
+          - img [ref=e95]
+          - generic [ref=e97]:
+            - paragraph [ref=e98]: Create a Job Alert
+            - paragraph [ref=e99]: Interested in building your career at Robinhood? Get future opportunities sent straight to your email.
+            - button "Create alert" [ref=e100] [cursor=pointer]
+      - separator [ref=e101]
+      - generic [ref=e102]:
+        - generic [ref=e103]:
+          - generic [ref=e104]:
+            - heading "Apply for this job" [level=2] [ref=e106]
+            - generic [ref=e107]:
+              - paragraph [ref=e109]: "*"
+              - paragraph [ref=e110]: indicates a required field
+          - button "Quick Apply with MyGreenhouse" [ref=e113] [cursor=pointer]
+        - generic [ref=e114]:
+          - generic [ref=e115]:
+            - generic [ref=e118]:
+              - generic [ref=e119]: First Name*
+              - textbox "First Name" [ref=e120]
+            - generic [ref=e123]:
+              - generic [ref=e124]: Last Name*
+              - textbox "Last Name" [ref=e125]
+            - generic [ref=e128]:
+              - generic [ref=e129]: Email*
+              - textbox "Email" [ref=e130]
+            - group "Phone" [ref=e132]:
+              - generic [ref=e133]: Phone
+              - generic [ref=e136]:
+                - generic [ref=e137]: Country*
+                - generic [ref=e138]:
+                  - log [ref=e140]
+                  - generic [ref=e142]:
+                    - combobox "Country" [ref=e145]
+                    - button "Toggle flyout" [ref=e147] [cursor=pointer]:
+                      - img [ref=e148]
+                  - textbox
+              - generic [ref=e152]:
+                - generic [ref=e153]: Phone*
+                - textbox "Phone" [ref=e154]
+            - generic [ref=e155]:
+              - generic [ref=e157]:
+                - generic [ref=e158]: Location (City)*
+                - generic [ref=e159]:
+                  - log [ref=e161]
+                  - combobox "Location (City)" [ref=e166]
+                  - textbox
+              - button "Locate me" [ref=e167] [cursor=pointer]
+            - group "Resume/CV*" [ref=e169]:
+              - generic [ref=e170]: Resume/CV*
+              - generic [ref=e172]:
+                - generic [ref=e174]:
+                  - button "Attach" [ref=e175] [cursor=pointer]
+                  - generic [ref=e176]: Attach
+                  - button "Attach" [ref=e177]
+                - button "Dropbox" [ref=e179] [cursor=pointer]
+                - button "Google Drive" [ref=e181] [cursor=pointer]
+                - generic [ref=e183]:
+                  - button "Enter manually" [ref=e184] [cursor=pointer]
+                  - generic [ref=e185]: Enter manually
+                - paragraph [ref=e186]: "Accepted file types: pdf, doc, docx, txt, rtf"
+            - group "Cover Letter" [ref=e188]:
+              - generic [ref=e189]: Cover Letter
+              - generic [ref=e191]:
+                - generic [ref=e193]:
+                  - button "Attach" [ref=e194] [cursor=pointer]
+                  - generic [ref=e195]: Attach
+                  - button "Attach" [ref=e196]
+                - button "Dropbox" [ref=e198] [cursor=pointer]
+                - button "Google Drive" [ref=e200] [cursor=pointer]
+                - generic [ref=e202]:
+                  - button "Enter manually" [ref=e203] [cursor=pointer]
+                  - generic [ref=e204]: Enter manually
+                - paragraph [ref=e205]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e206]:
+            - separator [ref=e207]
+            - generic [ref=e210]:
+              - generic [ref=e211]: LinkedIn Profile
+              - textbox "LinkedIn Profile" [ref=e212]
+            - generic [ref=e215]:
+              - generic [ref=e216]: Website
+              - textbox "Website" [ref=e217]
+            - generic [ref=e220]:
+              - generic [ref=e221]: How did you hear about this job?
+              - textbox "How did you hear about this job?" [ref=e222]
+            - generic [ref=e225]:
+              - generic [ref=e226]: What gender pronouns do you prefer?
+              - generic [ref=e227]:
+                - log [ref=e229]
+                - generic [ref=e231]:
+                  - generic [ref=e232]:
+                    - generic [ref=e233]: Select...
+                    - combobox "What gender pronouns do you prefer?" [ref=e235]
+                  - button "Toggle flyout" [ref=e237] [cursor=pointer]:
+                    - img [ref=e238]
+            - generic [ref=e242]:
+              - generic [ref=e243]: Have you used Robinhood?
+              - generic [ref=e244]:
+                - log [ref=e246]
+                - generic [ref=e248]:
+                  - generic [ref=e249]:
+                    - generic [ref=e250]: Select...
+                    - combobox "Have you used Robinhood?" [ref=e252]
+                  - button "Toggle flyout" [ref=e254] [cursor=pointer]:
+                    - img [ref=e255]
+            - generic [ref=e259]:
+              - generic [ref=e260]: Have you ever worked for Robinhood as an employee, intern or contractor? Note that providing false or misleading information may result in disqualification from the hiring process.*
+              - generic [ref=e261]:
+                - log [ref=e263]
+                - generic [ref=e265]:
+                  - generic [ref=e266]:
+                    - generic [ref=e267]: Select...
+                    - combobox "Have you ever worked for Robinhood as an employee, intern or contractor? Note that providing false or misleading information may result in disqualification from the hiring process." [ref=e269]
+                  - button "Toggle flyout" [ref=e271] [cursor=pointer]:
+                    - img [ref=e272]
+                - textbox
+            - generic [ref=e276]:
+              - generic [ref=e277]: Are you legally work authorized to work in the US?*
+              - generic [ref=e278]:
+                - log [ref=e280]
+                - generic [ref=e282]:
+                  - generic [ref=e283]:
+                    - generic [ref=e284]: Select...
+                    - combobox "Are you legally work authorized to work in the US?" [ref=e286]
+                  - button "Toggle flyout" [ref=e288] [cursor=pointer]:
+                    - img [ref=e289]
+                - textbox
+            - generic [ref=e293]:
+              - generic [ref=e294]: Will you now (or in the future) require visa sponsorship in order to work in the US?*
+              - generic [ref=e295]:
+                - log [ref=e297]
+                - generic [ref=e299]:
+                  - generic [ref=e300]:
+                    - generic [ref=e301]: Select...
+                    - combobox "Will you now (or in the future) require visa sponsorship in order to work in the US?" [ref=e303]
+                  - button "Toggle flyout" [ref=e305] [cursor=pointer]:
+                    - img [ref=e306]
+                - textbox
+            - generic [ref=e310]:
+              - generic [ref=e311]: Are you willing to work from the office(s) listed on the job description?*
+              - generic [ref=e312]:
+                - log [ref=e314]
+                - generic [ref=e316]:
+                  - generic [ref=e317]:
+                    - generic [ref=e318]: Select...
+                    - combobox "Are you willing to work from the office(s) listed on the job description?" [ref=e320]
+                  - button "Toggle flyout" [ref=e322] [cursor=pointer]:
+                    - img [ref=e323]
+                - textbox
+            - generic [ref=e327]:
+              - generic [ref=e328]: "As a condition of employment we will require: 1) Your U5 from your prior employer. 2) The ability to be licensed in all 53 states and jurisdictions. 3) Passing a background check, credit check, and fingerprinting. Based on this, would anything of concern be reported by your former/current employer (e.g., U5 disclosures, involuntary terminations of any kind, including policy violations, failure to obtain licenses, performance-related, etc), or arise in your background check, credit check, or fingerprinting? If yes, please provide context below."
+              - 'textbox "As a condition of employment we will require: 1) Your U5 from your prior employer. 2) The ability to be licensed in all 53 states and jurisdictions. 3) Passing a background check, credit check, and fingerprinting. Based on this, would anything of concern be reported by your former/current employer (e.g., U5 disclosures, involuntary terminations of any kind, including policy violations, failure to obtain licenses, performance-related, etc), or arise in your background check, credit check, or fingerprinting? If yes, please provide context below." [ref=e329]'
+            - generic [ref=e332]:
+              - generic [ref=e333]: Do you currently hold any active FINRA licenses? If so, which ones? **
+              - textbox "Do you currently hold any active FINRA licenses? If so, which ones? *" [ref=e334]
+            - generic [ref=e337]:
+              - generic [ref=e338]: What is your individual CRD number?
+              - textbox "What is your individual CRD number?" [ref=e339]
+            - generic [ref=e342]:
+              - generic [ref=e343]: "Do you have: a) any Personal/Familial Relationships (current Robinhood employees or employees of Robinhood’s vendors); b) any Outside Business Activities that you wish to continue; c) any investment that is greater than 5% of the outstanding shares of a publicly-traded company; d) any investment in a private company that has a business relationship or that is a current competitor of Robinhood; or e) any Intellectual Property Ownership (patents, trademarks, copyrights) that you wish to retain and/or create/develop while at Robinhood?*"
+              - generic [ref=e344]:
+                - log [ref=e346]
+                - generic [ref=e348]:
+                  - generic [ref=e349]:
+                    - generic [ref=e350]: Select...
+                    - 'combobox "Do you have: a) any Personal/Familial Relationships (current Robinhood employees or employees of Robinhood’s vendors); b) any Outside Business Activities that you wish to continue; c) any investment that is greater than 5% of the outstanding shares of a publicly-traded company; d) any investment in a private company that has a business relationship or that is a current competitor of Robinhood; or e) any Intellectual Property Ownership (patents, trademarks, copyrights) that you wish to retain and/or create/develop while at Robinhood?" [ref=e352]'
+                  - button "Toggle flyout" [ref=e354] [cursor=pointer]:
+                    - img [ref=e355]
+                - textbox
+            - generic [ref=e359]:
+              - generic [ref=e360]: "If you answered \"Yes\" to the above question, please provide additional information here:"
+              - textbox "If you answered \"Yes\" to the above question, please provide additional information here:" [ref=e361]
+            - generic [ref=e364]:
+              - generic [ref=e365]: Robinhood adheres to applicable laws and regulations in relation to government officials given inherent bribery and/or corruption risk. A government official is any person that performs a public function on any level or acts in any official capacity on behalf of a government or government owned entity. a) Do you currently hold or have you held, within the last 5 years, a position as a government official? b) Have you been referred or recommended for this position by a government official? c) Are you related to or have a close personal relationship with a government official?*
+              - generic [ref=e366]:
+                - log [ref=e368]
+                - generic [ref=e370]:
+                  - generic [ref=e371]:
+                    - generic [ref=e372]: Select...
+                    - combobox "Robinhood adheres to applicable laws and regulations in relation to government officials given inherent bribery and/or corruption risk. A government official is any person that performs a public function on any level or acts in any official capacity on behalf of a government or government owned entity. a) Do you currently hold or have you held, within the last 5 years, a position as a government official? b) Have you been referred or recommended for this position by a government official? c) Are you related to or have a close personal relationship with a government official?" [ref=e374]
+                  - button "Toggle flyout" [ref=e376] [cursor=pointer]:
+                    - img [ref=e377]
+                - textbox
+            - generic [ref=e381]:
+              - generic [ref=e382]: "If you answered \"Yes\" to the above question, please provide additional information here:"
+              - textbox "If you answered \"Yes\" to the above question, please provide additional information here:" [ref=e383]
+          - separator [ref=e384]
+          - generic [ref=e385]:
+            - heading "Equal Employment Opportunity Information" [level=3] [ref=e386]
+            - generic [ref=e388]:
+              - paragraph [ref=e389]: At Robinhood, we care deeply about diverse representation in our workforce as it supports our mission to democratize finance for all. In support of this goal, we encourage applicants to voluntarily identify demographic information. This information helps us to continue building a more inclusive workplace and to ensure effective recruiting programs that are inclusive of individuals across all backgrounds.
+              - paragraph [ref=e390]: Self-identifying in this section is completely voluntary and if you choose not to provide any information, please select the “I don't wish to answer” option under that question. Whatever your decision, data that you provide in this section will not be considered in the hiring process or thereafter. Individuals seeking employment at Robinhood are considered without regard to race, color, religion, national origin, age, sex, sexual orientation, marital status, ancestry, physical or mental disability, neurodivergence, veteran status, gender identity or expression, or any other characteristic protected by law.
+              - paragraph [ref=e391]:
+                - text: You are being given the opportunity to provide the following information in order to help us comply with federal and state Equal Employment Opportunity recordkeeping, reporting, and other legal requirements, and to be used in our efforts to recruit a diverse workforce. Any information that you do provide will be recorded and maintained in a confidential manner. For more information on EEOC definitions, please reference this
+                - link "document" [ref=e392] [cursor=pointer]:
+                  - /url: https://app.box.com/s/knoqz6vo1gvroxq3ftawo6c94hjkqckb
+                - text: .
+            - generic [ref=e394]:
+              - generic [ref=e395]: What is your gender identity?*
+              - generic [ref=e396]:
+                - log [ref=e398]
+                - generic [ref=e400]:
+                  - generic [ref=e401]:
+                    - generic [ref=e402]: Select...
+                    - combobox "What is your gender identity?" [ref=e404]
+                  - button "Toggle flyout" [ref=e406] [cursor=pointer]:
+                    - img [ref=e407]
+                - textbox
+            - generic [ref=e410]:
+              - generic [ref=e411]: What is your race or ethnicity?*
+              - generic [ref=e412]:
+                - log [ref=e414]
+                - generic [ref=e416]:
+                  - generic [ref=e417]:
+                    - generic [ref=e418]: Select...
+                    - combobox "What is your race or ethnicity?" [ref=e420]
+                  - button "Toggle flyout" [ref=e422] [cursor=pointer]:
+                    - img [ref=e423]
+                - textbox
+            - generic [ref=e426]:
+              - generic [ref=e427]: What is your military status?*
+              - generic [ref=e428]:
+                - log [ref=e430]
+                - generic [ref=e432]:
+                  - generic [ref=e433]:
+                    - generic [ref=e434]: Select...
+                    - combobox "What is your military status?" [ref=e436]
+                  - button "Toggle flyout" [ref=e438] [cursor=pointer]:
+                    - img [ref=e439]
+                - textbox
+            - generic [ref=e442]:
+              - generic [ref=e443]: What is your disability status?*
+              - generic [ref=e444]:
+                - log [ref=e446]
+                - generic [ref=e448]:
+                  - generic [ref=e449]:
+                    - generic [ref=e450]: Select...
+                    - combobox "What is your disability status?" [ref=e452]
+                  - button "Toggle flyout" [ref=e454] [cursor=pointer]:
+                    - img [ref=e455]
+                - textbox
+            - generic [ref=e458]:
+              - generic [ref=e459]: Do you identify as part of the LGBTQ+ community?
+              - generic [ref=e460]:
+                - log [ref=e462]
+                - generic [ref=e464]:
+                  - generic [ref=e465]:
+                    - generic [ref=e466]: Select...
+                    - combobox "Do you identify as part of the LGBTQ+ community?" [ref=e468]
+                  - button "Toggle flyout" [ref=e470] [cursor=pointer]:
+                    - img [ref=e471]
+          - separator [ref=e473]
+          - button "Submit application" [ref=e475] [cursor=pointer]
+  - contentinfo [ref=e476]:
+    - generic [ref=e477]:
+      - paragraph [ref=e478]: Powered by
+      - link "Greenhouse logo" [ref=e479] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e480]

@@ -1,0 +1,233 @@
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - link [ref=e436] [cursor=pointer]:
+      - /url: ""
+      - text: Skip to main content
+    - banner [ref=e8]:
+      - generic [ref=e10]:
+        - link [ref=e437] [cursor=pointer]:
+          - /url: https://www.capitalonecareers.com/
+          - img [ref=e438]
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - button [ref=e439] [cursor=pointer]:
+              - generic [ref=e24]: English
+            - button [ref=e440] [cursor=pointer]:
+              - generic [ref=e31]: Sign In
+          - navigation [ref=e32]:
+            - button [ref=e441] [cursor=pointer]: Capital One Careers
+            - button [ref=e442] [cursor=pointer]: Search for Jobs
+    - generic [ref=e38]:
+      - generic [ref=e39]:
+        - alert [ref=e40]: Sr. Business Analyst, Financial Institution Group page is loaded
+        - generic [ref=e41]:
+          - generic [ref=e43]:
+            - heading [level=2] [ref=e443]: Sr. Business Analyst, Financial Institution Group
+            - button [ref=e444] [cursor=pointer]: Apply
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - generic [ref=e59]:
+                - term [ref=e60]: locations
+                - definition [ref=e61]: New York, NY
+              - generic [ref=e62]:
+                - generic [ref=e71]:
+                  - term [ref=e72]: time type
+                  - definition [ref=e73]: Full time
+                - generic [ref=e82]:
+                  - term [ref=e83]: posted on
+                  - definition [ref=e84]: Posted 12 Days Ago
+                - generic [ref=e93]:
+                  - term [ref=e94]: job requisition id
+                  - definition [ref=e95]: R243386
+            - generic [ref=e97]:
+              - text: Sr. Business Analyst, Financial Institution Group
+              - paragraph [ref=e98]
+              - paragraph [ref=e99]
+              - paragraph [ref=e100]: "Summary:"
+              - paragraph [ref=e101]: As a Senior Business Analyst at Capital One, you will apply your strategic and analytical skills to major company challenges. You will team with world-class professionals to develop and test strategies that ultimately impact the bottom line. And you will do it all in a collaborative environment that values your insight, encourages you to take on new responsibility, promotes continuous learning, and rewards innovation.
+              - paragraph [ref=e102]
+              - paragraph [ref=e103]:
+                - generic [ref=e104]: "About the Team:"
+              - paragraph [ref=e105]: Capital One’s Commercial Bank provides lending, deposit, and capital markets products to companies across a range of industries (Commercial Real Estate, Healthcare, Non-Bank Financial Institutions, Technology, Energy and many more).
+              - paragraph [ref=e106]: "As a member of the Commercial Business Analysis team, you’ll have the opportunity to work on projects that are helping position the Commercial Bank for an exciting future. The Commercial Business Analysis team supports the business by leveraging data, technology, analytics, influence, and judgment to develop competitive LOB strategies that help build a resilient and optimal business. Associates should expect to:"
+              - list [ref=e107]:
+                - listitem [ref=e108]:
+                  - paragraph [ref=e109]: Thought partner with leaders to make sure the business is running as well as it can
+                - listitem [ref=e110]:
+                  - paragraph [ref=e111]: Identify key questions the business should focus on and map out the analysis
+                - listitem [ref=e112]:
+                  - paragraph [ref=e113]:
+                    - generic [ref=e114]: Identify/pull/organize internal and external data to perform analysis
+                - listitem [ref=e115]:
+                  - paragraph [ref=e116]: Present analysis, insights, and business updates to key partners across business lines
+                - listitem [ref=e117]:
+                  - paragraph [ref=e118]: Manage important projects and work streams for the business
+              - paragraph [ref=e119]
+              - paragraph [ref=e120]:
+                - generic [ref=e121]: "General Responsibilities:"
+              - list [ref=e122]:
+                - listitem [ref=e123]:
+                  - paragraph [ref=e124]: "Analysis: Identify business challenges and opportunities for improvement and solve for them using analysis to make strategic or tactical recommendations"
+                - listitem [ref=e125]:
+                  - paragraph [ref=e126]: "Product: Perform modeling/analytics to assist new product and pricing strategies for various lending products"
+                - listitem [ref=e127]:
+                  - paragraph [ref=e128]: "Marketing: Support direct-to-consumer marketing efforts for select products, and strategic intent for products distributed through the retail channel. Help build targeted insights to inform the design and development of new customer experiences, as well as breakthrough technology and concepts designed to deliver on new go to market strategies"
+                - listitem [ref=e129]:
+                  - paragraph [ref=e130]: "Credit Risk: Support step-change improvements in credit performance by connecting drivers of future consumer credit trends to historical behavior, creating risk models, and testing hypotheses using rigorous monitoring and analysis"
+                - listitem [ref=e131]:
+                  - paragraph [ref=e132]: "Execution: Involve problem frameworks, develop hypotheses, test and analysis, solution development, scope operational feasibility, lead implementation efforts and develop a monitoring plan"
+                - listitem [ref=e133]:
+                  - paragraph [ref=e134]: "Partnership: Work closely with colleagues across Capital One including: IT, Sales, Operations, Finance and others to drive improvement in quality, volume, service, and profitability"
+                - listitem [ref=e135]:
+                  - paragraph [ref=e136]: "Strategic & analytic orientation: A proven track record of decision making and problem solving based on analytics. Conceptual thinking skills must be complemented by a strong quantitative orientation, given that a large part of the business is based on rigorous analytic marketing & credit risk management"
+                - listitem [ref=e137]:
+                  - paragraph [ref=e138]: "Strong business judgment, leadership and integrity: He/she should be a tenacious decision maker, able to bring a healthy, aggressive, yet responsible approach to business"
+                - listitem [ref=e139]:
+                  - paragraph [ref=e140]: "Strong communication skills: Impeccable written and oral communication credentials, coupled with strategic influencing skills and the ability to drive agreement through intellect, interpersonal and negotiation skills"
+                - listitem [ref=e141]:
+                  - paragraph [ref=e142]: "Clear results orientation: display an intense focus on achieving both short and long term goals. He/she should be able to drive and execute an agenda in an uncertain and fluid environment"
+                - listitem [ref=e143]:
+                  - paragraph [ref=e144]: Successful track record of thriving in a fast paced, entrepreneurial and dynamic environment. Previous consulting experience is a plus
+              - paragraph [ref=e145]
+              - paragraph [ref=e146]: "Basic Qualifications:"
+              - list [ref=e147]:
+                - listitem [ref=e148]:
+                  - paragraph [ref=e149]: At least 2 years of professional experience performing analysis
+                - listitem [ref=e150]:
+                  - paragraph [ref=e151]: "Currently has, or is in the process of obtaining one of the following with an expectation that the required degree will be obtained on or before the scheduled start date:"
+                  - list [ref=e152]:
+                    - listitem [ref=e153]:
+                      - paragraph [ref=e154]: A Bachelor's Degree in a quantitative field (Business, Finance, Accounting, Statistics, Economics, Operations Research, Analytics, Mathematics, Computer Science, Computer engineering, Software engineering, Mechanical engineering, Information Systems or a related quantitative field)
+                    - listitem [ref=e155]:
+                      - paragraph [ref=e156]: A Master's Degree in a quantitative field (Business, Finance, Accounting, Statistics, Economics, Operations Research, Analytics, Mathematics, Computer Science, Computer Engineering, Software Engineering, Mechanical engineering, Information Systems or a related quantitative field) or an MBA with a quantitative concentration
+              - paragraph [ref=e157]
+              - paragraph [ref=e158]: "Preferred Qualifications:"
+              - list [ref=e159]:
+                - listitem [ref=e160]:
+                  - paragraph [ref=e161]: Master’s Degree in Business or quantitative field such as Finance, Economics, Physical Sciences, Math, Statistics, Engineering
+                - listitem [ref=e162]:
+                  - paragraph [ref=e163]: 1+ years of experience in Statistical model building
+                - listitem [ref=e164]:
+                  - paragraph [ref=e165]: 1+ years of experience in market research
+                - listitem [ref=e166]:
+                  - paragraph [ref=e167]: 1+ years of experience in SQL querying
+                - listitem [ref=e168]:
+                  - paragraph [ref=e169]: 2+ years of experience in business analysis
+                - listitem [ref=e170]:
+                  - paragraph [ref=e171]: 1+ years of experience in consulting
+              - paragraph [ref=e172]
+              - paragraph [ref=e173]: Capital One will consider sponsoring a new qualified applicant for employment authorization for this position.
+              - paragraph [ref=e174]
+              - paragraph [ref=e175]
+              - paragraph [ref=e176]: The minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked.
+              - paragraph [ref=e177]
+              - text: "New York, NY: $121,300 - $138,400 for Sr. Business Analyst"
+              - paragraph [ref=e178]
+              - paragraph [ref=e179]
+              - paragraph [ref=e180]
+              - paragraph [ref=e181]
+              - paragraph [ref=e182]
+              - paragraph [ref=e183]
+              - paragraph [ref=e184]
+              - paragraph [ref=e185]
+              - paragraph [ref=e186]
+              - paragraph [ref=e187]
+              - paragraph [ref=e188]
+              - paragraph [ref=e189]: Candidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter.
+              - paragraph [ref=e190]
+              - text: This role is also eligible to earn performance based incentive compensation, which may include cash bonus(es) and/or long term incentives (LTI). Incentives could be discretionary or non discretionary depending on the plan.
+              - paragraph [ref=e191]
+              - paragraph [ref=e192]:
+                - generic [ref=e193]: Capital One offers a comprehensive, competitive, and inclusive set of health, financial and other benefits that support your total well-being. Learn more at the
+                - link [ref=e445] [cursor=pointer]:
+                  - /url: https://www.capitalonecareers.com/benefits
+                  - text: Capital One Careers website
+                - text: . Eligibility varies based on full or part-time status, exempt or non-exempt status, and management level.
+              - paragraph [ref=e195]
+              - text: This role is expected to accept applications for a minimum of 5 business days.
+              - paragraph [ref=e196]
+              - paragraph [ref=e197]
+              - text: No agencies please. Capital One is an equal opportunity employer (EOE, including disability/vet) committed to non-discrimination in compliance with applicable federal, state, and local laws. Capital One promotes a drug-free workplace. Capital One will consider for employment qualified applicants with a criminal history in a manner consistent with the requirements of applicable laws regarding criminal background inquiries, including, to the extent applicable, Article 23-A of the New York Correction Law; San Francisco, California Police Code Article 49, Sections 4901-4920; New York City’s Fair Chance Act; Philadelphia’s Fair Criminal Records Screening Act; and other applicable federal, state, and local laws and regulations regarding criminal background inquiries.
+              - paragraph [ref=e198]
+              - paragraph [ref=e199]
+              - paragraph [ref=e200]:
+                - text: If you have visited our website in search of information on employment opportunities or to apply for a position, and you require an accommodation, please contact Capital One Recruiting at 1-800-304-9102 or via email at
+                - link [ref=e446] [cursor=pointer]:
+                  - /url: mailto:RecruitingAccommodation@capitalone.com
+                  - generic [ref=e241]: RecruitingAccommodation@capitalone.com
+                - text: . All information you provide will be kept confidential and will be used only to the extent required to provide needed reasonable accommodations.
+              - paragraph [ref=e242]
+              - paragraph [ref=e243]:
+                - text: For technical support or questions about Capital One's recruiting process, please send an email to
+                - link [ref=e447] [cursor=pointer]:
+                  - /url: mailto:Careers@capitalone.com
+                  - generic [ref=e285]: Careers@capitalone.com
+              - paragraph [ref=e286]
+              - paragraph [ref=e287]: Capital One does not provide, endorse nor guarantee and is not liable for third-party products, services, educational tools or other information available through this site.
+              - paragraph [ref=e288]
+              - paragraph [ref=e289]: Capital One Financial is made up of several different entities. Please note that any position posted in Canada is for Capital One Canada, any position posted in the United Kingdom is for Capital One Europe and any position posted in the Philippines is for Capital One Philippines Service Corp. (COPSSC).
+        - generic [ref=e291]:
+          - heading [level=3] [ref=e448]: Similar Jobs (2)
+          - generic [ref=e293]:
+            - generic [ref=e294]:
+              - link [ref=e449] [cursor=pointer]:
+                - /url: /en-US/Capital_One/job/McLean-VA/Sr-Business-Analyst--Premium-Products_R239834
+                - heading [level=4] [ref=e450]: Sr. Business Analyst, Premium Products
+              - generic [ref=e307]:
+                - term [ref=e308]: locations
+                - definition [ref=e309]: 2 Locations
+              - generic [ref=e318]:
+                - term [ref=e319]: time type
+                - definition [ref=e320]: Full time
+              - generic [ref=e329]:
+                - term [ref=e330]: posted on
+                - definition [ref=e331]: Posted 30+ Days Ago
+            - generic [ref=e332]:
+              - link [ref=e451] [cursor=pointer]:
+                - /url: /en-US/Capital_One/job/McLean-VA/Sr-Business-Analyst---Advertiser-Operations--Capital-One-Shopping--Remote-Eligible-_R243448-1
+                - heading [level=4] [ref=e452]: Sr. Business Analyst - Advertiser Operations, Capital One Shopping (Remote-Eligible)
+              - generic [ref=e345]:
+                - term [ref=e346]: locations
+                - definition [ref=e347]: 3 Locations
+              - generic [ref=e356]:
+                - term [ref=e357]: time type
+                - definition [ref=e358]: Full time
+              - generic [ref=e367]:
+                - term [ref=e368]: posted on
+                - definition [ref=e369]: Posted 11 Days Ago
+      - generic [ref=e372]:
+        - heading [level=3] [ref=e453]: About Us
+        - img [ref=e454]
+        - generic [ref=e376]:
+          - generic [ref=e379]: At Capital One, we’re building a leading information-based technology company. Still founder-led by Chairman and Chief Executive Officer Richard Fairbank, Capital One is on a mission to help our customers succeed by bringing ingenuity, simplicity, and humanity to banking. We measure our efforts by the success our customers enjoy and the advocacy they exhibit.
+          - button [ref=e455] [cursor=pointer]:
+            - generic [ref=e383]: Read More
+    - generic [ref=e387]:
+      - heading [level=4] [ref=e456]: Follow Us
+      - list [ref=e389]:
+        - listitem [ref=e390] [cursor=pointer]:
+          - link [ref=e457]:
+            - /url: http://www.glassdoor.com/Overview/Working-at-Capital-One-EI_IE3736.11,22.htm
+        - listitem [ref=e396] [cursor=pointer]:
+          - link [ref=e458]:
+            - /url: https://twitter.com/capitalonejobs
+        - listitem [ref=e401] [cursor=pointer]:
+          - link [ref=e459]:
+            - /url: https://www.linkedin.com/company/capital-one/careers?trk=top_nav_careers
+        - listitem [ref=e406] [cursor=pointer]:
+          - link [ref=e460]:
+            - /url: https://www.facebook.com/capitalone?fref=ts
+      - generic [ref=e411]:
+        - img [ref=e415]
+        - generic [ref=e435]: © 2026 Workday, Inc. All rights reserved.
+  - dialog "Start Your Application" [ref=e464]:
+    - button "Close" [active] [ref=e466] [cursor=pointer]
+    - generic [ref=e472]:
+      - heading "Start Your Application" [level=2] [ref=e473]
+      - heading "Sr. Business Analyst, Financial Institution Group" [level=3] [ref=e474]
+      - button "Autofill with Resume" [ref=e478] [cursor=pointer]
+      - button "Apply Manually" [ref=e482] [cursor=pointer]
+      - button "Use My Last Application" [ref=e487] [cursor=pointer]
+      - iframe [ref=e491]:
+        - generic [ref=f1e3]:
+          - iframe

@@ -1,0 +1,192 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Trainline" [ref=e6] [cursor=pointer]:
+        - /url: https://www.trainlinegroup.com/careers
+        - img "Trainline" [ref=e7]
+    - listitem [ref=e8]:
+      - link "Back to Trainline’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: /trainline
+        - img [ref=e10]
+    - listitem
+  - generic [ref=e12]:
+    - heading "Senior InfoSec Risk Analyst" [level=1] [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Location" [level=2] [ref=e18]
+          - paragraph [ref=e19]: London
+        - generic [ref=e20]:
+          - heading "Employment Type" [level=2] [ref=e21]
+          - paragraph [ref=e22]: Full time
+        - generic [ref=e23]:
+          - heading "Location Type" [level=2] [ref=e24]
+          - paragraph [ref=e25]: Hybrid
+        - generic [ref=e26]:
+          - heading "Department" [level=2] [ref=e27]
+          - paragraph [ref=e28]:
+            - generic [ref=e29]: Technology ›
+            - generic [ref=e30]: Information Security
+      - generic [ref=e31]:
+        - tablist [ref=e32]:
+          - tab "Overview" [selected] [ref=e33] [cursor=pointer]
+          - tab "Application" [ref=e34] [cursor=pointer]
+        - tabpanel "Overview" [ref=e36]:
+          - generic [ref=e37]:
+            - paragraph [ref=e38]:
+              - strong [ref=e39]: About us
+            - paragraph [ref=e40]:
+              - text: We are champions of rail, inspired to build a
+              - link "greener, more sustainable" [ref=e41] [cursor=pointer]:
+                - /url: https://www.thetrainline.com/terms/sustainability-faqs
+              - text: future of travel. Trainline enables millions of travellers to find and book the best value tickets across carriers, fares, and journey options through our highly rated mobile app, website, and B2B partner channels.
+            - paragraph [ref=e42]
+            - paragraph [ref=e43]:
+              - strong [ref=e44]: Great journeys start with Trainline 🚄
+            - paragraph [ref=e45]: Now Europe’s number 1 downloaded rail app, with over 135 million monthly visits and £6.3 billion in annual ticket sales, we collaborate with 270+ rail and coach companies in over 40 countries. We want to create a world where travel is as simple, seamless, eco-friendly and affordable as it should be.
+            - paragraph [ref=e46]: Today, we're a FTSE 250 company driven by our incredible team of over 1,000 Trainliners from 50+ nationalities, based across London, Paris, Barcelona, Milan, Edinburgh and Madrid. With our focus on growth in the UK and Europe, now is the perfect time to join us on this high-speed journey.
+            - paragraph [ref=e47]
+            - paragraph [ref=e48]:
+              - strong [ref=e49]: Introducing the Trainline Security Team
+            - paragraph [ref=e50]: Trainline is investing in the next evolution of our security program and we’re hiring a
+            - paragraph [ref=e51]: Senior Information Security Risk Analyst.
+            - paragraph [ref=e52]: As part of Trainline's Information Security (InfoSec) team, reporting to the GRC
+            - paragraph [ref=e53]: Manager, the Senior Information Security Risk Analyst will help mature and maintain
+            - paragraph [ref=e54]: our risk management practices across the entire organisation, including the growing
+            - paragraph [ref=e55]: landscape of AI risk. This role sits at the intersection of technology, business
+            - paragraph [ref=e56]: operations, and assurance, ensuring that security risks from traditional cyber threats
+            - paragraph [ref=e57]: to AI-specific risks such as data quality, model bias, and third-party AI dependencies
+            - paragraph [ref=e58]: are understood, effectively managed, and aligned with our business risk appetite.
+            - paragraph [ref=e59]: You'll work across departments, including corporate functions, Engineering, Data
+            - paragraph [ref=e60]: Science, Legal, Procurement, Enterprise Risk, and Internal Audit to maintain a
+            - paragraph [ref=e61]: comprehensive view of information, cyber, and AI risks. Your role will be instrumental
+            - paragraph [ref=e62]: in embedding strong risk governance in our cloud-first, AI-driven environment,
+            - paragraph [ref=e63]: conducting AI risk assessments for new and existing use cases, supporting the delivery
+            - paragraph [ref=e64]: of our unified security framework, and managing risk while supporting regulatory,
+            - paragraph [ref=e65]: audit, and compliance efforts across ISO 27001, ISO 22301, Cyber Essentials, NIS 2, and
+            - paragraph [ref=e66]: PCI DSS.
+            - paragraph [ref=e67]
+            - paragraph [ref=e68]:
+              - strong [ref=e69]: "As a Senior Information Security Risk Analyst at Trainline, you will:"
+            - list [ref=e70]:
+              - listitem [ref=e71]:
+                - paragraph [ref=e72]: Lead the identification, documentation, and tracking of security and cyber risks across all functions and departments.
+              - listitem [ref=e73]:
+                - paragraph [ref=e74]: Maintain the Information Security Risk Framework and Register in line with enterprise risk methodology, supporting the delivery of centralised risk reporting via the CISO/GRC Dashboard.
+              - listitem [ref=e75]:
+                - paragraph [ref=e76]: Facilitate risk workshops, control self-assessments (CSAs), and policy reviews
+                - paragraph [ref=e77]: with business units.
+              - listitem [ref=e78]:
+                - paragraph [ref=e79]: Track risk remediation efforts and escalate critical project, operational and supplier risks to appropriate forums.
+              - listitem [ref=e80]:
+                - paragraph [ref=e81]: Collaborate with engineering, legal, privacy and product teams to assess and
+                - paragraph [ref=e82]: document risk impacts.
+              - listitem [ref=e83]:
+                - paragraph [ref=e84]: Support the development and implementation of the AI Readiness and Governance framework, including conducting AI risk assessments for new and existing AI use cases, applying the risk classification model, and maintaining the AI use case register. This includes evaluating risks around data quality, model bias, transparency, third-party AI dependencies, and regulatory compliance.
+              - listitem [ref=e85]:
+                - paragraph [ref=e86]: Conduct structured AI risk assessments across the business, working with product, data science, and engineering teams to evaluate AI use cases against the risk classification model, assess control adequacy, and ensure high-risk use cases have approved controls before production release.
+              - listitem [ref=e87]:
+                - paragraph [ref=e88]: Support the implementation and ongoing maintenance of the unified internal control framework, mapping controls across ISO 27001, ISO 22301, Cyber Essentials, and PCI DSS.
+              - listitem [ref=e89]:
+                - paragraph [ref=e90]: Leverage AI tools and techniques to streamline repetitive GRC tasks such as policy gap analysis, control mapping, vendor questionnaire processing, and risk reporting.
+              - listitem [ref=e91]:
+                - paragraph [ref=e92]: Provide risk advisory for new product launches, technology and AI adoptions, and vendor integrations ensuring Security by Design and informed risk decision making.
+              - listitem [ref=e93]:
+                - paragraph [ref=e94]: Support internal education and awareness around security risk and governance.
+                - paragraph [ref=e95]
+            - paragraph [ref=e96]:
+              - strong [ref=e97]: We would love to hear from you if you have ...
+            - list [ref=e98]:
+              - listitem [ref=e99]:
+                - paragraph [ref=e100]: Proven experience in Information Security or Cyber Risk, with direct experience in a cloud-first, tech-driven environment.
+              - listitem [ref=e101]:
+                - paragraph [ref=e102]: Experience conducting AI risk assessments, including evaluating risks related to data privacy, model bias, hallucination, third-party AI tooling, and regulatory compliance.
+              - listitem [ref=e103]:
+                - paragraph [ref=e104]: Familiarity with AI governance frameworks such as ISO 42001, the EU AI Act risk classification approach, or NIST AI RMF.
+              - listitem [ref=e105]:
+                - paragraph [ref=e106]: Experience with common infosec standards/frameworks particularly ISO 27001, ISO 22301, and PCI DSS.
+              - listitem [ref=e107]:
+                - paragraph [ref=e108]: Experience with Cyber Essentials and NIS 2 is a strong advantage.
+              - listitem [ref=e109]:
+                - paragraph [ref=e110]: Clear communicator able to translate technical risks for non-technical audiences.
+              - listitem [ref=e111]:
+                - paragraph [ref=e112]: Hands-on experience with GRC platforms and tooling (e.g. ServiceNow GRC, Archer, LogicGate, Vanta, or similar) including configuration, workflow design, and reporting.
+              - listitem [ref=e113]:
+                - paragraph [ref=e114]: Experience working with internal audit, privacy, legal and other cross-functional business stakeholders.
+              - listitem [ref=e115]:
+                - paragraph [ref=e116]: Strong verbal and written communication skills, with the ability to influence at all levels.
+              - listitem [ref=e117]:
+                - paragraph [ref=e118]: Comfortable navigating ambiguity, competing priorities, and organisational scale-up challenges.
+            - paragraph [ref=e119]:
+              - strong [ref=e120]: Nice to have
+            - list [ref=e121]:
+              - listitem [ref=e122]:
+                - paragraph [ref=e123]: Experience assessing large language model (LLM) deployments, AI-as-a-service
+                - paragraph [ref=e124]: integrations, or machine learning pipelines from a security and governance perspective.
+              - listitem [ref=e125]:
+                - paragraph [ref=e126]: Experience building automated compliance evidence pipelines or continuous control monitoring.
+              - listitem [ref=e127]:
+                - paragraph [ref=e128]: Demonstrable experience automating GRC processes whether through scripting, no-code/low-code platforms, API integrations, or GRC-specific tooling.
+              - listitem [ref=e129]:
+                - paragraph [ref=e130]: Active and proficient use of AI tools (e.g. LLMs, AI assistants, AI-powered search) to accelerate day-to-day work
+              - listitem [ref=e131]:
+                - paragraph [ref=e132]: Background in security engineering, DevSecOps, or technical GRC implementation alongside traditional risk management.
+              - listitem [ref=e133]:
+                - paragraph [ref=e134]: Experience with data analytics or BI tools (e.g. Power BI, Tableau) for risk and compliance reporting.
+              - listitem [ref=e135]:
+                - paragraph [ref=e136]: Contributions to GRC community knowledge (blog posts, conference talks, open-source tools).
+            - paragraph [ref=e137]
+            - paragraph [ref=e138]:
+              - strong [ref=e139]: "More information:"
+            - paragraph [ref=e140]: Enjoy fantastic perks like private healthcare & dental insurance, a generous work from abroad policy, 2-for-1 share purchase plans, an EV Scheme to further reduce carbon emissions, extra festive time off, and excellent family-friendly benefits.
+            - paragraph [ref=e141]: We prioritise career growth with clear career paths, transparent pay bands, personal learning budgets, and regular learning days. Jump on board and supercharge your career from day one!
+            - paragraph [ref=e142]: We're operating a hybrid model and ask that Trainliners work from the office a minimum of 60% of their time over a 12-week period. We also have a 28-day Work from Abroad policy.
+            - paragraph [ref=e143]: "Our values represent the things that matter most to us and what we live and breathe everyday, in everything we do:"
+            - list [ref=e144]:
+              - listitem [ref=e145]:
+                - paragraph [ref=e146]:
+                  - text: 💭
+                  - strong [ref=e147]: Think Big
+                  - text: "- We're building the future of rail"
+              - listitem [ref=e148]:
+                - paragraph [ref=e149]:
+                  - text: ✔️
+                  - strong [ref=e150]: Own It
+                  - text: "- We focus on every customer, partner and journey"
+              - listitem [ref=e151]:
+                - paragraph [ref=e152]:
+                  - text: 🤝
+                  - strong [ref=e153]: Travel Together
+                  - text: "- We're one team"
+              - listitem [ref=e154]:
+                - paragraph [ref=e155]:
+                  - text: ♻️
+                  - strong [ref=e156]: Do Good
+                  - text: "- We make a positive impact"
+            - paragraph [ref=e157]: We know that having a diverse team makes us better and helps us succeed. And we mean all forms of diversity - gender, ethnicity, sexuality, disability, nationality and diversity of thought. That's why we're committed to creating inclusive places to work, where everyone belongs and differences are valued and celebrated.
+            - paragraph [ref=e158]:
+              - text: Interested in finding out more about what it's like to work at Trainline? Why not check us out on
+              - link "LinkedIn" [ref=e159] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/trainline/
+              - text: ","
+              - link "Instagram" [ref=e160] [cursor=pointer]:
+                - /url: https://www.instagram.com/lifeattrainline/
+              - text: and
+              - link "Glassdoor" [ref=e161] [cursor=pointer]:
+                - /url: https://www.glassdoor.co.uk/Overview/Working-at-Trainline-EI_IE249203.11,20.htm
+              - text: "!"
+          - link "Apply for this Job" [ref=e162] [cursor=pointer]:
+            - /url: /trainline/2b077998-856d-480b-9561-7e34421d1b80/application
+            - button "Apply for this Job" [ref=e163]
+  - contentinfo [ref=e164]:
+    - link "Learn more about Ashby" [ref=e165] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e166]: Powered by
+      - img "Ashby" [ref=e167]
+    - paragraph [ref=e173]:
+      - link "Privacy Policy" [ref=e174] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e175] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e176] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

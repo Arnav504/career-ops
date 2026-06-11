@@ -1,0 +1,316 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - img "AlphaSense Logo" [ref=e5]
+      - generic [ref=e6]:
+        - link "Back to jobs" [ref=e7] [cursor=pointer]:
+          - /url: https://job-boards.greenhouse.io/alphasense
+          - img [ref=e8]
+          - text: Back to jobs
+        - generic [ref=e11]:
+          - generic [ref=e12]:
+            - heading "Sr. Product Data Scientist" [level=1] [ref=e13]
+            - generic [ref=e14]:
+              - img [ref=e15]
+              - generic [ref=e17]: New York, New York, United States
+          - button "Apply" [ref=e18] [cursor=pointer]
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - heading "About AlphaSense:" [level=2] [ref=e21]:
+              - strong [ref=e22]: "About AlphaSense:"
+            - paragraph [ref=e23]: The world’s most sophisticated companies rely on AlphaSense to remove uncertainty from decision-making. With market intelligence and search built on proven AI, AlphaSense delivers insights that matter from content you can trust. Our universe of public and private content includes equity research, company filings, event transcripts, expert calls, news, trade journals, and clients’ own research content.
+            - paragraph [ref=e24]: The acquisition of Tegus by AlphaSense in 2024 advances our shared mission to empower professionals to make smarter decisions through AI-driven market intelligence. Together, AlphaSense and Tegus will accelerate growth, innovation, and content expansion, with complementary product and content capabilities that enable users to unearth even more comprehensive insights from thousands of content sets. Our platform is trusted by over 6,000 enterprise customers, including a majority of the S&P 500. Founded in 2011, AlphaSense is headquartered in New York City with more than 2,000 employees across the globe and offices in the U.S., U.K., Finland, India, Singapore, Canada, and Ireland. Come join us!
+          - generic [ref=e25]:
+            - heading "About the Role:" [level=3] [ref=e26]:
+              - strong [ref=e27]: "About the Role:"
+            - paragraph [ref=e28]:
+              - text: AlphaSense is seeking a highly analytical, entrepreneurial
+              - strong [ref=e29]: Sr. Product Data Scientist
+              - text: to serve as the analytical engine for our Product Management team and own our most important product analytics questions.
+            - paragraph [ref=e30]: "Our foundational data engineering and reporting are expertly managed by our technical team in India. We are hiring this NYC-based role to be the \"connective tissue\" between our raw data and our strategic product decisions. You will not be spending your days building traditional dashboards; instead, your mission is twofold:"
+            - list [ref=e31]:
+              - listitem [ref=e32]:
+                - paragraph [ref=e33]:
+                  - strong [ref=e34]: "Deep Strategic Analysis:"
+                  - text: Tackle our most complex product questions (e.g., understanding the true impact of our GenAI features on WAU/DAU retention and user habit formation).
+              - listitem [ref=e35]:
+                - paragraph [ref=e36]:
+                  - strong [ref=e37]: "AI-Native Data Democratization:"
+                  - text: Architect the infrastructure that allows our PMs to query our BigQuery database using natural language. You will be the tip of the spear in transitioning our product analytics model from a "request-and-wait" dashboard culture to a real-time, AI-empowered ecosystem.
+            - heading "Who You Are:" [level=3] [ref=e38]:
+              - strong [ref=e39]: "Who You Are:"
+            - list [ref=e40]:
+              - listitem [ref=e41]:
+                - strong [ref=e42]: "Deep Product & Business Intuition:"
+                - text: Demonstrated ability to understand product strategy and key metrics
+              - listitem [ref=e43]:
+                - strong [ref=e44]: "Experience:"
+                - text: 8+ years of experience working in Product Analytics, Data Analytics, or equivalent roles
+              - listitem [ref=e45]:
+                - strong [ref=e46]: Communication & Influence
+                - text: ": Exceptional written and verbal communication skills, with a proven track record of presenting complex data insights clearly and persuasively to both technical and non-technical stakeholders. Proven ability to build strong working relationships and influence decision-making across cross-functional teams, particularly with Product Management."
+              - listitem [ref=e47]:
+                - strong [ref=e48]: "The \"Stats-First\" Mindset:"
+                - text: As AI makes querying easier, knowing
+                - emphasis [ref=e49]: which
+                - text: statistical tests to apply and
+                - emphasis [ref=e50]: how
+                - text: to interpret the noise is your superpower.
+              - listitem [ref=e51]:
+                - strong [ref=e52]: "Technical Fluency (SQL & AI):"
+                - text: Expert-level SQL is a must. You don't need to be a core software engineer, but you must be comfortable using Python and working with APIs, LLMs, and agentic frameworks.
+              - listitem [ref=e53]:
+                - strong [ref=e54]: "Curiosity & Adaptability:"
+                - text: The AI tooling landscape changes rapidly. You are the kind of person who actively explores new frameworks, and experiments with how to apply them to business problems.
+              - listitem [ref=e55]:
+                - strong [ref=e56]: "Collaborative Leadership:"
+                - text: Ability to work seamlessly with a highly technical remote data team (India) while acting as the strategic face of data for the product leadership team (NYC).
+              - listitem [ref=e57]:
+                - strong [ref=e58]: "Location & Alignment: Ability to effectively collaborate and interact in real-time with Product teams primarily based in NYC, while also being able to work effectively with a team in India."
+            - heading "What You’ll Do:" [level=3] [ref=e59]:
+              - strong [ref=e60]: "What You’ll Do:"
+            - list [ref=e61]:
+              - listitem [ref=e62]:
+                - paragraph [ref=e63]:
+                  - strong [ref=e64]: "Be the Strategic Co-Pilot for PMs:"
+                  - text: Co-locate with the Product team to understand the business deeply. Proactively look across all product features to identify trends, drop-offs, and opportunities that go beyond feature-by-feature reporting. Lead the effort to translate complex data analysis into clear, concise, and compelling narratives that drive key business decisions and product feature development decisions.
+              - listitem [ref=e65]:
+                - paragraph [ref=e66]:
+                  - strong [ref=e67]: "Deep-Dive Analysis:"
+                  - text: Conduct and oversee comprehensive, complex analyses of product usage and adoption. Go beyond surface-level metrics to identify root causes for trends.
+              - listitem [ref=e68]:
+                - paragraph [ref=e69]:
+                  - strong [ref=e70]: "Project Oversight:"
+                  - text: Act as a thought partner to Product leadership, proactively identifying opportunities and risks through data analysis. Collaborate closely with Product Managers to define key performance indicators (KPIs), establish success metrics for new features, and provide ongoing, proactive insights into product performance.
+              - listitem [ref=e71]:
+                - paragraph [ref=e72]:
+                  - strong [ref=e73]: "Solve High-Stakes Business Questions:"
+                  - text: Use advanced statistical methods (e.g., cohort analysis, propensity matching, causal inference, etc.) to answer critical executive and investor questions—such as whether new product capabilities are actually inflecting long-term user retention.
+              - listitem [ref=e74]:
+                - paragraph [ref=e75]:
+                  - strong [ref=e76]: "Build the AI-to-Data Bridge:"
+                  - text: Wire up our BigQuery data warehouse to modern LLMs using standard protocols (like Model Context Protocol / MCP) or native cloud AI tooling.
+              - listitem [ref=e77]:
+                - paragraph [ref=e78]:
+                  - strong [ref=e79]: "Design the Semantic Layer:"
+                  - text: Partner with our Data Engineering team in India to ensure our data schemas are "AI-ready" (e.g., clean, well-aliased, and structured)
+            - heading "Why Join Us?" [level=3] [ref=e80]:
+              - strong [ref=e81]: Why Join Us?
+            - paragraph [ref=e82]: You will be the founding member of our next-generation analytics workflow, with the autonomy to define how a modern Product team interacts with data.
+            - paragraph [ref=e83]
+          - generic [ref=e85]:
+            - generic [ref=e88]:
+              - paragraph [ref=e89]: For base compensation, we set standard ranges for all roles based on function and level benchmarked against similar stage growth companies and internal comparables. In order to be compliant with local legislation, as well as to provide greater transparency to candidates, we share salary ranges on all job postings regardless of desired hiring location. Final offer amounts are determined by multiple factors including candidate experience/expertise and may vary from the amounts listed below.
+              - paragraph [ref=e90]: You may also be offered a performance-based bonus, equity, and a generous benefits program.
+            - paragraph [ref=e91]: Base Compensation Range
+            - paragraph [ref=e92]: $158,000 - $217,000 USD
+          - generic [ref=e93]:
+            - paragraph [ref=e94]: AlphaSense is an equal-opportunity employer. We are committed to a work environment that supports, inspires, and respects all individuals. All employees share in the responsibility for fulfilling AlphaSense’s commitment to equal employment opportunity. AlphaSense does not discriminate against any employee or applicant on the basis of race, color, sex (including pregnancy), national origin, age, religion, marital status, sexual orientation, gender identity, gender expression, military or veteran status, disability, or any other non-merit factor. This policy applies to every aspect of employment at AlphaSense, including recruitment, hiring, training, advancement, and termination.
+            - paragraph [ref=e95]: In addition, it is the policy of AlphaSense to provide reasonable accommodation to qualified employees who have protected disabilities to the extent required by applicable laws, regulations, and ordinances where a particular employee works.
+            - paragraph [ref=e96]:
+              - generic [ref=e97]: Recruiting Scams and Fraud
+            - paragraph [ref=e98]: "We at AlphaSense have been made aware of fraudulent job postings and individuals impersonating AlphaSense recruiters. These scams may involve fake job offers, requests for sensitive personal information, or demands for payment. Please note:"
+            - list [ref=e99]:
+              - listitem [ref=e100]: AlphaSense never asks candidates to pay for job applications, equipment, or training.
+              - listitem [ref=e101]:
+                - generic [ref=e102]:
+                  - text: All official communications will come from an @
+                  - link "alpha-sense.com" [ref=e103] [cursor=pointer]:
+                    - /url: http://alpha-sense.com/
+                  - text: email address.
+              - listitem [ref=e104]:
+                - generic [ref=e105]:
+                  - text: If you’re unsure about a job posting or recruiter, verify it on our
+                  - link "Careers page" [ref=e106] [cursor=pointer]:
+                    - /url: https://www.alpha-sense.com/careers/
+                  - text: .
+            - paragraph [ref=e107]: If you believe you’ve been targeted by a scam or have any doubts regarding the authenticity of any job listing purportedly from or on behalf of AlphaSense please contact us. Your security and trust matter to us.
+        - generic [ref=e108]:
+          - img [ref=e109]
+          - generic [ref=e111]:
+            - paragraph [ref=e112]: Create a Job Alert
+            - paragraph [ref=e113]: Interested in building your career at AlphaSense? Get future opportunities sent straight to your email.
+            - button "Create alert" [ref=e114] [cursor=pointer]
+      - separator [ref=e115]
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - heading "Apply for this job" [level=2] [ref=e120]
+            - generic [ref=e121]:
+              - paragraph [ref=e123]: "*"
+              - paragraph [ref=e124]: indicates a required field
+          - button "Quick Apply with MyGreenhouse" [ref=e127] [cursor=pointer]
+        - generic [ref=e128]:
+          - generic [ref=e129]:
+            - generic [ref=e132]:
+              - generic [ref=e133]: First Name*
+              - textbox "First Name" [ref=e134]
+            - generic [ref=e137]:
+              - generic [ref=e138]: Last Name*
+              - textbox "Last Name" [ref=e139]
+            - generic [ref=e142]:
+              - generic [ref=e143]: Preferred First Name*
+              - textbox "Preferred First Name" [ref=e144]
+            - generic [ref=e147]:
+              - generic [ref=e148]: Email*
+              - textbox "Email" [ref=e149]
+            - group "Phone" [ref=e151]:
+              - generic [ref=e152]: Phone
+              - generic [ref=e155]:
+                - generic [ref=e156]: Country*
+                - generic [ref=e157]:
+                  - log [ref=e159]
+                  - generic [ref=e161]:
+                    - combobox "Country" [ref=e164]
+                    - button "Toggle flyout" [ref=e166] [cursor=pointer]:
+                      - img [ref=e167]
+                  - textbox
+              - generic [ref=e171]:
+                - generic [ref=e172]: Phone*
+                - textbox "Phone" [ref=e173]
+            - generic [ref=e174]:
+              - generic [ref=e176]:
+                - generic [ref=e177]: Location (City)*
+                - generic [ref=e178]:
+                  - log [ref=e180]
+                  - combobox "Location (City)" [ref=e185]
+                  - textbox
+              - button "Locate me" [ref=e186] [cursor=pointer]
+            - group "Resume/CV*" [ref=e188]:
+              - generic [ref=e189]: Resume/CV*
+              - generic [ref=e191]:
+                - generic [ref=e193]:
+                  - button "Attach" [ref=e194] [cursor=pointer]
+                  - generic [ref=e195]: Attach
+                  - button "Attach" [ref=e196]
+                - button "Dropbox" [ref=e198] [cursor=pointer]
+                - button "Google Drive" [ref=e200] [cursor=pointer]
+                - generic [ref=e202]:
+                  - button "Enter manually" [ref=e203] [cursor=pointer]
+                  - generic [ref=e204]: Enter manually
+                - paragraph [ref=e205]: "Accepted file types: pdf, doc, docx, txt, rtf"
+            - group "Cover Letter" [ref=e207]:
+              - generic [ref=e208]: Cover Letter
+              - generic [ref=e210]:
+                - generic [ref=e212]:
+                  - button "Attach" [ref=e213] [cursor=pointer]
+                  - generic [ref=e214]: Attach
+                  - button "Attach" [ref=e215]
+                - button "Dropbox" [ref=e217] [cursor=pointer]
+                - button "Google Drive" [ref=e219] [cursor=pointer]
+                - generic [ref=e221]:
+                  - button "Enter manually" [ref=e222] [cursor=pointer]
+                  - generic [ref=e223]: Enter manually
+                - paragraph [ref=e224]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e225]:
+            - separator [ref=e226]
+            - generic [ref=e229]:
+              - generic [ref=e230]: LinkedIn Profile*
+              - textbox "LinkedIn Profile" [ref=e231]
+            - generic [ref=e234]:
+              - generic [ref=e235]: What is your target compensation range?
+              - textbox "What is your target compensation range?" [ref=e236]
+            - generic [ref=e239]:
+              - generic [ref=e240]: Are you currently eligible to work in the United States of America?*
+              - generic [ref=e241]:
+                - log [ref=e243]
+                - generic [ref=e245]:
+                  - generic [ref=e246]:
+                    - generic [ref=e247]: Select...
+                    - combobox "Are you currently eligible to work in the United States of America?" [ref=e249]
+                  - button "Toggle flyout" [ref=e251] [cursor=pointer]:
+                    - img [ref=e252]
+                - textbox
+            - generic [ref=e256]:
+              - generic [ref=e257]: Do you now or in the future require Visa sponsorship to continue working in the United States?*
+              - generic [ref=e258]:
+                - log [ref=e260]
+                - generic [ref=e262]:
+                  - generic [ref=e263]:
+                    - generic [ref=e264]: Select...
+                    - combobox "Do you now or in the future require Visa sponsorship to continue working in the United States?" [ref=e266]
+                  - button "Toggle flyout" [ref=e268] [cursor=pointer]:
+                    - img [ref=e269]
+                - textbox
+            - generic [ref=e273]:
+              - generic [ref=e274]: Have you previously been employed by AlphaSense or any of its entities; or by an agency representing AlphaSense? *
+              - generic [ref=e275]:
+                - log [ref=e277]
+                - generic [ref=e279]:
+                  - generic [ref=e280]:
+                    - generic [ref=e281]: Select...
+                    - combobox "Have you previously been employed by AlphaSense or any of its entities; or by an agency representing AlphaSense?" [ref=e283]
+                  - button "Toggle flyout" [ref=e285] [cursor=pointer]:
+                    - img [ref=e286]
+                - textbox
+          - separator [ref=e288]
+          - generic [ref=e289]:
+            - heading "U.S. Standard Demographic Questions" [level=3] [ref=e290]
+            - generic [ref=e292]: We invite applicants to share their demographic background. If you choose to complete this survey, your responses may be used to identify areas of improvement in our hiring process.
+            - generic [ref=e294]:
+              - generic [ref=e295]: How would you describe your gender identity? (mark all that apply)
+              - generic [ref=e296]:
+                - log [ref=e298]
+                - generic [ref=e300]:
+                  - generic [ref=e301]:
+                    - generic [ref=e302]: Select...
+                    - combobox "How would you describe your gender identity? (mark all that apply)" [ref=e304]
+                  - button "Toggle flyout" [ref=e306] [cursor=pointer]:
+                    - img [ref=e307]
+            - generic [ref=e310]:
+              - generic [ref=e311]: How would you describe your racial/ethnic background? (mark all that apply)
+              - generic [ref=e312]:
+                - log [ref=e314]
+                - generic [ref=e316]:
+                  - generic [ref=e317]:
+                    - generic [ref=e318]: Select...
+                    - combobox "How would you describe your racial/ethnic background? (mark all that apply)" [ref=e320]
+                  - button "Toggle flyout" [ref=e322] [cursor=pointer]:
+                    - img [ref=e323]
+            - generic [ref=e326]:
+              - generic [ref=e327]: How would you describe your sexual orientation? (mark all that apply)
+              - generic [ref=e328]:
+                - log [ref=e330]
+                - generic [ref=e332]:
+                  - generic [ref=e333]:
+                    - generic [ref=e334]: Select...
+                    - combobox "How would you describe your sexual orientation? (mark all that apply)" [ref=e336]
+                  - button "Toggle flyout" [ref=e338] [cursor=pointer]:
+                    - img [ref=e339]
+            - generic [ref=e342]:
+              - generic [ref=e343]: Do you identify as transgender?
+              - generic [ref=e344]:
+                - log [ref=e346]
+                - generic [ref=e348]:
+                  - generic [ref=e349]:
+                    - generic [ref=e350]: Select...
+                    - combobox "Do you identify as transgender?" [ref=e352]
+                  - button "Toggle flyout" [ref=e354] [cursor=pointer]:
+                    - img [ref=e355]
+            - generic [ref=e358]:
+              - generic [ref=e359]: Do you have a disability or chronic condition (physical, visual, auditory, cognitive, mental, emotional, or other) that substantially limits one or more of your major life activities, including mobility, communication (seeing, hearing, speaking), and learning?
+              - generic [ref=e360]:
+                - log [ref=e362]
+                - generic [ref=e364]:
+                  - generic [ref=e365]:
+                    - generic [ref=e366]: Select...
+                    - combobox "Do you have a disability or chronic condition (physical, visual, auditory, cognitive, mental, emotional, or other) that substantially limits one or more of your major life activities, including mobility, communication (seeing, hearing, speaking), and learning?" [ref=e368]
+                  - button "Toggle flyout" [ref=e370] [cursor=pointer]:
+                    - img [ref=e371]
+            - generic [ref=e374]:
+              - generic [ref=e375]: Are you a veteran or active member of the United States Armed Forces?
+              - generic [ref=e376]:
+                - log [ref=e378]
+                - generic [ref=e380]:
+                  - generic [ref=e381]:
+                    - generic [ref=e382]: Select...
+                    - combobox "Are you a veteran or active member of the United States Armed Forces?" [ref=e384]
+                  - button "Toggle flyout" [ref=e386] [cursor=pointer]:
+                    - img [ref=e387]
+          - button "Submit application" [ref=e390] [cursor=pointer]
+  - contentinfo [ref=e391]:
+    - generic [ref=e392]:
+      - paragraph [ref=e393]: Powered by
+      - link "Greenhouse logo" [ref=e394] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e395]

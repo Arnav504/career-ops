@@ -1,0 +1,591 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - img [ref=e6]
+      - generic [ref=e8]:
+        - paragraph [ref=e9]: A Singapore Government Agency Website
+        - button "Expand masthead to find out how to identify an official government website" [ref=e10] [cursor=pointer]:
+          - text: How to identify
+          - img [ref=e11]
+    - generic [ref=e13]:
+      - link "logo" [ref=e14] [cursor=pointer]:
+        - /url: /
+        - img "logo" [ref=e15]
+      - generic [ref=e16]:
+        - tablist [ref=e18]:
+          - tab "Singapore Public Service" [ref=e19] [cursor=pointer]:
+            - link "Singapore Public Service" [ref=e20]:
+              - /url: https://www.careers.gov.sg/
+              - paragraph [ref=e21]: Singapore Public Service
+        - button "Log in" [ref=e22] [cursor=pointer]
+    - generic [ref=e23]:
+      - generic [ref=e26]:
+        - heading "Careers in Public Service" [level=3] [ref=e27]
+        - paragraph [ref=e28]: Make a difference for tomorrow
+      - generic [ref=e30]:
+        - generic [ref=e33]:
+          - generic:
+            - generic:
+              - img
+          - textbox "Press enter to search" [ref=e34]:
+            - /placeholder: Search by job title, keywords, or organisation
+        - button "Toggle filters" [ref=e36] [cursor=pointer]:
+          - img [ref=e38]
+          - generic [ref=e40]: Filters
+    - generic [ref=e43]:
+      - generic [ref=e45]:
+        - img "Person with magnifying glass" [ref=e46]
+        - generic [ref=e47]:
+          - paragraph [ref=e48]: Looking for GRIT@Gov traineeships?
+          - paragraph [ref=e49]: Kickstart your career by developing essential skills and gaining practical experience with an industry traineeship.
+          - generic [ref=e50]:
+            - button "View available traineeships" [ref=e51] [cursor=pointer]:
+              - paragraph [ref=e52]: View available traineeships
+              - img [ref=e54]
+            - link "Learn more" [ref=e56] [cursor=pointer]:
+              - /url: https://www.careers.gov.sg/join-us/grit-gov
+              - paragraph [ref=e57]: Learn more
+              - img [ref=e58]
+      - generic [ref=e61]:
+        - paragraph [ref=e62]: 2214 results
+        - button "Sort by latest" [ref=e63] [cursor=pointer]:
+          - generic:
+            - paragraph: Sort by latest
+          - img [ref=e65]
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - group [ref=e70]:
+            - link "Government Technology Agency Lead Product Manager New badge Government Technology Agency | InfoComm, Technology, New Media Communications Easy Apply badge 3 hours ago apply-button" [ref=e71] [cursor=pointer]:
+              - /url: /jobs/greenhouse/4003919201
+              - generic [ref=e72]:
+                - img "Government Technology Agency" [ref=e75]
+                - generic [ref=e76]:
+                  - generic [ref=e77]:
+                    - button "Lead Product Manager New badge" [ref=e78]:
+                      - generic [ref=e79]:
+                        - paragraph [ref=e80]: Lead Product Manager
+                        - generic "New badge" [ref=e83]:
+                          - img [ref=e84]
+                          - paragraph [ref=e86]: New
+                    - paragraph [ref=e88]: Government Technology Agency | InfoComm, Technology, New Media Communications
+                  - generic [ref=e90]:
+                    - generic "Easy Apply badge" [ref=e92]:
+                      - img [ref=e93]
+                      - text: Easy Apply
+                    - paragraph [ref=e95]: 3 hours ago
+                - button "apply-button" [ref=e96]:
+                  - img [ref=e97]
+          - separator [ref=e99]
+        - generic [ref=e100]:
+          - group [ref=e102]:
+            - link "Government Technology Agency Assistant / Deputy Director, Design Management - Workflow and Transactional Services Programmes New badge Government Technology Agency | InfoComm, Technology, New Media Communications Easy Apply badge 3 hours ago apply-button" [ref=e103] [cursor=pointer]:
+              - /url: /jobs/greenhouse/4001841201
+              - generic [ref=e104]:
+                - img "Government Technology Agency" [ref=e107]
+                - generic [ref=e108]:
+                  - generic [ref=e109]:
+                    - button "Assistant / Deputy Director, Design Management - Workflow and Transactional Services Programmes New badge" [ref=e110]:
+                      - generic [ref=e111]:
+                        - paragraph [ref=e112]: Assistant / Deputy Director, Design Management - Workflow and Transactional Services Programmes
+                        - generic "New badge" [ref=e115]:
+                          - img [ref=e116]
+                          - paragraph [ref=e118]: New
+                    - paragraph [ref=e120]: Government Technology Agency | InfoComm, Technology, New Media Communications
+                  - generic [ref=e122]:
+                    - generic "Easy Apply badge" [ref=e124]:
+                      - img [ref=e125]
+                      - text: Easy Apply
+                    - paragraph [ref=e127]: 3 hours ago
+                - button "apply-button" [ref=e128]:
+                  - img [ref=e129]
+          - separator [ref=e131]
+        - generic [ref=e132]:
+          - group [ref=e134]:
+            - link "Government Technology Agency Senior Programme Manager New badge Government Technology Agency | InfoComm, Technology, New Media Communications Easy Apply badge 4 hours ago apply-button" [ref=e135] [cursor=pointer]:
+              - /url: /jobs/greenhouse/4004187201
+              - generic [ref=e136]:
+                - img "Government Technology Agency" [ref=e139]
+                - generic [ref=e140]:
+                  - generic [ref=e141]:
+                    - button "Senior Programme Manager New badge" [ref=e142]:
+                      - generic [ref=e143]:
+                        - paragraph [ref=e144]: Senior Programme Manager
+                        - generic "New badge" [ref=e147]:
+                          - img [ref=e148]
+                          - paragraph [ref=e150]: New
+                    - paragraph [ref=e152]: Government Technology Agency | InfoComm, Technology, New Media Communications
+                  - generic [ref=e154]:
+                    - generic "Easy Apply badge" [ref=e156]:
+                      - img [ref=e157]
+                      - text: Easy Apply
+                    - paragraph [ref=e159]: 4 hours ago
+                - button "apply-button" [ref=e160]:
+                  - img [ref=e161]
+          - separator [ref=e163]
+        - generic [ref=e164]:
+          - group [ref=e166]:
+            - link "Government Technology Agency Product Manager, NCSS New badge Government Technology Agency | InfoComm, Technology, New Media Communications Easy Apply badge 5 hours ago apply-button" [ref=e167] [cursor=pointer]:
+              - /url: /jobs/greenhouse/4004183201
+              - generic [ref=e168]:
+                - img "Government Technology Agency" [ref=e171]
+                - generic [ref=e172]:
+                  - generic [ref=e173]:
+                    - button "Product Manager, NCSS New badge" [ref=e174]:
+                      - generic [ref=e175]:
+                        - paragraph [ref=e176]: Product Manager, NCSS
+                        - generic "New badge" [ref=e179]:
+                          - img [ref=e180]
+                          - paragraph [ref=e182]: New
+                    - paragraph [ref=e184]: Government Technology Agency | InfoComm, Technology, New Media Communications
+                  - generic [ref=e186]:
+                    - generic "Easy Apply badge" [ref=e188]:
+                      - img [ref=e189]
+                      - text: Easy Apply
+                    - paragraph [ref=e191]: 5 hours ago
+                - button "apply-button" [ref=e192]:
+                  - img [ref=e193]
+          - separator [ref=e195]
+        - generic [ref=e196]:
+          - group [ref=e198]:
+            - link "Public Service Division Assistant Dir/Senior Manager (Contact Centre Ops & Planning), ServiceSG New badge Public Service Division | Customer Service Easy Apply badge Full-time apply-button" [ref=e199] [cursor=pointer]:
+              - /url: /jobs/workable/psd-sg/4AC24E9C9D
+              - generic [ref=e200]:
+                - img "Public Service Division" [ref=e203]
+                - generic [ref=e204]:
+                  - generic [ref=e205]:
+                    - button "Assistant Dir/Senior Manager (Contact Centre Ops & Planning), ServiceSG New badge" [ref=e206]:
+                      - generic [ref=e207]:
+                        - paragraph [ref=e208]: Assistant Dir/Senior Manager (Contact Centre Ops & Planning), ServiceSG
+                        - generic "New badge" [ref=e211]:
+                          - img [ref=e212]
+                          - paragraph [ref=e214]: New
+                    - paragraph [ref=e216]: Public Service Division | Customer Service
+                  - generic [ref=e219]:
+                    - generic "Easy Apply badge" [ref=e220]:
+                      - img [ref=e221]
+                      - text: Easy Apply
+                    - generic [ref=e223]:
+                      - img [ref=e224]
+                      - text: Full-time
+                - button "apply-button" [ref=e227]:
+                  - img [ref=e228]
+          - separator [ref=e230]
+        - generic [ref=e231]:
+          - group [ref=e233]:
+            - link "Government Technology Agency Senior Product Manager, CCYC New badge Government Technology Agency | InfoComm, Technology, New Media Communications Easy Apply badge 5 hours ago apply-button" [ref=e234] [cursor=pointer]:
+              - /url: /jobs/greenhouse/4004175201
+              - generic [ref=e235]:
+                - img "Government Technology Agency" [ref=e238]
+                - generic [ref=e239]:
+                  - generic [ref=e240]:
+                    - button "Senior Product Manager, CCYC New badge" [ref=e241]:
+                      - generic [ref=e242]:
+                        - paragraph [ref=e243]: Senior Product Manager, CCYC
+                        - generic "New badge" [ref=e246]:
+                          - img [ref=e247]
+                          - paragraph [ref=e249]: New
+                    - paragraph [ref=e251]: Government Technology Agency | InfoComm, Technology, New Media Communications
+                  - generic [ref=e253]:
+                    - generic "Easy Apply badge" [ref=e255]:
+                      - img [ref=e256]
+                      - text: Easy Apply
+                    - paragraph [ref=e258]: 5 hours ago
+                - button "apply-button" [ref=e259]:
+                  - img [ref=e260]
+          - separator [ref=e262]
+        - generic [ref=e263]:
+          - group [ref=e265]:
+            - link "Government Technology Agency Senior Product Manager, CCYC New badge Government Technology Agency | InfoComm, Technology, New Media Communications Easy Apply badge 6 hours ago apply-button" [ref=e266] [cursor=pointer]:
+              - /url: /jobs/greenhouse/4004177201
+              - generic [ref=e267]:
+                - img "Government Technology Agency" [ref=e270]
+                - generic [ref=e271]:
+                  - generic [ref=e272]:
+                    - button "Senior Product Manager, CCYC New badge" [ref=e273]:
+                      - generic [ref=e274]:
+                        - paragraph [ref=e275]: Senior Product Manager, CCYC
+                        - generic "New badge" [ref=e278]:
+                          - img [ref=e279]
+                          - paragraph [ref=e281]: New
+                    - paragraph [ref=e283]: Government Technology Agency | InfoComm, Technology, New Media Communications
+                  - generic [ref=e285]:
+                    - generic "Easy Apply badge" [ref=e287]:
+                      - img [ref=e288]
+                      - text: Easy Apply
+                    - paragraph [ref=e290]: 6 hours ago
+                - button "apply-button" [ref=e291]:
+                  - img [ref=e292]
+          - separator [ref=e294]
+        - generic [ref=e295]:
+          - group [ref=e297]:
+            - link "Government Technology Agency Lead Product Manager, IMDA New badge Government Technology Agency | InfoComm, Technology, New Media Communications Easy Apply badge 7 hours ago apply-button" [ref=e298] [cursor=pointer]:
+              - /url: /jobs/greenhouse/4004173201
+              - generic [ref=e299]:
+                - img "Government Technology Agency" [ref=e302]
+                - generic [ref=e303]:
+                  - generic [ref=e304]:
+                    - button "Lead Product Manager, IMDA New badge" [ref=e305]:
+                      - generic [ref=e306]:
+                        - paragraph [ref=e307]: Lead Product Manager, IMDA
+                        - generic "New badge" [ref=e310]:
+                          - img [ref=e311]
+                          - paragraph [ref=e313]: New
+                    - paragraph [ref=e315]: Government Technology Agency | InfoComm, Technology, New Media Communications
+                  - generic [ref=e317]:
+                    - generic "Easy Apply badge" [ref=e319]:
+                      - img [ref=e320]
+                      - text: Easy Apply
+                    - paragraph [ref=e322]: 7 hours ago
+                - button "apply-button" [ref=e323]:
+                  - img [ref=e324]
+          - separator [ref=e326]
+        - generic [ref=e327]:
+          - group [ref=e329]:
+            - link "Public Service Division Senior Executive/Manager (In-Employment Upgrading and Job Redesign) New badge Public Service Division | Human Resources Easy Apply badge Full-time apply-button" [ref=e330] [cursor=pointer]:
+              - /url: /jobs/workable/psd-sg/C2AEB4524D
+              - generic [ref=e331]:
+                - img "Public Service Division" [ref=e334]
+                - generic [ref=e335]:
+                  - generic [ref=e336]:
+                    - button "Senior Executive/Manager (In-Employment Upgrading and Job Redesign) New badge" [ref=e337]:
+                      - generic [ref=e338]:
+                        - paragraph [ref=e339]: Senior Executive/Manager (In-Employment Upgrading and Job Redesign)
+                        - generic "New badge" [ref=e342]:
+                          - img [ref=e343]
+                          - paragraph [ref=e345]: New
+                    - paragraph [ref=e347]: Public Service Division | Human Resources
+                  - generic [ref=e350]:
+                    - generic "Easy Apply badge" [ref=e351]:
+                      - img [ref=e352]
+                      - text: Easy Apply
+                    - generic [ref=e354]:
+                      - img [ref=e355]
+                      - text: Full-time
+                - button "apply-button" [ref=e358]:
+                  - img [ref=e359]
+          - separator [ref=e361]
+        - generic [ref=e362]:
+          - group [ref=e364]:
+            - link "Public Service Division Senior Manager / Assistant Director (In-Employment Upgrading and Job Redesign) New badge Public Service Division | Human Resources Easy Apply badge Full-time apply-button" [ref=e365] [cursor=pointer]:
+              - /url: /jobs/workable/psd-sg/C097BA21F0
+              - generic [ref=e366]:
+                - img "Public Service Division" [ref=e369]
+                - generic [ref=e370]:
+                  - generic [ref=e371]:
+                    - button "Senior Manager / Assistant Director (In-Employment Upgrading and Job Redesign) New badge" [ref=e372]:
+                      - generic [ref=e373]:
+                        - paragraph [ref=e374]: Senior Manager / Assistant Director (In-Employment Upgrading and Job Redesign)
+                        - generic "New badge" [ref=e377]:
+                          - img [ref=e378]
+                          - paragraph [ref=e380]: New
+                    - paragraph [ref=e382]: Public Service Division | Human Resources
+                  - generic [ref=e385]:
+                    - generic "Easy Apply badge" [ref=e386]:
+                      - img [ref=e387]
+                      - text: Easy Apply
+                    - generic [ref=e389]:
+                      - img [ref=e390]
+                      - text: Full-time
+                - button "apply-button" [ref=e393]:
+                  - img [ref=e394]
+          - separator [ref=e396]
+        - generic [ref=e397]:
+          - group [ref=e399]:
+            - link "Government Technology Agency Product Ops Lead, MOE New badge Government Technology Agency | InfoComm, Technology, New Media Communications Easy Apply badge 7 hours ago apply-button" [ref=e400] [cursor=pointer]:
+              - /url: /jobs/greenhouse/4004170201
+              - generic [ref=e401]:
+                - img "Government Technology Agency" [ref=e404]
+                - generic [ref=e405]:
+                  - generic [ref=e406]:
+                    - button "Product Ops Lead, MOE New badge" [ref=e407]:
+                      - generic [ref=e408]:
+                        - paragraph [ref=e409]: Product Ops Lead, MOE
+                        - generic "New badge" [ref=e412]:
+                          - img [ref=e413]
+                          - paragraph [ref=e415]: New
+                    - paragraph [ref=e417]: Government Technology Agency | InfoComm, Technology, New Media Communications
+                  - generic [ref=e419]:
+                    - generic "Easy Apply badge" [ref=e421]:
+                      - img [ref=e422]
+                      - text: Easy Apply
+                    - paragraph [ref=e424]: 7 hours ago
+                - button "apply-button" [ref=e425]:
+                  - img [ref=e426]
+          - separator [ref=e428]
+        - generic [ref=e429]:
+          - group [ref=e431]:
+            - link "Government Technology Agency UX Designer, GreenGov New badge Government Technology Agency | InfoComm, Technology, New Media Communications Easy Apply badge 8 hours ago apply-button" [ref=e432] [cursor=pointer]:
+              - /url: /jobs/greenhouse/4003419201
+              - generic [ref=e433]:
+                - img "Government Technology Agency" [ref=e436]
+                - generic [ref=e437]:
+                  - generic [ref=e438]:
+                    - button "UX Designer, GreenGov New badge" [ref=e439]:
+                      - generic [ref=e440]:
+                        - paragraph [ref=e441]: UX Designer, GreenGov
+                        - generic "New badge" [ref=e444]:
+                          - img [ref=e445]
+                          - paragraph [ref=e447]: New
+                    - paragraph [ref=e449]: Government Technology Agency | InfoComm, Technology, New Media Communications
+                  - generic [ref=e451]:
+                    - generic "Easy Apply badge" [ref=e453]:
+                      - img [ref=e454]
+                      - text: Easy Apply
+                    - paragraph [ref=e456]: 8 hours ago
+                - button "apply-button" [ref=e457]:
+                  - img [ref=e458]
+          - separator [ref=e460]
+        - generic [ref=e461]:
+          - group [ref=e463]:
+            - link "Urban Redevelopment Authority Data Science & Analytics Intern (Urban Analytics) New badge Urban Redevelopment Authority | Statistics Internship Closing on 27 Jun 2026 apply-button" [ref=e464] [cursor=pointer]:
+              - /url: /jobs/hrp/17674811/005056a3-53e2-1fd1-98f6-c2fee92bd3fb
+              - generic [ref=e465]:
+                - img "Urban Redevelopment Authority" [ref=e468]
+                - generic [ref=e469]:
+                  - generic [ref=e470]:
+                    - button "Data Science & Analytics Intern (Urban Analytics) New badge" [ref=e471]:
+                      - generic [ref=e472]:
+                        - paragraph [ref=e473]: Data Science & Analytics Intern (Urban Analytics)
+                        - generic "New badge" [ref=e476]:
+                          - img [ref=e477]
+                          - paragraph [ref=e479]: New
+                    - paragraph [ref=e481]: Urban Redevelopment Authority | Statistics
+                  - generic [ref=e483]:
+                    - generic [ref=e485]:
+                      - img [ref=e486]
+                      - text: Internship
+                    - paragraph [ref=e489]: Closing on 27 Jun 2026
+                - button "apply-button" [ref=e490]:
+                  - img [ref=e491]
+          - separator [ref=e493]
+        - generic [ref=e494]:
+          - group [ref=e496]:
+            - link "Home Team Science and Technology Agency (HTX) Head, Country Engagement Group, Partnerships New badge Home Team Science and Technology Agency (HTX) | International Relations Permanent/Contract Closing on 23 Jun 2026 apply-button" [ref=e497] [cursor=pointer]:
+              - /url: /jobs/hrp/17601738/005056a3-d347-1fe1-98f9-7881cc4362a8
+              - generic [ref=e498]:
+                - img "Home Team Science and Technology Agency (HTX)" [ref=e501]
+                - generic [ref=e502]:
+                  - generic [ref=e503]:
+                    - button "Head, Country Engagement Group, Partnerships New badge" [ref=e504]:
+                      - generic [ref=e505]:
+                        - paragraph [ref=e506]: Head, Country Engagement Group, Partnerships
+                        - generic "New badge" [ref=e509]:
+                          - img [ref=e510]
+                          - paragraph [ref=e512]: New
+                    - paragraph [ref=e514]: Home Team Science and Technology Agency (HTX) | International Relations
+                  - generic [ref=e516]:
+                    - generic [ref=e518]:
+                      - img [ref=e519]
+                      - text: Permanent/Contract
+                    - paragraph [ref=e522]: Closing on 23 Jun 2026
+                - button "apply-button" [ref=e523]:
+                  - img [ref=e524]
+          - separator [ref=e526]
+        - generic [ref=e527]:
+          - group [ref=e529]:
+            - link "MHA - Singapore Civil Defence Force (SCDF) Admin Officer New badge MHA - Singapore Civil Defence Force (SCDF) | Administration Support Permanent Closing on 23 Jun 2026 apply-button" [ref=e530] [cursor=pointer]:
+              - /url: /jobs/hrp/17674826/005056a3-d347-1fe1-98f6-e57948b462a8
+              - generic [ref=e531]:
+                - img "MHA - Singapore Civil Defence Force (SCDF)" [ref=e534]
+                - generic [ref=e535]:
+                  - generic [ref=e536]:
+                    - button "Admin Officer New badge" [ref=e537]:
+                      - generic [ref=e538]:
+                        - paragraph [ref=e539]: Admin Officer
+                        - generic "New badge" [ref=e542]:
+                          - img [ref=e543]
+                          - paragraph [ref=e545]: New
+                    - paragraph [ref=e547]: MHA - Singapore Civil Defence Force (SCDF) | Administration Support
+                  - generic [ref=e549]:
+                    - generic [ref=e551]:
+                      - img [ref=e552]
+                      - text: Permanent
+                    - paragraph [ref=e555]: Closing on 23 Jun 2026
+                - button "apply-button" [ref=e556]:
+                  - img [ref=e557]
+          - separator [ref=e559]
+        - generic [ref=e560]:
+          - group [ref=e562]:
+            - link "Ministry Of Social And Family Development Assistant Manager/Manager (AOP Team), ECDA/SF New badge Ministry Of Social And Family Development | Social and Community Development Contract Closing on 22 Jun 2026 apply-button" [ref=e563] [cursor=pointer]:
+              - /url: /jobs/hrp/17677384/005056a3-53e2-1fd1-98fe-6619396133fb
+              - generic [ref=e564]:
+                - img "Ministry Of Social And Family Development" [ref=e567]
+                - generic [ref=e568]:
+                  - generic [ref=e569]:
+                    - button "Assistant Manager/Manager (AOP Team), ECDA/SF New badge" [ref=e570]:
+                      - generic [ref=e571]:
+                        - paragraph [ref=e572]: Assistant Manager/Manager (AOP Team), ECDA/SF
+                        - generic "New badge" [ref=e575]:
+                          - img [ref=e576]
+                          - paragraph [ref=e578]: New
+                    - paragraph [ref=e580]: Ministry Of Social And Family Development | Social and Community Development
+                  - generic [ref=e582]:
+                    - generic [ref=e584]:
+                      - img [ref=e585]
+                      - text: Contract
+                    - paragraph [ref=e588]: Closing on 22 Jun 2026
+                - button "apply-button" [ref=e589]:
+                  - img [ref=e590]
+          - separator [ref=e592]
+        - generic [ref=e593]:
+          - group [ref=e595]:
+            - link "MINDEF Physiotherapist New badge MINDEF | Healthcare Permanent Closing on 09 Jul 2026 apply-button" [ref=e596] [cursor=pointer]:
+              - /url: /jobs/hrp/12574698/005056a3-53e2-1fd1-98fa-108fcbcd93fb
+              - generic [ref=e597]:
+                - img "MINDEF" [ref=e600]
+                - generic [ref=e601]:
+                  - generic [ref=e602]:
+                    - button "Physiotherapist New badge" [ref=e603]:
+                      - generic [ref=e604]:
+                        - paragraph [ref=e605]: Physiotherapist
+                        - generic "New badge" [ref=e608]:
+                          - img [ref=e609]
+                          - paragraph [ref=e611]: New
+                    - paragraph [ref=e613]: MINDEF | Healthcare
+                  - generic [ref=e615]:
+                    - generic [ref=e617]:
+                      - img [ref=e618]
+                      - text: Permanent
+                    - paragraph [ref=e621]: Closing on 09 Jul 2026
+                - button "apply-button" [ref=e622]:
+                  - img [ref=e623]
+          - separator [ref=e625]
+        - generic [ref=e626]:
+          - group [ref=e628]:
+            - link "MINDEF Manager (HR Digital Transformation Catalyst) New badge MINDEF | Human Resources Permanent/Contract Closing on 09 Jul 2026 apply-button" [ref=e629] [cursor=pointer]:
+              - /url: /jobs/hrp/16538854/005056a3-53e2-1fd1-98fa-1d02595893fb
+              - generic [ref=e630]:
+                - img "MINDEF" [ref=e633]
+                - generic [ref=e634]:
+                  - generic [ref=e635]:
+                    - button "Manager (HR Digital Transformation Catalyst) New badge" [ref=e636]:
+                      - generic [ref=e637]:
+                        - paragraph [ref=e638]: Manager (HR Digital Transformation Catalyst)
+                        - generic "New badge" [ref=e641]:
+                          - img [ref=e642]
+                          - paragraph [ref=e644]: New
+                    - paragraph [ref=e646]: MINDEF | Human Resources
+                  - generic [ref=e648]:
+                    - generic [ref=e650]:
+                      - img [ref=e651]
+                      - text: Permanent/Contract
+                    - paragraph [ref=e654]: Closing on 09 Jul 2026
+                - button "apply-button" [ref=e655]:
+                  - img [ref=e656]
+          - separator [ref=e658]
+        - generic [ref=e659]:
+          - group [ref=e661]:
+            - link "PMO - Strategy Group [PPD / PAO] Senior Analyst / Analyst, PPD & PAO New badge PMO - Strategy Group | Policy Formulation Permanent/Contract Closing on 23 Jun 2026 apply-button" [ref=e662] [cursor=pointer]:
+              - /url: /jobs/hrp/17675741/005056a3-d347-1fe1-98f9-ede93237e2a8
+              - generic [ref=e663]:
+                - img "PMO - Strategy Group" [ref=e666]
+                - generic [ref=e667]:
+                  - generic [ref=e668]:
+                    - button "[PPD / PAO] Senior Analyst / Analyst, PPD & PAO New badge" [ref=e669]:
+                      - generic [ref=e670]:
+                        - paragraph [ref=e671]: "[PPD / PAO] Senior Analyst / Analyst, PPD & PAO"
+                        - generic "New badge" [ref=e674]:
+                          - img [ref=e675]
+                          - paragraph [ref=e677]: New
+                    - paragraph [ref=e679]: PMO - Strategy Group | Policy Formulation
+                  - generic [ref=e681]:
+                    - generic [ref=e683]:
+                      - img [ref=e684]
+                      - text: Permanent/Contract
+                    - paragraph [ref=e687]: Closing on 23 Jun 2026
+                - button "apply-button" [ref=e688]:
+                  - img [ref=e689]
+          - separator [ref=e691]
+        - generic [ref=e692]:
+          - group [ref=e694]:
+            - link "Home Team Science and Technology Agency (HTX) Lead Engineer / Engineer – Vehicle and Weapon Network Systems, VWS CoE New badge Home Team Science and Technology Agency (HTX) | Engineering Permanent/Contract Closing on 08 Jul 2026 apply-button" [ref=e695] [cursor=pointer]:
+              - /url: /jobs/hrp/17675840/005056a3-53e2-1fd1-98fa-44ed3a4633fb
+              - generic [ref=e696]:
+                - img "Home Team Science and Technology Agency (HTX)" [ref=e699]
+                - generic [ref=e700]:
+                  - generic [ref=e701]:
+                    - button "Lead Engineer / Engineer – Vehicle and Weapon Network Systems, VWS CoE New badge" [ref=e702]:
+                      - generic [ref=e703]:
+                        - paragraph [ref=e704]: Lead Engineer / Engineer – Vehicle and Weapon Network Systems, VWS CoE
+                        - generic "New badge" [ref=e707]:
+                          - img [ref=e708]
+                          - paragraph [ref=e710]: New
+                    - paragraph [ref=e712]: Home Team Science and Technology Agency (HTX) | Engineering
+                  - generic [ref=e714]:
+                    - generic [ref=e716]:
+                      - img [ref=e717]
+                      - text: Permanent/Contract
+                    - paragraph [ref=e720]: Closing on 08 Jul 2026
+                - button "apply-button" [ref=e721]:
+                  - img [ref=e722]
+          - separator [ref=e724]
+      - navigation "Pagination" [ref=e726]:
+        - list [ref=e727]:
+          - listitem [ref=e728]:
+            - button "Previous page" [disabled] [ref=e729]:
+              - img [ref=e730]
+          - listitem [ref=e732]:
+            - button "1" [ref=e733] [cursor=pointer]
+          - listitem [ref=e734]:
+            - button "2" [ref=e735] [cursor=pointer]
+          - listitem [ref=e736]:
+            - button "3" [ref=e737] [cursor=pointer]
+          - listitem [ref=e738]:
+            - button "4" [ref=e739] [cursor=pointer]
+          - listitem [ref=e740]:
+            - button "5" [ref=e741] [cursor=pointer]
+          - listitem [ref=e742]: …
+          - listitem [ref=e743]:
+            - button "111" [ref=e744] [cursor=pointer]
+          - listitem [ref=e745]:
+            - button "Next page" [ref=e746] [cursor=pointer]:
+              - img [ref=e747]
+    - generic [ref=e749]:
+      - generic [ref=e750]:
+        - link "Careers@Gov Singapore" [ref=e752] [cursor=pointer]:
+          - /url: https://www.careers.gov.sg/
+          - paragraph [ref=e753]: Careers@Gov Singapore
+        - list [ref=e755]:
+          - listitem [ref=e756]:
+            - link "Get support" [ref=e757] [cursor=pointer]:
+              - /url: https://go.gov.sg/askcareersgov
+          - listitem [ref=e758]:
+            - link "Contact us" [ref=e759] [cursor=pointer]:
+              - /url: https://www.careers.gov.sg/contact-us/
+          - listitem [ref=e760]:
+            - link "Report vulnerability" [ref=e761] [cursor=pointer]:
+              - /url: https://go.gov.sg/report-vulnerability
+          - listitem [ref=e762]:
+            - link "Terms of use" [ref=e763] [cursor=pointer]:
+              - /url: /terms-of-use
+          - listitem [ref=e764]:
+            - link "Privacy policy" [ref=e765] [cursor=pointer]:
+              - /url: /privacy
+      - separator [ref=e766]
+      - generic [ref=e767]:
+        - generic [ref=e768]:
+          - paragraph [ref=e769]: Built by
+          - link "Open Government Products homepage" [ref=e770] [cursor=pointer]:
+            - /url: https://open.gov.sg
+            - img [ref=e771]
+        - generic [ref=e780]:
+          - generic [ref=e781]:
+            - link "Go to our Facebook page" [ref=e782] [cursor=pointer]:
+              - /url: https://www.facebook.com/CareersGov
+              - img [ref=e783]
+            - link "Go to our Instagram page" [ref=e785] [cursor=pointer]:
+              - /url: https://www.instagram.com/careersgov/
+              - img [ref=e786]
+            - link "Go to our LinkedIn page" [ref=e790] [cursor=pointer]:
+              - /url: https://www.linkedin.com/careersgov/
+              - img [ref=e791]
+          - paragraph [ref=e794]: ©2026 Open Government Products
+  - alert [ref=e795]
+  - generic:
+    - generic:
+      - region "Notifications-top"
+      - region "Notifications-top-left"
+      - region "Notifications-top-right"
+      - region "Notifications-bottom-left"
+      - region "Notifications-bottom"
+      - region "Notifications-bottom-right"

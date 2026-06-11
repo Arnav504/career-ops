@@ -1,0 +1,346 @@
+- generic [active] [ref=e1]:
+  - img "Banner" [ref=e3]
+  - generic [ref=e6]:
+    - img [ref=e8]
+    - paragraph [ref=e10]: The job you are looking for is no longer open.
+  - main [ref=e11]:
+    - generic [ref=e12]:
+      - heading "Current openings at Hudl" [level=1] [ref=e13]
+      - generic [ref=e17]:
+        - paragraph [ref=e18]: We're a sports + technology company. We create software to help coaches win, athletes look like pros, and recruiters find more talent.
+        - paragraph [ref=e19]
+      - generic [ref=e20]:
+        - img [ref=e21]
+        - generic [ref=e23]:
+          - paragraph [ref=e24]: Create a Job Alert
+          - paragraph [ref=e25]: Level-up your career by having opportunities at Hudl sent directly to your inbox.
+          - link "Create alert" [ref=e26] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=hudl&source=job_alert_board
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - generic [ref=e30]:
+            - generic [ref=e31]: Search
+            - textbox "Search" [ref=e32]
+          - generic [ref=e34]:
+            - generic [ref=e35]: Department
+            - generic [ref=e36]:
+              - log [ref=e38]
+              - generic [ref=e40]:
+                - generic [ref=e41]:
+                  - generic [ref=e42]: Select...
+                  - combobox "Department" [ref=e44]
+                - button "Toggle flyout" [ref=e46] [cursor=pointer]:
+                  - img [ref=e47]
+          - generic [ref=e50]:
+            - generic [ref=e51]: Office
+            - generic [ref=e52]:
+              - log [ref=e54]
+              - generic [ref=e56]:
+                - generic [ref=e57]:
+                  - generic [ref=e58]: Select...
+                  - combobox "Office" [ref=e60]
+                - button "Toggle flyout" [ref=e62] [cursor=pointer]:
+                  - img [ref=e63]
+          - generic [ref=e66]:
+            - generic [ref=e67]: Employment Type
+            - generic [ref=e68]:
+              - log [ref=e70]
+              - generic [ref=e72]:
+                - generic [ref=e73]:
+                  - generic [ref=e74]: Select...
+                  - combobox "Employment Type" [ref=e76]
+                - button "Toggle flyout" [ref=e78] [cursor=pointer]:
+                  - img [ref=e79]
+          - generic [ref=e82]:
+            - generic [ref=e83]: Chapter
+            - generic [ref=e84]:
+              - log [ref=e86]
+              - generic [ref=e88]:
+                - generic [ref=e89]:
+                  - generic [ref=e90]: Select...
+                  - combobox "Chapter" [ref=e92]
+                - button "Toggle flyout" [ref=e94] [cursor=pointer]:
+                  - img [ref=e95]
+        - generic [ref=e97]:
+          - heading "32 jobs" [level=2] [ref=e98]
+          - generic [ref=e99]:
+            - generic [ref=e100]:
+              - heading "Revenue Ops" [level=3] [ref=e101]
+              - table [ref=e103]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e104]:
+                      - paragraph [ref=e105]: Job
+                - rowgroup [ref=e106]:
+                  - row "Revenue Operations Associate Sydney, Australia" [ref=e107]:
+                    - cell "Revenue Operations Associate Sydney, Australia" [ref=e108]:
+                      - link "Revenue Operations Associate Sydney, Australia" [ref=e109] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7838744
+                        - paragraph [ref=e110]: Revenue Operations Associate
+                        - paragraph [ref=e111]: Sydney, Australia
+                  - row "Salesforce Administrator United Kingdom (Remote)" [ref=e112]:
+                    - cell "Salesforce Administrator United Kingdom (Remote)" [ref=e113]:
+                      - link "Salesforce Administrator United Kingdom (Remote)" [ref=e114] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7926836
+                        - paragraph [ref=e115]: Salesforce Administrator
+                        - paragraph [ref=e116]: United Kingdom (Remote)
+                  - row "Salesforce Administrator Barcelona, Spain" [ref=e117]:
+                    - cell "Salesforce Administrator Barcelona, Spain" [ref=e118]:
+                      - link "Salesforce Administrator Barcelona, Spain" [ref=e119] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7962584
+                        - paragraph [ref=e120]: Salesforce Administrator
+                        - paragraph [ref=e121]: Barcelona, Spain
+                  - row "Salesforce Administrator Chiavari, Italy; Italy (Remote)" [ref=e122]:
+                    - cell "Salesforce Administrator Chiavari, Italy; Italy (Remote)" [ref=e123]:
+                      - link "Salesforce Administrator Chiavari, Italy; Italy (Remote)" [ref=e124] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7962585
+                        - paragraph [ref=e125]: Salesforce Administrator
+                        - paragraph [ref=e126]: Chiavari, Italy; Italy (Remote)
+                  - row "Senior Data Analyst Barcelona, Spain" [ref=e127]:
+                    - cell "Senior Data Analyst Barcelona, Spain" [ref=e128]:
+                      - link "Senior Data Analyst Barcelona, Spain" [ref=e129] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7913628
+                        - paragraph [ref=e130]: Senior Data Analyst
+                        - paragraph [ref=e131]: Barcelona, Spain
+            - generic [ref=e132]:
+              - heading "AML" [level=3] [ref=e133]
+              - table [ref=e135]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e136]:
+                      - paragraph [ref=e137]: Job
+                - rowgroup [ref=e138]:
+                  - row "Lead Quality Assurance Engineer London, United Kingdom" [ref=e139]:
+                    - cell "Lead Quality Assurance Engineer London, United Kingdom" [ref=e140]:
+                      - link "Lead Quality Assurance Engineer London, United Kingdom" [ref=e141] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/6545854
+                        - paragraph [ref=e142]: Lead Quality Assurance Engineer
+                        - paragraph [ref=e143]: London, United Kingdom
+            - generic [ref=e144]:
+              - heading "Core Video & Data" [level=3] [ref=e145]
+              - table [ref=e147]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e148]:
+                      - paragraph [ref=e149]: Job
+                - rowgroup [ref=e150]:
+                  - row "Engineering Manager - Global Football & Rugby London, United Kingdom" [ref=e151]:
+                    - cell "Engineering Manager - Global Football & Rugby London, United Kingdom" [ref=e152]:
+                      - link "Engineering Manager - Global Football & Rugby London, United Kingdom" [ref=e153] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7851418
+                        - paragraph [ref=e154]: Engineering Manager - Global Football & Rugby
+                        - paragraph [ref=e155]: London, United Kingdom
+                  - row "Senior Product Manager - Core Data London, United Kingdom" [ref=e156]:
+                    - cell "Senior Product Manager - Core Data London, United Kingdom" [ref=e157]:
+                      - link "Senior Product Manager - Core Data London, United Kingdom" [ref=e158] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7685137
+                        - paragraph [ref=e159]: Senior Product Manager - Core Data
+                        - paragraph [ref=e160]: London, United Kingdom
+                  - row "Senior Software Engineer - Core Video & Data London, United Kingdom" [ref=e161]:
+                    - cell "Senior Software Engineer - Core Video & Data London, United Kingdom" [ref=e162]:
+                      - link "Senior Software Engineer - Core Video & Data London, United Kingdom" [ref=e163] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7939962
+                        - paragraph [ref=e164]: Senior Software Engineer - Core Video & Data
+                        - paragraph [ref=e165]: London, United Kingdom
+                  - row "Software Engineer - Core Video & Data London, United Kingdom" [ref=e166]:
+                    - cell "Software Engineer - Core Video & Data London, United Kingdom" [ref=e167]:
+                      - link "Software Engineer - Core Video & Data London, United Kingdom" [ref=e168] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7939929
+                        - paragraph [ref=e169]: Software Engineer - Core Video & Data
+                        - paragraph [ref=e170]: London, United Kingdom
+            - generic [ref=e171]:
+              - heading "Platform" [level=3] [ref=e172]
+              - table [ref=e174]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e175]:
+                      - paragraph [ref=e176]: Job
+                - rowgroup [ref=e177]:
+                  - row "Engineering Manager - Platform London, United Kingdom; United Kingdom (Remote)" [ref=e178]:
+                    - cell "Engineering Manager - Platform London, United Kingdom; United Kingdom (Remote)" [ref=e179]:
+                      - link "Engineering Manager - Platform London, United Kingdom; United Kingdom (Remote)" [ref=e180] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7867587
+                        - paragraph [ref=e181]: Engineering Manager - Platform
+                        - paragraph [ref=e182]: London, United Kingdom; United Kingdom (Remote)
+            - generic [ref=e183]:
+              - heading "Product" [level=3] [ref=e184]
+              - table [ref=e186]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e187]:
+                      - paragraph [ref=e188]: Job
+                - rowgroup [ref=e189]:
+                  - row "Engineering Manager United States (Remote)" [ref=e190]:
+                    - cell "Engineering Manager United States (Remote)" [ref=e191]:
+                      - link "Engineering Manager United States (Remote)" [ref=e192] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/6605688
+                        - paragraph [ref=e193]: Engineering Manager
+                        - paragraph [ref=e194]: United States (Remote)
+                  - row "Lead Data Scientist — Global Football Metrics London, United Kingdom" [ref=e195]:
+                    - cell "Lead Data Scientist — Global Football Metrics London, United Kingdom" [ref=e196]:
+                      - link "Lead Data Scientist — Global Football Metrics London, United Kingdom" [ref=e197] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7388349
+                        - paragraph [ref=e198]: Lead Data Scientist — Global Football Metrics
+                        - paragraph [ref=e199]: London, United Kingdom
+                  - row "Lead Software Engineer London, United Kingdom" [ref=e200]:
+                    - cell "Lead Software Engineer London, United Kingdom" [ref=e201]:
+                      - link "Lead Software Engineer London, United Kingdom" [ref=e202] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/6668687
+                        - paragraph [ref=e203]: Lead Software Engineer
+                        - paragraph [ref=e204]: London, United Kingdom
+                  - row "Product Manager Lincoln, NE, United States" [ref=e205]:
+                    - cell "Product Manager Lincoln, NE, United States" [ref=e206]:
+                      - link "Product Manager Lincoln, NE, United States" [ref=e207] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7883167
+                        - paragraph [ref=e208]: Product Manager
+                        - paragraph [ref=e209]: Lincoln, NE, United States
+                  - row "Product Manager - North American Sports London, United Kingdom" [ref=e210]:
+                    - cell "Product Manager - North American Sports London, United Kingdom" [ref=e211]:
+                      - link "Product Manager - North American Sports London, United Kingdom" [ref=e212] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7940047
+                        - paragraph [ref=e213]: Product Manager - North American Sports
+                        - paragraph [ref=e214]: London, United Kingdom
+                  - row "Senior Engineer London, United Kingdom" [ref=e215]:
+                    - cell "Senior Engineer London, United Kingdom" [ref=e216]:
+                      - link "Senior Engineer London, United Kingdom" [ref=e217] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/6857706
+                        - paragraph [ref=e218]: Senior Engineer
+                        - paragraph [ref=e219]: London, United Kingdom
+                  - row "Senior Engineer Barcelona, Spain" [ref=e220]:
+                    - cell "Senior Engineer Barcelona, Spain" [ref=e221]:
+                      - link "Senior Engineer Barcelona, Spain" [ref=e222] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7584930
+                        - paragraph [ref=e223]: Senior Engineer
+                        - paragraph [ref=e224]: Barcelona, Spain
+                  - row "Senior Engineering Manager Austin, TX, United States; Chicago, IL United States; Dallas, TX, United States; Kansas City, MO, United States; Lexington, KY, United States; Lincoln, NE, United States; Omaha, NE, United States" [ref=e225]:
+                    - cell "Senior Engineering Manager Austin, TX, United States; Chicago, IL United States; Dallas, TX, United States; Kansas City, MO, United States; Lexington, KY, United States; Lincoln, NE, United States; Omaha, NE, United States" [ref=e226]:
+                      - link "Senior Engineering Manager Austin, TX, United States; Chicago, IL United States; Dallas, TX, United States; Kansas City, MO, United States; Lexington, KY, United States; Lincoln, NE, United States; Omaha, NE, United States" [ref=e227] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/6858265
+                        - paragraph [ref=e228]: Senior Engineering Manager
+                        - paragraph [ref=e229]: Austin, TX, United States; Chicago, IL United States; Dallas, TX, United States; Kansas City, MO, United States; Lexington, KY, United States; Lincoln, NE, United States; Omaha, NE, United States
+                  - row "Senior User Experience Designer Austin, TX, United States; Chicago, IL United States; Dallas, TX, United States; Kansas City, MO, United States; Lincoln, NE, United States; Omaha, NE, United States; Phoenix, AZ, United States" [ref=e230]:
+                    - cell "Senior User Experience Designer Austin, TX, United States; Chicago, IL United States; Dallas, TX, United States; Kansas City, MO, United States; Lincoln, NE, United States; Omaha, NE, United States; Phoenix, AZ, United States" [ref=e231]:
+                      - link "Senior User Experience Designer Austin, TX, United States; Chicago, IL United States; Dallas, TX, United States; Kansas City, MO, United States; Lincoln, NE, United States; Omaha, NE, United States; Phoenix, AZ, United States" [ref=e232] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7899134
+                        - paragraph [ref=e233]: Senior User Experience Designer
+                        - paragraph [ref=e234]: Austin, TX, United States; Chicago, IL United States; Dallas, TX, United States; Kansas City, MO, United States; Lincoln, NE, United States; Omaha, NE, United States; Phoenix, AZ, United States
+            - generic [ref=e235]:
+              - heading "Hardware R&D" [level=3] [ref=e236]
+              - table [ref=e238]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e239]:
+                      - paragraph [ref=e240]: Job
+                - rowgroup [ref=e241]:
+                  - row "Lead Engineer - Hardware Platform (Camera Cloud & Edge) New United States (Remote)" [ref=e242]:
+                    - cell "Lead Engineer - Hardware Platform (Camera Cloud & Edge) New United States (Remote)" [ref=e243]:
+                      - link "Lead Engineer - Hardware Platform (Camera Cloud & Edge) New United States (Remote)" [ref=e244] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7833256
+                        - paragraph [ref=e245]:
+                          - text: Lead Engineer - Hardware Platform (Camera Cloud & Edge)
+                          - generic [ref=e247]: New
+                        - paragraph [ref=e248]: United States (Remote)
+                  - row "Senior Design Researcher Austin, TX, United States; Chicago, IL United States; Dallas, TX, United States; Kansas City, MO, United States; Lincoln, NE, United States; Omaha, NE, United States" [ref=e249]:
+                    - cell "Senior Design Researcher Austin, TX, United States; Chicago, IL United States; Dallas, TX, United States; Kansas City, MO, United States; Lincoln, NE, United States; Omaha, NE, United States" [ref=e250]:
+                      - link "Senior Design Researcher Austin, TX, United States; Chicago, IL United States; Dallas, TX, United States; Kansas City, MO, United States; Lincoln, NE, United States; Omaha, NE, United States" [ref=e251] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7947590
+                        - paragraph [ref=e252]: Senior Design Researcher
+                        - paragraph [ref=e253]: Austin, TX, United States; Chicago, IL United States; Dallas, TX, United States; Kansas City, MO, United States; Lincoln, NE, United States; Omaha, NE, United States
+                  - row "Senior Test Engineer - Firmware Den Bosch, Netherlands" [ref=e254]:
+                    - cell "Senior Test Engineer - Firmware Den Bosch, Netherlands" [ref=e255]:
+                      - link "Senior Test Engineer - Firmware Den Bosch, Netherlands" [ref=e256] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7338957
+                        - paragraph [ref=e257]: Senior Test Engineer - Firmware
+                        - paragraph [ref=e258]: Den Bosch, Netherlands
+            - generic [ref=e259]:
+              - heading "Sales Division" [level=3] [ref=e260]
+              - table [ref=e262]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e263]:
+                      - paragraph [ref=e264]: Job
+                - rowgroup [ref=e265]:
+                  - row "Talent Community - Club, Youth & High School Sales Lincoln, NE, United States; Omaha, NE, United States" [ref=e266]:
+                    - cell "Talent Community - Club, Youth & High School Sales Lincoln, NE, United States; Omaha, NE, United States" [ref=e267]:
+                      - link "Talent Community - Club, Youth & High School Sales Lincoln, NE, United States; Omaha, NE, United States" [ref=e268] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7749034
+                        - paragraph [ref=e269]: Talent Community - Club, Youth & High School Sales
+                        - paragraph [ref=e270]: Lincoln, NE, United States; Omaha, NE, United States
+            - generic [ref=e271]:
+              - heading "Competitive Sales" [level=3] [ref=e272]
+              - table [ref=e274]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e275]:
+                      - paragraph [ref=e276]: Job
+                - rowgroup [ref=e277]:
+                  - row "Account Manager - High School Lincoln, NE, United States; Omaha, NE, United States" [ref=e278]:
+                    - cell "Account Manager - High School Lincoln, NE, United States; Omaha, NE, United States" [ref=e279]:
+                      - link "Account Manager - High School Lincoln, NE, United States; Omaha, NE, United States" [ref=e280] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7623573
+                        - paragraph [ref=e281]: Account Manager - High School
+                        - paragraph [ref=e282]: Lincoln, NE, United States; Omaha, NE, United States
+            - generic [ref=e283]:
+              - heading "Elite Sales" [level=3] [ref=e284]
+              - table [ref=e286]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e287]:
+                      - paragraph [ref=e288]: Job
+                - rowgroup [ref=e289]:
+                  - row "Account Executive II Barcelona, Spain" [ref=e290]:
+                    - cell "Account Executive II Barcelona, Spain" [ref=e291]:
+                      - link "Account Executive II Barcelona, Spain" [ref=e292] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7851496
+                        - paragraph [ref=e293]: Account Executive II
+                        - paragraph [ref=e294]: Barcelona, Spain
+                  - row "Account Executive II - Licensing Lincoln, NE, United States; Omaha, NE, United States" [ref=e295]:
+                    - cell "Account Executive II - Licensing Lincoln, NE, United States; Omaha, NE, United States" [ref=e296]:
+                      - link "Account Executive II - Licensing Lincoln, NE, United States; Omaha, NE, United States" [ref=e297] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7735249
+                        - paragraph [ref=e298]: Account Executive II - Licensing
+                        - paragraph [ref=e299]: Lincoln, NE, United States; Omaha, NE, United States
+                  - row "Implementation Consultant (North America - Ice Hockey) Lincoln, NE, United States" [ref=e300]:
+                    - cell "Implementation Consultant (North America - Ice Hockey) Lincoln, NE, United States" [ref=e301]:
+                      - link "Implementation Consultant (North America - Ice Hockey) Lincoln, NE, United States" [ref=e302] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7646241
+                        - paragraph [ref=e303]: Implementation Consultant (North America - Ice Hockey)
+                        - paragraph [ref=e304]: Lincoln, NE, United States
+                  - row "Manager II, Marketing - College and Pro Lincoln, NE, United States" [ref=e305]:
+                    - cell "Manager II, Marketing - College and Pro Lincoln, NE, United States" [ref=e306]:
+                      - link "Manager II, Marketing - College and Pro Lincoln, NE, United States" [ref=e307] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7866632
+                        - paragraph [ref=e308]: Manager II, Marketing - College and Pro
+                        - paragraph [ref=e309]: Lincoln, NE, United States
+                  - row "Senior Account Executive - Licensing London, United Kingdom" [ref=e310]:
+                    - cell "Senior Account Executive - Licensing London, United Kingdom" [ref=e311]:
+                      - link "Senior Account Executive - Licensing London, United Kingdom" [ref=e312] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7559493
+                        - paragraph [ref=e313]: Senior Account Executive - Licensing
+                        - paragraph [ref=e314]: London, United Kingdom
+                  - row "Senior Account Executive - Licensing Barcelona, Spain" [ref=e315]:
+                    - cell "Senior Account Executive - Licensing Barcelona, Spain" [ref=e316]:
+                      - link "Senior Account Executive - Licensing Barcelona, Spain" [ref=e317] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7766021
+                        - paragraph [ref=e318]: Senior Account Executive - Licensing
+                        - paragraph [ref=e319]: Barcelona, Spain
+            - generic [ref=e320]:
+              - heading "Media Sales" [level=3] [ref=e321]
+              - table [ref=e323]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e324]:
+                      - paragraph [ref=e325]: Job
+                - rowgroup [ref=e326]:
+                  - row "Brand Sales Partner Los Angeles, CA, United States; New York City, NY, United States" [ref=e327]:
+                    - cell "Brand Sales Partner Los Angeles, CA, United States; New York City, NY, United States" [ref=e328]:
+                      - link "Brand Sales Partner Los Angeles, CA, United States; New York City, NY, United States" [ref=e329] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/hudl/jobs/7544484
+                        - paragraph [ref=e330]: Brand Sales Partner
+                        - paragraph [ref=e331]: Los Angeles, CA, United States; New York City, NY, United States
+  - contentinfo [ref=e332]:
+    - generic [ref=e333]:
+      - paragraph [ref=e334]: Powered by
+      - link "Greenhouse logo" [ref=e335] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e336]

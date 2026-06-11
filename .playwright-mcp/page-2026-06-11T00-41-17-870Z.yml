@@ -1,0 +1,77 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img [ref=e6]
+    - paragraph [ref=e8]: The job you are looking for is no longer open.
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - link "B Lab Logo" [ref=e12] [cursor=pointer]:
+        - /url: https://www.bcorporation.net/
+        - img "B Lab Logo" [ref=e13]
+      - heading "Current openings at B Lab" [level=1] [ref=e14]
+      - generic [ref=e18]:
+        - paragraph [ref=e19]:
+          - generic [ref=e20]:
+            - text: At B Lab, we pride ourselves on creating an inclusive and flexible workplace that allows people to flourish!
+            - link "Recognized as one of Fast Company’s 2020 Most Innovative Companies" [ref=e21] [cursor=pointer]:
+              - /url: https://bcorporation.net/news/worlds-most-innovative-company-fast-company-2020
+            - text: ", B Lab is innovative and enthusiastic about building an inclusive and sustainable economy."
+          - generic [ref=e22]:
+            - link "Visit our website" [ref=e23] [cursor=pointer]:
+              - /url: http://www.bcorporation.net/
+            - text: to learn more.
+        - blockquote [ref=e24]:
+          - paragraph [ref=e25]:
+            - generic [ref=e26]:
+              - text: In June 2020, we released
+              - link "our commitment to becoming an anti-racist organization" [ref=e27] [cursor=pointer]:
+                - /url: https://bcorporation.net/b-lab-takes-stand-commitment-justice-and-anti-racism
+              - text: ". B Lab has embarked on a learning journey consisting of education on anti-Black racism and other forms of global oppression while centering justice in our work. Our commitment, written by Dr. Ellonda Williams, Director of Community at B Lab U.S. & Canada, states:"
+          - paragraph [ref=e28]: "\"B Lab is trying to strike the balance between understanding that we need to do more and trying to find the right speed at which to go.\""
+          - paragraph [ref=e29]:
+            - generic [ref=e30]:
+              - text: We're committed to making B Lab a place where everyone can thrive. We hope this commitment inspires you to join our team. Please
+              - link "read our commitment" [ref=e31] [cursor=pointer]:
+                - /url: https://bcorporation.net/b-lab-takes-stand-commitment-justice-and-anti-racism
+              - text: and reflect on how it aligns with your own values you consider taking the next step in your career with us.
+        - paragraph [ref=e32]
+        - paragraph [ref=e33]: Our headquarters are in Amsterdam, Netherlands. We have additional hubs in London, UK; São Paulo, Brazil; New York, NY; Philadelphia, PA; Denver, CO.
+        - paragraph [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e36]:
+              - emphasis [ref=e37]: B Lab is a remote-first organization within our established tax domiciles. Hiring locations are selected from our list of tax domiciles where it makes strategic sense for each role to be based.
+              - emphasis [ref=e38]: To ensure equity, we hire only in locations where a role opening has been posted, to give all potential candidates in that area an equal opportunity to apply.
+            - generic [ref=e39]:
+              - emphasis [ref=e40]: B Lab does not currently have the administrative or legal framework in place to support work permit sponsorship (including transferring work permits that have time restrictions ) in any capacity.
+              - emphasis [ref=e41]: Please navigate to the job posting that aligns with where you will be located at the start of employment and where you already hold an unrestricted work permit.
+        - paragraph [ref=e42]
+        - separator [ref=e43]
+        - paragraph [ref=e44]
+        - heading "Candidate Resources" [level=2] [ref=e45]
+        - paragraph [ref=e46]: Please review the slide decks liked below to learn more about our process and to aid in your preparation.
+        - list [ref=e47]:
+          - listitem [ref=e48]:
+            - link "Our approach to hiring" [ref=e50] [cursor=pointer]:
+              - /url: https://drive.google.com/file/d/1vddjVpShsW-_pua8BIvt1lIkaz2fyk3Z/view?usp=drive_link
+          - listitem [ref=e51]:
+            - link "Our hiring process" [ref=e53] [cursor=pointer]:
+              - /url: https://drive.google.com/file/d/1vddjVpShsW-_pua8BIvt1lIkaz2fyk3Z/view?usp=drive_link
+          - listitem [ref=e54]:
+            - link "Tips & additional links" [ref=e56] [cursor=pointer]:
+              - /url: https://docs.google.com/presentation/d/1nQw9xXReCUIQUU3YUmrRruUubsuG6fKnjkImFRju4Dw/edit?usp=sharing
+        - separator [ref=e57]
+        - paragraph [ref=e58]:
+          - emphasis [ref=e60]: We have made it a priority to meet with, and hire from, a diverse pool of candidates - as we believe that a range of lived experiences, voices, and perspectives directly contributes to the success of our team.
+      - generic [ref=e61]:
+        - img [ref=e62]
+        - generic [ref=e64]:
+          - paragraph [ref=e65]: Create a Job Alert
+          - paragraph [ref=e66]: Level-up your career by having opportunities at B Lab sent directly to your inbox.
+          - link "Create alert" [ref=e67] [cursor=pointer]:
+            - /url: https://my.greenhouse.io/users/sign_in?job_board=blab&source=job_alert_board
+      - paragraph [ref=e71]: There are no current openings.
+  - contentinfo [ref=e72]:
+    - generic [ref=e73]:
+      - paragraph [ref=e74]: Powered by
+      - link "Greenhouse logo" [ref=e75] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e76]

@@ -1,0 +1,180 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Radar" [ref=e6] [cursor=pointer]:
+        - /url: https://radar.com/
+        - img "Radar" [ref=e7]
+    - listitem [ref=e8]:
+      - link "Back to Radar’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: /radar
+        - img [ref=e10]
+    - listitem
+  - generic [ref=e12]:
+    - heading "Senior GRC Analyst" [level=1] [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Location" [level=2] [ref=e18]
+          - paragraph [ref=e19]: New York
+        - generic [ref=e20]:
+          - heading "Employment Type" [level=2] [ref=e21]
+          - paragraph [ref=e22]: Full time
+        - generic [ref=e23]:
+          - heading "Location Type" [level=2] [ref=e24]
+          - paragraph [ref=e25]: On-site
+        - generic [ref=e26]:
+          - heading "Department" [level=2] [ref=e27]
+          - paragraph [ref=e28]: Engineering
+        - generic [ref=e29]:
+          - heading "Compensation" [level=2] [ref=e30]
+          - list [ref=e31]:
+            - listitem [ref=e32]:
+              - generic [ref=e33]: $125K – $160K • Offers Equity
+          - paragraph [ref=e35]:
+            - emphasis [ref=e36]: Compensation is determined by role, level, and location. The salary range listed reflects the expected range for this position across U.S. locations. Your specific offer will depend on your location, skills, experience, and relevant education or training.
+      - generic [ref=e37]:
+        - tablist [ref=e38]:
+          - tab "Overview" [selected] [ref=e39] [cursor=pointer]
+          - tab "Application" [ref=e40] [cursor=pointer]
+        - tabpanel "Overview" [ref=e42]:
+          - generic [ref=e43]:
+            - paragraph [ref=e44]:
+              - strong [ref=e45]: About Radar
+            - paragraph [ref=e46]: Radar is the global leader in geolocation, with geofencing SDKs, maps APIs, and AI-enabled solutions for marketing, fraud, and operations teams.
+            - paragraph [ref=e47]: Why is Radar the best place to work?
+            - list [ref=e48]:
+              - listitem [ref=e49]:
+                - paragraph [ref=e50]: We're trusted by some of the world's best companies, from high-growth startups to the Fortune 500.
+              - listitem [ref=e51]:
+                - paragraph [ref=e52]: "We have incredible scale: We're processing over 1 billion API calls per day from hundreds of millions of devices."
+              - listitem [ref=e53]:
+                - paragraph [ref=e54]: We're well-resourced, and we've raised $85.5M from world-class investors, including Accel and Insight Partners.
+              - listitem [ref=e55]:
+                - paragraph [ref=e56]: We have a high-performance culture, with ambitious and entrepreneurial teammates in every role.
+              - listitem [ref=e57]:
+                - paragraph [ref=e58]: We recently moved into an amazing new office in Flatiron, Manhattan, NYC.
+              - listitem [ref=e59]:
+                - paragraph [ref=e60]: We were recently named a top 10 best place to work in NYC by Crain's.
+            - paragraph [ref=e61]: Despite our growth and scale, we're still just getting started. That's where you come in.
+            - paragraph [ref=e62]
+            - paragraph [ref=e63]:
+              - strong [ref=e64]: About the role
+            - paragraph [ref=e65]: We’re hiring a Senior GRC Analyst to help scale Radar’s security and compliance programs, with a focus on third-party risk and modern SaaS governance.
+            - paragraph [ref=e66]: You’ll partner with Engineering, Product, IT, Legal, Sales, and Security teams to evaluate vendors, manage risk, and help shape a practical, modern approach to security that balances innovation with strong compliance fundamentals.
+            - paragraph [ref=e67]: This isn’t a traditional, checklist-driven GRC role. You’ll evaluate modern SaaS and AI/agentic systems, helping Radar stay on the forefront of new technology while building a pragmatic approach to vendor risk and trust.
+            - paragraph [ref=e68]: You’ll report to our GRC and Trust Lead, and be based out of our Flatiron (NYC) HQ. We’re in-office Monday–Thursday, with flexibility to work remotely on Fridays.
+            - paragraph [ref=e69]
+            - paragraph [ref=e70]:
+              - strong [ref=e71]: What you’ll do
+            - list [ref=e72]:
+              - listitem [ref=e73]:
+                - paragraph [ref=e74]: Own and evolve Radar’s third-party risk program, including vendor security and compliance reviews across SaaS platforms, APIs, and AI tools
+              - listitem [ref=e75]:
+                - paragraph [ref=e76]: Help define how Radar evaluates and adopts AI tools safely, including emerging agent-based systems and workflows
+              - listitem [ref=e77]:
+                - paragraph [ref=e78]: Partner across Engineering, Product, IT, Legal, Sales, and Security to evaluate vendors, support SOC 2/SOC 1 audits, and drive remediation
+              - listitem [ref=e79]:
+                - paragraph [ref=e80]: Improve GRC workflows through automation and tooling (e.g., Vanta), and build practical frameworks for evaluating modern AI and emerging technologies
+              - listitem [ref=e81]:
+                - paragraph [ref=e82]: Increase visibility into organizational risk through better reporting, processes, and documentation while supporting broader security and compliance initiatives
+            - paragraph [ref=e83]
+            - paragraph [ref=e84]:
+              - strong [ref=e85]: Who you are
+            - list [ref=e86]:
+              - listitem [ref=e87]:
+                - paragraph [ref=e88]: 4+ years in GRC, third-party risk, compliance, audit, security, or consulting
+              - listitem [ref=e89]:
+                - paragraph [ref=e90]: Hands-on experience supporting SOC 2 and broader compliance programs
+              - listitem [ref=e91]:
+                - paragraph [ref=e92]: Experience evaluating vendors, SaaS platforms, APIs, and/or AI tools
+              - listitem [ref=e93]:
+                - paragraph [ref=e94]: Pragmatic approach to risk, not just frameworks and checklists
+              - listitem [ref=e95]:
+                - paragraph [ref=e96]: Curious about emerging tech and evolving security risks, especially AI-driven workflows
+            - paragraph [ref=e97]
+            - paragraph [ref=e98]:
+              - strong [ref=e99]: Bonus points if you
+            - list [ref=e100]:
+              - listitem [ref=e101]:
+                - paragraph [ref=e102]: Understand cloud infrastructure (especially AWS) and system architecture
+              - listitem [ref=e103]:
+                - paragraph [ref=e104]: Have experience automating compliance or GRC workflows
+              - listitem [ref=e105]:
+                - paragraph [ref=e106]: Have worked with a common controls framework
+              - listitem [ref=e107]:
+                - paragraph [ref=e108]: Have familiarity with frameworks such as ISO 27001, ISO 42001, or HIPAA
+              - listitem [ref=e109]:
+                - paragraph [ref=e110]: Have supported customer-facing security or trust processes
+            - paragraph [ref=e111]
+            - paragraph [ref=e112]:
+              - strong [ref=e113]: Who you’ll work with
+            - list [ref=e114]:
+              - listitem [ref=e115]:
+                - paragraph [ref=e116]:
+                  - link "Ryan Fullerton" [ref=e117] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/ryanwfullerton/
+                  - text: ", GRC and Trust Lead"
+              - listitem [ref=e118]:
+                - paragraph [ref=e119]:
+                  - link "Tim Julien" [ref=e120] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/timjulien/
+                  - text: ", Chief Technology Officer"
+              - listitem [ref=e121]:
+                - paragraph [ref=e122]:
+                  - link "Ignacio Celis-Aguirre" [ref=e123] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/ignacio-celis-aguirre-390902148/
+                  - text: ", General Counsel"
+              - listitem [ref=e124]:
+                - paragraph [ref=e125]:
+                  - link "Dai Shi" [ref=e126] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/shidai/
+                  - text: ", Senior Staff Site Reliability Engineer"
+              - listitem [ref=e127]:
+                - paragraph [ref=e128]:
+                  - link "Miguel Rivera" [ref=e129] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/miguel-rivera-52b0743/
+                  - text: ", Director of IT"
+            - paragraph [ref=e130]
+            - paragraph [ref=e131]:
+              - strong [ref=e132]: What we offer
+            - list [ref=e133]:
+              - listitem [ref=e134]:
+                - paragraph [ref=e135]: Competitive salary
+              - listitem [ref=e136]:
+                - paragraph [ref=e137]: Meaningful stock options in a fast-growing company
+              - listitem [ref=e138]:
+                - paragraph [ref=e139]: 401(k) plan with 4% match
+              - listitem [ref=e140]:
+                - paragraph [ref=e141]: New HQ in Flatiron, NYC
+              - listitem [ref=e142]:
+                - paragraph [ref=e143]: Top-notch equipment
+              - listitem [ref=e144]:
+                - paragraph [ref=e145]: Catered lunches
+              - listitem [ref=e146]:
+                - paragraph [ref=e147]: Unlimited PTO
+              - listitem [ref=e148]:
+                - paragraph [ref=e149]: Health, dental, and vision insurance with 100% coverage for employees
+              - listitem [ref=e150]:
+                - paragraph [ref=e151]: 12 weeks of paid parental leave
+              - listitem [ref=e152]:
+                - paragraph [ref=e153]: Commuter and fitness benefits
+            - paragraph [ref=e154]:
+              - emphasis [ref=e155]: We’ll share full details of our benefits package at the offer stage. Benefits may vary by location.
+            - paragraph [ref=e156]
+            - paragraph [ref=e157]:
+              - emphasis [ref=e158]: Radar is an equal opportunity employer and does not discriminate on the basis of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender, gender identity or expression, veteran status, or any other characteristic protected by law.
+          - link "Apply for this Job" [ref=e159] [cursor=pointer]:
+            - /url: /radar/172b02fe-4a96-42b1-92a5-49c3bd4d4c4d/application
+            - button "Apply for this Job" [ref=e160]
+  - contentinfo [ref=e161]:
+    - link "Learn more about Ashby" [ref=e162] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e163]: Powered by
+      - img "Ashby" [ref=e164]
+    - paragraph [ref=e170]:
+      - link "Privacy Policy" [ref=e171] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e172] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e173] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

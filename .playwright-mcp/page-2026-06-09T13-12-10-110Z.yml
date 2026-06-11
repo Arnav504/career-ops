@@ -1,0 +1,837 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e8]:
+      - generic [ref=e10]:
+        - paragraph [ref=e11]: By continuing to browse our site you agree to our use of cookies.
+        - button "Close" [ref=e13]
+      - button "A Singapore Government Agency Website A Singapore Government Agency Website How to identify" [ref=e19] [cursor=pointer]:
+        - img "A Singapore Government Agency Website" [ref=e20]
+        - generic [ref=e21]:
+          - text: A Singapore Government Agency Website
+          - generic [ref=e22]: How to identify
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - link "home" [ref=e27] [cursor=pointer]:
+            - /url: /
+            - img "MyCareersFuture" [ref=e28]
+          - link "Switch to Employer" [ref=e29] [cursor=pointer]:
+            - /url: https://employer.mycareersfuture.gov.sg
+          - generic [ref=e30]: My careers future | An adapt and grow initiative
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - link "Search Jobs" [ref=e33] [cursor=pointer]:
+              - /url: /
+            - link "Gain Insights" [ref=e34] [cursor=pointer]:
+              - /url: https://www.content.mycareersfuture.gov.sg
+            - link "Explore Paths" [ref=e35] [cursor=pointer]:
+              - /url: https://careersfinder.mycareersfuture.gov.sg/?utm_source=MCF&utm_campaign=mcf_adoption&utm_medium=navigation_bar
+            - link "Join Events" [ref=e36] [cursor=pointer]:
+              - /url: https://careershorizon.mycareersfuture.gov.sg/
+            - link "Apply Scheme NEW!" [ref=e37] [cursor=pointer]:
+              - /url: https://jobseekersupport.mycareersfuture.gov.sg
+              - text: Apply Scheme
+              - generic [ref=e38]: NEW!
+          - button "Log In" [ref=e39]
+    - main [ref=e40]:
+      - banner [ref=e44]:
+        - generic [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e48]:
+            - text: Government officials will NEVER ask you to transfer money or disclose bank log-in details over a phone call. Call the 24/7
+            - link "ScamShield" [ref=e49] [cursor=pointer]:
+              - /url: https://www.scamshield.gov.sg
+            - text: Helpline at 1799 if you are unsure if something is a scam.
+        - button "Close Icon" [ref=e50] [cursor=pointer]:
+          - img [ref=e51]
+      - generic [ref=e53]:
+        - search [ref=e56]:
+          - generic [ref=e59]:
+            - generic [ref=e62]:
+              - combobox [ref=e63]:
+                - textbox "Search" [ref=e64]:
+                  - /placeholder: Search Job by Title or Keyword
+                  - text: analyst
+              - generic "Clear value" [ref=e65] [cursor=pointer]:
+                - button "Clear" [ref=e66]: ×
+            - button "Search" [ref=e67] [cursor=pointer]
+          - button "Add Skills" [ref=e70]
+        - generic [ref=e73]:
+          - region "Search Filters" [ref=e74]:
+            - generic [ref=e75]:
+              - paragraph [ref=e76]: "Sort By:"
+              - generic [ref=e82]:
+                - generic [ref=e83]:
+                  - generic [ref=e84]: Date Posted
+                  - combobox "sort-criteria" [ref=e85]
+                - img [ref=e88]
+              - paragraph [ref=e91]: Filter
+              - textbox "Minimum Salary" [ref=e94]
+              - generic [ref=e99]:
+                - generic [ref=e100]:
+                  - generic [ref=e101]: All Employment Types
+                  - combobox "Employment Type" [ref=e102]
+                - img [ref=e105]
+              - generic [ref=e111]:
+                - generic [ref=e112]:
+                  - generic [ref=e113]: Job Function
+                  - combobox "category" [ref=e115]
+                - img [ref=e118]
+              - generic [ref=e120]:
+                - paragraph [ref=e121]: RESPONSIVE COMPANIES
+                - generic [ref=e122]:
+                  - generic [ref=e123]: Show only responsive companies
+                  - checkbox "Job alert switch toggle" [ref=e125]
+              - generic [ref=e127]:
+                - paragraph [ref=e128]: Government Support
+                - tree "Government Support" [ref=e130]:
+                  - treeitem "All available" [expanded] [ref=e131]:
+                    - generic [ref=e136] [cursor=pointer]: All available
+                    - group [ref=e137]:
+                      - treeitem "For fresh graduates If you are a fresh graduate looking for a traineeship opportunity" [ref=e138]:
+                        - generic "GRaduate Industry Traineeships (GRIT) Programme" [ref=e141] [cursor=pointer]:
+                          - generic [ref=e145]:
+                            - generic [ref=e146]: For fresh graduates
+                            - generic [ref=e147]: If you are a fresh graduate looking for a traineeship opportunity
+                      - treeitem "For mid-career attachments If you are a mature individual looking for mid-career attachments" [ref=e148]:
+                        - generic "Mid-Career Pathways Programme" [ref=e151] [cursor=pointer]:
+                          - generic [ref=e155]:
+                            - generic [ref=e156]: For mid-career attachments
+                            - generic [ref=e157]: If you are a mature individual looking for mid-career attachments
+                      - treeitem "For mid-career switchers If you are open to reskill and change careers/occupations" [ref=e158]:
+                        - generic "Career Conversion Programme" [ref=e161] [cursor=pointer]:
+                          - generic [ref=e165]:
+                            - generic [ref=e166]: For mid-career switchers
+                            - generic [ref=e167]: If you are open to reskill and change careers/occupations
+              - listbox "Flexible Work Arrangements (FWA)" [ref=e169]:
+                - paragraph [ref=e170]: Flexible Work Arrangements (FWA)
+                - generic [ref=e171]:
+                  - option "Flexi-Hours" [ref=e172]
+                  - generic [ref=e173]: Flexi-Hours
+                - generic [ref=e174]:
+                  - option "Telecommuting" [ref=e175]
+                  - generic [ref=e176]: Telecommuting
+                - generic [ref=e177]:
+                  - option "Employees Choice of Days Off" [ref=e178]
+                  - generic [ref=e179]: Employees Choice of Days Off
+                - generic [ref=e180]:
+                  - option "Staggered Time" [ref=e181]
+                  - generic [ref=e182]: Staggered Time
+                - generic [ref=e183]:
+                  - option "Compressed Work Schedule" [ref=e184]
+                  - generic [ref=e185]: Compressed Work Schedule
+                - generic [ref=e186]:
+                  - option "Creative Scheduling" [ref=e187]
+                  - generic [ref=e188]: Creative Scheduling
+                - link "Learn More About FWAs" [ref=e190] [cursor=pointer]:
+                  - /url: https://www.tal.sg/tafep/employment-practices/work-life-harmony/work-life-programmes
+              - listbox "Job Level" [ref=e192]:
+                - paragraph [ref=e193]: Job Level
+                - generic [ref=e194]:
+                  - option "Senior Management" [ref=e195]
+                  - generic [ref=e196]: Senior Management
+                - generic [ref=e197]:
+                  - option "Middle Management" [ref=e198]
+                  - generic [ref=e199]: Middle Management
+                - generic [ref=e200]:
+                  - option "Manager" [ref=e201]
+                  - generic [ref=e202]: Manager
+                - generic [ref=e203]:
+                  - option "Professional" [ref=e204]
+                  - generic [ref=e205]: Professional
+                - generic [ref=e206]:
+                  - option "Senior Executive" [ref=e207]
+                  - generic [ref=e208]: Senior Executive
+                - generic [ref=e209]:
+                  - option "Executive" [ref=e210]
+                  - generic [ref=e211]: Executive
+                - generic [ref=e212]:
+                  - option "Junior Executive" [ref=e213]
+                  - generic [ref=e214]: Junior Executive
+                - generic [ref=e215]:
+                  - option "Non-executive" [ref=e216]
+                  - generic [ref=e217]: Non-executive
+                - generic [ref=e218]:
+                  - option "Fresh/entry level" [ref=e219]
+                  - generic [ref=e220]: Fresh/entry level
+              - generic [ref=e222]:
+                - paragraph [ref=e223]: Location
+                - tree "Location" [ref=e225]:
+                  - treeitem "Central" [ref=e226]:
+                    - generic [ref=e227]:
+                      - button [ref=e228] [cursor=pointer]
+                      - generic [ref=e233] [cursor=pointer]: Central
+                  - treeitem "East" [ref=e234]:
+                    - generic [ref=e235]:
+                      - button [ref=e236] [cursor=pointer]
+                      - generic [ref=e241] [cursor=pointer]: East
+                  - treeitem "North" [ref=e242]:
+                    - generic [ref=e243]:
+                      - button [ref=e244] [cursor=pointer]
+                      - generic [ref=e249] [cursor=pointer]: North
+                  - treeitem "North-East" [ref=e250]:
+                    - generic [ref=e251]:
+                      - button [ref=e252] [cursor=pointer]
+                      - generic [ref=e257] [cursor=pointer]: North-East
+                  - treeitem "West" [ref=e258]:
+                    - generic [ref=e259]:
+                      - button [ref=e260] [cursor=pointer]
+                      - generic [ref=e265] [cursor=pointer]: West
+                  - treeitem "Islandwide" [ref=e266]:
+                    - generic [ref=e272] [cursor=pointer]: Islandwide
+              - listbox "Posted By" [ref=e274]:
+                - paragraph [ref=e275]: Posted By
+                - generic [ref=e276]:
+                  - option "Direct Employers" [ref=e277]
+                  - generic [ref=e278]: Direct Employers
+                - generic [ref=e279]:
+                  - option "Recruiters" [ref=e280]
+                  - generic [ref=e281]: Recruiters
+              - button "Clear All Filters" [ref=e285]
+          - region "Search Results" [ref=e286]:
+            - generic [ref=e289]:
+              - generic [ref=e290]: 1,309 jobs found
+              - link "Show jobs with government support" [ref=e293]
+              - generic [ref=e294]:
+                - paragraph [ref=e295]: Want to receive email alerts on new jobs that are similar to those shown below?
+                - button "Log in to Create Job Alert" [ref=e298] [cursor=pointer]
+            - generic [ref=e300]:
+              - generic [ref=e302]:
+                - button "bookmark-button" [ref=e304]
+                - link "YER ASSOCIATES PTE. LTD.'s logo YER ASSOCIATES PTE. LTD. Contract - Group Financial Analyst (Consolidation & Financial Planning & Analysis) Central Contract ... Senior Executive Accounting / Auditing / Taxation 0% skills matched 0 application Posted today $5,500 to$7,000 Monthly" [ref=e306] [cursor=pointer]:
+                  - /url: /job/accounting/contract-group-financial-analyst-yer-associates-f4cfd1eedbf6beccb766c59bcef792d3?source=MCF&event=Search
+                  - generic [ref=e307]:
+                    - generic [ref=e309]:
+                      - img "YER ASSOCIATES PTE. LTD.'s logo" [ref=e312]
+                      - generic [ref=e313]:
+                        - paragraph [ref=e314]: YER ASSOCIATES PTE. LTD.
+                        - generic [ref=e316]: Contract - Group Financial Analyst (Consolidation & Financial Planning & Analysis)
+                        - generic [ref=e318]:
+                          - paragraph [ref=e319]: Central
+                          - paragraph [ref=e320]: Contract ...
+                          - paragraph [ref=e321]: Senior Executive
+                          - paragraph [ref=e322]: Accounting / Auditing / Taxation
+                    - generic [ref=e324]: 0% skills matched
+                    - generic [ref=e327]:
+                      - generic [ref=e328]: 0 application
+                      - generic [ref=e329]: Posted today
+                  - generic [ref=e331]:
+                    - generic [ref=e333]:
+                      - generic [ref=e334]: $5,500
+                      - generic [ref=e335]: to$7,000
+                    - generic [ref=e336]: Monthly
+              - region "Scheme Banner" [ref=e337]:
+                - generic [ref=e339]:
+                  - generic [ref=e343]:
+                    - heading "Taking your first career step?" [level=4] [ref=e344]
+                    - generic [ref=e345]: Start your journey with a 6-month traineeship. Learn new skills, gain industry experience, and receive a monthly allowance while preparing yourself for exciting career opportunities.
+                    - text: Search traineeships with government support
+                  - generic [ref=e349]:
+                    - heading "Thinking of a new career?" [level=4] [ref=e350]
+                    - generic [ref=e351]: If you are a mid-career individual aged 40 and above, explore attachment opportunities with host organisations to gain industry-relevant skills and receive a training allowance.
+                    - text: Search attachments with government support
+                  - generic [ref=e355]:
+                    - heading "Considering a career switch?" [level=4] [ref=e356]
+                    - generic [ref=e357]: Why not explore jobs in a new industry or profession, while we provide you the necessary training subsidies and allowances. No prior experience needed.
+                    - text: Search jobs with government support
+              - generic [ref=e363]:
+                - button "bookmark-button" [ref=e365]
+                - link "TRINITY CONSULTING SERVICES PTE. LTD.'s logo TRINITY CONSULTING SERVICES PTE. LTD. IT Business Analyst Islandwide Full Time Executive Information Technology 0% skills matched 1 application Posted today $5,000 to$6,500 Monthly" [ref=e367] [cursor=pointer]:
+                  - /url: /job/information-technology/business-analyst-trinity-consulting-services-11a7b72ca833dd4afbc788e4c9c41650?source=MCF&event=Search
+                  - generic [ref=e368]:
+                    - generic [ref=e370]:
+                      - img "TRINITY CONSULTING SERVICES PTE. LTD.'s logo" [ref=e373]
+                      - generic [ref=e374]:
+                        - paragraph [ref=e375]: TRINITY CONSULTING SERVICES PTE. LTD.
+                        - generic [ref=e377]: IT Business Analyst
+                        - generic [ref=e379]:
+                          - paragraph [ref=e380]: Islandwide
+                          - paragraph [ref=e381]: Full Time
+                          - paragraph [ref=e382]: Executive
+                          - paragraph [ref=e383]: Information Technology
+                    - generic [ref=e385]: 0% skills matched
+                    - generic [ref=e388]:
+                      - generic [ref=e389]: 1 application
+                      - generic [ref=e390]: Posted today
+                  - generic [ref=e392]:
+                    - generic [ref=e394]:
+                      - generic [ref=e395]: $5,000
+                      - generic [ref=e396]: to$6,500
+                    - generic [ref=e397]: Monthly
+              - generic [ref=e399]:
+                - generic [ref=e400]: Recommended based on your skills & job applications
+                - generic [ref=e401]:
+                  - button "bookmark-button" [ref=e403]
+                  - link "VERITY KNOWLEDGE SOLUTIONS PTE. LTD.'s logo VERITY KNOWLEDGE SOLUTIONS PTE. LTD. Analyst Central Permanent Junior Executive Banking and Finance 2 years exp 0% skills matched 17 applications Posted 18 days ago $5,000 to$7,000 Monthly" [ref=e405] [cursor=pointer]:
+                    - /url: /job/banking-finance/analyst-verity-knowledge-solutions-d99dd491e8f3ee9aaaef24c826a929fc?source=MCF&event=SuggestedJob
+                    - generic [ref=e406]:
+                      - generic [ref=e408]:
+                        - img "VERITY KNOWLEDGE SOLUTIONS PTE. LTD.'s logo" [ref=e411]
+                        - generic [ref=e412]:
+                          - paragraph [ref=e413]: VERITY KNOWLEDGE SOLUTIONS PTE. LTD.
+                          - generic [ref=e415]: Analyst
+                          - generic [ref=e417]:
+                            - paragraph [ref=e418]: Central
+                            - paragraph [ref=e419]: Permanent
+                            - paragraph [ref=e420]: Junior Executive
+                            - paragraph [ref=e421]: Banking and Finance
+                            - paragraph [ref=e422]: 2 years exp
+                      - generic [ref=e424]: 0% skills matched
+                      - generic [ref=e427]:
+                        - generic [ref=e428]: 17 applications
+                        - generic [ref=e429]: Posted 18 days ago
+                    - generic [ref=e431]:
+                      - generic [ref=e433]:
+                        - generic [ref=e434]: $5,000
+                        - generic [ref=e435]: to$7,000
+                      - generic [ref=e436]: Monthly
+              - generic [ref=e438]:
+                - button "bookmark-button" [ref=e440]
+                - link "PERSOL SINGAPORE PTE. LTD.'s logo PERSOL SINGAPORE PTE. LTD. Typically Replies in 30 Days System Analyst Islandwide Contract Executive Information Technology 0% skills matched 0 application Posted today $4,500 to$6,750 Monthly" [ref=e442] [cursor=pointer]:
+                  - /url: /job/information-technology/system-analyst-persol-singapore-87213a80aa610aa0664f62ff4e73f08a?source=MCF&event=Search
+                  - generic [ref=e443]:
+                    - generic [ref=e445]:
+                      - img "PERSOL SINGAPORE PTE. LTD.'s logo" [ref=e448]
+                      - generic [ref=e449]:
+                        - paragraph [ref=e450]: PERSOL SINGAPORE PTE. LTD.
+                        - generic [ref=e451]: Typically Replies in 30 Days
+                        - generic [ref=e453]: System Analyst
+                        - generic [ref=e455]:
+                          - paragraph [ref=e456]: Islandwide
+                          - paragraph [ref=e457]: Contract
+                          - paragraph [ref=e458]: Executive
+                          - paragraph [ref=e459]: Information Technology
+                    - generic [ref=e461]: 0% skills matched
+                    - generic [ref=e464]:
+                      - generic [ref=e465]: 0 application
+                      - generic [ref=e466]: Posted today
+                  - generic [ref=e468]:
+                    - generic [ref=e470]:
+                      - generic [ref=e471]: $4,500
+                      - generic [ref=e472]: to$6,750
+                    - generic [ref=e473]: Monthly
+              - generic [ref=e475]:
+                - button "bookmark-button" [ref=e477]
+                - link "ONE SEARCH CONSULTING PTE. LTD.'s logo ONE SEARCH CONSULTING PTE. LTD. Typically Replies in 30 Days Senior Cost Analyst Islandwide Permanent ... Professional Accounting / Auditing / Taxation 0% skills matched 1 application Posted today $6,000 to$9,000 Monthly" [ref=e479] [cursor=pointer]:
+                  - /url: /job/accounting/senior-cost-analyst-one-search-consulting-cac181f977c91262bb8b7df7e4dfd695?source=MCF&event=Search
+                  - generic [ref=e480]:
+                    - generic [ref=e482]:
+                      - img "ONE SEARCH CONSULTING PTE. LTD.'s logo" [ref=e485]
+                      - generic [ref=e486]:
+                        - paragraph [ref=e487]: ONE SEARCH CONSULTING PTE. LTD.
+                        - generic [ref=e488]: Typically Replies in 30 Days
+                        - generic [ref=e490]: Senior Cost Analyst
+                        - generic [ref=e492]:
+                          - paragraph [ref=e493]: Islandwide
+                          - paragraph [ref=e494]: Permanent ...
+                          - paragraph [ref=e495]: Professional
+                          - paragraph [ref=e496]: Accounting / Auditing / Taxation
+                    - generic [ref=e498]: 0% skills matched
+                    - generic [ref=e501]:
+                      - generic [ref=e502]: 1 application
+                      - generic [ref=e503]: Posted today
+                  - generic [ref=e505]:
+                    - generic [ref=e507]:
+                      - generic [ref=e508]: $6,000
+                      - generic [ref=e509]: to$9,000
+                    - generic [ref=e510]: Monthly
+              - generic [ref=e512]:
+                - button "bookmark-button" [ref=e514]
+                - link "ASCEND ADVISORY GRP PTE.'s logo ASCEND ADVISORY GRP PTE. Typically Replies in 30 Days Financial & Estate Analyst Associate Central Full Time Fresh/entry level Insurance Flexi-Hours 0% skills matched 10 applications Posted today $3,000 to$4,000 Monthly" [ref=e516] [cursor=pointer]:
+                  - /url: /job/insurance/financial-estate-analyst-associate-ascend-advisory-grp-6e990e0b49ead64f1ba3e4d985b30a41?source=MCF&event=Search
+                  - generic [ref=e517]:
+                    - generic [ref=e519]:
+                      - img "ASCEND ADVISORY GRP PTE.'s logo" [ref=e522]
+                      - generic [ref=e523]:
+                        - paragraph [ref=e524]: ASCEND ADVISORY GRP PTE.
+                        - generic [ref=e525]: Typically Replies in 30 Days
+                        - generic [ref=e527]: Financial & Estate Analyst Associate
+                        - generic [ref=e529]:
+                          - paragraph [ref=e530]: Central
+                          - paragraph [ref=e531]: Full Time
+                          - paragraph [ref=e532]: Fresh/entry level
+                          - paragraph [ref=e533]: Insurance
+                          - paragraph [ref=e534]: Flexi-Hours
+                    - generic [ref=e536]: 0% skills matched
+                    - generic [ref=e539]:
+                      - generic [ref=e540]: 10 applications
+                      - generic [ref=e541]: Posted today
+                  - generic [ref=e543]:
+                    - generic [ref=e545]:
+                      - generic [ref=e546]: $3,000
+                      - generic [ref=e547]: to$4,000
+                    - generic [ref=e548]: Monthly
+              - generic [ref=e550]:
+                - button "bookmark-button" [ref=e552]
+                - link "IKAS INTERNATIONAL (ASIA) PTE. LTD.'s logo IKAS INTERNATIONAL (ASIA) PTE. LTD. Business Analyst Islandwide Contract Professional Information Technology 0% skills matched 3 applications Posted today $6,000 to$8,000 Monthly" [ref=e554] [cursor=pointer]:
+                  - /url: /job/information-technology/business-analyst-ikas-international-41bc32551b9f06d4863f91d0656cc3e0?source=MCF&event=Search
+                  - generic [ref=e555]:
+                    - generic [ref=e557]:
+                      - img "IKAS INTERNATIONAL (ASIA) PTE. LTD.'s logo" [ref=e560]
+                      - generic [ref=e561]:
+                        - paragraph [ref=e562]: IKAS INTERNATIONAL (ASIA) PTE. LTD.
+                        - generic [ref=e564]: Business Analyst
+                        - generic [ref=e566]:
+                          - paragraph [ref=e567]: Islandwide
+                          - paragraph [ref=e568]: Contract
+                          - paragraph [ref=e569]: Professional
+                          - paragraph [ref=e570]: Information Technology
+                    - generic [ref=e572]: 0% skills matched
+                    - generic [ref=e575]:
+                      - generic [ref=e576]: 3 applications
+                      - generic [ref=e577]: Posted today
+                  - generic [ref=e579]:
+                    - generic [ref=e581]:
+                      - generic [ref=e582]: $6,000
+                      - generic [ref=e583]: to$8,000
+                    - generic [ref=e584]: Monthly
+              - generic [ref=e586]:
+                - button "bookmark-button" [ref=e588]
+                - link "PASONA SINGAPORE PTE. LTD.'s logo PASONA SINGAPORE PTE. LTD. Typically Replies in 30 Days Business Development Coordinator (Data Analyst, Power BI) - TK Central Permanent ... Junior Executive Admin / Secretarial ... 0% skills matched 0 application Posted today $3,500 to$5,500 Monthly" [ref=e590] [cursor=pointer]:
+                  - /url: /job/admin/business-development-coordinator-tk-pasona-singapore-3149d093ad70a970a9df1c5f001b7175?source=MCF&event=Search
+                  - generic [ref=e591]:
+                    - generic [ref=e593]:
+                      - img "PASONA SINGAPORE PTE. LTD.'s logo" [ref=e596]
+                      - generic [ref=e597]:
+                        - paragraph [ref=e598]: PASONA SINGAPORE PTE. LTD.
+                        - generic [ref=e599]: Typically Replies in 30 Days
+                        - generic [ref=e601]: Business Development Coordinator (Data Analyst, Power BI) - TK
+                        - generic [ref=e603]:
+                          - paragraph [ref=e604]: Central
+                          - paragraph [ref=e605]: Permanent ...
+                          - paragraph [ref=e606]: Junior Executive
+                          - paragraph [ref=e607]: Admin / Secretarial ...
+                    - generic [ref=e609]: 0% skills matched
+                    - generic [ref=e612]:
+                      - generic [ref=e613]: 0 application
+                      - generic [ref=e614]: Posted today
+                  - generic [ref=e616]:
+                    - generic [ref=e618]:
+                      - generic [ref=e619]: $3,500
+                      - generic [ref=e620]: to$5,500
+                    - generic [ref=e621]: Monthly
+              - generic [ref=e623]:
+                - button "bookmark-button" [ref=e625]
+                - link "ALLEN OVERY SHEARMAN STERLING LLP's logo ALLEN OVERY SHEARMAN STERLING LLP Senior IT Analyst Central Contract ... Executive Information Technology 0% skills matched 4 applications Posted today $6,500 to$8,800 Monthly" [ref=e627] [cursor=pointer]:
+                  - /url: /job/information-technology/senior-analyst-allen-overy-shearman-sterling-881e900d867050df9e723376532c1287?source=MCF&event=Search
+                  - generic [ref=e628]:
+                    - generic [ref=e630]:
+                      - img "ALLEN OVERY SHEARMAN STERLING LLP's logo" [ref=e633]
+                      - generic [ref=e634]:
+                        - paragraph [ref=e635]: ALLEN OVERY SHEARMAN STERLING LLP
+                        - generic [ref=e637]: Senior IT Analyst
+                        - generic [ref=e639]:
+                          - paragraph [ref=e640]: Central
+                          - paragraph [ref=e641]: Contract ...
+                          - paragraph [ref=e642]: Executive
+                          - paragraph [ref=e643]: Information Technology
+                    - generic [ref=e645]: 0% skills matched
+                    - generic [ref=e648]:
+                      - generic [ref=e649]: 4 applications
+                      - generic [ref=e650]: Posted today
+                  - generic [ref=e652]:
+                    - generic [ref=e654]:
+                      - generic [ref=e655]: $6,500
+                      - generic [ref=e656]: to$8,800
+                    - generic [ref=e657]: Monthly
+              - generic [ref=e659]:
+                - button "bookmark-button" [ref=e661]
+                - link "PERSOL SINGAPORE PTE. LTD.'s logo PERSOL SINGAPORE PTE. LTD. Typically Replies in 30 Days Credit Analyst (1-Year Contract), Wealth Private Banking Central Contract Junior Executive Banking and Finance 0% skills matched 0 application Posted today $3,000 to$3,500 Monthly" [ref=e663] [cursor=pointer]:
+                  - /url: /job/banking-finance/credit-analyst-wealth-banking-persol-singapore-fd168386bdb7e5b8d7077dc96cf307d2?source=MCF&event=Search
+                  - generic [ref=e664]:
+                    - generic [ref=e666]:
+                      - img "PERSOL SINGAPORE PTE. LTD.'s logo" [ref=e669]
+                      - generic [ref=e670]:
+                        - paragraph [ref=e671]: PERSOL SINGAPORE PTE. LTD.
+                        - generic [ref=e672]: Typically Replies in 30 Days
+                        - generic [ref=e674]: Credit Analyst (1-Year Contract), Wealth Private Banking
+                        - generic [ref=e676]:
+                          - paragraph [ref=e677]: Central
+                          - paragraph [ref=e678]: Contract
+                          - paragraph [ref=e679]: Junior Executive
+                          - paragraph [ref=e680]: Banking and Finance
+                    - generic [ref=e682]: 0% skills matched
+                    - generic [ref=e685]:
+                      - generic [ref=e686]: 0 application
+                      - generic [ref=e687]: Posted today
+                  - generic [ref=e689]:
+                    - generic [ref=e691]:
+                      - generic [ref=e692]: $3,000
+                      - generic [ref=e693]: to$3,500
+                    - generic [ref=e694]: Monthly
+              - generic [ref=e696]:
+                - button "bookmark-button" [ref=e698]
+                - link "STANDARD CHARTERED BANK (SINGAPORE) LIMITED's logo STANDARD CHARTERED BANK (SINGAPORE) LIMITED Typically Replies in 30 Days Associate Director, Credit Analyst, LCMM Central Permanent ... Manager Banking and Finance 0% skills matched 25 applications Posted today $8,000 to$12,800 Monthly" [ref=e700] [cursor=pointer]:
+                  - /url: /job/banking-finance/associate-director-credit-analyst-lcmm-standard-chartered-bank-4298a4e716079d93f963904a5a60b638?source=MCF&event=Search
+                  - generic [ref=e701]:
+                    - generic [ref=e703]:
+                      - img "STANDARD CHARTERED BANK (SINGAPORE) LIMITED's logo" [ref=e706]
+                      - generic [ref=e707]:
+                        - paragraph [ref=e708]: STANDARD CHARTERED BANK (SINGAPORE) LIMITED
+                        - generic [ref=e709]: Typically Replies in 30 Days
+                        - generic [ref=e711]: Associate Director, Credit Analyst, LCMM
+                        - generic [ref=e713]:
+                          - paragraph [ref=e714]: Central
+                          - paragraph [ref=e715]: Permanent ...
+                          - paragraph [ref=e716]: Manager
+                          - paragraph [ref=e717]: Banking and Finance
+                    - generic [ref=e719]: 0% skills matched
+                    - generic [ref=e722]:
+                      - generic [ref=e723]: 25 applications
+                      - generic [ref=e724]: Posted today
+                  - generic [ref=e726]:
+                    - generic [ref=e728]:
+                      - generic [ref=e729]: $8,000
+                      - generic [ref=e730]: to$12,800
+                    - generic [ref=e731]: Monthly
+              - generic [ref=e733]:
+                - button "bookmark-button" [ref=e735]
+                - link "AMBITION GROUP SINGAPORE PTE. LTD.'s logo AMBITION GROUP SINGAPORE PTE. LTD. Typically Replies in 30 Days Trade Support Analyst Islandwide Full Time Fresh/entry level Information Technology 0% skills matched 0 application Posted today $6,000 to$7,000 Monthly" [ref=e737] [cursor=pointer]:
+                  - /url: /job/information-technology/trade-support-analyst-ambition-group-singapore-19c9e9c08476fd532f5b44328bc45105?source=MCF&event=Search
+                  - generic [ref=e738]:
+                    - generic [ref=e740]:
+                      - img "AMBITION GROUP SINGAPORE PTE. LTD.'s logo" [ref=e743]
+                      - generic [ref=e744]:
+                        - paragraph [ref=e745]: AMBITION GROUP SINGAPORE PTE. LTD.
+                        - generic [ref=e746]: Typically Replies in 30 Days
+                        - generic [ref=e748]: Trade Support Analyst
+                        - generic [ref=e750]:
+                          - paragraph [ref=e751]: Islandwide
+                          - paragraph [ref=e752]: Full Time
+                          - paragraph [ref=e753]: Fresh/entry level
+                          - paragraph [ref=e754]: Information Technology
+                    - generic [ref=e756]: 0% skills matched
+                    - generic [ref=e759]:
+                      - generic [ref=e760]: 0 application
+                      - generic [ref=e761]: Posted today
+                  - generic [ref=e763]:
+                    - generic [ref=e765]:
+                      - generic [ref=e766]: $6,000
+                      - generic [ref=e767]: to$7,000
+                    - generic [ref=e768]: Monthly
+              - generic [ref=e770]:
+                - button "bookmark-button" [ref=e772]
+                - link "KINGFISHER RECRUITMENT (SINGAPORE) PTE. LTD.'s logo KINGFISHER RECRUITMENT (SINGAPORE) PTE. LTD. Typically Replies in 30 Days Market Analyst / Trader Central Permanent Junior Executive Banking and Finance ... 0% skills matched 0 application Posted today $6,000 to$7,500 Monthly" [ref=e774] [cursor=pointer]:
+                  - /url: /job/banking-finance/market-analyst-trader-kingfisher-recruitment-97e7a58513bad360e2e366dca9b8f3f5?source=MCF&event=Search
+                  - generic [ref=e775]:
+                    - generic [ref=e777]:
+                      - img "KINGFISHER RECRUITMENT (SINGAPORE) PTE. LTD.'s logo" [ref=e780]
+                      - generic [ref=e781]:
+                        - paragraph [ref=e782]: KINGFISHER RECRUITMENT (SINGAPORE) PTE. LTD.
+                        - generic [ref=e783]: Typically Replies in 30 Days
+                        - generic [ref=e785]: Market Analyst / Trader
+                        - generic [ref=e787]:
+                          - paragraph [ref=e788]: Central
+                          - paragraph [ref=e789]: Permanent
+                          - paragraph [ref=e790]: Junior Executive
+                          - paragraph [ref=e791]: Banking and Finance ...
+                    - generic [ref=e793]: 0% skills matched
+                    - generic [ref=e796]:
+                      - generic [ref=e797]: 0 application
+                      - generic [ref=e798]: Posted today
+                  - generic [ref=e800]:
+                    - generic [ref=e802]:
+                      - generic [ref=e803]: $6,000
+                      - generic [ref=e804]: to$7,500
+                    - generic [ref=e805]: Monthly
+              - generic [ref=e807]:
+                - generic [ref=e808]: Recommended based on your skills & job applications
+                - generic [ref=e809]:
+                  - button "bookmark-button" [ref=e811]
+                  - link "DC BYTE ASIA PTE. LTD.'s logo DC BYTE ASIA PTE. LTD. Typically Replies in 30 Days Research Analyst Central Full Time Fresh/entry level General Management ... 0% skills matched 50 applications Posted 7 days ago $4,000 to$4,500 Monthly" [ref=e813] [cursor=pointer]:
+                    - /url: /job/general-management/research-analyst-dc-byte-asia-4168a52bfe4eac73961124d6cfe969e2?source=MCF&event=SuggestedJob
+                    - generic [ref=e814]:
+                      - generic [ref=e816]:
+                        - img "DC BYTE ASIA PTE. LTD.'s logo" [ref=e819]
+                        - generic [ref=e820]:
+                          - paragraph [ref=e821]: DC BYTE ASIA PTE. LTD.
+                          - generic [ref=e822]: Typically Replies in 30 Days
+                          - generic [ref=e824]: Research Analyst
+                          - generic [ref=e826]:
+                            - paragraph [ref=e827]: Central
+                            - paragraph [ref=e828]: Full Time
+                            - paragraph [ref=e829]: Fresh/entry level
+                            - paragraph [ref=e830]: General Management ...
+                      - generic [ref=e832]: 0% skills matched
+                      - generic [ref=e835]:
+                        - generic [ref=e836]: 50 applications
+                        - generic [ref=e837]: Posted 7 days ago
+                    - generic [ref=e839]:
+                      - generic [ref=e841]:
+                        - generic [ref=e842]: $4,000
+                        - generic [ref=e843]: to$4,500
+                      - generic [ref=e844]: Monthly
+              - generic [ref=e846]:
+                - button "bookmark-button" [ref=e848]
+                - link "TANGSPAC CONSULTING PTE LTD's logo TANGSPAC CONSULTING PTE LTD Typically Replies in 30 Days Risk Operations Analyst Islandwide Contract Professional Banking and Finance 0% skills matched 0 application Posted today $6,000 to$6,800 Monthly" [ref=e850] [cursor=pointer]:
+                  - /url: /job/banking-finance/risk-operations-analyst-tangspac-consulting-7c2de595e24a3847b0fda94e96787ffb?source=MCF&event=Search
+                  - generic [ref=e851]:
+                    - generic [ref=e853]:
+                      - img "TANGSPAC CONSULTING PTE LTD's logo" [ref=e856]
+                      - generic [ref=e857]:
+                        - paragraph [ref=e858]: TANGSPAC CONSULTING PTE LTD
+                        - generic [ref=e859]: Typically Replies in 30 Days
+                        - generic [ref=e861]: Risk Operations Analyst
+                        - generic [ref=e863]:
+                          - paragraph [ref=e864]: Islandwide
+                          - paragraph [ref=e865]: Contract
+                          - paragraph [ref=e866]: Professional
+                          - paragraph [ref=e867]: Banking and Finance
+                    - generic [ref=e869]: 0% skills matched
+                    - generic [ref=e872]:
+                      - generic [ref=e873]: 0 application
+                      - generic [ref=e874]: Posted today
+                  - generic [ref=e876]:
+                    - generic [ref=e878]:
+                      - generic [ref=e879]: $6,000
+                      - generic [ref=e880]: to$6,800
+                    - generic [ref=e881]: Monthly
+              - generic [ref=e883]:
+                - button "bookmark-button" [ref=e885]
+                - link "PERSOL SINGAPORE PTE. LTD.'s logo PERSOL SINGAPORE PTE. LTD. Typically Replies in 30 Days UAT Testing Business Analyst (Bank, 12 month contract, East) UID:2269 Islandwide Contract Executive Banking and Finance 0% skills matched 73 applications Posted today $4,500 to$6,500 Monthly" [ref=e887] [cursor=pointer]:
+                  - /url: /job/banking-finance/uat-testing-business-analyst-uid2269-persol-singapore-a87508769322a7020f921ead031c6355?source=MCF&event=Search
+                  - generic [ref=e888]:
+                    - generic [ref=e890]:
+                      - img "PERSOL SINGAPORE PTE. LTD.'s logo" [ref=e893]
+                      - generic [ref=e894]:
+                        - paragraph [ref=e895]: PERSOL SINGAPORE PTE. LTD.
+                        - generic [ref=e896]: Typically Replies in 30 Days
+                        - generic [ref=e898]: UAT Testing Business Analyst (Bank, 12 month contract, East) UID:2269
+                        - generic [ref=e900]:
+                          - paragraph [ref=e901]: Islandwide
+                          - paragraph [ref=e902]: Contract
+                          - paragraph [ref=e903]: Executive
+                          - paragraph [ref=e904]: Banking and Finance
+                    - generic [ref=e906]: 0% skills matched
+                    - generic [ref=e909]:
+                      - generic [ref=e910]: 73 applications
+                      - generic [ref=e911]: Posted today
+                  - generic [ref=e913]:
+                    - generic [ref=e915]:
+                      - generic [ref=e916]: $4,500
+                      - generic [ref=e917]: to$6,500
+                    - generic [ref=e918]: Monthly
+              - generic [ref=e920]:
+                - button "bookmark-button" [ref=e922]
+                - link "SOUTHERN RIDGES CAPITAL PTE. LTD.'s logo SOUTHERN RIDGES CAPITAL PTE. LTD. Research Analyst - Macroeconomics West Permanent ... Executive Others 0% skills matched 64 applications Posted today $8,000 to$15,000 Monthly" [ref=e924] [cursor=pointer]:
+                  - /url: /job/others/research-analyst-macroeconomics-southern-ridges-capital-5a0d5b7411ba96b6f8cb421de771c1c8?source=MCF&event=Search
+                  - generic [ref=e925]:
+                    - generic [ref=e927]:
+                      - img "SOUTHERN RIDGES CAPITAL PTE. LTD.'s logo" [ref=e930]
+                      - generic [ref=e931]:
+                        - paragraph [ref=e932]: SOUTHERN RIDGES CAPITAL PTE. LTD.
+                        - generic [ref=e934]: Research Analyst - Macroeconomics
+                        - generic [ref=e936]:
+                          - paragraph [ref=e937]: West
+                          - paragraph [ref=e938]: Permanent ...
+                          - paragraph [ref=e939]: Executive
+                          - paragraph [ref=e940]: Others
+                    - generic [ref=e942]: 0% skills matched
+                    - generic [ref=e945]:
+                      - generic [ref=e946]: 64 applications
+                      - generic [ref=e947]: Posted today
+                  - generic [ref=e949]:
+                    - generic [ref=e951]:
+                      - generic [ref=e952]: $8,000
+                      - generic [ref=e953]: to$15,000
+                    - generic [ref=e954]: Monthly
+              - generic [ref=e956]:
+                - button "bookmark-button" [ref=e958]
+                - link "NTT SINGAPORE PTE. LTD.'s logo NTT SINGAPORE PTE. LTD. Typically Replies in 30 Days Business Analyst (AI Domain) Central Full Time Executive Information Technology 0% skills matched 1 application Posted today $6,500 to$8,000 Monthly" [ref=e960] [cursor=pointer]:
+                  - /url: /job/information-technology/business-analyst-ntt-singapore-66e17a5cb1355cd2cf7d4f24bd457dd0?source=MCF&event=Search
+                  - generic [ref=e961]:
+                    - generic [ref=e963]:
+                      - img "NTT SINGAPORE PTE. LTD.'s logo" [ref=e966]
+                      - generic [ref=e967]:
+                        - paragraph [ref=e968]: NTT SINGAPORE PTE. LTD.
+                        - generic [ref=e969]: Typically Replies in 30 Days
+                        - generic [ref=e971]: Business Analyst (AI Domain)
+                        - generic [ref=e973]:
+                          - paragraph [ref=e974]: Central
+                          - paragraph [ref=e975]: Full Time
+                          - paragraph [ref=e976]: Executive
+                          - paragraph [ref=e977]: Information Technology
+                    - generic [ref=e979]: 0% skills matched
+                    - generic [ref=e982]:
+                      - generic [ref=e983]: 1 application
+                      - generic [ref=e984]: Posted today
+                  - generic [ref=e986]:
+                    - generic [ref=e988]:
+                      - generic [ref=e989]: $6,500
+                      - generic [ref=e990]: to$8,000
+                    - generic [ref=e991]: Monthly
+              - generic [ref=e993]:
+                - button "bookmark-button" [ref=e995]
+                - link "GIC PRIVATE LIMITED's logo GIC PRIVATE LIMITED Typically Replies in 30 Days Associate / AVP, Data Business Analyst, Technology Group Central Full Time Professional Banking and Finance 0% skills matched 4 applications Posted today $6,500 to$13,000 Monthly" [ref=e997] [cursor=pointer]:
+                  - /url: /job/banking-finance/associate-avp-data-business-analyst-technology-group-gic-a86ce477f50965f6201d74856818256e?source=MCF&event=Search
+                  - generic [ref=e998]:
+                    - generic [ref=e1000]:
+                      - img "GIC PRIVATE LIMITED's logo" [ref=e1003]
+                      - generic [ref=e1004]:
+                        - paragraph [ref=e1005]: GIC PRIVATE LIMITED
+                        - generic [ref=e1006]: Typically Replies in 30 Days
+                        - generic [ref=e1008]: Associate / AVP, Data Business Analyst, Technology Group
+                        - generic [ref=e1010]:
+                          - paragraph [ref=e1011]: Central
+                          - paragraph [ref=e1012]: Full Time
+                          - paragraph [ref=e1013]: Professional
+                          - paragraph [ref=e1014]: Banking and Finance
+                    - generic [ref=e1016]: 0% skills matched
+                    - generic [ref=e1019]:
+                      - generic [ref=e1020]: 4 applications
+                      - generic [ref=e1021]: Posted today
+                  - generic [ref=e1023]:
+                    - generic [ref=e1025]:
+                      - generic [ref=e1026]: $6,500
+                      - generic [ref=e1027]: to$13,000
+                    - generic [ref=e1028]: Monthly
+              - generic [ref=e1030]:
+                - button "bookmark-button" [ref=e1032]
+                - 'link "RECRUIT EXPRESS PTE LTD''s logo RECRUIT EXPRESS PTE LTD Typically Replies in 30 Days Vessel Performance Analyst #ESY Central Permanent ... Senior Executive Others 0% skills matched 0 application Posted today $4,800 to$5,200 Monthly" [ref=e1034] [cursor=pointer]':
+                  - /url: /job/others/vessel-performance-analyst-esy-recruit-express-d605a4b7ebc4eb226767feb52f1e36c4?source=MCF&event=Search
+                  - generic [ref=e1035]:
+                    - generic [ref=e1037]:
+                      - img "RECRUIT EXPRESS PTE LTD's logo" [ref=e1040]
+                      - generic [ref=e1041]:
+                        - paragraph [ref=e1042]: RECRUIT EXPRESS PTE LTD
+                        - generic [ref=e1043]: Typically Replies in 30 Days
+                        - generic [ref=e1045]: "Vessel Performance Analyst #ESY"
+                        - generic [ref=e1047]:
+                          - paragraph [ref=e1048]: Central
+                          - paragraph [ref=e1049]: Permanent ...
+                          - paragraph [ref=e1050]: Senior Executive
+                          - paragraph [ref=e1051]: Others
+                    - generic [ref=e1053]: 0% skills matched
+                    - generic [ref=e1056]:
+                      - generic [ref=e1057]: 0 application
+                      - generic [ref=e1058]: Posted today
+                  - generic [ref=e1060]:
+                    - generic [ref=e1062]:
+                      - generic [ref=e1063]: $4,800
+                      - generic [ref=e1064]: to$5,200
+                    - generic [ref=e1065]: Monthly
+              - generic [ref=e1067]:
+                - button "bookmark-button" [ref=e1069]
+                - link "MANPOWER STAFFING SERVICES (SINGAPORE) PTE LTD's logo MANPOWER STAFFING SERVICES (SINGAPORE) PTE LTD Typically Replies in 30 Days Regional Business Process Analyst (B2B) Central Contract ... Senior Executive Information Technology 0% skills matched 1 application Posted today $8,000 to$11,000 Monthly" [ref=e1071] [cursor=pointer]:
+                  - /url: /job/information-technology/regional-business-process-analyst-manpower-staffing-services-64945bb024cfa1bc1b75622a42da15e9?source=MCF&event=Search
+                  - generic [ref=e1072]:
+                    - generic [ref=e1074]:
+                      - img "MANPOWER STAFFING SERVICES (SINGAPORE) PTE LTD's logo" [ref=e1077]
+                      - generic [ref=e1078]:
+                        - paragraph [ref=e1079]: MANPOWER STAFFING SERVICES (SINGAPORE) PTE LTD
+                        - generic [ref=e1080]: Typically Replies in 30 Days
+                        - generic [ref=e1082]: Regional Business Process Analyst (B2B)
+                        - generic [ref=e1084]:
+                          - paragraph [ref=e1085]: Central
+                          - paragraph [ref=e1086]: Contract ...
+                          - paragraph [ref=e1087]: Senior Executive
+                          - paragraph [ref=e1088]: Information Technology
+                    - generic [ref=e1090]: 0% skills matched
+                    - generic [ref=e1093]:
+                      - generic [ref=e1094]: 1 application
+                      - generic [ref=e1095]: Posted today
+                  - generic [ref=e1097]:
+                    - generic [ref=e1099]:
+                      - generic [ref=e1100]: $8,000
+                      - generic [ref=e1101]: to$11,000
+                    - generic [ref=e1102]: Monthly
+              - generic [ref=e1104]:
+                - button "bookmark-button" [ref=e1106]
+                - link "D L RESOURCES PTE LTD's logo D L RESOURCES PTE LTD Typically Replies in 30 Days Technology Risk Management | IT Audit Analyst (CISSP or CISA Preferred) Islandwide Contract ... Executive Banking and Finance ... 0% skills matched 0 application Posted today $5,000 to$7,500 Monthly" [ref=e1108] [cursor=pointer]:
+                  - /url: /job/banking-finance/technology-risk-management-audit-analyst-d-l-resources-e275a35c677770a3c077b4a2520d6b23?source=MCF&event=Search
+                  - generic [ref=e1109]:
+                    - generic [ref=e1111]:
+                      - img "D L RESOURCES PTE LTD's logo" [ref=e1114]
+                      - generic [ref=e1115]:
+                        - paragraph [ref=e1116]: D L RESOURCES PTE LTD
+                        - generic [ref=e1117]: Typically Replies in 30 Days
+                        - generic [ref=e1119]: Technology Risk Management | IT Audit Analyst (CISSP or CISA Preferred)
+                        - generic [ref=e1121]:
+                          - paragraph [ref=e1122]: Islandwide
+                          - paragraph [ref=e1123]: Contract ...
+                          - paragraph [ref=e1124]: Executive
+                          - paragraph [ref=e1125]: Banking and Finance ...
+                    - generic [ref=e1127]: 0% skills matched
+                    - generic [ref=e1130]:
+                      - generic [ref=e1131]: 0 application
+                      - generic [ref=e1132]: Posted today
+                  - generic [ref=e1134]:
+                    - generic [ref=e1136]:
+                      - generic [ref=e1137]: $5,000
+                      - generic [ref=e1138]: to$7,500
+                    - generic [ref=e1139]: Monthly
+            - region "Tips" [ref=e1142]:
+              - generic [ref=e1145]:
+                - paragraph [ref=e1146]: Find more jobs by adding skills
+                - heading "Add your skills to see additional jobs that might also be suitable for you." [level=1] [ref=e1147]
+              - generic [ref=e1148]:
+                - generic [ref=e1149]: Get better job matches if you add your skills
+                - generic [ref=e1150]:
+                  - generic [ref=e1151]:
+                    - checkbox "Agile" [ref=e1152]
+                    - generic [ref=e1153]: Agile
+                  - generic [ref=e1154]:
+                    - checkbox "Analytical Skills" [ref=e1155]
+                    - generic [ref=e1156]: Analytical Skills
+                  - generic [ref=e1157]:
+                    - checkbox "Asset Management" [ref=e1158]
+                    - generic [ref=e1159]: Asset Management
+                  - generic [ref=e1160]:
+                    - checkbox "Banking" [ref=e1161]
+                    - generic [ref=e1162]: Banking
+                  - generic [ref=e1163]:
+                    - checkbox "Business Requirements" [ref=e1164]
+                    - generic [ref=e1165]: Business Requirements
+                  - generic [ref=e1166]:
+                    - checkbox "Economics" [ref=e1167]
+                    - generic [ref=e1168]: Economics
+                  - generic [ref=e1169]:
+                    - checkbox "Financial Services" [ref=e1170]
+                    - generic [ref=e1171]: Financial Services
+                  - generic [ref=e1172]:
+                    - checkbox "Information Technology" [ref=e1173]
+                    - generic [ref=e1174]: Information Technology
+                  - generic [ref=e1175]:
+                    - checkbox "Microsoft Excel" [ref=e1176]
+                    - generic [ref=e1177]: Microsoft Excel
+            - generic [ref=e1179]:
+              - button "1" [disabled] [ref=e1180]
+              - button "2" [ref=e1181]
+              - button "3" [ref=e1182]
+              - button "Next" [ref=e1183]: ❯
+        - generic [ref=e1188]:
+          - generic [ref=e1189]:
+            - generic [ref=e1191]:
+              - paragraph [ref=e1193]: A collaboration between
+              - paragraph [ref=e1198]: Powered by
+            - generic [ref=e1208]: MyCareersFuture
+            - generic [ref=e1209]:
+              - generic [ref=e1210]:
+                - link "About Us" [ref=e1211] [cursor=pointer]:
+                  - /url: /about-us
+                - link "Survey" [ref=e1212] [cursor=pointer]:
+                  - /url: https://form.gov.sg/#!/5f713da20fffeb0011d8ff6b
+                  - text: Survey
+                - link "Post Jobs" [ref=e1214] [cursor=pointer]:
+                  - /url: https://employer.mycareersfuture.gov.sg
+              - generic [ref=e1215]:
+                - link "Contact Us" [ref=e1216] [cursor=pointer]:
+                  - /url: https://www.wsg.gov.sg/home/about-wsg/contact-us
+                  - text: Contact Us
+                - link "Feedback" [ref=e1218] [cursor=pointer]:
+                  - /url: https://www.wsg.gov.sg/serviceportal
+                  - text: Feedback
+                - link "FAQ" [ref=e1220] [cursor=pointer]:
+                  - /url: https://static.mycareersfuture.gov.sg/docs/mycareersfuture_sg_user_faqs.pdf
+                  - text: FAQ
+          - generic [ref=e1222]:
+            - generic [ref=e1223]:
+              - link "Report Vulnerability" [ref=e1224] [cursor=pointer]:
+                - /url: https://www.tech.gov.sg/report_vulnerability
+                - text: Report Vulnerability
+              - link "Privacy Statement" [ref=e1226] [cursor=pointer]:
+                - /url: /privacy-policy
+              - link "Terms of Use" [ref=e1227] [cursor=pointer]:
+                - /url: /terms-of-use
+            - generic [ref=e1229]: © 2026, Government of Singapore
+            - generic [ref=e1230]: Last updated 04 Jun 2026
+  - alert

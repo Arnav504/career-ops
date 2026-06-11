@@ -1,0 +1,525 @@
+- generic [active] [ref=e1]:
+  - article [ref=e2]:
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e8]:
+          - link "home" [ref=e9] [cursor=pointer]:
+            - /url: /
+          - navigation [ref=e10]:
+            - button "Solutions" [ref=e12] [cursor=pointer]:
+              - generic [ref=e13]: Solutions
+            - button "Features" [ref=e15] [cursor=pointer]:
+              - generic [ref=e16]: Features
+            - button "Integrations" [ref=e18] [cursor=pointer]:
+              - generic [ref=e19]: Integrations
+            - button "Resources" [ref=e21] [cursor=pointer]:
+              - generic [ref=e22]: Resources
+            - link "Pricing" [ref=e23] [cursor=pointer]:
+              - /url: /plans
+        - generic [ref=e24]:
+          - link "Enterprise" [ref=e25] [cursor=pointer]:
+            - /url: /enterprise-shipping-software
+          - link "Login" [ref=e26] [cursor=pointer]:
+            - /url: https://app.easyship.com/login
+          - link "START FREE" [ref=e27] [cursor=pointer]:
+            - /url: https://app.easyship.com/signup
+            - generic [ref=e28]: START FREE
+  - generic [ref=e31]:
+    - generic [ref=e32]:
+      - heading "Seeking Passionate Innovators" [level=1] [ref=e33]
+      - paragraph [ref=e34]:
+        - text: "Easyship is a group of engineers, designers, strategists and bubble wrap aficionados who have come together to solve the last piece of the eCommerce puzzle:"
+        - strong [ref=e35]: shipping
+        - text: .
+      - generic [ref=e36]:
+        - link "OPEN POSITIONS" [ref=e37] [cursor=pointer]:
+          - /url: "#open-roles"
+        - link "Join Our Page Follow Easyship On LinkedIn" [ref=e38] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/easyship
+          - generic [ref=e39]: Join Our Page
+          - img "Follow Easyship On LinkedIn" [ref=e40]
+    - iframe [ref=e42]:
+      - generic [ref=f27e4]:
+        - generic:
+          - generic:
+            - img
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - img
+          - generic:
+            - img
+            - generic: Playing in picture-in-picture
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: More options
+                - button "More options" [ref=f27e10] [cursor=pointer]:
+                  - img
+          - generic:
+            - button "Pause" [ref=f27e12] [cursor=pointer]:
+              - img [ref=f27e13]
+              - generic:
+                - generic: Pause
+            - generic [ref=f27e16]:
+              - generic [ref=f27e17]:
+                - slider "Progress Bar" [ref=f27e18] [cursor=pointer]
+                - generic:
+                  - generic:
+                    - generic: 00:00
+                - generic [ref=f27e23]: 04:13
+              - generic [ref=f27e24]:
+                - generic [ref=f27e25]:
+                  - generic [ref=f27e26]:
+                    - button "Unmute" [ref=f27e28] [cursor=pointer]:
+                      - img [ref=f27e29]
+                    - slider "Volume (use up/down arrow keys to change)"
+                  - button "Settings" [ref=f27e31] [cursor=pointer]:
+                    - img [ref=f27e32]
+                    - generic:
+                      - generic: Settings
+                  - button "Picture-in-Picture" [ref=f27e34] [cursor=pointer]:
+                    - img [ref=f27e35]
+                    - generic:
+                      - generic: Picture-in-Picture
+                - link "Watch on Vimeo" [ref=f27e37] [cursor=pointer]:
+                  - /url: https://vimeo.com/683555479?fl=pl&fe=vl
+                  - img [ref=f27e38]
+  - generic [ref=e46]:
+    - heading "Our Global Team" [level=2] [ref=e47]
+    - paragraph [ref=e48]: Every day, our diverse teams work collaboratively. We’re an entirely global team, with offices in the United Kingdom, India, Hong Kong, Taiwan, Singapore, Australia, Canada, and the United States.
+  - generic [ref=e52]:
+    - heading "Our Perks, Your Benefits" [level=2] [ref=e54]
+    - generic [ref=e56]:
+      - generic [ref=e58]:
+        - strong [ref=e60]: Health Insurance
+        - paragraph [ref=e61]: We offer robust healthcare coverage to our employees, including dental and vision.
+      - generic [ref=e63]:
+        - strong [ref=e65]: Wellness Benefits
+        - paragraph [ref=e66]: Training for a big race? Don’t sweat it. We offer gym reimbursement for all employees.
+      - generic [ref=e68]:
+        - strong [ref=e70]: Energizing Snacks
+        - paragraph [ref=e71]: Snack breaks are a must. From fresh fruit to a full pantry, we’ve got you.
+      - generic [ref=e73]:
+        - strong [ref=e75]: Great Pay & Equity
+        - paragraph [ref=e76]: Earn more than just a competitive salary. Receive equity shares to gain wealth as the company grows.
+      - generic [ref=e78]:
+        - strong [ref=e80]: We Support Wellbeing
+        - paragraph [ref=e81]: Mental health matters at Easyship. Enjoy extra days off for self-care on top of a generous vacation package.
+      - generic [ref=e83]:
+        - strong [ref=e85]: Global Flexwork
+        - paragraph [ref=e86]: Unleash your inner adventurer with our exhilarating “Explore, Experience, and Excel Anywhere for 4 Weeks!” policy.
+  - generic [ref=e89]:
+    - generic [ref=e90]:
+      - heading "Open Roles" [level=2] [ref=e91]
+      - paragraph [ref=e92]: Your Future Is Bright. Your Future Is Here.
+    - generic [ref=e94]:
+      - generic [ref=e95]:
+        - button "All Offices" [ref=e96] [cursor=pointer]
+        - button "Bangalore" [ref=e97] [cursor=pointer]
+        - button "Duisburg" [ref=e98] [cursor=pointer]
+        - button "London" [ref=e99] [cursor=pointer]
+        - button "New York" [ref=e100] [cursor=pointer]
+        - button "Remote Europe" [ref=e101] [cursor=pointer]
+        - button "Toronto" [ref=e102] [cursor=pointer]
+      - generic [ref=e103]:
+        - button "All Departments" [ref=e104] [cursor=pointer]
+        - button "Customer Service" [ref=e105] [cursor=pointer]
+        - button "Customer Success" [ref=e106] [cursor=pointer]
+        - button "Engineering" [ref=e107] [cursor=pointer]
+        - button "Human Resources" [ref=e108] [cursor=pointer]
+        - button "Logistics" [ref=e109] [cursor=pointer]
+        - button "Marketing" [ref=e110] [cursor=pointer]
+        - button "Product" [ref=e111] [cursor=pointer]
+        - button "Sales" [ref=e112] [cursor=pointer]
+      - generic [ref=e113]:
+        - link "Account Executive Remote Europe Sales" [ref=e114] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4686490006?gh_jid=4686490006
+          - heading "Account Executive" [level=3] [ref=e115]
+          - paragraph [ref=e116]: Remote Europe
+          - paragraph [ref=e117]: Sales
+        - link "Account Executive Bangalore, India Sales" [ref=e118] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4688260006?gh_jid=4688260006
+          - heading "Account Executive" [level=3] [ref=e119]
+          - paragraph [ref=e120]: Bangalore, India
+          - paragraph [ref=e121]: Sales
+        - link "Engineering Manager Bangalore Engineering" [ref=e122] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4686773006?gh_jid=4686773006
+          - heading "Engineering Manager" [level=3] [ref=e123]
+          - paragraph [ref=e124]: Bangalore
+          - paragraph [ref=e125]: Engineering
+        - link "Head of Marketing Remote Europe Marketing" [ref=e126] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4680863006?gh_jid=4680863006
+          - heading "Head of Marketing" [level=3] [ref=e127]
+          - paragraph [ref=e128]: Remote Europe
+          - paragraph [ref=e129]: Marketing
+        - link "HR and Office Administrator Bengaluru Human Resources" [ref=e130] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4688249006?gh_jid=4688249006
+          - heading "HR and Office Administrator" [level=3] [ref=e131]
+          - paragraph [ref=e132]: Bengaluru
+          - paragraph [ref=e133]: Human Resources
+        - link "Product Manager Lisbon, Portugal Product" [ref=e134] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4667578006?gh_jid=4667578006
+          - heading "Product Manager" [level=3] [ref=e135]
+          - paragraph [ref=e136]: Lisbon, Portugal
+          - paragraph [ref=e137]: Product
+        - link "Product Manager Bangalore Product" [ref=e138] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4652877006?gh_jid=4652877006
+          - heading "Product Manager" [level=3] [ref=e139]
+          - paragraph [ref=e140]: Bangalore
+          - paragraph [ref=e141]: Product
+        - link "Sales Manager London Sales" [ref=e142] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4686772006?gh_jid=4686772006
+          - heading "Sales Manager" [level=3] [ref=e143]
+          - paragraph [ref=e144]: London
+          - paragraph [ref=e145]: Sales
+        - link "Senior Backend Engineer- Ruby Bangalore Engineering" [ref=e146] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4396366006?gh_jid=4396366006
+          - heading "Senior Backend Engineer- Ruby" [level=3] [ref=e147]
+          - paragraph [ref=e148]: Bangalore
+          - paragraph [ref=e149]: Engineering
+        - link "Senior Backend Engineer - Ruby on rails Lisbon Engineering" [ref=e150] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4667600006?gh_jid=4667600006
+          - heading "Senior Backend Engineer - Ruby on rails" [level=3] [ref=e151]
+          - paragraph [ref=e152]: Lisbon
+          - paragraph [ref=e153]: Engineering
+        - link "Sr. Strategic Account Executive Toronto Sales" [ref=e154] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4686488006?gh_jid=4686488006
+          - heading "Sr. Strategic Account Executive" [level=3] [ref=e155]
+          - paragraph [ref=e156]: Toronto
+          - paragraph [ref=e157]: Sales
+        - link "Sr. Strategic Account Executive New York Sales" [ref=e158] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4686476006?gh_jid=4686476006
+          - heading "Sr. Strategic Account Executive" [level=3] [ref=e159]
+          - paragraph [ref=e160]: New York
+          - paragraph [ref=e161]: Sales
+        - link "Technical Support Specialist Bangalore,India Customer Service" [ref=e162] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4650127006?gh_jid=4650127006
+          - heading "Technical Support Specialist" [level=3] [ref=e163]
+          - paragraph [ref=e164]: Bangalore,India
+          - paragraph [ref=e165]: Customer Service
+        - link "VP of Client Services Bangalore Customer Success" [ref=e166] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4675221006?gh_jid=4675221006
+          - heading "VP of Client Services" [level=3] [ref=e167]
+          - paragraph [ref=e168]: Bangalore
+          - paragraph [ref=e169]: Customer Success
+        - link "Warehouse Manager Duisburg Logistics" [ref=e170] [cursor=pointer]:
+          - /url: https://boards.greenhouse.io/easyship/jobs/4687492006?gh_jid=4687492006
+          - heading "Warehouse Manager" [level=3] [ref=e171]
+          - paragraph [ref=e172]: Duisburg
+          - paragraph [ref=e173]: Logistics
+  - generic [ref=e181]:
+    - generic [ref=e182]:
+      - generic [ref=e183]: How We Work
+      - paragraph [ref=e184]: Every day, we come in ready to re-imagine commerce. But we find time for fun, too.
+    - generic [ref=e185]:
+      - generic [ref=e186]: Taking initiative
+      - paragraph [ref=e187]: We don’t stand still. When something needs to be done, we do it.
+    - generic [ref=e188]:
+      - generic [ref=e189]: Ownership
+      - paragraph [ref=e190]: We live by the roadmap. Consider yourself the “project manager” of your to-dos.
+    - generic [ref=e191]:
+      - generic [ref=e192]: Traditions
+      - paragraph [ref=e193]: From karaoke and bingo to our all-hands summit in Hong Kong, we have fun building traditions.
+    - generic [ref=e194]:
+      - generic [ref=e195]: Diversity
+      - paragraph [ref=e196]: Our business is global by design and functionality, with employees in 8 countries.
+    - generic [ref=e197]:
+      - generic [ref=e198]: Results
+      - paragraph [ref=e199]: Every year, we aim for 300% growth — and we don’t plan on slowing down any time soon.
+  - generic [ref=e202]:
+    - generic [ref=e203]:
+      - heading "Easyship Office Locations" [level=2] [ref=e204]
+      - paragraph [ref=e205]: Drop in and say “Hello” at any one of our global offices.
+    - generic [ref=e207]:
+      - generic [ref=e208]:
+        - img "Image of New York" [ref=e210]
+        - generic [ref=e211]:
+          - strong [ref=e213]: New York, USA
+          - paragraph [ref=e214]: 515 Broadhollow Rd Ste 800, Melville, NY 11747, United States
+      - generic [ref=e215]:
+        - img "Image of Hong Kong" [ref=e217]
+        - generic [ref=e218]:
+          - strong [ref=e220]: Hong Kong, HK
+          - paragraph [ref=e221]: Spaces Sun House—Office 111690, Connaught Rd Central, Sheung Wan
+      - generic [ref=e222]:
+        - img "Image of Big Ben in London" [ref=e224]
+        - generic [ref=e225]:
+          - strong [ref=e227]: London, UK
+          - paragraph [ref=e228]: 3 Shortlands, 4th Floor, Units 13 & 14 Hammersmith, London W6 8DA, UK
+      - generic [ref=e229]:
+        - img "Image of Taiwan" [ref=e231]
+        - generic [ref=e232]:
+          - strong [ref=e234]: Taiwan, ROC
+          - paragraph [ref=e235]: 3F, No. 66, Section 1, Kaifeng St,Zhongzheng District, Taipei City, 100
+      - generic [ref=e236]:
+        - img "Image of Bangalore" [ref=e238]
+        - generic [ref=e239]:
+          - strong [ref=e241]: Bangalore, India
+          - paragraph [ref=e242]: 14, Commissariat Rd, Ashok Nagar, Bengaluru, Karnataka 560025, India, Urban Vault MG Road 14 - Coworking Space in CBD
+  - generic [ref=e243]:
+    - generic [ref=e246]:
+      - heading "Get the latest shipping news, expert guides and invites." [level=3] [ref=e247]
+      - paragraph [ref=e249]: By signing up, you agree to receive marketing emails from Easyship. Unsubscribe at any time.
+    - generic [ref=e250]:
+      - generic [ref=e253]:
+        - generic [ref=e255]: Simplify and save with our all-in-one Shipping Software for eCommerce
+        - generic [ref=e256]:
+          - strong [ref=e258]: Get Started in Minutes
+          - generic [ref=e259]:
+            - link "How Easyship Works" [ref=e260] [cursor=pointer]:
+              - /url: /how-easyship-works
+              - generic [ref=e261]: How Easyship Works
+            - link "Start with our Free Plan" [ref=e262] [cursor=pointer]:
+              - /url: https://app.easyship.com/signup
+              - generic [ref=e263]: Start with our Free Plan
+            - link "Discounted Shipping Rates" [ref=e264] [cursor=pointer]:
+              - /url: /discounted-rates
+              - generic [ref=e265]: Discounted Shipping Rates
+            - link "Shipping Rate Calculator" [ref=e266] [cursor=pointer]:
+              - /url: /shipping-rate-calculator/usa-to-usa
+              - generic [ref=e267]: Shipping Rate Calculator
+      - generic [ref=e270]:
+        - generic [ref=e271]:
+          - generic [ref=e272]:
+            - strong [ref=e274]: Shipping App
+            - generic [ref=e275]:
+              - link "How Easyship Works" [ref=e276] [cursor=pointer]:
+                - /url: /how-easyship-works
+              - link "Multi-Carrier Shipping Software" [ref=e277] [cursor=pointer]:
+                - /url: /multi-carrier-shipping-software
+              - link "Smart Shipping Dashboard" [ref=e278] [cursor=pointer]:
+                - /url: /shipping-management-software
+              - link "Shipping Rules & Automation" [ref=e279] [cursor=pointer]:
+                - /url: /shipping-automation-software
+              - link "Shipping Rates at Checkout" [ref=e280] [cursor=pointer]:
+                - /url: /rates-at-checkout
+              - link "Discounted Shipping Rates" [ref=e281] [cursor=pointer]:
+                - /url: /discounted-rates
+                - generic [ref=e282]: Discounted Shipping Rates
+              - link "Buy Shipping Labels Online" [ref=e283] [cursor=pointer]:
+                - /url: /cheapest-shipping-labels
+              - link "Bulk Label Printing" [ref=e284] [cursor=pointer]:
+                - /url: /bulk-shipping-labels
+              - link "International Shipping" [ref=e285] [cursor=pointer]:
+                - /url: /cheapest-international-shipping
+              - link "Tax, Duty & Customs Documents" [ref=e286] [cursor=pointer]:
+                - /url: /taxes-and-duties
+              - link "Link Your Own Courier Account" [ref=e287] [cursor=pointer]:
+                - /url: https://support.easyship.com/hc/en-us/sections/19221005193874-Connect-a-Courier-Account
+              - link "Branded Tracking & Advertising" [ref=e288] [cursor=pointer]:
+                - /url: /post-purchase-experience
+              - link "Pre-Paid Return Labels" [ref=e289] [cursor=pointer]:
+                - /url: /create-return-labels
+              - link "Shipping Analytics" [ref=e290] [cursor=pointer]:
+                - /url: /shipping-management-software
+              - link "Shipping API" [ref=e291] [cursor=pointer]:
+                - /url: /developers
+              - link "View 100+ Features" [ref=e292] [cursor=pointer]:
+                - /url: /feature-list
+          - generic [ref=e293]:
+            - strong [ref=e295]: Shipping Solutions
+            - generic [ref=e296]:
+              - link "Global Fulfillment Network" [ref=e297] [cursor=pointer]:
+                - /url: /worldwide-ecommerce-fulfillment
+              - link "Pick & Pack Fulfillment" [ref=e298] [cursor=pointer]:
+                - /url: /worldwide-ecommerce-fulfillment
+              - link "3PL Fulfillment Centres" [ref=e299] [cursor=pointer]:
+                - /url: /worldwide-ecommerce-fulfillment
+              - link "Crowdfunding Fulfillment" [ref=e300] [cursor=pointer]:
+                - /url: /worldwide-crowdfunding-shipping
+              - link "Expert Shipping Consultation" [ref=e301] [cursor=pointer]:
+                - /url: /contact-sales
+        - generic [ref=e302]:
+          - generic [ref=e303]:
+            - strong [ref=e305]: Built For
+            - generic [ref=e306]:
+              - link "eCommerce Shipping" [ref=e307] [cursor=pointer]:
+                - /url: /ecommerce-shipping
+              - link "High-Volume Brands" [ref=e308] [cursor=pointer]:
+                - /url: /high-volume-shipping-software
+              - link "Enterprise Shipping" [ref=e309] [cursor=pointer]:
+                - /url: /enterprise-shipping-software
+                - generic [ref=e310]: Enterprise Shipping
+              - link "Shipping API" [ref=e311] [cursor=pointer]:
+                - /url: /developers
+              - link "3PL Fulfillment Centres" [ref=e312] [cursor=pointer]:
+                - /url: /worldwide-ecommerce-fulfillment
+              - link "View All Use Cases" [ref=e313] [cursor=pointer]:
+                - /url: /shipping-management-software
+          - generic [ref=e314]:
+            - strong [ref=e316]: Top Couriers
+            - generic [ref=e317]:
+              - link "USPS" [ref=e318] [cursor=pointer]:
+                - /url: https://www.easyship.com/couriers/usps-shipping
+              - link "UPS" [ref=e319] [cursor=pointer]:
+                - /url: https://www.easyship.com/couriers/ups-shipping
+              - link "FedEx" [ref=e320] [cursor=pointer]:
+                - /url: https://www.easyship.com/couriers/fedex-shipping
+                - generic [ref=e321]: FedEx
+              - link "DHL Express" [ref=e322] [cursor=pointer]:
+                - /url: https://www.easyship.com/couriers/dhl-shipping
+              - link "Canada Post" [ref=e323] [cursor=pointer]:
+                - /url: https://www.easyship.com/en-ca/couriers/canadapost-shipping
+              - link "Australia Post" [ref=e324] [cursor=pointer]:
+                - /url: https://www.easyship.com/en-au/couriers/australiapost-shipping
+              - link "Royal Mail" [ref=e325] [cursor=pointer]:
+                - /url: https://www.easyship.com/en-gb/couriers/royalmail-shipping
+              - link "View 550+ Courier Services" [ref=e326] [cursor=pointer]:
+                - /url: /couriers
+          - generic [ref=e327]:
+            - strong [ref=e329]: Top Platforms
+            - generic [ref=e330]:
+              - link "Shopify & Shopify Plus" [ref=e331] [cursor=pointer]:
+                - /url: /integrations/shopify-shipping
+              - link "WooCommerce" [ref=e332] [cursor=pointer]:
+                - /url: /integrations/woocommerce-shipping
+              - link "Squarespace" [ref=e333] [cursor=pointer]:
+                - /url: /integrations/squarespace-shipping
+              - link "Amazon" [ref=e334] [cursor=pointer]:
+                - /url: /integrations/amazon-shipping
+              - link "eBay" [ref=e335] [cursor=pointer]:
+                - /url: /integrations/ebay-shipping
+              - link "Etsy" [ref=e336] [cursor=pointer]:
+                - /url: /integrations/etsy-shipping
+              - link "Wix" [ref=e337] [cursor=pointer]:
+                - /url: /integrations/wix-shipping
+              - link "TikTok Shop" [ref=e338] [cursor=pointer]:
+                - /url: /integrations/tiktok-shop-shipping
+              - link "View 55+ Integrations" [ref=e339] [cursor=pointer]:
+                - /url: /integrations
+        - generic [ref=e340]:
+          - generic [ref=e341]:
+            - strong [ref=e343]: Free Tools
+            - generic [ref=e344]:
+              - link "Shipping Rates Calculator" [ref=e345] [cursor=pointer]:
+                - /url: https://www.easyship.com/shipping-rate-calculator/usa-to-usa
+              - link "Tax & Duty Calculator" [ref=e346] [cursor=pointer]:
+                - /url: https://www.easyship.com/duties-and-taxes-calculator/canada
+              - link "Crowdfunding Calculator" [ref=e347] [cursor=pointer]:
+                - /url: https://www.easyship.com/plan-your-crowdfunding-campaign
+                - generic [ref=e348]: Crowdfunding Calculator
+              - link "Shipping Policy Generator" [ref=e349] [cursor=pointer]:
+                - /url: https://www.easyship.com/shipping-policy-generator
+              - link "Shipping Term Glossary" [ref=e350] [cursor=pointer]:
+                - /url: /shipping-terms-glossary
+              - link "View All Tools" [ref=e351] [cursor=pointer]:
+                - /url: /shipping-tools
+          - generic [ref=e352]:
+            - strong [ref=e354]: Popular Blogs
+            - generic [ref=e355]:
+              - link "Cheapest Way To Ship Packages" [ref=e356] [cursor=pointer]:
+                - /url: /blog/cheapest-way-to-ship-packages
+              - link "Cheapest International Shipping" [ref=e357] [cursor=pointer]:
+                - /url: /blog/what-is-the-cheapest-way-to-ship-internationally
+              - link "How to Send a Prepaid Return Label" [ref=e358] [cursor=pointer]:
+                - /url: /blog/prepaid-return-labels
+                - generic [ref=e359]: How to Send a Prepaid Return Label
+              - link "How to Get Cheap Labels" [ref=e360] [cursor=pointer]:
+                - /url: /blog/cheap-shipping-labels
+              - link "USPS vs. UPS vs. FedEx Rates" [ref=e361] [cursor=pointer]:
+                - /url: /blog/usps-vs-ups-vs-fedex
+              - link "UPS Holiday Schedule" [ref=e362] [cursor=pointer]:
+                - /url: /blog/ups-holiday-schedule
+              - link "FedEx Holiday Schedule" [ref=e363] [cursor=pointer]:
+                - /url: /blog/fedex-holiday-schedule
+              - link "View All Blogs" [ref=e364] [cursor=pointer]:
+                - /url: /blog
+          - generic [ref=e365]:
+            - strong [ref=e367]: Expert Guides
+            - generic [ref=e368]:
+              - link "Shipping Guides by Country" [ref=e369] [cursor=pointer]:
+                - /url: /countries
+              - link "International Shipping Guide" [ref=e370] [cursor=pointer]:
+                - /url: /resources/international-shipping-definitive-guide
+              - link "Understanding Taxes & Duties" [ref=e371] [cursor=pointer]:
+                - /url: /resources/duties-and-taxes-for-ecommerce
+              - link "How To Connect Your Online Store" [ref=e372] [cursor=pointer]:
+                - /url: https://support.easyship.com/hc/en-us/sections/19219855093778
+              - link "How To Add Rates at Checkout" [ref=e373] [cursor=pointer]:
+                - /url: https://support.easyship.com/hc/en-us/articles/19240712538258-Shipping-Rates-at-Checkout-Feature
+              - link "How to Manage eCommerce Returns" [ref=e374] [cursor=pointer]:
+                - /url: /resources/ecommerce-returns
+              - link "Warehousing & Fulfillment Guide" [ref=e375] [cursor=pointer]:
+                - /url: /resources/warehousing-and-fulfillment-guide
+              - link "Industry Events & Webinars" [ref=e376] [cursor=pointer]:
+                - /url: /events
+              - link "View All Guides" [ref=e377] [cursor=pointer]:
+                - /url: /resources
+        - generic [ref=e378]:
+          - generic [ref=e379]:
+            - strong [ref=e381]: About Us
+            - generic [ref=e382]:
+              - link "About Easyship" [ref=e383] [cursor=pointer]:
+                - /url: /about-us
+              - link "Case Studies" [ref=e384] [cursor=pointer]:
+                - /url: /case-studies
+              - link "Testimonials" [ref=e385] [cursor=pointer]:
+                - /url: /testimonials
+                - generic [ref=e386]: Testimonials
+              - link "In the Press" [ref=e387] [cursor=pointer]:
+                - /url: /press
+              - link "Careers (We're Hiring!)" [ref=e388] [cursor=pointer]:
+                - /url: /careers
+              - link "Contact Us" [ref=e389] [cursor=pointer]:
+                - /url: /contact
+          - generic [ref=e390]:
+            - strong [ref=e392]: Sign-Up
+            - generic [ref=e393]:
+              - link "Free 14-Day Pro Trial" [ref=e394] [cursor=pointer]:
+                - /url: https://app.easyship.com/signup
+              - link "All Plans & Pricing" [ref=e395] [cursor=pointer]:
+                - /url: /plans
+              - link "Become a Partner" [ref=e396] [cursor=pointer]:
+                - /url: /partners
+          - generic [ref=e397]:
+            - strong [ref=e399]: Sales
+            - generic [ref=e400]:
+              - link "Contact Sales" [ref=e401] [cursor=pointer]:
+                - /url: /contact-sales
+              - link "Enterprise Sales" [ref=e402] [cursor=pointer]:
+                - /url: /enterprise-sales
+              - link "Crowdfunding Sales" [ref=e403] [cursor=pointer]:
+                - /url: /crowdfunding-sales
+                - generic [ref=e404]: Crowdfunding Sales
+          - generic [ref=e405]:
+            - strong [ref=e407]: Support
+            - generic [ref=e408]:
+              - link "Help Center" [ref=e409] [cursor=pointer]:
+                - /url: https://support.easyship.com/hc/en-us/
+              - link "Developer Support" [ref=e410] [cursor=pointer]:
+                - /url: https://developers.easyship.com/reference/introduction#contact-us
+              - link "API Documentation" [ref=e411] [cursor=pointer]:
+                - /url: https://developers.easyship.com/reference/introduction
+                - generic [ref=e412]: API Documentation
+      - generic [ref=e415]:
+        - generic [ref=e416]:
+          - button "English" [ref=e418] [cursor=pointer]:
+            - generic [ref=e419]: 
+            - generic [ref=e420]: English
+          - generic [ref=e421]:
+            - generic [ref=e422]: "Join Us:"
+            - link [ref=e423] [cursor=pointer]:
+              - /url: https://www.instagram.com/goeasyship/
+            - link [ref=e424] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/easyship
+            - link [ref=e425] [cursor=pointer]:
+              - /url: https://www.youtube.com/@Goeasyship
+            - link [ref=e426] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@goeasyship
+            - link [ref=e427] [cursor=pointer]:
+              - /url: https://www.facebook.com/goeasyship
+            - link [ref=e428] [cursor=pointer]:
+              - /url: https://x.com/goeasyship
+        - generic [ref=e429]:
+          - generic [ref=e431]: Copyright Easyship Inc. © 2025
+          - generic [ref=e432]:
+            - link "Terms of Service" [ref=e433] [cursor=pointer]:
+              - /url: /legal/terms-overview
+            - link "Privacy Policy" [ref=e435] [cursor=pointer]:
+              - /url: /legal/privacy-policy
+            - link "Vulnerability Disclosure Policy" [ref=e437] [cursor=pointer]:
+              - /url: https://vdp.easyship.com/p/policy

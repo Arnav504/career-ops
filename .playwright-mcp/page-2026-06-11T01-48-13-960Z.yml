@@ -1,0 +1,293 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - img "Take-Two Interactive Software, Inc. Logo" [ref=e5]
+      - generic [ref=e6]:
+        - link "Back to jobs" [ref=e7] [cursor=pointer]:
+          - /url: https://job-boards.greenhouse.io/taketwo
+          - img [ref=e8]
+          - text: Back to jobs
+        - generic [ref=e11]:
+          - generic [ref=e12]:
+            - heading "Data Governance Analyst" [level=1] [ref=e13]
+            - generic [ref=e14]:
+              - img [ref=e15]
+              - generic [ref=e17]: New York, United States
+          - button "Apply" [ref=e18] [cursor=pointer]
+        - generic [ref=e20]:
+          - heading "Who We Are:" [level=2] [ref=e21]:
+            - strong [ref=e22]: "Who We Are:"
+          - paragraph [ref=e23]:
+            - text: Headquartered in New York City, Take-Two Interactive Software, Inc. is a leading developer, publisher, and marketer of interactive entertainment for consumers around the globe. We develop and publish products principally through Rockstar Games, 2K, and Zynga. Our strategy is to create hit entertainment experiences, delivered on every platform relevant to our audience through a variety of sound business models. Our pillars - creativity, innovation, and efficiency - guide us as we strive to create the highest quality, most captivating experiences for our consumers. The Company’s common stock is publicly traded on NASDAQ under the symbol TTWO. For more corporate and product information please visit our website at
+            - link "http://www.take2games.com" [ref=e24] [cursor=pointer]:
+              - /url: http://www.take2games.com/
+            - text: .
+          - paragraph [ref=e25]: While our offices (physical and virtual) are casual and inviting, we are deeply committed to our core tenets of creativity, innovation and efficiency, and individual and team development opportunities. Our industry and business are continually evolving and fast-paced, providing numerous opportunities to learn and hone your skills. We work hard, but we also like to have fun, and believe that we provide a great place to come to work each day to pursue your passions
+          - heading "The Challenge:" [level=2] [ref=e26]:
+            - strong [ref=e27]: "The Challenge:"
+          - paragraph [ref=e28]: As a Data Governance Analyst, you will be a key guardian of T2’s data integrity. You won't just manage metadata; you will ensure our data is a trusted, strategic asset that fuels growth. You will bridge the gap between technical IT systems and business stakeholders, ensuring that the data powering our product launches and financial reporting is accurate, compliant, and accessible.
+          - heading "What You’ll Take On:" [level=2] [ref=e29]:
+            - strong [ref=e30]: "What You’ll Take On:"
+          - list [ref=e31]:
+            - listitem [ref=e32]: "Master Data Management: Manage the end-to-end lifecycle of metadata requests, ensuring all entries meet enterprise standards before implementation in Informatica Reference 360."
+            - listitem [ref=e33]: "Pipeline Stewardship: Monitor data integration flows from governance tools to downstream systems. You’ll act as the primary point of contact for IT owners and data stewards to troubleshoot and resolve pipeline failures."
+            - listitem [ref=e34]: "Cross-Functional Orchestration: Lead working groups to align data availability with major product launch timelines, ensuring stakeholders have the \"source of truth\" they need to make decisions."
+            - listitem [ref=e35]: "Compliance & Audit: Maintain SOX-compliant workflows and document the alignment of critical data elements (CDEs) across the ecosystem to ensure we are audit-ready at all times."
+            - listitem [ref=e36]: "Data Intelligence: Build and curate the company’s \"data map\" by maintaining business glossaries, data dictionaries, and technical lineage within Informatica Cloud Data Governance & Catalog (CDGC)."
+          - heading "What You Bring:" [level=2] [ref=e37]:
+            - strong [ref=e38]: "What You Bring:"
+          - list [ref=e39]:
+            - listitem [ref=e40]: "A Technical Translator: You can take a technical data issue and explain it clearly to a business data steward —and vice versa."
+            - listitem [ref=e41]: "Analytical & Rigorous: You have a high \"attention to detail\" IQ. You spot discrepancies in a data table that others might miss."
+            - listitem [ref=e42]: "Problem Solver: You don’t just report a broken pipeline; you collaborate with IT to find the root cause."
+            - listitem [ref=e43]: "Tool Proficient: You are comfortable writing SQL queries, understand data modeling concepts, and are an expert in Excel."
+            - listitem [ref=e44]: "Qualified: You hold a BA/BS (preferably in Data Analytics, Finance, or a related field) and a foundational understanding of data governance frameworks."
+          - heading "What We Offer You:" [level=2] [ref=e45]:
+            - strong [ref=e46]: "What We Offer You:"
+          - list [ref=e47]:
+            - listitem [ref=e48]:
+              - strong [ref=e49]: Great Company Culture
+              - text: . Ranked as one of the most creative and innovative places to work, creativity, innovation, efficiency, diversity and philanthropy are among the core tenets of our organization and are integral drivers of our continued success.
+            - listitem [ref=e50]:
+              - strong [ref=e51]: Growth
+              - text: ": As a global entertainment company, we pride ourselves on creating environments where employees are encouraged to be themselves, inquisitive, collaborative and to grow within and around the company."
+            - listitem [ref=e52]:
+              - strong [ref=e53]: Work Hard, Play Hard.
+              - text: Our employees bond, blow-off steam, and flex some creative muscles – through corporate boot camp classes, company parties, game release events, monthly socials, and team challenges.
+            - listitem [ref=e54]:
+              - strong [ref=e55]: Benefits
+              - text: . Medical (HSA & FSA), dental, vision, 401(k) with company match, employee stock purchase plan, commuter benefits, in-house wellness program, broad learning & development opportunities, a charitable giving platform with company match and more!
+            - listitem [ref=e56]:
+              - strong [ref=e57]: Perks
+              - text: . Fitness allowance, employee discount programs, free games & events and stocked pantries.
+          - paragraph [ref=e58]
+          - paragraph [ref=e59]:
+            - emphasis [ref=e60]: Please be aware that Take-Two does not conduct job interviews or make job offers over third-party messaging apps such as Telegram, WhatsApp, or others. Take-Two also does not engage in any financial exchanges during the recruitment or onboarding process, and the Company will never ask a candidate for their personal or financial information over an app or other unofficial chat channel. Any attempt to do so may be the result of a scam or phishing exercise. Take-Two’s in-house recruitment team will only contact individuals through their official Company email addresses (i.e., via a take2games.com email domain). If you need to report an issue or otherwise have questions, please contact Careers@take2games.com
+          - paragraph [ref=e61]:
+            - emphasis [ref=e62]:
+              - text: As an equal opportunity employer, Take-Two Interactive Software, Inc. (“Take-Two”) is committed to fostering and celebrating the diverse thoughts, cultures, and backgrounds of its talent, partners, and communities throughout its organization. Consistent with this commitment, Take-Two does not discriminate or retaliate against any employee or job applicant because of their race, color, religion, sex (including pregnancy, sexual orientation, and gender identity), national origin, age, disability, and genetic information (including family medical history), or on the basis of any other trait protected by applicable law. If you need to report a concern or have questions regarding Take-Two’s equal opportunity commitment, please contact
+              - link "Careers@take2games.com" [ref=e63] [cursor=pointer]:
+                - /url: mailto:Careers@take2games.com
+              - text: .
+          - paragraph [ref=e64]:
+            - emphasis [ref=e65]: "The pay range for this position in New York at the start of employment is expected to be between $78,900 and $116,760 per year. However, base pay offered is based on market location, and may vary further depending on individualized factors for job candidates, such as job-related knowledge, skills, experience, and other objective business considerations. Subject to those same considerations, the total compensation package for this position may also include other elements, including a bonus and/or equity awards and eligibility to participate in our 401(K) plan and Employee Stock Purchase Program. Regular, full-time employees are also eligible for a range of benefits at the Company, including: medical, dental, vision, and basic life insurance coverage; 14 paid holidays per calendar year; paid vacation time per calendar year (ranging from 15 to 25 days) or eligibility to participate in the Company’s discretionary time off program; up to 10 paid sick days per calendar year; paid parental and compassionate leave; wellbeing programs for mental health and other wellness support; family planning support through Maven; commuter benefits; and reimbursements for fitness-related expenses."
+        - generic [ref=e66]:
+          - img [ref=e67]
+          - generic [ref=e69]:
+            - paragraph [ref=e70]: Create a Job Alert
+            - paragraph [ref=e71]: Interested in building your career at Take-Two Interactive Software, Inc.? Get future opportunities sent straight to your email.
+            - link "Create alert" [ref=e72] [cursor=pointer]:
+              - /url: https://my.greenhouse.io/users/sign_in?job_board=taketwo&source=job_alert_post
+      - separator [ref=e73]
+      - generic [ref=e74]:
+        - generic [ref=e76]:
+          - heading "Apply for this job" [level=2] [ref=e78]
+          - generic [ref=e79]:
+            - paragraph [ref=e81]: "*"
+            - paragraph [ref=e82]: indicates a required field
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - generic [ref=e87]:
+              - generic [ref=e88]: First Name*
+              - textbox "First Name" [ref=e89]: Arnav
+            - generic [ref=e92]:
+              - generic [ref=e93]: Last Name*
+              - textbox "Last Name" [ref=e94]: Sahai
+            - generic [ref=e97]:
+              - generic [ref=e98]: Email*
+              - textbox "Email" [ref=e99]: arnav.sahai@columbia.edu
+            - group "Phone" [ref=e101]:
+              - generic [ref=e102]: Phone
+              - generic [ref=e105]:
+                - generic [ref=e106]: Country*
+                - generic [ref=e107]:
+                  - log [ref=e109]
+                  - generic [ref=e111]:
+                    - combobox "Country" [ref=e114]
+                    - button "Toggle flyout" [ref=e116] [cursor=pointer]:
+                      - img [ref=e117]
+                  - textbox
+              - generic [ref=e121]:
+                - generic [ref=e122]: Phone*
+                - textbox "Phone" [ref=e124]: "6463166402"
+            - group "Resume/CV*" [ref=e126]:
+              - generic [ref=e127]: Resume/CV*
+              - generic [ref=e397]:
+                - img [ref=e398]
+                - paragraph [ref=e402]: cv-arnav-sahai-taketwo-2026-06-10.pdf
+                - button "Remove file" [ref=e403] [cursor=pointer]:
+                  - img [ref=e404]
+            - group "Cover Letter" [ref=e145]:
+              - generic [ref=e146]: Cover Letter
+              - generic [ref=e148]:
+                - generic [ref=e150]:
+                  - button "Attach" [ref=e151] [cursor=pointer]
+                  - generic [ref=e152]: Attach
+                  - button "Attach" [ref=e153]
+                - button "Dropbox" [ref=e155] [cursor=pointer]
+                - button "Google Drive" [ref=e157] [cursor=pointer]
+                - generic [ref=e159]:
+                  - button "Enter manually" [ref=e160] [cursor=pointer]
+                  - generic [ref=e161]: Enter manually
+                - paragraph [ref=e162]: "Accepted file types: pdf, doc, docx, txt, rtf"
+              - textbox "Enter manually" [ref=e408]: "Arnav Sahai arnav.sahai@columbia.edu | +1 (646) 316-6402 | New York, NY linkedin.com/in/arnav-sahai-370702116 June 10, 2026 Hiring Team Take-Two Interactive Re: Data Governance Analyst Take-Two's Data Governance Analyst role is a precise fit for the work I've spent the past two years building toward: making data a trusted, auditable strategic asset that cross-functional teams can rely on. I'm a Columbia SIPA MPA graduate (Data Science for Policy, Finance) with a B.Tech in Computer Science, and I bring hands-on experience in ETL pipeline management, data quality workflows, structured documentation, and SOX-relevant compliance frameworks. Three proof points directly relevant to this role: ETL pipeline stewardship and data quality. At the IFC (World Bank Group), I owned the end-to-end data lifecycle for 15+ sector-specific pipelines — ingestion, deduplication, validation, and structured delivery to senior economists. I was the primary point of contact when data failed validation or source feeds broke, and I resolved issues before they reached downstream stakeholders. That is exactly the \"pipeline stewardship\" this role describes. Structured data documentation and governance frameworks. At JPMorgan Chase, I built a firmwide cyber risk taxonomy using MITRE ATT&CK, ISO 27001, and NIST — defining critical data elements, mapping relationships across business units, and producing audit-ready documentation for board-level reporting. Maintaining business glossaries, data dictionaries, and lineage documentation is work I've done in a high-stakes, compliance-driven environment. Cross-functional translation. At Accenture, I worked across technology and business stakeholders to translate technical system requirements into business process documentation. Bridging IT owners and data stewards — making a technical pipeline failure legible to a business user — is a skill I've used in every role. I'm in New York, available 4 days in office, and can start immediately on F-1 OPT (STEM OPT eligible, approximately three years of work authorization without immediate sponsorship). Arnav Sahai"
+          - generic [ref=e163]:
+            - generic [ref=e164]:
+              - separator [ref=e165]
+              - paragraph [ref=e167]: Education
+              - generic [ref=e169]:
+                - generic [ref=e170]: School
+                - generic [ref=e171]:
+                  - log [ref=e173]
+                  - generic [ref=e175]:
+                    - generic [ref=e176]:
+                      - generic [ref=e177]: Select...
+                      - combobox "School" [ref=e179]
+                    - button "Toggle flyout" [ref=e181] [cursor=pointer]:
+                      - img [ref=e182]
+              - generic [ref=e185]:
+                - generic [ref=e186]: Degree
+                - generic [ref=e187]:
+                  - log [ref=e189]
+                  - generic [ref=e191]:
+                    - generic [ref=e192]:
+                      - generic [ref=e193]: Select...
+                      - combobox "Degree" [ref=e195]
+                    - button "Toggle flyout" [ref=e197] [cursor=pointer]:
+                      - img [ref=e198]
+              - generic [ref=e201]:
+                - generic [ref=e202]: Discipline
+                - generic [ref=e203]:
+                  - log [ref=e205]
+                  - generic [ref=e207]:
+                    - generic [ref=e208]:
+                      - generic [ref=e209]: Select...
+                      - combobox "Discipline" [ref=e211]
+                    - button "Toggle flyout" [ref=e213] [cursor=pointer]:
+                      - img [ref=e214]
+              - generic [ref=e216]:
+                - generic [ref=e217]:
+                  - generic [ref=e219]:
+                    - generic [ref=e220]: Start date month
+                    - generic [ref=e221]:
+                      - log [ref=e223]
+                      - generic [ref=e225]:
+                        - generic [ref=e226]:
+                          - generic [ref=e227]: Select...
+                          - combobox "Start date month" [ref=e229]
+                        - button "Toggle flyout" [ref=e231] [cursor=pointer]:
+                          - img [ref=e232]
+                  - generic [ref=e235]:
+                    - generic [ref=e236]: Start date year
+                    - spinbutton "Start date year" [ref=e237]
+                - generic [ref=e238]:
+                  - generic [ref=e240]:
+                    - generic [ref=e241]: End date month
+                    - generic [ref=e242]:
+                      - log [ref=e244]
+                      - generic [ref=e246]:
+                        - generic [ref=e247]:
+                          - generic [ref=e248]: Select...
+                          - combobox "End date month" [ref=e250]
+                        - button "Toggle flyout" [ref=e252] [cursor=pointer]:
+                          - img [ref=e253]
+                  - generic [ref=e256]:
+                    - generic [ref=e257]: End date year
+                    - spinbutton "End date year" [ref=e258]
+            - button "Add another" [ref=e259] [cursor=pointer]
+          - generic [ref=e260]:
+            - separator [ref=e261]
+            - generic [ref=e264]:
+              - generic [ref=e265]: LinkedIn Profile
+              - textbox "LinkedIn Profile" [ref=e266]: https://www.linkedin.com/in/arnav-sahai-370702116/
+            - generic [ref=e269]:
+              - generic [ref=e270]: How did you hear about this job?*
+              - generic [ref=e271]:
+                - log [ref=e273]
+                - generic [ref=e275]:
+                  - generic [ref=e276]:
+                    - generic [ref=e430]: LinkedIn
+                    - combobox "How did you hear about this job?" [ref=e279]
+                  - generic [ref=e280]:
+                    - button "Clear selections" [ref=e432] [cursor=pointer]:
+                      - img [ref=e433]
+                    - button "Toggle flyout" [ref=e281] [cursor=pointer]:
+                      - img [ref=e282]
+            - generic [ref=e286]:
+              - generic [ref=e287]: What are your salary expectations?*
+              - textbox "What are your salary expectations?" [ref=e288]: $100,000
+            - generic [ref=e291]:
+              - generic [ref=e292]: Are you legally authorized to work in the United States*
+              - generic [ref=e293]:
+                - log [ref=e295]: Yes, 1 of 2.2 results available.Use Up and Down to choose options, press Enter to select the currently focused option, press Escape to exit the menu, press Tab to select the option and exit the menu.
+                - generic [ref=e297]:
+                  - generic [ref=e298]:
+                    - generic [ref=e299]: Select...
+                    - combobox "Are you legally authorized to work in the United States" [expanded] [active] [ref=e301]
+                  - button "Toggle flyout" [ref=e303] [cursor=pointer]:
+                    - img [ref=e304]
+                - listbox [ref=e436]:
+                  - option "Yes" [ref=e437]
+                  - option "No" [ref=e438]
+                - textbox
+            - generic [ref=e308]:
+              - generic [ref=e309]: Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)? Responding “Yes” to this question will not preclude you from consideration for employment*
+              - generic [ref=e310]:
+                - log [ref=e312]
+                - generic [ref=e314]:
+                  - generic [ref=e315]:
+                    - generic [ref=e316]: Select...
+                    - combobox "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)? Responding “Yes” to this question will not preclude you from consideration for employment" [ref=e318]
+                  - button "Toggle flyout" [ref=e320] [cursor=pointer]:
+                    - img [ref=e321]
+                - textbox
+            - generic [ref=e323]:
+              - generic [ref=e325]:
+                - generic [ref=e326]: T2 Application/Data Privacy Consent*
+                - generic [ref=e327]:
+                  - log [ref=e329]
+                  - generic [ref=e331]:
+                    - generic [ref=e332]:
+                      - generic [ref=e333]: Select...
+                      - combobox "T2 Application/Data Privacy Consent" [ref=e335]
+                    - button "Toggle flyout" [ref=e337] [cursor=pointer]:
+                      - img [ref=e338]
+                  - textbox
+              - paragraph [ref=e342]:
+                - text: You acknowledge that your personal information will be collected and used by Take-Two based on the Privacy Notice for Job Applicants (the “Privacy Notice”), available at
+                - link "https://www.take2games.com/applicantprivacypolicy/" [ref=e343] [cursor=pointer]:
+                  - /url: https://www.take2games.com/applicantprivacypolicy/
+                - text: . The Privacy Notice provides information about how we use your data and how you can exercise your data rights (such as access, correction, or deletion). If you need more information, please contact the Privacy Contact identified in the Privacy Notice.
+            - group "This position requires that you physically work at the office at least 4 days per week under T2’s current hybrid work policy. Are you able to meet this requirement? *" [ref=e345]:
+              - generic [ref=e346]: This position requires that you physically work at the office at least 4 days per week under T2’s current hybrid work policy. Are you able to meet this requirement? *
+              - generic [ref=e347]:
+                - checkbox "Yes" [ref=e349]
+                - generic [ref=e350]: "Yes"
+              - generic [ref=e351]:
+                - checkbox "No" [ref=e353]
+                - generic [ref=e354]: "No"
+              - generic [ref=e355]:
+                - checkbox "Yes with exceptions" [ref=e357]
+                - generic [ref=e358]: Yes with exceptions
+            - generic [ref=e361]:
+              - generic [ref=e362]: Are you working on any projects or engagements (other than work for your current employer) that you anticipate continuing to work on if hired by the Company? *
+              - generic [ref=e363]:
+                - log [ref=e365]
+                - generic [ref=e367]:
+                  - generic [ref=e368]:
+                    - generic [ref=e369]: Select...
+                    - combobox "Are you working on any projects or engagements (other than work for your current employer) that you anticipate continuing to work on if hired by the Company?" [ref=e371]
+                  - button "Toggle flyout" [ref=e373] [cursor=pointer]:
+                    - img [ref=e374]
+                - textbox
+          - button "Submit application" [ref=e377] [cursor=pointer]
+  - contentinfo [ref=e378]:
+    - generic [ref=e379]:
+      - paragraph [ref=e380]: Powered by
+      - link "Greenhouse logo" [ref=e381] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e382]
+  - iframe [ref=e396]:
+    - generic [ref=f112e6]:
+      - text: protected by
+      - strong [ref=f112e7]: reCAPTCHA
