@@ -21,6 +21,7 @@ const CAREER_OPS = dirname(fileURLToPath(import.meta.url));
 const APPS_FILE = existsSync(join(CAREER_OPS, 'data/applications.md'))
   ? join(CAREER_OPS, 'data/applications.md')
   : join(CAREER_OPS, 'applications.md');
+const TRACKER_DIR = dirname(APPS_FILE);
 const REPORTS_DIR = join(CAREER_OPS, 'reports');
 
 const MACHINE_SUMMARY_FIELDS = new Set([
@@ -170,6 +171,17 @@ function parseTracker() {
 }
 
 // --- Parse a single report file ---
+function resolveReportFilePath(reportField) {
+  const match = reportField.match(/\]\(([^)]+)\)/);
+  if (!match) return null;
+  const link = match[1];
+  const trackerPath = join(TRACKER_DIR, link);
+  if (existsSync(trackerPath)) return trackerPath;
+  const rootPath = join(CAREER_OPS, link);
+  if (existsSync(rootPath)) return rootPath;
+  return null;
+}
+
 function parseReport(reportPath) {
   if (!existsSync(reportPath)) return null;
   const content = readFileSync(reportPath, 'utf-8');
@@ -355,8 +367,7 @@ function analyze() {
 
   // Enrich entries with report data and classification
   const enriched = entries.map(e => {
-    const reportMatch = e.report.match(/\]\(([^)]+)\)/);
-    const reportPath = reportMatch ? join(CAREER_OPS, reportMatch[1]) : null;
+    const reportPath = resolveReportFilePath(e.report);
     const reportData = reportPath ? parseReport(reportPath) : null;
     const outcome = classifyOutcome(e.status);
     const trackerScore = parseFloat(e.score);

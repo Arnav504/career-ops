@@ -20,6 +20,7 @@ const CAREER_OPS = dirname(fileURLToPath(import.meta.url));
 const APPS_FILE = existsSync(join(CAREER_OPS, 'data/applications.md'))
   ? join(CAREER_OPS, 'data/applications.md')
   : join(CAREER_OPS, 'applications.md');
+const TRACKER_DIR = dirname(APPS_FILE);
 const FOLLOWUPS_FILE = join(CAREER_OPS, 'data/follow-ups.md');
 const PROFILE_FILE = process.env.CAREER_OPS_PROFILE || join(CAREER_OPS, 'config/profile.yml');
 
@@ -190,8 +191,11 @@ function extractContacts(notes) {
 function resolveReportPath(reportField) {
   const match = reportField.match(/\]\(([^)]+)\)/);
   if (!match) return null;
-  const fullPath = join(CAREER_OPS, match[1]);
-  return existsSync(fullPath) ? match[1] : null;
+  const link = match[1];
+  if (existsSync(join(TRACKER_DIR, link)) || existsSync(join(CAREER_OPS, link))) {
+    return link;
+  }
+  return null;
 }
 
 // --- Compute urgency ---
