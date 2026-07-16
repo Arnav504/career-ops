@@ -48,3 +48,5 @@ bun.lock
 .claude/memory/
 career-dashboard
 package-lock.json
+# Local Playwright browser copies (arch workaround)
+.playwright-browsers/
